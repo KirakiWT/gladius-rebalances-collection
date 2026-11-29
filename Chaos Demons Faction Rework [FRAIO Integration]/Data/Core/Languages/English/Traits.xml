@@ -16,7 +16,7 @@
 
 
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordance" value="Maestro of Discordance"/>
-	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Attacks heal allied Chaos Daemon units."/>
+	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Grants allies within 1 tile 15% / 30% / 45% life steal by rank."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceFlavor" value="An Infernal Enrapturess can play music so dissonant that it causes physical harm to enemies while captivating other daemonic entities beyond the veil of reality."/>
 
 	<entry name="ChaosDaemons_MT/EldritchStrength" value="Eldritch Strength"/>
@@ -127,7 +127,7 @@
 	<entry name="ChaosDaemons_MT/KhorneFlavor" value="The Blood God instils a blind rage in his most frenzied adherents."/>
 	
 	<entry name="ChaosDaemons_MT/LegionOfExcess" value="Legion of Excess"/>
-	<entry name="ChaosDaemons_MT/LegionOfExcessDescription" value="Increase attacks. Attacks now cause self damage."/>
+	<entry name="ChaosDaemons_MT/LegionOfExcessDescription" value="Increases attacks. The Keeper of Secrets only takes this self damage from normal melee strikes."/>
 	<entry name="ChaosDaemons_MT/LegionOfExcessFlavor" value="The legions of Slaanesh surge into battle like a blood-spattered carnival run mad. It is a revel where every swathe of diaphanous silk is braided with screaming souls, and every beautiful smile stretches into a needle-fanged leer of cruellest hunger. The presence of these entities is enough to drive mortals mad as the horrific evidence of their eyes wars with forbidden desire welling inside them like bile."/>
 	
 	<entry name="ChaosDaemons_MT/Nurgle" value="Servant of Nurgle"/>
@@ -164,7 +164,7 @@
 	<entry name="ChaosDaemons_MT/ShrivellingPoxFlavor" value="Muttering an unholy chant in a blighted tongue, the daemon calls down a foul malignancy that races through the enemies’ ranks like wildfire and chews away at their flesh and organs like a tide of ravenous maggots."/>
 	
 	<entry name="ChaosDaemons_MT/Slaanesh" value="Servant of Slaanesh"/>
-	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="+20% damage, +1 movement and −25% maximum hit points."/>
+	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="+1 movement and −25% maximum hit points."/>
 	<entry name="ChaosDaemons_MT/SlaaneshFlavor" value="The thrill of battle drives these warriors to charge at spectacular speed."/>
 	
 	<entry name="ChaosDaemons_MT/SoulGlutton" value="Soul Glutton"/>
@@ -328,7 +328,7 @@
 	<entry name="ChaosDaemons_MT/SmokeScreen/TzeentchDescription" value="Increase ranged damage reduction."/>
 	
 	<entry name="ChaosDaemons_MT/HarbringerOfLust" value="Harbinger of Lust"/>
-	<entry name="ChaosDaemons_MT/HarbringerOfLustDescription" value="A servant of Slaanesh gains an additional +30% damage against an enemy below 50% of its maximum hit points."/>
+	<entry name="ChaosDaemons_MT/HarbringerOfLustDescription" value="+50% damage against targets below 50% of their maximum hit points."/>
 	<entry name="ChaosDaemons_MT/HarbringerOfLustFlavor" value="The devotees of Slaanesh strike where their prey is weakest."/>
 	<entry name="ChaosDaemons_MT/WarbandDiscipline" value="Warband Discipline"/>
 	<entry name="ChaosDaemons_MT/WarbandDisciplineDescription" value="Increases hitpoints by 10% and accuracy by 5%."/>
@@ -352,10 +352,10 @@
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% damage."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="At the height of its power a greater daemon stands against war engines and titans."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Blood Territory — Favour"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Allied Khorne servants: +1 movement. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies). Allied Khorne servants deal 5% more damage. Allied Chaos Space Marines receive the same bonuses."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Allied Khorne servants and Chaos Space Marines gain +1 movement and +10% attacks. Corrupt Realspace and Daemonic Terror improve its effects."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemy" value="Blood Territory — Affliction"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Enemies: increased morale loss and −10% attacks. Daemonic Terror deals damage each turn. Enemies deal 5% more damage."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Enemies suffer increased morale loss and −10% attacks. Daemonic Terror deals damage each turn."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRival" value="Blood Territory — Rival's Ground"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalDescription" value="Servants of the rival god lose morale each turn."/>

@@ -102,7 +102,7 @@
 		<createSmokeScreen cooldown="10"
 				icon="Traits/SmokeScreen"
 				name="ChaosDaemons_MT/SmokeLauncherUndivided"
-				useConditionsForVisiblity="1">
+				useConditionsForVisiblity="1" requiredUpgrade="ChaosDaemons_MT/SmokeLauncher">
 			<model>
 				<action sound="Actions/SmokeScreen"/>
 			</model>
@@ -136,7 +136,7 @@
 		<createSmokeScreen cooldown="10"
 				icon="Traits/SmokeScreen"
 				name="ChaosDaemons_MT/SmokeLauncherKhorne"
-				useConditionsForVisiblity="1">
+				useConditionsForVisiblity="1" requiredUpgrade="ChaosDaemons_MT/SmokeLauncher">
 			<model>
 				<action sound="Actions/SmokeScreen"/>
 			</model>
@@ -170,7 +170,7 @@
 		<createSmokeScreen cooldown="10"
 				icon="Traits/SmokeScreen"
 				name="ChaosDaemons_MT/SmokeLauncherNurgle"
-				useConditionsForVisiblity="1">
+				useConditionsForVisiblity="1" requiredUpgrade="ChaosDaemons_MT/SmokeLauncher">
 			<model>
 				<action sound="Actions/SmokeScreen"/>
 			</model>
@@ -204,7 +204,7 @@
 		<createSmokeScreen cooldown="10"
 				icon="Traits/SmokeScreen"
 				name="ChaosDaemons_MT/SmokeLauncherSlaanesh"
-				useConditionsForVisiblity="1">
+				useConditionsForVisiblity="1" requiredUpgrade="ChaosDaemons_MT/SmokeLauncher">
 			<model>
 				<action sound="Actions/SmokeScreen"/>
 			</model>
@@ -238,7 +238,7 @@
 		<createSmokeScreen cooldown="10"
 				icon="Traits/SmokeScreen"
 				name="ChaosDaemons_MT/SmokeLauncherTzeentch"
-				useConditionsForVisiblity="1">
+				useConditionsForVisiblity="1" requiredUpgrade="ChaosDaemons_MT/SmokeLauncher">
 			<model>
 				<action sound="Actions/SmokeScreen"/>
 			</model>
@@ -542,12 +542,12 @@
 				consumedActionPoints="0"
 				consumedMovement="0"
 				requiredActionPoints="0"
-				icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+				icon="Actions/ChaosSpaceMarines/BoonOfMutation" costScalesWithPace="0">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
 			<modifiers>
-				<modifier><effects>
+				<modifier visible="0"><effects>
 					<foodCost base="1"/>
 					<oreCost base="1"/>
 					<energyCost base="1"/>

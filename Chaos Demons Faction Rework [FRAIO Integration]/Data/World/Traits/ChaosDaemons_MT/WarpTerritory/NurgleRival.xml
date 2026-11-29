@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait alwaysColored="1" category="Debuff" icon="Actions/ChaosSpaceMarines/MarkOfSlaanesh">
+<trait alwaysColored="1" category="Debuff" icon="Actions/ChaosSpaceMarines/MarkOfTzeentch">
 	<modifiers>
 		<modifier>
 			<conditions>
 				<unit>
-					<trait name="ChaosDaemons_MT/Slaanesh"/>
+					<trait name="ChaosDaemons_MT/Tzeentch"/>
 				</unit>
 			</conditions>
 			<effects>
@@ -16,7 +16,7 @@
 		<modifier>
 			<conditions>
 				<unit>
-					<trait name="ChaosDaemons_MT/Slaanesh"/>
+					<trait name="ChaosDaemons_MT/Tzeentch"/>
 				</unit>
 			</conditions>
 			<effects>

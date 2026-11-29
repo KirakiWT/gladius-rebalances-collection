@@ -633,12 +633,12 @@
 				consumedActionPoints="0"
 				consumedMovement="0"
 				requiredActionPoints="0"
-				icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+				icon="Actions/ChaosSpaceMarines/BoonOfMutation" costScalesWithPace="0">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
 			<modifiers>
-				<modifier><effects>
+				<modifier visible="0"><effects>
 					<foodCost base="1"/>
 					<oreCost base="1"/>
 					<energyCost base="1"/>

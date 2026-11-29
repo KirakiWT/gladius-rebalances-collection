@@ -88,7 +88,7 @@
 	<entry name="ChaosDaemons_MT/SoulGluttonDescription" value="<string name='Traits/ChaosDaemons_MT/SoulGluttonDescription'/>"/>
 	<entry name="ChaosDaemons_MT/SoulGluttonFlavor" value="<string name='Traits/ChaosDaemons_MT/SoulGluttonFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/LegionOfExcess" value="<string name='Traits/ChaosDaemons_MT/LegionOfExcess'/>"/>
-	<entry name="ChaosDaemons_MT/LegionOfExcessDescription" value="Увеличивает количество атак всех слуг Слаанеш. Их атаки теперь наносят урон самим себе."/>
+	<entry name="ChaosDaemons_MT/LegionOfExcessDescription" value="Увеличивает количество атак слуг Слаанеш. Их атаки наносят им урон. У Хранителя Тайн этот эффект действует на обычные удары ближнего боя."/>
 	<entry name="ChaosDaemons_MT/LegionOfExcessFlavor" value="<string name='Traits/ChaosDaemons_MT/LegionOfExcessFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/AuraOfDiscipline" value="<string name='Actions/AuraOfDiscipline'/>"/>
 	<entry name="ChaosDaemons_MT/AuraOfDisciplineDescription" value="Увеличивает точность Лорда-Комиссара и соседних союзных отрядов пехоты демонов Хаоса."/>
@@ -157,7 +157,7 @@
 	<entry name="ChaosDaemons_MT/KhorneDescription" value="Посвящает отряд служению Кхорну."/>
 	<entry name="ChaosDaemons_MT/KhorneFlavor" value="<string name='Traits/ChaosDaemons_MT/KhorneFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/Slaanesh" value="<string name='Traits/ChaosDaemons_MT/Slaanesh'/>"/>
-	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="Посвящает отряд служению Слаанеш. Метка даёт +20% урона, а «Предвестник похоти» добавляет ещё +30% против врагов со здоровьем ниже 50%."/>
+	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="Посвящает отряд служению Слаанеш. Даёт +1 к передвижению и −25% к максимальному здоровью. «Предвестник похоти» даёт +50% к урону по целям со здоровьем ниже 50%."/>
 	<entry name="ChaosDaemons_MT/SlaaneshFlavor" value="<string name='Traits/ChaosDaemons_MT/SlaaneshFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/Tzeentch" value="<string name='Traits/ChaosDaemons_MT/Tzeentch'/>"/>
 	<entry name="ChaosDaemons_MT/TzeentchDescription" value="Посвящает отряд служению Тзинчу."/>

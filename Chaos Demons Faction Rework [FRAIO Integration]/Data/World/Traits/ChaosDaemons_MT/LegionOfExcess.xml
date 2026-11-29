@@ -10,6 +10,33 @@
 			</conditions>
 			<effects>
 				<attacks mul="0.25"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<allied/>
+					<trait name="ChaosDaemons_MT/Slaanesh"/>
+					<noType name="ChaosDaemons_MT/KeeperOfSecrets"/>
+				</unit>
+			</conditions>
+			<effects>
+				<damageSelfFactor add="0.1"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<allied/>
+					<trait name="ChaosDaemons_MT/Slaanesh"/>
+					<type name="ChaosDaemons_MT/KeeperOfSecrets"/>
+				</unit>
+				<weapon match="Any">
+					<type name="ChaosDaemons_MT/WitstealerSword"/>
+					<type name="ChaosDaemons_MT/SnappingClaws"/>
+				</weapon>
+			</conditions>
+			<effects>
 				<damageSelfFactor add="0.1"/>
 			</effects>
 		</modifier>

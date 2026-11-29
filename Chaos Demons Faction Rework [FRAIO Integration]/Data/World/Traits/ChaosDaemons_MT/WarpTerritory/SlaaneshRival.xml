@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait alwaysColored="1" category="Debuff" icon="Actions/ChaosSpaceMarines/MarkOfNurgle">
+<trait alwaysColored="1" category="Debuff" icon="Actions/ChaosSpaceMarines/MarkOfKhorne">
 	<modifiers>
 		<modifier>
 			<conditions>
 				<unit>
-					<trait name="ChaosDaemons_MT/Nurgle"/>
+					<trait name="ChaosDaemons_MT/Khorne"/>
 				</unit>
 			</conditions>
 			<effects>
@@ -16,7 +16,7 @@
 		<modifier>
 			<conditions>
 				<unit>
-					<trait name="ChaosDaemons_MT/Nurgle"/>
+					<trait name="ChaosDaemons_MT/Khorne"/>
 				</unit>
 			</conditions>
 			<effects>

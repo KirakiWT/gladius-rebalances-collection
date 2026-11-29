@@ -100,7 +100,7 @@
 				<action animation="Units/ChaosSpaceMarines/WarpsmithGrenade" beginFire="1"/>
 			</model>
 		</throwGrenade>
-		<throwGrenade weaponSlotName="KrakGrenade" cooldown="10" requiredUpgrade="ChaosDaemons_MT/KrakGrenade">
+		<throwGrenade weaponSlotName="KrakGrenade" cooldown="10" requiredUpgrade="ChaosDaemons_MT/FragGrenade">
 			<model>
 				<action animation="Units/ChaosSpaceMarines/WarpsmithGrenade" beginFire="1"/>
 			</model>
@@ -186,12 +186,12 @@
 		</genericUnitAbility>
 		<levelUp/>
 		<shop/>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeep" cooldown="1" consumedActionPoints="0" consumedMovement="0" requiredActionPoints="0" icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeep" cooldown="1" consumedActionPoints="0" consumedMovement="0" requiredActionPoints="0" icon="Actions/ChaosSpaceMarines/BoonOfMutation" costScalesWithPace="0">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
 			<modifiers>
-				<modifier>
+				<modifier visible="0">
 					<effects>
 						<foodCost base="1"/>
 						<oreCost base="1"/>

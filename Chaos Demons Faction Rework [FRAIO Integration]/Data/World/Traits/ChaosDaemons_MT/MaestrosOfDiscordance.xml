@@ -2,9 +2,13 @@
 <trait icon="Attributes/LifeSteal" rankMax="2">
 	<modifiers>
 		<modifier>
+			<conditions>
+				<unit>
+					<allied/>
+				</unit>
+			</conditions>
 			<effects>
 				<lifeStealFactor addMin="0.15" addMax="0.45"/>
-				<lifeStealRadius add="1"/>
 			</effects>
 		</modifier>
 	</modifiers>

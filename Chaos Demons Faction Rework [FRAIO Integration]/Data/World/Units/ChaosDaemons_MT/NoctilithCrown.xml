@@ -45,7 +45,7 @@
 	</strategyModifiers>
 	<actions>
 		<genericUnitAbility name="ChaosDaemons_MT/LoathsomeAura"
-				passive="1">
+				passive="1" icon="Actions/ChaosSpaceMarines/LoathsomeAura">
 			<beginTargets>
 				<selfTarget>
 					<areas>
@@ -599,15 +599,21 @@
 						voiceSoundCount="3"/>
 			</model>
 		</die>
-		<quantumShielding name="ChaosDaemons_MT/WarpTerritory/StructureAuraKhorneRing1" icon="Actions/ChaosSpaceMarines/MalevolentLocus" passive="1" cooldown="1" requiredActionPoints="0" consumedActionPoints="0" requiredMovement="0" consumedMovement="0" useConditionsForVisiblity="1">
+		<quantumShielding name="ChaosDaemons_MT/WarpTerritory/StructureAuraKhorneRing1" icon="Actions/ChaosSpaceMarines/MalevolentLocus" passive="1" cooldown="1" requiredActionPoints="0" consumedActionPoints="0" requiredMovement="0" consumedMovement="0" visible="0">
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -650,11 +656,17 @@
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -697,11 +709,17 @@
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -740,15 +758,21 @@
 				</selfTarget>
 			</beginTargets>
 		</quantumShielding>
-		<quantumShielding name="ChaosDaemons_MT/WarpTerritory/StructureAuraNurgleRing1" icon="Actions/ChaosSpaceMarines/MalevolentLocus" passive="1" cooldown="1" requiredActionPoints="0" consumedActionPoints="0" requiredMovement="0" consumedMovement="0" useConditionsForVisiblity="1">
+		<quantumShielding name="ChaosDaemons_MT/WarpTerritory/StructureAuraNurgleRing1" icon="Actions/ChaosSpaceMarines/MalevolentLocus" passive="1" cooldown="1" requiredActionPoints="0" consumedActionPoints="0" requiredMovement="0" consumedMovement="0" visible="0">
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -791,11 +815,17 @@
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -838,11 +868,17 @@
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -881,15 +917,21 @@
 				</selfTarget>
 			</beginTargets>
 		</quantumShielding>
-		<quantumShielding name="ChaosDaemons_MT/WarpTerritory/StructureAuraSlaaneshRing1" icon="Actions/ChaosSpaceMarines/MalevolentLocus" passive="1" cooldown="1" requiredActionPoints="0" consumedActionPoints="0" requiredMovement="0" consumedMovement="0" useConditionsForVisiblity="1">
+		<quantumShielding name="ChaosDaemons_MT/WarpTerritory/StructureAuraSlaaneshRing1" icon="Actions/ChaosSpaceMarines/MalevolentLocus" passive="1" cooldown="1" requiredActionPoints="0" consumedActionPoints="0" requiredMovement="0" consumedMovement="0" visible="0">
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -932,11 +974,17 @@
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -979,11 +1027,17 @@
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -1022,15 +1076,21 @@
 				</selfTarget>
 			</beginTargets>
 		</quantumShielding>
-		<quantumShielding name="ChaosDaemons_MT/WarpTerritory/StructureAuraTzeentchRing1" icon="Actions/ChaosSpaceMarines/MalevolentLocus" passive="1" cooldown="1" requiredActionPoints="0" consumedActionPoints="0" requiredMovement="0" consumedMovement="0" useConditionsForVisiblity="1">
+		<quantumShielding name="ChaosDaemons_MT/WarpTerritory/StructureAuraTzeentchRing1" icon="Actions/ChaosSpaceMarines/MalevolentLocus" passive="1" cooldown="1" requiredActionPoints="0" consumedActionPoints="0" requiredMovement="0" consumedMovement="0" visible="0">
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -1073,11 +1133,17 @@
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>
@@ -1120,11 +1186,17 @@
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</conditions>
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<noTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
 				</unit>
 			</perTurnProcessUseConditions>
 			<beginTargets>

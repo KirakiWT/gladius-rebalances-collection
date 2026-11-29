@@ -10,7 +10,7 @@
 				<projectileWeapon muzzleBone=".Muzzle" muzzleCount="2" effectFaceWeight="0"/>
 			</model>
 		</weapon>
-		<weapon name="HavocLauncher">
+		<weapon name="HavocLauncher" requiredUpgrade="ChaosDaemons_MT/SmokeLauncher">
 			<model>
 				<missileWeapon bone="Bone001" muzzleBone=".Muzzle" muzzleCount="6" missileScale="0.5" mesh="Weapons/ChaosSpaceMarines/ChaosRhinoHavocLauncher" material="Units/ChaosSpaceMarines/ChaosRhino"/>
 			</model>
@@ -87,7 +87,7 @@
 				</selfTarget>
 			</beginTargets>
 		</healingSurge>
-		<createSmokeScreen cooldown="10" icon="Traits/SmokeScreen">
+		<createSmokeScreen cooldown="10" icon="Traits/SmokeScreen" requiredUpgrade="ChaosDaemons_MT/SmokeLauncher">
 			<model>
 				<action sound="Actions/SmokeScreen"/>
 			</model>
@@ -107,12 +107,12 @@
 				</selfTarget>
 			</beginTargets>
 		</createSmokeScreen>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeep" cooldown="1" consumedActionPoints="0" consumedMovement="0" requiredActionPoints="0" icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeep" cooldown="1" consumedActionPoints="0" consumedMovement="0" requiredActionPoints="0" icon="Actions/ChaosSpaceMarines/BoonOfMutation" costScalesWithPace="0">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
 			<modifiers>
-				<modifier>
+				<modifier visible="0">
 					<effects>
 						<foodCost base="1"/>
 						<oreCost base="1"/>

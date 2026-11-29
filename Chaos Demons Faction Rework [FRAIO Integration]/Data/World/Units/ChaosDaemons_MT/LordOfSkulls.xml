@@ -12,19 +12,19 @@
 	</model>
 	<group size="1" rowSize="3" memberDeltaX="80" memberDeltaY="64"/>
 	<weapons>
-		<weapon name="GreaterCleaverOfKhorne">
+		<weapon name="ChaosDaemons_MT/GreaterCleaverOfKhorne">
 			<model>
 				<weapon fireInterval="1.0"/>
 			</model>
 		</weapon>
-		<weapon name="GorestormCannon" slotName="GorestormCannon" >
+		<weapon name="ChaosDaemons_MT/GorestormCannon" slotName="GorestormCannon" >
 			<model>
 				<projectileWeapon muzzleBone=".Muzzle1"
 						fireInterval="1.0"
 						effectFaceWeight="0"/>
 			</model>
 		</weapon>
-		<weapon name="HadesGatlingCannon" slotName="HadesGatlingCannon">
+		<weapon name="ChaosDaemons_MT/HadesGatlingCannon" slotName="HadesGatlingCannon">
 			<model>
 				<projectileWeapon muzzleBone=".Muzzle0"
 						effectFaceWeight="0"/>
@@ -38,7 +38,7 @@
 				<hitpointsMax base="108.0"/> <!-- %hitpointsMax base armor=13/13/11 wounds=9 -->
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="2"/>
-				<strengthDamage base="12"/> <!-- %strengthDamage base strength=10 -->
+				<strengthDamage base="4"/>
 				<!-- <meleeInitiative base="3"/> -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
@@ -394,12 +394,12 @@
 				consumedActionPoints="0"
 				consumedMovement="0"
 				requiredActionPoints="0"
-				icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+				icon="Actions/ChaosSpaceMarines/BoonOfMutation" costScalesWithPace="0">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
 			<modifiers>
-				<modifier><effects>
+				<modifier visible="0"><effects>
 					<foodCost base="1"/>
 					<oreCost base="1"/>
 					<energyCost base="1"/>
@@ -501,7 +501,7 @@
 	<traits>
 		<trait name="Daemon"/>
 		<trait name="Fleet"/>
-		<trait name="FuelledByRage"/>
+		<trait name="Unique"/>
 		<trait name="FuriousCharge"/>
 		<trait name="ItWillNotDie"/>
 		<trait name="MoveThroughCover"/>

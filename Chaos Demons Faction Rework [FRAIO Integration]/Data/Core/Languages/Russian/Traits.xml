@@ -10,7 +10,7 @@
 	<entry name="ChaosDaemons_MT/SpellShreddingSymphonyDescription" value="Увеличивает количество атак. Увеличивает бронепробиваемость против Псикеров."/>
 	<entry name="ChaosDaemons_MT/SpellShreddingSymphonyFlavor" value="Мерзкие мелодии пыток, исполняемые этими демоническими вестниками, настолько неприятны, что даже магия рушится под их вибрациями. То же самое, как оказалось, делают и комментаторы."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordance" value="Маэстро раздора"/>
-	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Атаки исцеляют союзные отряды демонов Хаоса."/>
+	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Даёт союзникам в радиусе 1 клетки вампиризм 15% / 30% / 45% по рангам."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceFlavor" value="Адская Восхитительница может играть музыку настолько диссонирующую, что она наносит физический вред врагам, одновременно пленяя другие демонические сущности за завесой реальности."/>
 	<entry name="ChaosDaemons_MT/EldritchStrength" value="Мистическая сила"/>
 	<entry name="ChaosDaemons_MT/EldritchStrengthDescription" value="Увеличивает количество атак."/>
@@ -91,7 +91,7 @@
 	<entry name="ChaosDaemons_MT/KhorneDescription" value="+25% к атакам, +25% к снижению ближнего урона, −3 к броне."/>
 	<entry name="ChaosDaemons_MT/KhorneFlavor" value="Бог Крови вселяет слепую ярость в своих самых неистовых приверженцев."/>
 	<entry name="ChaosDaemons_MT/LegionOfExcess" value="Легион избытка"/>
-	<entry name="ChaosDaemons_MT/LegionOfExcessDescription" value="Увеличивает количество атак. Атаки теперь наносят вред себе."/>
+	<entry name="ChaosDaemons_MT/LegionOfExcessDescription" value="Увеличивает количество атак. Самоурон Хранителя Тайн применяется только к его обычным ударам ближнего боя."/>
 	<entry name="ChaosDaemons_MT/LegionOfExcessFlavor" value="Легионы Слаанеша бросаются в бой, словно забрызганный кровью карнавал, сошедший с ума. Это пир, где каждая полоска прозрачного шелка оплетена кричащими душами, а каждая прекрасная улыбка переходит в игольчатую ухмылку самого жестокого голода. Присутствия этих сущностей достаточно, чтобы свести смертных с ума, поскольку ужасающие свидетельства того, что их глаза воюют с запретным желанием, наполняющим их изнутри, словно желчь."/>
 	<entry name="ChaosDaemons_MT/Nurgle" value="Слуга Нургла"/>
 	<entry name="ChaosDaemons_MT/NurgleDescription" value="+25% к максимальному здоровью, −1 к передвижению."/>
@@ -117,7 +117,7 @@
 	<entry name="ChaosDaemons_MT/ShrivellingPoxDescription" value="Уменьшает наносимый урон. Получайте урон каждый ход."/>
 	<entry name="ChaosDaemons_MT/ShrivellingPoxFlavor" value="Пробормотав нечестивое песнопение на испорченном языке, демон призывает отвратительную зловредную тварь, которая проносится сквозь врагов, разрастается, как лесной пожар, и разъедает их плоть и органы, словно поток прожорливых личинок."/>
 	<entry name="ChaosDaemons_MT/Slaanesh" value="Слуга Слаанеша"/>
-	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="+20% к урону, +1 к передвижению и −25% к максимальному здоровью."/>
+	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="+1 к передвижению и −25% к максимальному здоровью."/>
 	<entry name="ChaosDaemons_MT/SlaaneshFlavor" value="Острые ощущения от битвы заставляют этих воинов атаковать с невероятной скоростью."/>
 	<entry name="ChaosDaemons_MT/SoulGlutton" value="Пожиратель душ"/>
 	<entry name="ChaosDaemons_MT/SoulGluttonDescription" value="Восстанавливает здоровье при убийстве вражеского отряда."/>
@@ -239,7 +239,7 @@
 	<entry name="ChaosDaemons_MT/SmokeScreen/Tzeentch" value="Дымовая завеса: Тзинч"/>
 	<entry name="ChaosDaemons_MT/SmokeScreen/TzeentchDescription" value="Увеличивает снижение дальнего урона."/>
 	<entry name="ChaosDaemons_MT/HarbringerOfLust" value="Предвестник похоти"/>
-	<entry name="ChaosDaemons_MT/HarbringerOfLustDescription" value="Слуга Слаанеш получает дополнительно +30% к урону против врага, у которого осталось меньше 50% максимального здоровья."/>
+	<entry name="ChaosDaemons_MT/HarbringerOfLustDescription" value="+50% к урону по целям со здоровьем ниже 50%."/>
 	<entry name="ChaosDaemons_MT/HarbringerOfLustFlavor" value="Последователи Слаанеш бьют туда, где добыча слабее всего."/>
 	<entry name="ChaosDaemons_MT/WarbandDiscipline" value="Дисциплина отряда"/>
 	<entry name="ChaosDaemons_MT/WarbandDisciplineDescription" value="Увеличивает здоровье на 10% и точность на 5%."/>
@@ -263,10 +263,10 @@
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% к урону."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Территория крови — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Слуги Кхорна: +1 к скорости. Улучшается технологиями: Corrupt Realspace (союзники), Daemonic Terror (враги). Союзные слуги Кхорна наносят на 5% больше урона. Союзные космодесантники Хаоса получают те же бонусы."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Союзные слуги Кхорна и космодесантники Хаоса получают +1 к передвижению и +10% к числу атак. Улучшается технологиями «Осквернение реальности» и «Демонический ужас»."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemy" value="Территория крови — гнёт"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Враги: повышенная потеря морали и −10% к числу атак. Daemonic Terror наносит урон каждый ход. Враги наносят на 5% больше урона."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Враги теряют больше морали и получают −10% к числу атак. «Демонический ужас» наносит урон каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRival" value="Территория крови — чужая земля"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
