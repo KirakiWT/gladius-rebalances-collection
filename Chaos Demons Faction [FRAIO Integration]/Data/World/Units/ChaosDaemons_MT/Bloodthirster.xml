@@ -142,28 +142,6 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/ShadowOfChaos" passive="1" icon="Actions/ChaosSpaceMarines/BoonOfMutation">
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Tile" radius="1">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="ChaosDaemons_MT/ShadowOfChaos"/>
-									</effects>
-								</modifier>
-								<modifier visible="0">
-									<effects>
-										<addTrait name="ChaosDaemons_MT/ShadowOfChaosEnemy"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</genericUnitAbility>
 		<jumpPack cooldown="3">
 			<model>
 				<action animation="Units/Reinforcements_MT/Bloodthirster/Fly"
@@ -280,27 +258,91 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/DuskOfChaos"
-				icon="Traits/ChaosSpaceMarines/ChampionOfChaos"
-				passive="1"
+			<genericUnitAbility name="ChaosDaemons_MT/BloodTide"
+				cooldown="8"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				requiredMovement="0"
+				consumedMovement="0"
+				icon="Actions/ChaosSpaceMarines/IconOfWrath"
 				rank="-1"
-				levelUpPriority="1"
 				rankMax="2">
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Tile" radiusMin="2" radiusMax="4" excludeRadius="0">
+						<area affects="Unit" radius="2" excludeRadius="0">
 							<modifiers>
 								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<trait name="ChaosDaemons_MT/Khorne"/>
+										</unit>
+									</conditions>
 									<effects>
-										<addTrait name="ChaosDaemons_MT/ShadowOfChaos"/>
-										<addTrait name="ChaosDaemons_MT/WrathUndeniable"/>
-										<addTrait name="Fear"/>
+										<morale add="3"/>
 									</effects>
 								</modifier>
-								<modifier visible="0">
+							</modifiers>
+						</area>
+						<area affects="Unit" radius="2" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+										</unit>
+										<unit match="Any">
+											<hitpointsFraction less="0.2"/>
+											<hitpointsFraction equal="0.2"/>
+										</unit>
+									</conditions>
 									<effects>
-										<addTrait name="ChaosDaemons_MT/ShadowOfChaosEnemy"/>
+										<hitpointsFactorFromMax add="-1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit" radius="2" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+											<hitpointsFraction greater="0.2"/>
+										</unit>
+									</conditions>
+									<effects>
+										<weaponDamage weapon="ChaosDaemons_MT/BloodTide"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="2">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<tile>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Khorne" duration="3"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -332,60 +374,10 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility cooldown="20"
-				name="ChaosDaemons_MT/SkullLordPact"
-				icon="Units/Neutral/LordOfSkulls"
-				requiredUpgrade="ChaosDaemons_MT/SkullLordPact">
-			<model>
-				<action sound="Actions/ChaosBuff"/>
-			</model>
-			<beginTargets>
-				<target rangeMin="1" rangeMax="100">
-					<conditions>
-						<unit>
-							<allied/>
-							<faction name="ChaosDaemons_MT"/>
-							<trait name="ChaosDaemons_MT/Khorne"/>
-							<noTrait name="Hero"/>
-						</unit>
-					</conditions>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<removeUnit/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Tile">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addUnit name="ChaosDaemons_MT/LordOfSkulls" consumedAction="0" consumedMovement="0" levelMin="0" levelMax="9"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait duration="4" name="Summon"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</target>
-			</beginTargets>
-		</genericUnitAbility>
 		<levelUp/>
 		<shop/>
 		<dimensionalCorridor cooldown="5"
 				name="ChaosDaemons_MT/WarpRiftTeleport"
-				requiredUpgrade="ChaosDaemons_MT/WarpRift"
 				icon="Actions/Necrons/GravityPulse">
 			<model>
 				<action sound="Actions/Teleport"/>
@@ -393,6 +385,10 @@
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/WarpRift"/>
+				</unit>
+				<unit match="Any">
+					<trait name="ChaosDaemons_MT/WarpTravelFromNexuses"/>
+					<trait name="ChaosDaemons_MT/WarpTravelFromRifts"/>
 				</unit>
 			</conditions>
 			<modifiers>
@@ -404,8 +400,462 @@
 				</modifier>
 			</modifiers>
 		</dimensionalCorridor>
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHero"
+				cooldown="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Actions/ChaosSpaceMarines/MarkOfKhorne"
+				useConditionsForVisiblity="1">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<conditions>
+				<unit>
+					<trait name="ChaosDaemons_MT/Khorne"/>
+					<morale greater="1"/>
+				</unit>
+			</conditions>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<oreCost base="7"/>
+						<consumedActionPoints max="0"/>
+						<consumedMovement max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							
+							<noEnemyCity/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<tile>
+											<noEnemyCity/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Khorne" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHero"
+				cooldown="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Actions/ChaosSpaceMarines/MarkOfTzeentch"
+				useConditionsForVisiblity="1">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<conditions>
+				<unit>
+					<trait name="ChaosDaemons_MT/Tzeentch"/>
+					<morale greater="1"/>
+				</unit>
+			</conditions>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<energyCost base="7"/>
+						<consumedActionPoints max="0"/>
+						<consumedMovement max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							
+							<noEnemyCity/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<tile>
+											<noEnemyCity/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHero"
+				cooldown="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Actions/ChaosSpaceMarines/MarkOfSlaanesh"
+				useConditionsForVisiblity="1">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<conditions>
+				<unit>
+					<trait name="ChaosDaemons_MT/Slaanesh"/>
+					<morale greater="1"/>
+				</unit>
+			</conditions>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="7"/>
+						<consumedActionPoints max="0"/>
+						<consumedMovement max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							
+							<noEnemyCity/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<tile>
+											<noEnemyCity/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHero"
+				cooldown="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Actions/ChaosSpaceMarines/MarkOfNurgle"
+				useConditionsForVisiblity="1">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<conditions>
+				<unit>
+					<trait name="ChaosDaemons_MT/Nurgle"/>
+					<morale greater="1"/>
+				</unit>
+			</conditions>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<foodCost base="7"/>
+						<consumedActionPoints max="0"/>
+						<consumedMovement max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							
+							<noEnemyCity/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<tile>
+											<noEnemyCity/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeep"
+				cooldown="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<modifiers>
+				<modifier><effects>
+					<foodCost base="1"/>
+					<oreCost base="1"/>
+					<energyCost base="1"/>
+					<influenceCost base="1"/>
+				</effects></modifier>
+			</modifiers>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="3">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<tile>
+											<feature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
+									<effects>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Khorne" duration="3"/>
+									</effects>
+								</modifier>
+								<modifier visible="0">
+									<conditions>
+										<tile>
+											<feature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
+									<effects>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch" duration="3"/>
+									</effects>
+								</modifier>
+								<modifier visible="0">
+									<conditions>
+										<tile>
+											<feature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
+									<effects>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh" duration="3"/>
+									</effects>
+								</modifier>
+								<modifier visible="0">
+									<conditions>
+										<tile>
+											<feature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
+									<effects>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="ChaosDaemons_MT/DaemonicRivalry" passive="1" visible="0" icon="Units/ChaosDaemons_MT/Bloodthirster">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="ChaosDaemons_MT/DaemonicRivalry/Bloodthirster"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 	</actions>
 	<traits>
+		<trait name="ChaosDaemons_MT/DaemonicRivalry"/>
 		<trait name="Daemon"/>
 		<trait name="ChaosDaemons_MT/GreaterDaemon"/>
 		<trait name="Fearless"/>
@@ -420,12 +870,9 @@
 		<trait name="ChaosDaemons_MT/ContemptForSorcery"/>
 		<trait name="ChaosDaemons_MT/Khorne"/>
 		<trait name="ChaosDaemons_MT/KhorneAscension2" requiredUpgrade="ChaosDaemons_MT/KhorneAscension2"/>
-		<trait name="ChaosDaemons_MT/ShadowOfChaos/Undivided"/>
-		<trait name="ChaosDaemons_MT/ShadowOfChaos/Khorne"/>
-		<trait name="ChaosDaemons_MT/ShadowOfChaos/Tzeentch"/>
-		<trait name="ChaosDaemons_MT/ShadowOfChaos/Slaanesh"/>
-		<trait name="ChaosDaemons_MT/ShadowOfChaos/Nurgle"/>
 		<trait name="ChaosDaemons_MT/WarpRift"/>
+		<trait name="ChaosDaemons_MT/WarpTravelFromNexuses" requiredUpgrade="ChaosDaemons_MT/WarpNexuses"/>
+		<trait name="ChaosDaemons_MT/WarpTravelFromRifts" requiredUpgrade="ChaosDaemons_MT/WarpRift"/>
 		<trait name="ChaosDaemons_MT/AdjacentFlyer"/>
 		<trait name="Reinforcements_MT/MeleeHero"/>
 		<trait name="ChaosDaemons_MT/DaemonicResilience" requiredUpgrade="ChaosDaemons_MT/ExtraVehicleArmour"/>

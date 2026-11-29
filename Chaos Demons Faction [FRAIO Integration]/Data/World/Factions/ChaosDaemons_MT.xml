@@ -46,10 +46,7 @@
 		<track name="Music/TyranidsTheme" dlc="Supplement2"/>
 	</music>
 	<actions>
-		<markOfNurgle cooldown="0"
-				name="ChaosDaemons_MT/Nurgle"
-				icon="Actions/ChaosSpaceMarines/MarkOfNurgle"
-				requiredUpgrade="ChaosDaemons_MT/Nurgle">
+		<markOfNurgle cooldown="0" name="ChaosDaemons_MT/Nurgle" icon="Actions/ChaosSpaceMarines/MarkOfNurgle">
 			<model>
 				<action sound="Interface/MarkOfChaos"/>
 			</model>
@@ -58,9 +55,11 @@
 					<conditions>
 						<unit>
 							<affiliate/>
+							<noType name="ChaosDaemons_MT/Belakor"/>
 							<faction name="ChaosDaemons_MT"/>
-							<noTrait name="Fortification"/>
 							<noTrait name="ChaosDaemons_MT/GreaterDaemon"/>
+							<noTrait name="ChaosDaemons_MT/Nurgle"/>
+							<noTrait name="Fortification"/>
 							<trait name="ChaosDaemons_MT/Undivided"/>
 						</unit>
 					</conditions>
@@ -80,10 +79,7 @@
 				</target>
 			</beginTargets>
 		</markOfNurgle>
-		<markOfKhorne cooldown="0"
-				name="ChaosDaemons_MT/Khorne"
-				icon="Actions/ChaosSpaceMarines/MarkOfKhorne"
-				requiredUpgrade="ChaosDaemons_MT/Khorne">
+		<markOfKhorne cooldown="0" name="ChaosDaemons_MT/Khorne" icon="Actions/ChaosSpaceMarines/MarkOfKhorne">
 			<model>
 				<action sound="Interface/MarkOfChaos"/>
 			</model>
@@ -92,9 +88,11 @@
 					<conditions>
 						<unit>
 							<affiliate/>
+							<noType name="ChaosDaemons_MT/Belakor"/>
 							<faction name="ChaosDaemons_MT"/>
-							<noTrait name="Fortification"/>
 							<noTrait name="ChaosDaemons_MT/GreaterDaemon"/>
+							<noTrait name="ChaosDaemons_MT/Khorne"/>
+							<noTrait name="Fortification"/>
 							<trait name="ChaosDaemons_MT/Undivided"/>
 						</unit>
 					</conditions>
@@ -113,10 +111,7 @@
 				</target>
 			</beginTargets>
 		</markOfKhorne>
-		<markOfSlaanesh cooldown="0"
-				name="ChaosDaemons_MT/Slaanesh"
-				icon="Actions/ChaosSpaceMarines/MarkOfSlaanesh"
-				requiredUpgrade="ChaosDaemons_MT/Slaanesh">
+		<markOfSlaanesh cooldown="0" name="ChaosDaemons_MT/Slaanesh" icon="Actions/ChaosSpaceMarines/MarkOfSlaanesh">
 			<model>
 				<action sound="Interface/MarkOfChaos"/>
 			</model>
@@ -125,9 +120,11 @@
 					<conditions>
 						<unit>
 							<affiliate/>
+							<noType name="ChaosDaemons_MT/Belakor"/>
 							<faction name="ChaosDaemons_MT"/>
-							<noTrait name="Fortification"/>
 							<noTrait name="ChaosDaemons_MT/GreaterDaemon"/>
+							<noTrait name="ChaosDaemons_MT/Slaanesh"/>
+							<noTrait name="Fortification"/>
 							<trait name="ChaosDaemons_MT/Undivided"/>
 						</unit>
 					</conditions>
@@ -147,10 +144,7 @@
 				</target>
 			</beginTargets>
 		</markOfSlaanesh>
-		<markOfTzeentch cooldown="0"
-				name="ChaosDaemons_MT/Tzeentch"
-				icon="Actions/ChaosSpaceMarines/MarkOfTzeentch"
-				requiredUpgrade="ChaosDaemons_MT/Tzeentch">
+		<markOfTzeentch cooldown="0" name="ChaosDaemons_MT/Tzeentch" icon="Actions/ChaosSpaceMarines/MarkOfTzeentch">
 			<model>
 				<action sound="Interface/MarkOfChaos"/>
 			</model>
@@ -159,9 +153,11 @@
 					<conditions>
 						<unit>
 							<affiliate/>
+							<noType name="ChaosDaemons_MT/Belakor"/>
 							<faction name="ChaosDaemons_MT"/>
-							<noTrait name="Fortification"/>
 							<noTrait name="ChaosDaemons_MT/GreaterDaemon"/>
+							<noTrait name="ChaosDaemons_MT/Tzeentch"/>
+							<noTrait name="Fortification"/>
 							<trait name="ChaosDaemons_MT/Undivided"/>
 						</unit>
 					</conditions>

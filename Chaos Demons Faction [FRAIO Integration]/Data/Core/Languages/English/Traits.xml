@@ -13,13 +13,7 @@
 	<entry name="ChaosDaemons_MT/SpellShreddingSymphonyDescription" value="Increase attacks. Increase armor penetration against Psykers."/>
 	<entry name="ChaosDaemons_MT/SpellShreddingSymphonyFlavor" value="The vile tunes of torture strummed by these daemon-heralds are so unpalatable that even magic comes undone at their vibrations. So too, as it happens, do the casters."/>
 
-	<entry name="ChaosDaemons_MT/CelebrityWarlordEnemy" value="Celebrity Warlord"/>
-	<entry name="ChaosDaemons_MT/CelebrityWarlordEnemyDescription" value="Decrease accuracy."/>
-	<entry name="ChaosDaemons_MT/CelebrityWarlordEnemyFlavor" value="<string name='Traits/ChaosDaemons_MT/CelebrityWarlordFlavor'/>"/>
 
-	<entry name="ChaosDaemons_MT/CelebrityWarlord" value="Celebrity Warlord"/>
-	<entry name="ChaosDaemons_MT/CelebrityWarlordDescription" value="Increase accuracy."/>
-	<entry name="ChaosDaemons_MT/CelebrityWarlordFlavor" value="This hero has gained a cult following that seeks them out on the battlefield."/>
 
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordance" value="Maestro of Discordance"/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Attacks heal allied Chaos Daemon units."/>
@@ -45,13 +39,7 @@
 	<entry name="ChaosDaemons_MT/InfernalGatewayDescription" value="Deal damage each turn and limit movement."/>
 	<entry name="ChaosDaemons_MT/InfernalGatewayFlavor" value="The daemon opens a portal to the Realm of Chaos, pulling enemies to their doom."/>
 
-	<entry name="ChaosDaemons_MT/GoreHungryOnslaught" value="Gore-Hungry Onslaught"/>
-	<entry name="ChaosDaemons_MT/GoreHungryOnslaughtDescription" value="Increase movement and ignore enemy zone of control."/>
-	<entry name="ChaosDaemons_MT/GoreHungryOnslaughtFlavor" value="The manifest will to run down and slaughter their prey allows the daemons of Khorne to surge through physical barriers as though they did not exist, falling upon their victims like bloody phantasms."/>
 
-	<entry name="ChaosDaemons_MT/BloodBegetSkulls" value="Blood begets Skulls"/>
-	<entry name="ChaosDaemons_MT/BloodBegetSkullsDescription" value="Gain influence from combat."/>
-	<entry name="ChaosDaemons_MT/BloodBegetSkullsFlavor" value="The iron reek of mortal blood pulsing through living veins fires the unnatural senses of Khorne’s daemons, drawing them on all the swifter to tear, slay, and hack skulls from necks for mighty Khorne."/>
 
 	<entry name="ChaosDaemons_MT/SkullsBegetBlood" value="Skulls beget Blood"/>
 	<entry name="ChaosDaemons_MT/SkullsBegetBloodDescription" value="Gain lifesteal."/>
@@ -65,9 +53,6 @@
 	<entry name="ChaosDaemons_MT/GiftOfDiseaseDescription" value="Restore health each turn. Infect enemies with a diseasse."/>
 	<entry name="ChaosDaemons_MT/GiftOfDiseaseFlavor" value="The daemon licks an oozing sore, savouring the tangy flavour of a ripe contagion, before coughing a phlegmy litany that wreathes them and their allies in a pain-inuring ague."/>
 
-	<entry name="ChaosDaemons_MT/JollyGutpipes" value="Jolly Gutpipes"/>
-	<entry name="ChaosDaemons_MT/JollyGutpipesDescription" value="Increase movement."/>
-	<entry name="ChaosDaemons_MT/JollyGutpipesFlavor" value="With a parp and a honk from their gutpipes, a Sloppity Bilepiper entertains their fellow daemons while ensuring their foes remain a captive audience."/>
 
 	<entry name="ChaosDaemons_MT/RancidVisitations" value="Rancid Visitations"/>
 	<entry name="ChaosDaemons_MT/RancidVisitationsDescription" value="Deal damage each turn."/>
@@ -85,9 +70,9 @@
 	<entry name="ChaosDaemons_MT/ContemptForSorceryDescription" value="Increase witchfire damage reduction."/>
 	<entry name="ChaosDaemons_MT/ContemptForSorceryFlavor" value="The loathing for witchery that radiates from the daemons of Khorne can unmake even the mightiest of conjurations."/>
 
-	<entry name="ChaosDaemons_MT/DarkGlory" value="Dark Glory"/>
-	<entry name="ChaosDaemons_MT/DarkGloryDescription" value="Kill an enemy unit to spread your shadow of chaos."/>
-	<entry name="ChaosDaemons_MT/DarkGloryFlavor" value="<string name='Traits/ChaosSpaceMarines/DarkGloryFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/DarkGlory" value="Break Their Lines"/>
+	<entry name="ChaosDaemons_MT/DarkGloryDescription" value="While at least two enemies are within 1 tile, the Chaos Lord deals 10/20/30% more damage. Each enemy unit he destroys restores 1 movement point to him."/>
+	<entry name="ChaosDaemons_MT/DarkGloryFlavor" value="As the enemy closes ranks, the lord picks the first warrior he will cut his way through."/>
 
 	<entry name="ChaosDaemons_MT/DelightfulAgonies" value="Delightful Agonies"/>
 	<entry name="ChaosDaemons_MT/DelightfulAgoniesDescription" value="Increase damage reduction and morale regeneration."/>
@@ -138,7 +123,7 @@
 	<entry name="ChaosDaemons_MT/GrotesqueRegenerationFlavor" value="The daemons of Nurgle are tremendously hard to destroy, all the more so in the presence of this walking font of unclean fecundity. Bountiful waves of diseased vigour roll off the daemon, its grotesque generosity an echo of Nurgles own that mends ruptured corporeal forms, reknits burst innards and thickens leathery flesh with fresh layers of rancid blubber."/>
 	
 	<entry name="ChaosDaemons_MT/Khorne" value="Servant of Khorne"/>
-	<entry name="ChaosDaemons_MT/KhorneDescription" value="Mark of Khorne - +25% attacks and +25% melee damage reduction, but -2 armor (not on vehicles). Allows overwatch attacks with melee weapons. Each kill yields 3 Ore. Upkeep is waived for a unit that attacked this turn and increased by 50% if it ends the turn farther than 2 tiles from every enemy. Allied servants of Tzeentch within 2 tiles cost this unit morale every turn."/>
+	<entry name="ChaosDaemons_MT/KhorneDescription" value="+25% attacks, +25% melee damage reduction and −3 armour."/>
 	<entry name="ChaosDaemons_MT/KhorneFlavor" value="The Blood God instils a blind rage in his most frenzied adherents."/>
 	
 	<entry name="ChaosDaemons_MT/LegionOfExcess" value="Legion of Excess"/>
@@ -146,7 +131,7 @@
 	<entry name="ChaosDaemons_MT/LegionOfExcessFlavor" value="The legions of Slaanesh surge into battle like a blood-spattered carnival run mad. It is a revel where every swathe of diaphanous silk is braided with screaming souls, and every beautiful smile stretches into a needle-fanged leer of cruellest hunger. The presence of these entities is enough to drive mortals mad as the horrific evidence of their eyes wars with forbidden desire welling inside them like bile."/>
 	
 	<entry name="ChaosDaemons_MT/Nurgle" value="Servant of Nurgle"/>
-	<entry name="ChaosDaemons_MT/NurgleDescription" value="Mark of Nurgle - +25% hitpoints, regeneration and increased healing rate, but -1 movement (not on vehicles). Allied servants of Slaanesh within 2 tiles cost this unit morale every turn."/>
+	<entry name="ChaosDaemons_MT/NurgleDescription" value="+25% maximum hit points and −1 movement."/>
 	<entry name="ChaosDaemons_MT/NurgleFlavor" value="The Father of Plagues bestows gifts of rot and decay upon his followers."/>
 	
 	<entry name="ChaosDaemons_MT/NurglesRot" value="Nurgles Rot"/>
@@ -172,20 +157,14 @@
 	<entry name="ChaosDaemons_MT/ScreamerBite" value="Screamer Bite"/>
 	<entry name="ChaosDaemons_MT/ScreamerBiteDescription" value="Increase armor penetration against monstrous creatures and vehicles."/>
 	
-	<entry name="ChaosDaemons_MT/ShadowOfChaos" value="Shadow of Chaos"/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaosDescription" value="This unit is within the Chaos Daemons sphere of influence."/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaosFlavor" value="When daemons pour into realspace, maelstroms of warp energy spill through in their wake. Manifest emotion and unbridled, nightmarish forces twist all that they touch, reshaping the landscape into bizarre forms while tormenting mortal beings to madness. To be embroiled in such tempests is to endure conditions utterly anathema to the fundamental laws of reality, provoking primal terror in even the most emotionless warriors."/>
 	
-	<entry name="ChaosDaemons_MT/ShadowOfChaosEnemy" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaos'/>"/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaosEnemyDescription" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaosDescription'/>"/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaosEnemyFlavor" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaosFlavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/ShrivellingPox" value="Shrivelling Pox"/>
 	<entry name="ChaosDaemons_MT/ShrivellingPoxDescription" value="Reduce damage dealt. Take damage each turn."/>
 	<entry name="ChaosDaemons_MT/ShrivellingPoxFlavor" value="Muttering an unholy chant in a blighted tongue, the daemon calls down a foul malignancy that races through the enemies’ ranks like wildfire and chews away at their flesh and organs like a tide of ravenous maggots."/>
 	
 	<entry name="ChaosDaemons_MT/Slaanesh" value="Servant of Slaanesh"/>
-	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="Mark of Slaanesh - +1 movement, +50% damage against units with 50% health or less, actions do not consume movement, but -25% hitpoints (not on vehicles). Each kill yields 2 Influence. Allied servants of Nurgle within 2 tiles cost this unit morale every turn."/>
+	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="+20% damage, +1 movement and −25% maximum hit points."/>
 	<entry name="ChaosDaemons_MT/SlaaneshFlavor" value="The thrill of battle drives these warriors to charge at spectacular speed."/>
 	
 	<entry name="ChaosDaemons_MT/SoulGlutton" value="Soul Glutton"/>
@@ -197,7 +176,7 @@
 	<entry name="ChaosDaemons_MT/SoulGrinderSlaaneshFlavor" value="Sensation gushes relentlessly into the overstimulated minds of the enemy until their souls strain fit to burst. Barely able to think or function, they recoil in their desperate need to stem the unstoppable tide."/>
 	
 	<entry name="ChaosDaemons_MT/Tzeentch" value="Servant of Tzeentch"/>
-	<entry name="ChaosDaemons_MT/TzeentchDescription" value="Mark of Tzeentch - +17% damage reduction and attacks inflict Soulblaze (damage over time), but +50% melee damage taken (not on vehicles). Each kill yields 2 Research. Allied servants of Khorne within 2 tiles cost this unit morale every turn."/>
+	<entry name="ChaosDaemons_MT/TzeentchDescription" value="+17% Feel No Pain damage reduction and +50% melee damage taken."/>
 	<entry name="ChaosDaemons_MT/TzeentchFlavor" value="Reality twists and weaves around these warriors as they become intertwined in the machinations of the Change God."/>
 	
 	<entry name="ChaosDaemons_MT/Undivided" value="Servant of Chaos Undivided"/>
@@ -212,8 +191,8 @@
 	<entry name="ChaosDaemons_MT/WrathUndeniableDescription" value="Increase melee damage."/>
 	<entry name="ChaosDaemons_MT/WrathUndeniableFlavor" value="Even the banishing blow is often not enough to prevent the daemons of Khorne from lashing out to take bloody vengeance as they discorporate."/>
 	
-	<entry name="ChaosDaemons_MT/WreathedInShades" value="Wreathed in Shades"/>
-	<entry name="ChaosDaemons_MT/WreathedInShadesDescription" value="Increase accuracy and ranged damage reduction."/>
+	<entry name="ChaosDaemons_MT/WreathedInShades" value="Veil of the Damned"/>
+	<entry name="ChaosDaemons_MT/WreathedInShadesDescription" value="Allied Chaos Daemons on a veiled tile gain 17% accuracy and 17% ranged damage reduction."/>
 	<entry name="ChaosDaemons_MT/WreathedInShadesFlavor" value="The psyker draws from the warp a churning mass of damned shades, abandoned worshippers of Be’lakor now doomed to conceal and protect his current servants."/>
 	
 	<entry name="ChaosDaemons_MT/BoonOfChange/BoonOfChange" value="Boon of Change"/>
@@ -251,26 +230,6 @@
 	<entry name="ChaosDaemons_MT/ShadowLegion/Undivided" value="<string name='Traits/ChaosDaemons_MT/ShadowLegion/Khorne'/>"/>
 	<entry name="ChaosDaemons_MT/ShadowLegion/UndividedDescription" value="Increase melee damage reduction."/>
 	<entry name="ChaosDaemons_MT/ShadowLegion/UndividedFlavor" value="<string name='Traits/ChaosDaemons_MT/ShadowLegion/KhorneFlavor'/>"/>
-	
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/Khorne" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaos'/>"/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/KhorneDescription" value="Increase damage,"/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/KhorneFlavor" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaosFlavor'/>"/>
-	
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/Nurgle" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaos'/>"/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/NurgleDescription" value="Increase damage reduction."/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/NurgleFlavor" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaosFlavor'/>"/>
-	
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/Slaanesh" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaos'/>"/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/SlaaneshDescription" value="Ignore enemy zone of control."/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/SlaaneshFlavor" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaosFlavor'/>"/>
-	
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/Tzeentch" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaos'/>"/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/TzeentchDescription" value="Reflect damage."/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/TzeentchFlavor" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaosFlavor'/>"/>
-	
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/Undivided" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaos'/>"/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/UndividedDescription" value="Reduce morale loss."/>
-	<entry name="ChaosDaemons_MT/ShadowOfChaos/UndividedFlavor" value="<string name='Traits/ChaosDaemons_MT/ShadowOfChaosFlavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/RiteOfBlood" value="<string name='Traits/ChaosSpaceMarines/RiteOfBlood'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfBloodDescription" value="<string name='Traits/ChaosSpaceMarines/RiteOfBloodDescription'/>"/>
@@ -353,7 +312,7 @@
 	<entry name="ChaosDaemons_MT/Locus/LocusOfUnnaturalSwiftnessFlavor" value="Slaaneshi daemons dance across the battlefield with a grace and speed that defies belief. Their obsessive desire to close with their mortal playthings causes the stuff of reality to yield before them, allowing the daemons to cavort directly into battle with shrieks of wild delight."/>
 	
 	<entry name="ChaosDaemons_MT/Locus/LocusOfUnstoppableFury" value="Locus of Unstoppable Fury"/>
-	<entry name="ChaosDaemons_MT/Locus/LocusOfUnstoppableFuryDescription" value="Melee weapons hit additional targets."/>
+	<entry name="ChaosDaemons_MT/Locus/LocusOfUnstoppableFuryDescription" value="Khorne units make 50% more melee attacks against enemies above 50% of their maximum hit points."/>
 	<entry name="ChaosDaemons_MT/Locus/LocusOfUnstoppableFuryFlavor" value="This daemon is a wellspring of supernatural rage, a bellowing berserker whose mere presence catalyses its underlings to new heights of apoplectic savagery and crunching violence."/>
 	
 	<entry name="ChaosDaemons_MT/SmokeScreen/Khorne" value="Smoke Screen: Khorne"/>
@@ -369,7 +328,7 @@
 	<entry name="ChaosDaemons_MT/SmokeScreen/TzeentchDescription" value="Increase ranged damage reduction."/>
 	
 	<entry name="ChaosDaemons_MT/HarbringerOfLust" value="Harbinger of Lust"/>
-	<entry name="ChaosDaemons_MT/HarbringerOfLustDescription" value="This unit deals more damage to units with 50% health or less."/>
+	<entry name="ChaosDaemons_MT/HarbringerOfLustDescription" value="A servant of Slaanesh gains an additional +30% damage against an enemy below 50% of its maximum hit points."/>
 	<entry name="ChaosDaemons_MT/HarbringerOfLustFlavor" value="The devotees of Slaanesh strike where their prey is weakest."/>
 	<entry name="ChaosDaemons_MT/WarbandDiscipline" value="Warband Discipline"/>
 	<entry name="ChaosDaemons_MT/WarbandDisciplineDescription" value="Increases hitpoints by 10% and accuracy by 5%."/>
@@ -387,9 +346,95 @@
 	<entry name="ChaosDaemons_MT/NurgleAscension2Description" value="+35% hitpoints. Regenerates 4 hitpoints every turn."/>
 	<entry name="ChaosDaemons_MT/NurgleAscension2Flavor" value="At the height of its power a greater daemon stands against war engines and titans."/>
 	<entry name="ChaosDaemons_MT/SlaaneshAscension2" value="Dark Prince’s Apotheosis"/>
-	<entry name="ChaosDaemons_MT/SlaaneshAscension2Description" value="+35% hitpoints, +20% damage and +1 movement. Upon researching this technology, all Slaanesh units gain 3 Influence per Experience instead of Influence per Kill Value."/>
+	<entry name="ChaosDaemons_MT/SlaaneshAscension2Description" value="+35% hitpoints, +20% damage and +1 movement."/>
 	<entry name="ChaosDaemons_MT/SlaaneshAscension2Flavor" value="At the height of its power a greater daemon stands against war engines and titans."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2" value="Master of Fate"/>
-	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% damage. Upon researching this technology, all Tzeentch units gain 3 Research per Experience instead of Research per Kill Value."/>
+	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% damage."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="At the height of its power a greater daemon stands against war engines and titans."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Blood Territory — Favour"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Allied Khorne servants: +1 movement. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies). Allied Khorne servants deal 5% more damage."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemy" value="Blood Territory — Affliction"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Enemies: increased morale loss and −10% attacks. Daemonic Terror deals damage each turn. Enemies deal 5% more damage."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRival" value="Blood Territory — Rival's Ground"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalDescription" value="Servants of the rival god lose morale each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/Tzeentch" value="Flux Territory — Favour"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="Allied Tzeentch servants: +10% ranged accuracy and +17% ranged damage reduction. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies)."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemy" value="Flux Territory — Affliction"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyDescription" value="Enemies: −17% accuracy and −17% ranged damage reduction. Daemonic Terror deals damage each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRival" value="Flux Territory — Rival's Ground"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalDescription" value="Servants of the rival god lose morale each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/Slaanesh" value="Excess Territory — Favour"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="Allied Slaanesh servants: +10% damage and +17% melee damage reduction. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies)."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemy" value="Excess Territory — Affliction"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyDescription" value="Enemies: −1 movement and −10% damage. Daemonic Terror deals damage each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRival" value="Excess Territory — Rival's Ground"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalDescription" value="Servants of the rival god lose morale each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/Nurgle" value="Plague Territory — Favour"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="Allied Nurgle servants: increased healing and +1 armour. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies)."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemy" value="Plague Territory — Affliction"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyDescription" value="Enemies: reduced armor and healing. Daemonic Terror deals damage each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRival" value="Plague Territory — Rival's Ground"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalDescription" value="Servants of the rival god lose morale each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/BloodDuelEnemy" value="Blood Duel"/>
+	<entry name="ChaosDaemons_MT/BloodDuelEnemyDescription" value="Cannot move more than 1 tile. Deals 30% more damage to Khorne heroes."/>
+	<entry name="ChaosDaemons_MT/BloodDuelEnemyFlavor" value="Khorne cares not from whence the blood flows, only that it flows. The Herald calls out a champion, and no foe may refuse."/>
+	<entry name="ChaosDaemons_MT/PainChorus" value="Pain Chorus"/>
+	<entry name="ChaosDaemons_MT/PainChorusDescription" value="Increase movement."/>
+	<entry name="ChaosDaemons_MT/PainChorusFlavor" value="The Enrapturess sings, and every ear within reach hears only the sweetest agony."/>
+	<entry name="ChaosDaemons_MT/RustFever" value="Rust Fever"/>
+	<entry name="ChaosDaemons_MT/RustFeverDescription" value="Decrease armour and healing. Take additional damage."/>
+	<entry name="ChaosDaemons_MT/RustFeverFlavor" value="One wheeze from the pipes and iron flakes, flesh festers, and even the proudest armour begins to weep orange."/>
+	<entry name="ChaosDaemons_MT/LoathsomeAura" value="<string name='Traits/ChaosSpaceMarines/LoathsomeAura'/>"/>
+	<entry name="ChaosDaemons_MT/LoathsomeAuraDescription" value="<string name='Traits/ChaosSpaceMarines/LoathsomeAuraDescription'/>"/>
+	<entry name="ChaosDaemons_MT/LoathsomeAuraFlavor" value="<string name='Traits/ChaosSpaceMarines/LoathsomeAuraFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/MalevolentLocus" value="<string name='Traits/ChaosSpaceMarines/MalevolentLocus'/>"/>
+	<entry name="ChaosDaemons_MT/MalevolentLocusDescription" value="<string name='Traits/ChaosSpaceMarines/MalevolentLocusDescription'/>"/>
+	<entry name="ChaosDaemons_MT/MalevolentLocusFlavor" value="<string name='Traits/ChaosSpaceMarines/MalevolentLocusFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorneDescription" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkKhorneDescription'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgleDescription" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkNurgleDescription'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaaneshDescription" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkSlaaneshDescription'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentchDescription" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentchDescription'/>"/>
+	<entry name="ChaosDaemons_MT/Belakor/MantleOfShadows" value="Mantle of Shadows"/>
+	<entry name="ChaosDaemons_MT/Belakor/MantleOfShadowsDescription" value="Grants 25% invulnerable damage reduction."/>
+	<entry name="ChaosDaemons_MT/Belakor/MantleOfShadowsFlavor" value="<string name='Units/ChaosDaemons_MT/BelakorFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowLegion" value="<string name='Actions/ChaosDaemons_MT/ShadowLegion'/>"/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowLegionDescription" value="Increases maximum movement by 1 and prevents enemy overwatch."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowLegionFlavor" value="<string name='Actions/ChaosDaemons_MT/ShadowLegionFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Shadow Bargain"/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Grants 10–20% ranged damage reduction depending on rank."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Shadows serve those who know their price."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorne" value="Crown Territory — Khorne (blessing)"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorneDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/KhorneDescription'/> Allied Chaos Daemons gain at least 33% invulnerable damage reduction."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorneEnemy" value="Crown Territory — Khorne (oppression)"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorneEnemyDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription'/> Enemy psykers outside the Chaos Daemons faction lose 10% of maximum hit points each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownNurgle" value="Crown Territory — Nurgle (blessing)"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownNurgleDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/NurgleDescription'/> Allied Chaos Daemons gain at least 33% invulnerable damage reduction."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownNurgleEnemy" value="Crown Territory — Nurgle (oppression)"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownNurgleEnemyDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/NurgleEnemyDescription'/> Enemy psykers outside the Chaos Daemons faction lose 10% of maximum hit points each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownSlaanesh" value="Crown Territory — Slaanesh (blessing)"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownSlaaneshDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/SlaaneshDescription'/> Allied Chaos Daemons gain at least 33% invulnerable damage reduction."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownSlaaneshEnemy" value="Crown Territory — Slaanesh (oppression)"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownSlaaneshEnemyDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyDescription'/> Enemy psykers outside the Chaos Daemons faction lose 10% of maximum hit points each turn."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownTzeentch" value="Crown Territory — Tzeentch (blessing)"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownTzeentchDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/TzeentchDescription'/> Allied Chaos Daemons gain at least 33% invulnerable damage reduction."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownTzeentchEnemy" value="Crown Territory — Tzeentch (oppression)"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CrownTzeentchEnemyDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/TzeentchEnemyDescription'/> Enemy psykers outside the Chaos Daemons faction lose 10% of maximum hit points each turn."/>
+	<entry name="ChaosDaemons_MT/DaemonicRivalry" value="Rivalry of Greater Daemons"/>
+	<entry name="ChaosDaemons_MT/DaemonicRivalryDescription" value="Each Greater Daemon counts itself and allied bearers of this trait within 100 tiles, including others of its own kind. One pays normal upkeep. With two, each pays 5 times its usual upkeep. With three, each pays 10 times upkeep, and with four or more, 15 times. Be’lakor does not count."/>
 </language>

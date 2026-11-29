@@ -3,14 +3,16 @@
 	<modifiers>
 		<modifier>
 			<conditions>
+				<unit><trait name="ChaosDaemons_MT/Slaanesh"/></unit>
 				<encounter>
-					<opponent match="Any">
+					<opponent>
+						<enemy/>
 						<hitpointsFraction less="0.5"/>
 					</opponent>
 				</encounter>
 			</conditions>
 			<effects>
-				<damage mul="0.5"/>
+				<damage mul="0.30"/>
 			</effects>
 		</modifier>
 	</modifiers>

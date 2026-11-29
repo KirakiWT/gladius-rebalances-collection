@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visible="0">
+	<onUnitDisappearedModifiers>
+		<modifier>
+			<effects>
+				<removeFeature name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownKhornePulse"/>
+				<removeFeature name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownNurglePulse"/>
+				<removeFeature name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownSlaaneshPulse"/>
+				<removeFeature name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownTzeentchPulse"/>
+			</effects>
+		</modifier>
+	</onUnitDisappearedModifiers>
+</trait>
