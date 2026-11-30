@@ -1,6 +1,8 @@
 # PROJECT_MAP — карта репозитория
 
-Репозиторий: `KirakiWT/gladius-rebalances-collection`, ветка `main`. Состояние на 29 ноября 2026 (HEAD `7326612`).
+> Назначение: структура репозитория, слои, границы работ и где что искать. Правка — только по `DOC_RULES.md`.
+
+Репозиторий: `KirakiWT/gladius-rebalances-collection`, ветка `main`. Актуальность — отметка в `README.md`.
 
 ## Папки
 
@@ -12,7 +14,7 @@
 | `Chaos Demons Faction [FRAIO Integration]` | устаревший пакет демонов: не менять |
 | `Fallen Battle Sisters for Chaos` | дополнение (отдельная работа); не трогать, пока задача его не называет |
 | `Faction Reworks - Suppressive Neutrals Addon`, `NeutralsPackReference` | нейтралы и справочник по ним |
-| `Documentation` | эта документация |
+| `Documentation` | эта документация (правила — `DOC_RULES.md`) |
 | `README.md` | общий README репозитория |
 | `PROJECT_CONTEXT.md` | краткая карта и проверенные факты (писали нейросети, сверять с XML) |
 

@@ -1,6 +1,8 @@
 # Указатель образцов: задача → где смотреть
 
-Строки проверены автоматически на дату создания. Номер строки может сместиться, если файл правили — искать по ключевой строке. Для модов образцами считаются только `V` (оригинал) и `A` (AllInOne). Файлы `D` (Chaos Demons Rework) показывают текущее состояние рабочего мода, но не доказывают правильность конструкции.
+> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-11-30, HEAD `fe7850c`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
+
+Строки проверены при сборке. Номер строки может сместиться после правок файла — искать по ключевой строке. Образцами правильности считаются только `V` и `A`; `D` и `S` показывают состояние модов, но не доказывают конструкцию.
 
 | Нужно | Образец |
 |---|---|
@@ -30,4 +32,4 @@
 | Расширение списка стаи нейтралов `.xml.ext` | `S:Blueprints/WorldGenerator/Wildlife.xml.ext:3` |
 | Значения юнита по умолчанию (`defaultModifiers`) | `V:Blueprints/UnitTypeManager.xml:3` |
 
-Обозначения: `V` — `ORIGINAL VANILLA FILES/World/`, `A` — `Faction Reworks All-In-One Fixed + Eradication Integrated/Data/World/`, `D` — `Chaos Demons Faction Rework [FRAIO Integration]/Data/World/`, `S` — `Faction Reworks - Suppressive Neutrals Addon/Data/World/`.
+Обозначения: `V` — `ORIGINAL VANILLA FILES/World/`; `A` — `Faction Reworks All-In-One Fixed + Eradication Integrated/Data/World/`; `D` — `Chaos Demons Faction Rework [FRAIO Integration]/Data/World/`; `S` — `Faction Reworks - Suppressive Neutrals Addon/Data/World/`.

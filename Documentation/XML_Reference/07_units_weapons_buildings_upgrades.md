@@ -1,29 +1,33 @@
-# 07. Юнит, оружие, здание, технология, фракция, город, предмет
+# 07. Юнит, оружие, здание, технология, фракция
 
-## Юнит (`Units/<Фракция>/<Имя>.xml`) — образец `V:Units/Tau/Ethereal.xml`
+> Назначение: скелеты основных объектов и где смотреть образец. Атрибуты и блоки — `12_object_types_catalog.md`. Правка — только по `../DOC_RULES.md`.
 
-Порядок блоков в образце: `model` → `weapons` → `modifiers` (базовые статы, `visible="0"`) → `strategyModifiers` (очки ИИ `increase*Score`) → `actions` → `traits`. Корневые атрибуты: `dlc`, `icon`, `productionWeight`, `spawnCountMax`, `spawnWeight`, `spawnDistanceMin`, `strengthModifier`, `faction`, `visible`.
+## Юнит — `V:Units/Tau/Ethereal.xml`
 
-Блок базовых статов: `armor`, `hitpointsMax`, `movementMax`, `moraleMax`, `meleeAccuracy`, `rangedAccuracy`, `meleeAttacks`, `strengthDamage`, `itemSlots`, `levelMax`, стоимость (`productionCost`, `oreCost`, `energyCost`, `foodCost`, `influenceCost`, …) и содержание (`energyUpkeep`, `influenceUpkeep`, …). Значения по умолчанию — `defaultModifiers` (`V:Blueprints/UnitTypeManager.xml`). Комментарии `<!-- %armor base … -->` в оригинале — метки генератора, смысла для игры не несут.
+- Порядок блоков: `model` → `weapons` → `modifiers` → `strategyModifiers` → `actions` → `traits` [ОБРАЗЕЦ].
+- `modifiers` с `visible="0"` — базовые статы (`armor`, `hitpointsMax`, `movementMax`, `moraleMax`, точность, атаки, стоимость, содержание); значения по умолчанию — `defaultModifiers` в `V:Blueprints/UnitTypeManager.xml` [ОБРАЗЕЦ].
+- `strategyModifiers` — очки ИИ `increase*Score` [ОБРАЗЕЦ]. `weapons/weapon` — ссылка на оружие по имени [ОБРАЗЕЦ].
+- Комментарии `<!-- %armor base … -->` в оригинале смысла для игры не несут [НЕ ПРОВЕРЕНО].
 
-`group size/rowSize/memberDeltaX/Y` — построение отряда в модели. `weapons/weapon name slotName` — оружие юнита (имя ссылается на `Weapons/`).
+## Оружие — `V:Weapons/Boltgun.xml`
 
-## Оружие (`Weapons/<Имя>.xml`) — образец `V:Weapons/Boltgun.xml`
+`model` (тип анимации выстрела), `modifiers` (атаки, урон, пробитие), `target` (`rangeMax`), `traits` [ОБРАЗЕЦ].
 
-`model` (тип анимации выстрела: `projectileWeapon`, `beamWeapon`, `grenadeWeapon`, `missileWeapon`, `flamerWeapon`, `powerWeapon`), `modifiers` (`attacks`, `rangedDamage`, `rangedArmorPenetration`, `strengthDamage`), `target` (`rangeMax`), `traits` (трейты-свойства и технологические усиления).
+## Здание — `V:Buildings/Tau/Aircraft.xml`
 
-## Здание (`Buildings/<Фракция>/<Имя>.xml`) — образец `V:Buildings/Tau/Aircraft.xml`
+`modifiers` (стоимость с `visible="0"`, затем отдача), `productionModifiers`, `strategyModifiers`, `actions` (`produceUnit`, `constructBuilding`), `traits` [ОБРАЗЕЦ].
 
-`modifiers` (стоимость с `visible="0"`, затем отдача), `productionModifiers`, `strategyModifiers`, `actions` (`produceUnit`, `constructBuilding`), `traits`. Корневой `disablable="0"` — у части зданий (34).
+## Технология — `V:Upgrades/Tau/Ethereal.xml`
 
-## Технология (`Upgrades/<Фракция>/<Имя>.xml`) — образец `V:Upgrades/Tau/Ethereal.xml`
+`<upgrade position icon>`, `requiredUpgrades/upgrade name` (предшествующие технологии), `strategyModifiers` (эффекты) [ОБРАЗЕЦ]. Смысл `position` не проверялся [НЕ ПРОВЕРЕНО]. Неверные ссылки в `Upgrades` и отсутствие нужного числа предшественников ведут к вылету при открытии «Исследований» [ВИКИ]; у нового элемента нужны `Description` и `Flavor` в локализации [ВИКИ].
 
-`<upgrade position icon dlc visible>` + `requiredUpgrades/upgrade name` (предшествующие технологии) + `strategyModifiers` (эффекты). `position` — по названию, расположение в древе; в репозитории не проверялось. Новая технология без записи локализации (имя, `Description`) может привести к ошибке компендиума (интернет).
+## Фракция — `V:Factions/Tau.xml`
 
-## Фракция (`Factions/<Имя>.xml`) — образец `V:Factions/Tau.xml`
+Корень: множители ресурсов, стартовые ресурсы, `playable`, `buildingVariations`, `webwayGate`, `startingCity` [ОБРАЗЕЦ]; дети: `music`, `startingUnits`, `quests`, `actions` [ОБРАЗЕЦ].
 
-Корень: множители ресурсов (`energy`, `food`, `influence`, `ore`, `production`, `research`, `loyalty`), стартовые ресурсы (`startingEnergy`, …), `playable`, `dlc`, `actionsTitle`, `buildingVariations`, `constructSound`, `webwayGate`, `startingCity`. Дети: `music`, `startingUnits`, `quests`, `actions`. Правки состава стартовых юнитов и города чувствительны: отсутствие стартового города/юнитов приводит к вылету при запуске партии (интернет).
+- `webwayGate` — строковый атрибут: юнит-портал, за которым нужна видимость и которого ИИ не атакует (образец Eldar); `startingCity` — фракция начинает с готовым городом [ВИКИ].
+- Отсутствие стартового города или юнитов, нужных видео или базовых картинок фракции — вылеты при запуске партии или нажатии «Новая игра» [ВИКИ].
 
 ## Город и предмет
 
-`city`: `traits`, `actions`; `item` (только в оригинале): `actions`, `traits`. См. `12_object_types_catalog.md`.
+`city`: `traits`, `actions`; `item` (только оригинал): `actions`, `traits` [ОБРАЗЕЦ].

@@ -1,0 +1,228 @@
+{
+ "eff": {
+  "addTrait": "Добавляет цели трейт `name`; `duration` — срок в ходах, без него — постоянно [ОБРАЗЕЦ]",
+  "addFeature": "Создаёт Feature `name` на клетке; `duration` — срок в ходах [ОБРАЗЕЦ]",
+  "removeFeature": "Удаляет Feature `name` с клетки [ОБРАЗЕЦ: `V:Units/Tyranids/Malanthrope.xml` удаляет одни Feature и добавляет другой]. `removeFeature` и `addFeature` того же имени в пассивке обновляли территорию при перемещении [ТЕСТ]",
+  "removeUnit": "Удаляет юнита; в `V:Traits/Summon.xml` срабатывает при снятии трейта [ОБРАЗЕЦ]",
+  "processUse": "`action` — имя способности, которую запускает эффект [ОБРАЗЕЦ: `V:Traits/ChaosSpaceMarines/Possession.xml`]",
+  "consumedActionPoints": "Запись `max=\"0\"` — самый частый вид; фактическое действие в игре не проверялось [НЕ ПРОВЕРЕНО]",
+  "consumedMovement": "Запись `max=\"0\"` — самый частый вид; фактическое действие в игре не проверялось [НЕ ПРОВЕРЕНО]",
+  "cooldown": "Меняет перезарядку способности (`add=\"-1\"` и т.п.) [ВИКИ]",
+  "duplicateTypeCost": "Удорожание повторного найма юнита того же типа — по названию; не подтверждено, считает ли только один тип [НЕ ПРОВЕРЕНО]"
+ },
+ "cond": {
+  "unit/allied": "Цель — союзник [ВИКИ]",
+  "unit/enemy": "Цель — противник [ВИКИ]",
+  "unit/unitsInRange": "Считает юнитов в радиусе `range`, подходящих под дочерние фильтры; `count` — порог [ОБРАЗЕЦ]. В расчёте найма для юнита вне карты вызвал вылет [ТЕСТ]. Фильтр «тот же владелец» внутри не найден [НЕ ПРОВЕРЕНО]",
+  "unit/affiliate": "Условие в `Factions/*.xml`; смысл не выяснен. Записи об обновлениях упоминают условие «юнит того же игрока» без названия тега [ВИКИ]; связь с `affiliate` не проверена [НЕ ПРОВЕРЕНО]"
+ },
+ "act": {
+  "genericUnitAbility": "`passive=\"1\"` — пассивная; цели и эффекты в `beginTargets` [ОБРАЗЕЦ: `V:Units/Tyranids/Zoanthrope.xml`]. В зданиях, городах и фракциях V/A не встречается [ОБРАЗЕЦ]",
+  "quantumShielding": "Носитель пассивной способности с `perTurnProcessUseConditions` [ОБРАЗЕЦ: `A:Units/ChaosSpaceMarines/KhorneBerzerker.xml`]. С `cooldown=\"1\"` срабатывал раз в два хода [ТЕСТ]",
+  "produceUnit": "Производство юнита `unit`; `requiredUpgrade` — технология [ОБРАЗЕЦ]",
+  "constructBuilding": "Постройка здания `building`; `requiredUpgrade` — технология [ОБРАЗЕЦ]",
+  "useWeapon": "Применение оружия из слота `weaponSlotName` [ОБРАЗЕЦ]. Пустую клетку не принимает, выбираются цели-противники [ТЕСТ]",
+  "die": "Служебное: анимация и звук гибели в `<model><action/>` [ОБРАЗЕЦ]",
+  "attack": "Служебное: анимации и звук атаки [ОБРАЗЕЦ]",
+  "move": "Служебное: анимации и звук движения [ОБРАЗЕЦ]",
+  "idle": "Служебное: анимация покоя [ОБРАЗЕЦ]",
+  "shop": "Служебное действие героя [ОБРАЗЕЦ]",
+  "levelUp": "Служебное действие героя [ОБРАЗЕЦ]",
+  "throwGrenade": "Бросок гранаты из слота `weaponSlotName` [ОБРАЗЕЦ]",
+  "dimensionalCorridor": "Встроенный телепорт; цели ищет по трейту-метке; вариант с меткой назначения работал [ТЕСТ]",
+  "webwayTravel": "Встроенный проход по сети порталов. `webwayGate` фракции указывает юнита-портал (видимость, ИИ его не атакует) [ВИКИ]; для собственного юнита вероятная причина вылета при старте матча [ТЕСТ], причина не подтверждена [НЕ ПРОВЕРЕНО]",
+  "warpJumpGenerator": "Пользовательский фильтр цели не сработал: предлагались все видимые клетки [ТЕСТ]",
+  "jumpPack": "Прыжок с блоками `beginTargets`/`endTargets` [ОБРАЗЕЦ]",
+  "daJump": "Дальний телепорт [ОБРАЗЕЦ: `V:Units/Orks/Weirdboy.xml`]",
+  "auraOfFear": "Пассивная аура страха (`passive=\"1\"`) [ОБРАЗЕЦ]",
+  "markOfKhorne": "Выбор знака бога у Chaos Space Marines [ОБРАЗЕЦ]",
+  "markOfNurgle": "Выбор знака бога [ОБРАЗЕЦ]",
+  "markOfSlaanesh": "Выбор знака бога [ОБРАЗЕЦ]",
+  "markOfTzeentch": "Выбор знака бога [ОБРАЗЕЦ]"
+ },
+ "cont": {
+  "modifiers": "Основной блок эффектов объекта и блока `<area>` [ОБРАЗЕЦ]",
+  "strategyModifiers": "Стратегический слой: юниты, здания, технологии; здесь же `increase*Score` [ОБРАЗЕЦ]",
+  "productionModifiers": "Модификаторы производства у здания [ОБРАЗЕЦ]",
+  "perTurnModifiers": "Периодические модификаторы трейта, всегда `endure=\"0\"` [ОБРАЗЕЦ: `V:Traits/Tau/AutomatedRepairSystem.xml`]. Обновление территорий `addFeature` отсюда в конце хода не сработало [ТЕСТ]",
+  "unitModifiers": "У тактик и доктрин; модификаторы юнитов игрока [ОБРАЗЕЦ]",
+  "playerModifiers": "У тактик и покупок; модификаторы игрока [ОБРАЗЕЦ]",
+  "actorModifiers": "У тактик и способностей; модификаторы исполнителя [ОБРАЗЕЦ]",
+  "defaultModifiers": "Значения по умолчанию в менеджере типов (`UnitTypeManager.xml`) [ОБРАЗЕЦ]",
+  "opponentModifiers": "Модификаторы противника в трейте [ОБРАЗЕЦ]",
+  "onCombatOpponentModifiers": "Событие боя, противник — по названию [НЕ ПРОВЕРЕНО]",
+  "onCombatSelfModifiers": "Событие боя, носитель — по названию [НЕ ПРОВЕРЕНО]",
+  "onEnemyKilledSelfModifiers": "Событие убийства врага, носитель — по названию [НЕ ПРОВЕРЕНО]",
+  "onEnemyKilledOpponentTileModifiers": "Событие убийства врага, клетка убитого — по названию [НЕ ПРОВЕРЕНО]",
+  "onEnemyKilledSelf": "Событие убийства врага: блок `<area>` — по названию [НЕ ПРОВЕРЕНО]",
+  "onUnitDisappeared": "Событие исчезновения юнита: блок `<area>` [ОБРАЗЕЦ: `LastStandDoctrine`, `SynapticBacklash`]",
+  "onUnitDisappearedModifiers": "Событие исчезновения юнита — по названию [НЕ ПРОВЕРЕНО]",
+  "onTraitAddedModifiers": "При добавлении трейта — по названию [НЕ ПРОВЕРЕНО]",
+  "onTraitRemovedModifiers": "При снятии трейта [ОБРАЗЕЦ: `V:Traits/Summon.xml`]. Как инициатор периодического запуска не проверялся [НЕ ПРОВЕРЕНО]",
+  "onTileEnteredModifiers": "При входе на клетку — по названию [НЕ ПРОВЕРЕНО]",
+  "onUnitDisembarked": "Событие высадки: блок `<area>` — по названию [НЕ ПРОВЕРЕНО]",
+  "onTransportEmbarked": "Событие посадки в транспорт: блок `<area>` — по названию [НЕ ПРОВЕРЕНО]",
+  "onTransportDisembarked": "Событие высадки из транспорта: блок `<area>` — по названию [НЕ ПРОВЕРЕНО]",
+  "targetConditions": "Условия цели внутри трейта — по названию [НЕ ПРОВЕРЕНО]",
+  "perTurnProcessUseConditions": "Условия «обработки» пассивной способности за ход [ОБРАЗЕЦ: `A:Units/ChaosSpaceMarines/KhorneBerzerker.xml`]",
+  "combatEndedProcessUseConditions": "Условия обработки после боя — по названию [НЕ ПРОВЕРЕНО]",
+  "exploreConditions": "Условия исследования Feature — по названию [НЕ ПРОВЕРЕНО]",
+  "beginUnitModifiers": "У квестов, начало — по названию [НЕ ПРОВЕРЕНО]",
+  "endUnitModifiers": "У квестов, конец — по названию [НЕ ПРОВЕРЕНО]",
+  "beginTargets": "Цели способности при применении: `selfTarget`, `target` [ОБРАЗЕЦ]",
+  "endTargets": "Цели в точке завершения (прыжки, проходы) [ОБРАЗЕЦ]",
+  "sharedCooldowns": "Общая перезарядка группы способностей, дочерние `<action>` [ОБРАЗЕЦ]"
+ },
+ "examples": [
+  [
+   "Аура вокруг носителя: юниты в радиусе получают трейт (пассивка)",
+   "V",
+   "Units/Tyranids/Zoanthrope.xml",
+   "name=\"Tyranids/SynapseCreature\""
+  ],
+  [
+   "Область «без центральной клетки» (`excludeRadius=\"0\"`)",
+   "V",
+   "Units/Tyranids/Zoanthrope.xml",
+   "excludeRadius=\"0\""
+  ],
+  [
+   "Цикл `removeFeature` → `addFeature` на клетке (обновление Feature)",
+   "V",
+   "Units/Tyranids/Malanthrope.xml",
+   "<removeFeature"
+  ],
+  [
+   "Призыв юнита случайным выбором + временный трейт-призыв",
+   "V",
+   "Units/ChaosSpaceMarines/MasterOfPossession.xml",
+   "<randomEffects"
+  ],
+  [
+   "Трейт-призыв, который удаляет юнита при снятии",
+   "V",
+   "Traits/Summon.xml",
+   "onTraitRemovedModifiers"
+  ],
+  [
+   "Запуск способности эффектом `processUse`",
+   "V",
+   "Traits/ChaosSpaceMarines/Possession.xml",
+   "processUse"
+  ],
+  [
+   "Пассивка с `perTurnProcessUseConditions` и `cooldown`",
+   "A",
+   "Units/ChaosSpaceMarines/KhorneBerzerker.xml",
+   "name=\"ChaosSpaceMarines/BloodRage\""
+  ],
+  [
+   "Условие `unitsInRange` (соседи)",
+   "V",
+   "Traits/Tyranids/InstinctiveFire.xml",
+   "<unitsInRange"
+  ],
+  [
+   "Условие `unitsInRange` с большим радиусом (`range=\"999\"`, `count=\"0\"`)",
+   "V",
+   "Traits/Tyranids/SynapticBacklash.xml",
+   "<unitsInRange"
+  ],
+  [
+   "Трейт по рангам (`rankMax`, `addMin/addMax`)",
+   "V",
+   "Traits/SistersOfBattle/SaintlyBlessings.xml",
+   "addMin"
+  ],
+  [
+   "Способность с рангом (`rank`, `rankMax`) — выдаёт трейт союзникам",
+   "V",
+   "Units/SistersOfBattle/SaintCelestine.xml",
+   "name=\"SistersOfBattle/SaintlyBlessings\""
+  ],
+  [
+   "Периодический трейт (`perTurnModifiers endure=\"0\"`)",
+   "V",
+   "Traits/Tau/AutomatedRepairSystem.xml",
+   "perTurnModifiers"
+  ],
+  [
+   "Трейт со складыванием (`stacking=\"1\"`)",
+   "V",
+   "Traits/AdeptusMechanicus/RadSaturation.xml",
+   "stacking"
+  ],
+  [
+   "Дальний телепорт `daJump`",
+   "V",
+   "Units/Orks/Weirdboy.xml",
+   "<daJump"
+  ],
+  [
+   "Прыжок `jumpPack` с `endTargets`",
+   "V",
+   "Units/ChaosSpaceMarines/WarpTalon.xml",
+   "<jumpPack"
+  ],
+  [
+   "Производство юнита и технология-условие в здании",
+   "V",
+   "Buildings/Tau/Aircraft.xml",
+   "<produceUnit"
+  ],
+  [
+   "Технология (upgrade): позиция, иконка, требования",
+   "V",
+   "Upgrades/Tau/Ethereal.xml",
+   "<requiredUpgrades"
+  ],
+  [
+   "Юнит целиком: модель, оружие, модификаторы, действия, трейты",
+   "V",
+   "Units/Tau/Ethereal.xml",
+   "<unit"
+  ],
+  [
+   "Оружие: эффекты, цель, трейты",
+   "V",
+   "Weapons/Boltgun.xml",
+   "<target"
+  ],
+  [
+   "Feature с областью и модификаторами",
+   "A",
+   "Features/FermentationPool.xml",
+   "<areas"
+  ],
+  [
+   "Фракция: ресурсы, музыка, стартовые юниты",
+   "V",
+   "Factions/Tau.xml",
+   "<faction"
+  ],
+  [
+   "Расширение базового файла `.xml.ext` (трейт)",
+   "D",
+   "Traits/ChaosSpaceMarines/PrinceOfChaos.xml.ext",
+   "<trait"
+  ],
+  [
+   "Расширение базового файла `.xml.ext` (оружие, добавление трейта)",
+   "D",
+   "Weapons/HeavyStubber.xml.ext",
+   "<trait"
+  ],
+  [
+   "Расширение списка стаи нейтралов `.xml.ext`",
+   "S",
+   "Blueprints/WorldGenerator/Wildlife.xml.ext",
+   "<pack"
+  ],
+  [
+   "Значения юнита по умолчанию (`defaultModifiers`)",
+   "V",
+   "Blueprints/UnitTypeManager.xml",
+   "<defaultModifiers"
+  ]
+ ]
+}

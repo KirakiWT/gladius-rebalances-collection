@@ -1,5 +1,7 @@
 # LOCALIZATION — тексты
 
+> Назначение: формат файлов локализации и правила игровых текстов. Правка — только по `DOC_RULES.md`.
+
 ## Формат
 
 Файлы `Data/Core/Languages/<Язык>/<Раздел>.xml`:
@@ -15,9 +17,10 @@
 Образцы: `ORIGINAL VANILLA FILES/Core/Languages/English/Actions.xml` (стр. ~1164), `Upgrades.xml` (~2135), `Units.xml` (~823).
 
 - Ключ = имя объекта; `Description` — краткое описание, `Flavor` — лор. Объекты разных типов лежат в своих файлах: способности — `Actions.xml`, трейты — `Traits.xml`, технологии — `Upgrades.xml`, юниты — `Units.xml`, здания — `Buildings.xml`, оружие — `Weapons.xml`, Feature — `Features.xml`.
-- Значение может ссылаться на другой ключ: `value="<string name='Traits/BlastDescription'/>"` (в значении допускается сырой тег `<string …/>`; строгие XML-парсеры такие файлы не принимают, игра принимает).
+- Значение может ссылаться на другой ключ: `value="<string name='Traits/BlastDescription'/>"` (в значении допускается сырой тег `<string …/>`; строгие XML-парсеры такие файлы не принимают, игра принимает [ОБРАЗЕЦ]).
 - Список языков — `Languages.xml` (`English`, `Russian`, `French`, `German`, `SimplifiedChinese`, `Spanish`). В AIO есть English, French, Russian; в Rework — по составу пакета.
-- Отсутствие `Description`/`Flavor` у нового элемента, по сведениям вики, приводит к вылету при открытии компендиума (интернет, не проверено).
+- Нет `Description`/`Flavor` у нового элемента: вылет при открытии компендиума [ВИКИ].
+- Ссылки `<string>` разрешаются после загрузки всех языковых файлов всех модов [ВИКИ].
 
 ## Правила
 

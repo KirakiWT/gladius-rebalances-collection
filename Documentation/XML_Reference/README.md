@@ -1,43 +1,35 @@
 # XML_Reference — справочник XML-инструментов Gladius
 
-Назначение: найти, какой тег или конструкция существует в Gladius-моддинге, где она применяется и где лежит рабочий образец. Справочник собран по XML оригинальной игры (`ORIGINAL VANILLA FILES`), базового мода AllInOne и текущего Chaos Demons Rework. Дата сборки: 29 ноября 2026, HEAD репозитория `7326612`.
+> Назначение: найти, какая XML-конструкция существует, как устроена и где лежит образец. Правка — только по `../DOC_RULES.md`.
 
-> Менять этот справочник без прямого указания пользователя запрещено. Ошибки и расхождения — сообщать в ответе, не править файлы.
+Собран по `V` (оригинал игры), `A` (AllInOne), `D` (Chaos Demons Rework), `S` (нейтралы). Актуальность — отметка в `../README.md`.
 
 ## Как пользоваться
 
-1. Нужен тег — искать в каталогах `08`–`12` (по эффектам, условиям, действиям, контейнерам, корневым типам).
-2. Нужна конструкция под задачу — смотреть `13_examples_index.md`.
-3. Нужно понять устройство — читать `01`–`07`.
-4. Каждое утверждение проверять по образцу `файл:строка`; перед использованием открыть образец и соседние блоки.
+1. Нужен тег — каталоги `08`–`12` (эффекты, условия, действия, контейнеры, корневые типы).
+2. Нужна конструкция под задачу — `13_examples_index.md`.
+3. Нужно понять устройство — `01`–`07`.
+4. Любое утверждение проверять по образцу `файл:строка`; открыть образец и соседние блоки.
 
 ## Содержание
 
 | Файл | О чём |
 |---|---|
-| `01_file_types.md` | типы файлов, имена, ссылки, `.xml.ext`, менеджеры Blueprints |
-| `02_modifiers_effects.md` | `modifier`, `effects`, атрибуты значений, ранги, `visible`, `requiredUpgrade` |
-| `03_conditions.md` | блок `conditions`, структура, `match`, `unitsInRange` |
-| `04_actions.md` | блок `actions`, пассивки, цели, перезарядка, анимации |
-| `05_targets_areas.md` | `beginTargets`, `target`, `selfTarget`, `areas`, `area` |
-| `06_traits_features.md` | трейты и Feature, события, периодические модификаторы |
-| `07_units_weapons_buildings_upgrades.md` | юнит, оружие, здание, технология, фракция, город, предмет |
-| `08`–`12` | автогенерируемые каталоги с примерами (эффекты, условия, действия, контейнеры, корневые типы) |
-| `13_examples_index.md` | задача → образец с номером строки |
-| `14_tested_patterns.md` | конструкции, которые пользователь проверял в игре, и их результат |
+| `01_file_types.md` | типы файлов, имена, ссылки, `.xml.ext`, менеджеры |
+| `02_modifiers_effects.md` | `modifier`, `effects`, атрибуты значений, ранги |
+| `03_conditions.md` | блок `conditions`, `match`, `unitsInRange` |
+| `04_actions.md` | блок `actions`, пассивки, перезарядка, ограничения |
+| `05_targets_areas.md` | `beginTargets`, `target`, `areas`, `area` |
+| `06_traits_features.md` | трейты и Feature, события |
+| `07_units_weapons_buildings_upgrades.md` | юнит, оружие, здание, технология, фракция |
+| `08`–`13` | генерируются `tools/build_catalogs.py`, вручную не править |
+| `14_tested_patterns.md` | результаты игровых тестов пользователя |
 
-## Уровни достоверности
+## Метки и образцы
 
-- **Образец V/A** — конструкция есть в оригинале игры или AllInOne: считается подтверждённой по синтаксису. Поведение в игре подтверждено, только если так сказано.
-- **Только D** — есть лишь в Chaos Demons Rework. Это не доказательство правильности (мод правили нейросети).
-- **Тест пользователя** — результат из чатов с GPT, пересказанный со слов пользователя; логов и скриншотов у справочника нет.
-- **Интернет** — вики и форум Slitherine/Gamepedia; помечено явно, использовать осторожно.
-- **Нет образца** — не внедрять; сообщить пользователю.
+Словарь меток — `../DOC_RULES.md`, п. 2. Образцами правильности служат только `V` и `A`; `D` и `S` показывают состояние модов, но не доказывают конструкцию. Образец подтверждает синтаксис, не поведение.
 
-## Ограничение метода
+## Пределы метода
 
-Справочник описывает, что записано в XML. Запись в XML не доказывает, что движок так поведёт себя в игре. Логика действий (`jumpPack`, `webwayTravel`, `dimensionalCorridor` и т.д.) заложена в движок; XML задаёт параметры. Внешний источник (вики Gladius, Gamepedia): движок распознаёт заранее заданные XML-структуры, а собственные теги заставить работать трудно.
-
-## Нестрогий разбор XML
-
-В оригинале и в AllInOne есть файлы, которые строгий парсер не принимает (дублирующие атрибуты, текст до объявления XML, незакрытые теги), но игра их загружает. Ошибка парсера сама по себе не доказывает ошибку для игры; её надо оценивать по месту. Пользователь подтвердил, что `Units/SistersOfBattle/Dialogus.xml` (AIO) работает в игре вместе со всем модом. Список известных случаев: `Upgrades/Tau/RipykaVa.xml`, `Items/UltraWidebandAuspex.xml`, `Traits/OrkoidFungusFood.xml`, `Traits/ChaosSpaceMarines/RunesOfTheBloodGod.xml` (V); `Units/SistersOfBattle/Dialogus.xml` (несовпадение тегов), `Units/Eldar/Wraithblade.xml`, `Units/Tyranids/HiveTyrant.xml` (дубль атрибута), `Traits/Tyranids/BioAdaptationSporeburstCarapace.xml`, `...CarapaceAura.xml`, `...MassIncubation.xml` (A).
+- Справочник описывает записанное в XML. Логика действий (`jumpPack`, `webwayTravel`, `dimensionalCorridor` и т.д.) заложена в движок; XML задаёт параметры. Своих тегов движок не принимает [ВИКИ].
+- Строгий парсер не принимает часть файлов даже в оригинале: `V:Upgrades/Tau/RipykaVa.xml`, `V:Items/UltraWidebandAuspex.xml`, `V:Traits/OrkoidFungusFood.xml`, `V:Traits/ChaosSpaceMarines/RunesOfTheBloodGod.xml`; в AIO — `A:Units/SistersOfBattle/Dialogus.xml`, `A:Units/Eldar/Wraithblade.xml`, `A:Units/Tyranids/HiveTyrant.xml`, `A:Traits/Tyranids/BioAdaptationSporeburstCarapace.xml`, `A:Traits/Tyranids/BioAdaptationSporeburstCarapaceAura.xml`, `A:Traits/Tyranids/MassIncubation.xml` [ОБРАЗЕЦ]. `Dialogus.xml` работает в игре [ТЕСТ].

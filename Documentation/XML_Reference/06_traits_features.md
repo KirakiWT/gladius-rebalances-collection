@@ -1,37 +1,38 @@
 # 06. Трейты и Feature
 
+> Назначение: структура трейта и Feature, события, периодические модификаторы. Контейнеры — `11_containers_catalog.md`. Правка — только по `../DOC_RULES.md`.
+
 ## Трейт (`Traits/<Фракция>/<Имя>.xml`)
 
 ```xml
-<trait category="Buff" rankMax="2" icon="Actions/Tau/Kauyon" alwaysVisible="1" stacking="1">
-  <modifiers> ... </modifiers>
-  <perTurnModifiers endure="0"> ... </perTurnModifiers>
-  <onTraitRemovedModifiers> ... </onTraitRemovedModifiers>
+<trait category="Buff" rankMax="2" icon="…" alwaysVisible="1" stacking="1">
+  <modifiers> … </modifiers>
+  <perTurnModifiers endure="0"> … </perTurnModifiers>
+  <onTraitRemovedModifiers> … </onTraitRemovedModifiers>
 </trait>
 ```
 
-Корневые атрибуты (V+A+D): `category` (`Buff` 781 / `Debuff` 142), `icon`, `alwaysVisible`, `visibilityCategory` (`Building`, `Weapon`, `Tile`, `Unit`, `None`), `rankMax`, `visible`, `alwaysColored`, `stacking` (11, образец `V:Traits/AdeptusMechanicus/RadSaturation.xml:4`).
-
-- Трейт выдаётся эффектом `addTrait` (с `duration` или навсегда) или перечислением в `<traits>` юнита, оружия, здания, Feature, предмета, города. В перечислении `requiredUpgrade` ограничивает трейт технологией.
-- Действие трейта — его `modifiers`. Пустой трейт-метка (без блоков) тоже допустим и используется как маркер для условий (`unit/trait`).
-- Без `stacking="1"` повторная выдача того же трейта — не складывается (по назначению атрибута; поведение не тестировалось).
-- `perTurnModifiers endure="0"` — периодический эффект носителя; образец: `V:Traits/Tau/AutomatedRepairSystem.xml:3` (`hitpoints add=2`). Попытка запускать из `perTurnModifiers` обновление `addFeature` территорий в конце хода в тесте пользователя не сработала (в проверенной конфигурации).
-- Сводка событий `on…` — `11_containers_catalog.md`. Образец удаления юнита при снятии трейта: `V:Traits/Summon.xml:15`. Идея «временный трейт — истечение — `onTraitRemovedModifiers` — `processUse`» обсуждалась как кандидат для периодического запуска, в игре не проверялась.
+- Корневые атрибуты: `category` (`Buff`/`Debuff`), `icon`, `alwaysVisible`, `visibilityCategory`, `rankMax`, `visible`, `alwaysColored`, `stacking` [ОБРАЗЕЦ]; перечень и частоты — `12_object_types_catalog.md`.
+- Трейт выдаётся эффектом `addTrait` или перечисляется в `<traits>` юнита, оружия, здания, Feature, предмета, города; `requiredUpgrade` в перечислении ограничивает трейт технологией [ОБРАЗЕЦ].
+- Пустой трейт-метка допустим и служит маркером для условий (`unit/trait`) [ОБРАЗЕЦ]; руководство Steam: трейты — основной «язык» моддера [ФОРУМ].
+- `stacking="1"`: [ОБРАЗЕЦ: `V:Traits/AdeptusMechanicus/RadSaturation.xml:4`]; поведение при повторной выдаче без него — [НЕ ПРОВЕРЕНО].
+- `perTurnModifiers endure="0"` — периодические эффекты носителя [ОБРАЗЕЦ: `V:Traits/Tau/AutomatedRepairSystem.xml:3`]. Запуск отсюда обновления территорий `addFeature` в конце хода не сработал [ТЕСТ].
+- `onTraitRemovedModifiers` [ОБРАЗЕЦ: `V:Traits/Summon.xml:15`: `removeUnit` при снятии]. Как инициатор периодического запуска — [НЕ ПРОВЕРЕНО].
 
 ## Feature (`Features/<Имя>.xml`)
 
 ```xml
 <feature category="Resource" explorable="1">
-  <model><simpleModel mesh="…" material="…" groundMaterial="…"/></model>
+  <model><simpleModel mesh="…" material="…"/></model>
   <areas><area affects="Tile" radius="1"> … </area></areas>
   <modifiers> … </modifiers>
   <traits> … </traits>
 </feature>
 ```
 
-Образец `A:Features/FermentationPool.xml:10`. Корневые атрибуты: `category` (`Resource`, `Building`, `Ground`, `HolySite`, `River`, `Rocks`, `NecronTomb`), `explorable`, `blockingSight`, `ambientSound*`, `audioEffectSystem`, `icon`, `visible`, `removeOnExplore`, `exploreCooldown`. Дети: `model`, `traits`, `modifiers`, `areas`, `vegetation`, `rewards`, `rocks`, `ground`, `decals`, `exploreConditions`, `items`.
+[ОБРАЗЕЦ: `A:Features/FermentationPool.xml:10`]. Корневые атрибуты и дети — `12_object_types_catalog.md`.
 
-- Feature размещается на клетке эффектом `addFeature name duration`. Для проверок «на клетке есть/нет» — условия `tile/feature`, `tile/noFeature`, `tile/noFeatureCategory`.
-- `modifiers` Feature задают эффекты самой клетки (образец: ресурсы, лояльность, рост); `areas` — эффекты окрестности.
-- Новые Feature требуют корректных `model`/`simpleModel` с существующими ресурсами; создавать модели и текстуры нельзя (папка `Video` не изменяется).
-- После правки Feature проверять в новой партии: игра могла хранить прежние объекты в сохранениях (практика, не подтверждено документацией).
+- Feature ставится эффектом `addFeature name duration`; проверка — условия `tile/feature`, `tile/noFeature` [ОБРАЗЕЦ].
+- `modifiers` Feature задают эффекты клетки, `areas` — окрестности [ОБРАЗЕЦ].
+- Новым Feature нужны существующие ресурсы `model`; модели и текстуры не создавать (`Video` не менять).
+- Начинать новую партию после правок: часть данных мира хранится в сохранениях [ВИКИ].

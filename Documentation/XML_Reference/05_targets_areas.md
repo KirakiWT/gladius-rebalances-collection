@@ -1,14 +1,16 @@
 # 05. Цели и области
 
-## Блоки целей способности
+> Назначение: `beginTargets`, `endTargets`, `target`, `areas`, `area`. Правка — только по `../DOC_RULES.md`.
 
-- `beginTargets` — цели в момент применения. Дети: `selfTarget` (сам носитель) и `target` (выбираемая цель).
-- `endTargets` — цели в точке завершения (прыжки, проходы: `webwayTravel`, `jumpPack`, `cultistSacrifice`).
-- В оружии `target` лежит прямо в `weapon` (`<target rangeMax="2"/>`, образец `V:Weapons/Boltgun.xml:17`).
+## Блоки целей
+
+- `beginTargets` — цели в момент применения: `selfTarget` (носитель) и `target` (выбираемая цель) [ОБРАЗЕЦ].
+- `endTargets` — цели в точке завершения (прыжки, проходы) [ОБРАЗЕЦ].
+- В оружии `target` лежит прямо в `weapon` [ОБРАЗЕЦ: `V:Weapons/Boltgun.xml:17`].
 
 ## Атрибуты `target`
 
-По данным: `rangeMax` (1…12, `-1` у 125 случаев), `rangeMin`, `range`, `lineOfSight` (23), `sighted="0"` (7). Внутри — `conditions` (фильтр цели) и `areas`.
+`rangeMax`, `rangeMin`, `range`, `lineOfSight`, `sighted="0"` (цель не требует видимости [ВИКИ]); внутри — `conditions` (фильтр цели) и `areas` [ОБРАЗЕЦ]. Значения и частоты — `12_object_types_catalog.md`, `10_actions_catalog.md`.
 
 ## Области (`areas/area`)
 
@@ -16,25 +18,23 @@
 <selfTarget>
   <areas>
     <area affects="Tile" radius="1" excludeRadius="0">
-      <modifiers><modifier><effects> ... </effects></modifier></modifiers>
+      <modifiers><modifier><effects> … </effects></modifier></modifiers>
     </area>
   </areas>
 </selfTarget>
 ```
 
-| Атрибут | Значения в данных |
+| Атрибут | Значения по данным |
 |---|---|
-| `affects` | `Unit` (1372), `Tile` (917), `City` (12), `UnitAction` (4), `Player` (3) |
-| `radius` | радиус в клетках; без атрибута — одна клетка/цель (по примерам) |
-| `excludeRadius` | `0` (242), `1`, `2` — исключить центр или внутренний круг; образец `V:Units/Tyranids/Zoanthrope.xml:109` |
-| `radiusMin`/`radiusMax` | 10 случаев; смысл по образцам не выяснен |
+| `affects` | `Unit`, `Tile`, `City`, `UnitAction`, `Player` [ОБРАЗЕЦ] |
+| `radius` | радиус в клетках [ОБРАЗЕЦ]; без атрибута — смысл по примерам не выяснен [НЕ ПРОВЕРЕНО] |
+| `excludeRadius` | `0`, `1`, `2`; образец `0` — `V:Units/Tyranids/Zoanthrope.xml:109`; смысл «исключить центр/внутренний круг» — [НЕ ПРОВЕРЕНО] |
+| `radiusMin`/`radiusMax` | редкая пара; смысл не выяснен [НЕ ПРОВЕРЕНО] |
 
-Внутри `area` — `modifiers` с обычными модификаторами; условия на модификаторе фильтруют, к кому из попавших применять эффект.
-
-Где встречаются `areas`: `selfTarget`, `target`, `feature` (область вокруг объекта на клетке), трейт (1 случай). Блок событий `onUnitDisappeared`, `onEnemyKilledSelf`, `onUnitDisembarked`, `onTransportEmbarked` содержит `area` напрямую.
+Внутри `area` — `modifiers` с обычными модификаторами; условия модификатора фильтруют, к кому применять эффект [ОБРАЗЕЦ]. Блоки событий (`onUnitDisappeared`, `onEnemyKilledSelf`, `onUnitDisembarked`, `onTransportEmbarked`) содержат `area` напрямую [ОБРАЗЕЦ].
 
 ## Практика
 
-- Аура юнитов: `affects="Unit"` + `addTrait`. Аура клеток/территории: `affects="Tile"` + `addFeature`/`removeFeature`.
-- Эффект уровня `Tile`, который требует юнита (например, эффект трейта-метки), на пустой клетке приводил к вылету (опыт пользователя): ограничивать такой эффект условиями на юнита (`unit/...`) или выбирать `affects="Unit"`.
-- Фильтры дальности `target` у прыжков движок мог игнорировать (см. `04`).
+- Аура юнитов: `affects="Unit"` и `addTrait`; территория: `affects="Tile"` и `addFeature`/`removeFeature` [ОБРАЗЕЦ].
+- Эффект уровня `Tile`, требующий юнита, на пустой клетке закончился вылетом [ТЕСТ]; причина [НЕ ПРОВЕРЕНО]. Ограничивать условиями на юнита или выбирать `affects="Unit"` (процедура).
+- Фильтры дальности у прыжков движок мог игнорировать [ТЕСТ].

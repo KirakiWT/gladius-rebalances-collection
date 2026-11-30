@@ -1,40 +1,48 @@
-# 01. Типы файлов и ссылки между ними
+# 01. Типы файлов и ссылки
 
-## Корни и папки
+> Назначение: какие бывают XML-файлы, как они именуются, ссылаются друг на друга и расширяются. Правка — только по `../DOC_RULES.md`.
 
-Каждый игровой объект — отдельный `.xml` в `Data/World/<Папка>/`. Корневой тег зависит от папки (подсчёт по V+A+D, см. `12_object_types_catalog.md`):
+## Корни и папки (`Data/World/<Папка>/`)
 
 | Папка | Корень | Что описывает |
 |---|---|---|
 | `Units` | `unit` | юнит: модель, оружие, модификаторы, действия, трейты |
-| `Weapons` | `weapon` | оружие: эффекты, дальность цели, трейты |
+| `Weapons` | `weapon` | оружие: эффекты, цель, трейты |
 | `Traits` | `trait` | трейт: модификаторы и события |
-| `Upgrades` | `upgrade` | технология: позиция в древе, иконка, требования, эффекты |
+| `Upgrades` | `upgrade` | технология: позиция, иконка, требования, эффекты |
 | `Buildings` | `building` | здание: модификаторы, производство, действия |
-| `Cities` | `city` | базовый город фракции |
-| `Factions` | `faction` | фракция: ресурсы, музыка, стартовые юниты, квесты, общие действия |
-| `Features` | `feature` | объект на клетке: территория, ресурс, руины и т.п. |
-| `Items` | `item` | предмет героя (только оригинал) |
+| `Cities` | `city` | тип города |
+| `Factions` | `faction` | фракция: ресурсы, музыка, стартовые юниты, квесты, действия |
+| `Features` | `feature` | объект на клетке: территория, ресурс, руины |
+| `Items` | `item` | предмет героя (только в оригинале) |
 | `Blueprints` | менеджеры | общие значения и настройки |
+
+Атрибуты и блоки корней — `12_object_types_catalog.md` [ОБРАЗЕЦ].
 
 ## Имена и ссылки
 
-- Имя объекта — путь внутри папки без `.xml`: файл `Traits/Tyranids/SynapseLink.xml` → имя `Tyranids/SynapseLink`. Ссылки идут по имени: `<addTrait name="Tyranids/SynapseLink"/>`, `<produceUnit unit="Tau/RazorsharkStrikeFighter"/>`.
-- Способности (`genericUnitAbility`, `useWeapon` и др.) не имеют своих файлов: имя задаётся атрибутом `name` прямо в `<actions>` юнита и служит ключом локализации (`Core/Languages/*/Actions.xml`).
-- `requiredUpgrade="Имя"` на элементе означает, что элемент действует только при изученной технологии (файл в `Upgrades/`). Образец: `V:Buildings/Tau/Aircraft.xml:36`.
-- Отсутствующая ссылка (опечатка в имени, удалённый файл) — частая причина падения; перед удалением объекта искать все ссылки на его имя по всем слоям.
+- Имя объекта — путь внутри папки без `.xml`: `Traits/Tyranids/SynapseLink.xml` → `Tyranids/SynapseLink`. Ссылки по имени: `<addTrait name="…"/>`, `<produceUnit unit="…"/>` [ОБРАЗЕЦ].
+- У способностей (`genericUnitAbility`, `useWeapon` и др.) своих файлов нет: имя задаёт `name` в `<actions>` юнита и служит ключом локализации [ОБРАЗЕЦ: `V:Units/Tyranids/Zoanthrope.xml:88`].
+- `requiredUpgrade="Имя"` на элементе — элемент работает при изученной технологии [ОБРАЗЕЦ: `V:Buildings/Tau/Aircraft.xml:36`].
+- Ссылка на несуществующий объект — частая причина вылета: перед удалением объекта искать все ссылки на его имя по всем слоям (процедура).
 
-## Расширение файла: `.xml.ext`
+## Расширение `.xml.ext`
 
-Файл `Имя.xml.ext` загружается после `Имя.xml` базового слоя и дополняет его, не требуя копировать содержимое базы (запись о релизе 1.5.4 на форуме Slitherine; в репозитории так построены `D:Traits/ChaosSpaceMarines/PrinceOfChaos.xml.ext`, `D:Weapons/HeavyStubber.xml.ext`, `S:Blueprints/WorldGenerator/Wildlife.xml.ext`). Что в `.ext` лежит списком (модификатор, трейт, `pack`), добавляется. Как поведёт себя совпадающий атрибут или значение — в репозитории не подтверждено: проверять тестом.
+- Файл `Имя.xml.ext` загружается после `Имя.xml` и вместе с ним; копировать значения базы не нужно [ВИКИ].
+- Без базового файла расширение даёт предупреждение, а не ошибку [ВИКИ].
+- В репозитории так построены `D:Traits/ChaosSpaceMarines/PrinceOfChaos.xml.ext`, `D:Weapons/HeavyStubber.xml.ext`, `S:Blueprints/WorldGenerator/Wildlife.xml.ext` [ОБРАЗЕЦ].
+- Писать в расширении только нужный блок (например, `actions` для постройки), чтобы не конфликтовать с другими модами [ФОРУМ].
+- Два расширения, добавляющие юнита с одним именем, могут не дать запустить игру [ФОРУМ].
+- Поведение при совпадении атрибута или значения в базе и в расширении нигде не описано [НЕ ПРОВЕРЕНО].
 
 ## Менеджеры (`World/Blueprints`)
 
-- `UnitTypeManager.xml` — `defaultModifiers` со значениями юнита по умолчанию (`movementMax base=3`, `moraleMax base=6`, …). Образец `V:Blueprints/UnitTypeManager.xml:3`.
-- `TraitTypeManager`, `UpgradeManager` — `fallback="Missing"`: запасной объект (`Missing.xml`).
-- `FactionManager.xml` — палитра цветов фракций.
-- `WorldParameters.xml`, `WorldGenerator/` — параметры мира и генерации; правка `WorldParameters.xml` по сведениям вики приводит к падению при «Новая игра», если сделана неверно (интернет).
+- `UnitTypeManager.xml`: `defaultModifiers` — значения юнита по умолчанию [ОБРАЗЕЦ: `V:Blueprints/UnitTypeManager.xml:3`].
+- `TraitTypeManager`, `UpgradeManager` — `fallback="Missing"`: запасной объект [ОБРАЗЕЦ].
+- `FactionManager.xml` — палитры цветов; `WorldParameters.xml`, `WorldGenerator/` — параметры мира [ОБРАЗЕЦ].
 
-## Устройство мода
+## Расположение и состав мода
 
-`Mod/Data/{Core,World,Video,Scene,Audio}`, `Preview.jpg`, `SteamID.txt`. Локализация — `Data/Core/Languages/<Язык>/*.xml` (см. `../LOCALIZATION.md`). `Video` — модели, текстуры, анимации: в него не входить и XML моделей не менять.
+- Мод лежит в `Documents/Proxy Studios/Gladius/Mods/<мод>/Data/` (Linux: `~/.config/Proxy Studios/Gladius/Mods/<мод>/Data/`); файлы, заменяющие оригинал, повторяют его иерархию [ВИКИ].
+- Состав `Data`: `Audio`, `Cinematics`, `Core` (тексты), `GUI`, `Scene`, `Video` (иконки, текстуры, модели, анимации), `World` [ВИКИ]. В `Video` не входить и модели не менять.
+- `Preview.png`/`.jpg` — миниатюра (до 1 МБ); `SteamID.txt` появляется после загрузки в Мастерскую [ВИКИ].
