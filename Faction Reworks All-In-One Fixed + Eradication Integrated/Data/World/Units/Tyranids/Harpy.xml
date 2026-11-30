@@ -43,15 +43,15 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>				
-				<armor base="6"/> <!-- %armor base armor=4+ -->
+				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<biomassUpkeep base="4.0"/> <!-- %biomassUpkeep base tier=8 factor=1 -->
 				<biomassCost base="80.0"/> <!-- %biomassCost base tier=8 factor=1 -->
-				<hitpointsMax base="20.0"/> <!-- %hitpointsMax base toughness=5 wounds=5 -->
+				<hitpointsMax base="36.0"/> <!-- %hitpointsMax base toughness=6 wounds=6 -->
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
 				<meleeAttacks base="2"/>
 				<strengthDamage base="2"/> <!-- %strengthDamage base strength=5 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
-				<movementMax base="6"/>
+				<movementMax base="5"/>
 				<productionCost base="48.0"/> <!-- %productionCost base tier=8 factor=1 -->
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 			</effects>
