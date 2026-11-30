@@ -204,13 +204,13 @@
 				</target>
 			</beginTargets>
 		</objurationMechanicum>
-		<genericUnitAbility name="ChaosDaemons_MT/SummonBlueHorrors"
+		<genericUnitAbility name="ChaosDaemons_MT/SummonPinkHorrors"
 				icon="Actions/ChaosSpaceMarines/BoonOfMutation"
 				cooldownMin="5"
 				cooldownMax="3"
-				consumedActionPoints="0"
+				consumedActionPoints="1"
 				consumedMovement="0"
-				requiredActionPoints="0"
+				requiredActionPoints="1"
 				rank="-1"
 				rankMax="2">
 			<model>
@@ -231,7 +231,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addUnit name="ChaosDaemons_MT/BlueHorror" consumedAction="0" consumedMovement="0"/>
+										<addUnit name="Neutral/Horror" consumedAction="0" consumedMovement="0"/>
 									</effects>
 								</modifier>
 							</modifiers>

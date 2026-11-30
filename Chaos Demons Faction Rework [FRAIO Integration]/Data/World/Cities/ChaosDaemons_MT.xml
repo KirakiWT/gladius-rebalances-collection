@@ -81,5 +81,25 @@
 				</modifier>
 			</actorModifiers>
 		</riteOfUnholyPleasure>
+		<tactic cooldown="10"
+				durationInSeconds="0.1"
+				interfaceSound="Interface/UnholyRite"
+				name="ChaosDaemons_MT/RiteOfChaosUndivided"
+				requiredUpgrade="ChaosDaemons_MT/RiteOfChaosUndivided">
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<populationCost base="1"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<actorModifiers>
+				<modifier>
+					<effects>
+						<addTrait duration="10" name="ChaosDaemons_MT/RiteOfChaosUndivided"/>
+					</effects>
+				</modifier>
+			</actorModifiers>
+		</tactic>
 	</actions>
 </city>

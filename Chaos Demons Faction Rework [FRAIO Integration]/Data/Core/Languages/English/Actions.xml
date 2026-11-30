@@ -26,9 +26,12 @@
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilence'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Sacrifices population to Nurgle. Increases food output in Renderers and Halls of the Everchosen, population growth at the headquarters and production in Halls of the Everchosen by 33%."/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/SummonBlueHorrors" value="Summon Blue Horrors"/>
-	<entry name="ChaosDaemons_MT/SummonBlueHorrorsDescription" value="Summons a unit of Blue Horrors for 3 turns. Cooldown by rank: 5/4/3 turns."/>
-	<entry name="ChaosDaemons_MT/SummonBlueHorrorsFlavor" value="The Herald calls lesser daemons of Tzeentch from the warp."/>
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndivided" value="Rite of Chaos Undivided"/>
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedDescription" value="Sacrifices 1 population. Boosts the city's energy output and production in the buildings of Khorne, Nurgle, Slaanesh and Tzeentch by 33%."/>
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedFlavor" value="An offering to all four Chaos Gods feeds the warp and their hosts."/>
+	<entry name="ChaosDaemons_MT/SummonPinkHorrors" value="Summon Pink Horrors"/>
+	<entry name="ChaosDaemons_MT/SummonPinkHorrorsDescription" value="Summons a unit of Pink Horrors for 3 turns. Costs 1 action point. Cooldown by rank is 5/4/3 turns."/>
+	<entry name="ChaosDaemons_MT/SummonPinkHorrorsFlavor" value="The Herald calls lesser daemons of Tzeentch from the warp."/>
 
 	<entry name="ChaosDaemons_MT/WeaponCurse" value="<string name='Traits/ChaosDaemons_MT/WeaponCurse'/>"/>
 	<entry name="ChaosDaemons_MT/WeaponCurseDescription" value="Curses an enemy so its attacks also damage itself."/>
@@ -406,6 +409,6 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentch" value="<string name='Actions/ChaosDaemons_MT/Tzeentch'/> (Crown)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentchDescription" value="Changes the structure’s mark and immediately updates its warp territory."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Shadow Bargain"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Shrouds a selected allied Daemon within 2 tiles for 2 turns. Grants 10–20% ranged damage reduction depending on rank."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Protects a selected allied unit within 2 tiles for 2 turns. Grants 10–20% invulnerable damage reduction depending on rank."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Shadows serve those who know their price."/>
 </language>

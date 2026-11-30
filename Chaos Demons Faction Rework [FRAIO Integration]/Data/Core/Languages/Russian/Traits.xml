@@ -173,6 +173,9 @@
 	<entry name="ChaosDaemons_MT/RiteOfChange" value="<string name='Traits/ChaosSpaceMarines/RiteOfChange'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChangeDescription" value="<string name='Traits/ChaosSpaceMarines/RiteOfChangeDescription'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChangeFlavor" value="<string name='Traits/ChaosSpaceMarines/RiteOfChangeFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndivided" value="<string name='Actions/ChaosDaemons_MT/RiteOfChaosUndivided'/>"/>
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedDescription" value="Повышает выпуск энергии в городе и скорость производства в зданиях Кхорна, Нургла, Слаанеш и Тзинча на 33%."/>
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedFlavor" value="<string name='Actions/ChaosDaemons_MT/RiteOfChaosUndividedFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilence'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="<string name='Actions/ChaosDaemons_MT/RiteOfPestilenceDescription'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
@@ -260,7 +263,7 @@
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% к урону."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Территория крови — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Союзные слуги Кхорна, Нерасколотого Хаоса и космодесантники Хаоса получают +25% к восстановлению морали и +10% к числу атак. Улучшается технологиями «Осквернение реальности» и «Демонический ужас»."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Союзные отряды Демонов Хаоса и космодесанта Хаоса получают +25% к восстановлению морали и +10% к числу атак. «Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemy" value="Территория крови — гнёт"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Враги теряют больше морали и получают −10% к числу атак. «Демонический ужас» наносит урон каждый ход."/>
@@ -269,7 +272,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Tzeentch" value="Территория перемен — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="Слуги Тзинча: +10% к дистанционной точности и +17% к сокращению дистанционного урона. Улучшается технологиями: Corrupt Realspace (союзники), Daemonic Terror (враги). Те же бонусы получают союзные слуги Нерасколотого Хаоса и космодесантники Хаоса."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="Союзные отряды Демонов Хаоса и космодесанта Хаоса получают +10% к дистанционной точности и +17% к сокращению дистанционного урона. «Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemy" value="Территория перемен — гнёт"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyDescription" value="Враги: −17% к общей точности и −17% к сокращению дистанционного урона. Daemonic Terror наносит урон каждый ход."/>
@@ -278,7 +281,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Slaanesh" value="Территория излишеств — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="Слуги Слаанеш: +10% к урону и +17% к сокращению ближнего урона. Улучшается технологиями: Corrupt Realspace (союзники), Daemonic Terror (враги). Те же бонусы получают союзные слуги Нерасколотого Хаоса и космодесантники Хаоса."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="Союзные отряды Демонов Хаоса и космодесанта Хаоса получают +10% к урону и +17% к сокращению урона в ближнем бою. «Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemy" value="Территория излишеств — гнёт"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyDescription" value="Враги: −1 к скорости и −10% к урону. Daemonic Terror наносит урон каждый ход."/>
@@ -287,7 +290,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Nurgle" value="Территория чумы — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="Слуги Нургла: усиленное лечение и +1 к броне. Улучшается технологиями: Corrupt Realspace (союзники), Daemonic Terror (враги). Те же бонусы получают союзные слуги Нерасколотого Хаоса и космодесантники Хаоса."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="Союзные отряды Демонов Хаоса и космодесанта Хаоса получают усиленное лечение и +1 к броне. «Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemy" value="Территория чумы — гнёт"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyDescription" value="Враги: снижены броня и лечение. Daemonic Terror наносит урон каждый ход."/>
@@ -325,7 +328,7 @@
 	<entry name="ChaosDaemons_MT/Belakor/ShadowLegionDescription" value="Увеличивает максимальное передвижение на 1 и позволяет игнорировать огонь на упреждение."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowLegionFlavor" value="<string name='Actions/ChaosDaemons_MT/ShadowLegionFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Теневая сделка"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Даёт 10–20% снижения урона от дальних атак в зависимости от ранга."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Даёт 10–20% неснижаемого сокращения урона в зависимости от ранга."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Тени служат тому, кто знает их цену."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorne" value="Территория Короны — Кхорн (благословение)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorneDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/KhorneDescription'/>"/>

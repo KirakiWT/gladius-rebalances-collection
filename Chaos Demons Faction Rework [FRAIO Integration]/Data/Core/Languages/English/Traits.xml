@@ -240,6 +240,9 @@
 	<entry name="ChaosDaemons_MT/RiteOfChangeDescription" value="<string name='Traits/ChaosSpaceMarines/RiteOfChangeDescription'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChangeFlavor" value="<string name='Traits/ChaosSpaceMarines/RiteOfChangeFlavor'/>"/>
 	
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndivided" value="<string name='Actions/ChaosDaemons_MT/RiteOfChaosUndivided'/>"/>
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedDescription" value="Boosts the city's energy output and production in the buildings of Khorne, Nurgle, Slaanesh and Tzeentch by 33%."/>
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedFlavor" value="<string name='Actions/ChaosDaemons_MT/RiteOfChaosUndividedFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilence'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="<string name='Actions/ChaosDaemons_MT/RiteOfPestilenceDescription'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
@@ -349,7 +352,7 @@
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% damage."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="At the height of its power a greater daemon stands against war engines and titans."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Blood Territory — Favour"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Allied Khorne servants, Chaos Undivided units and Chaos Space Marines gain +25% morale regeneration and +10% attacks. Corrupt Realspace and Daemonic Terror improve its effects."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Allied Chaos Daemons and Chaos Space Marines units gain +25% morale regeneration and +10% attacks. Corrupt Realspace reduces allied upkeep, and Daemonic Terror damages enemies."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemy" value="Blood Territory — Affliction"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Enemies suffer increased morale loss and −10% attacks. Daemonic Terror deals damage each turn."/>
@@ -358,7 +361,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalDescription" value="Servants of the rival god lose morale each turn."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Tzeentch" value="Flux Territory — Favour"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="Allied Tzeentch servants: +10% ranged accuracy and +17% ranged damage reduction. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies). Allied Chaos Undivided units and Chaos Space Marines receive the same bonuses."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="Allied Chaos Daemons and Chaos Space Marines units gain +10% ranged accuracy and +17% ranged damage reduction. Corrupt Realspace reduces allied upkeep, and Daemonic Terror damages enemies."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemy" value="Flux Territory — Affliction"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyDescription" value="Enemies: −17% accuracy and −17% ranged damage reduction. Daemonic Terror deals damage each turn."/>
@@ -367,7 +370,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalDescription" value="Servants of the rival god lose morale each turn."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Slaanesh" value="Excess Territory — Favour"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="Allied Slaanesh servants: +10% damage and +17% melee damage reduction. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies). Allied Chaos Undivided units and Chaos Space Marines receive the same bonuses."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="Allied Chaos Daemons and Chaos Space Marines units gain +10% damage and +17% melee damage reduction. Corrupt Realspace reduces allied upkeep, and Daemonic Terror damages enemies."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemy" value="Excess Territory — Affliction"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyDescription" value="Enemies: −1 movement and −10% damage. Daemonic Terror deals damage each turn."/>
@@ -376,7 +379,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalDescription" value="Servants of the rival god lose morale each turn."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Nurgle" value="Plague Territory — Favour"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="Allied Nurgle servants: increased healing and +1 armour. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies). Allied Chaos Undivided units and Chaos Space Marines receive the same bonuses."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="Allied Chaos Daemons and Chaos Space Marines units gain increased healing and +1 armour. Corrupt Realspace reduces allied upkeep, and Daemonic Terror damages enemies."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemy" value="Plague Territory — Affliction"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyDescription" value="Enemies: reduced armor and healing. Daemonic Terror deals damage each turn."/>
@@ -414,7 +417,7 @@
 	<entry name="ChaosDaemons_MT/Belakor/ShadowLegionDescription" value="Increases maximum movement by 1 and prevents enemy overwatch."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowLegionFlavor" value="<string name='Actions/ChaosDaemons_MT/ShadowLegionFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Shadow Bargain"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Grants 10–20% ranged damage reduction depending on rank."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Grants 10–20% invulnerable damage reduction depending on rank."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Shadows serve those who know their price."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorne" value="Crown Territory — Khorne (blessing)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorneDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/KhorneDescription'/>"/>
