@@ -3,8 +3,9 @@
 	<modifiers>
 		<modifier>
 			<conditions>
-				<building>
+				<building match="Any">
 					<type name="ChaosDaemons_MT/Food"/>
+					<type name="ChaosDaemons_MT/AdvancedInfantry"/>
 				</building>
 			</conditions>
 			<effects>
@@ -19,6 +20,16 @@
 			</conditions>
 			<effects>
 				<growth mul="0.33"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<building>
+					<type name="ChaosDaemons_MT/AdvancedInfantry"/>
+				</building>
+			</conditions>
+			<effects>
+				<production mul="0.33"/>
 			</effects>
 		</modifier>
 	</modifiers>

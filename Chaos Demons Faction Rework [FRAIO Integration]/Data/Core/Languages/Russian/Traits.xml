@@ -12,9 +12,6 @@
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordance" value="Маэстро раздора"/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Даёт союзникам в радиусе 1 клетки вампиризм 15% / 30% / 45% по рангам."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceFlavor" value="Адская Восхитительница может играть музыку настолько диссонирующую, что она наносит физический вред врагам, одновременно пленяя другие демонические сущности за завесой реальности."/>
-	<entry name="ChaosDaemons_MT/EldritchStrength" value="Мистическая сила"/>
-	<entry name="ChaosDaemons_MT/EldritchStrengthDescription" value="Увеличивает количество атак."/>
-	<entry name="ChaosDaemons_MT/EldritchStrengthFlavor" value="Заклинатель наделяет своих приспешников сверхъестественной силой."/>
 	<entry name="ChaosDaemons_MT/WeaponCurse" value="Проклятие оружия"/>
 	<entry name="ChaosDaemons_MT/WeaponCurseDescription" value="Получайте урон при атаке."/>
 	<entry name="ChaosDaemons_MT/WeaponCurseFlavor" value="Странные способности Меняющего Магистра к мутации искажают и притупляют вражеское оружие, делая его практически бесполезным."/>
@@ -177,7 +174,7 @@
 	<entry name="ChaosDaemons_MT/RiteOfChangeDescription" value="<string name='Traits/ChaosSpaceMarines/RiteOfChangeDescription'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChangeFlavor" value="<string name='Traits/ChaosSpaceMarines/RiteOfChangeFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilence'/>"/>
-	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilenceDescription'/>"/>
+	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="<string name='Actions/ChaosDaemons_MT/RiteOfPestilenceDescription'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/CultistSacrifice/CultistSacrifice" value="<string name='Actions/ChaosSpaceMarines/CultistSacrifice'/>"/>
 	<entry name="ChaosDaemons_MT/CultistSacrifice/CultistSacrificeDescription" value="Увеличивает темпы роста."/>
@@ -263,41 +260,41 @@
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% к урону."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Территория крови — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Союзные слуги Кхорна, Нерасколотого Хаоса и космодесантники Хаоса получают +1 к передвижению и +10% к числу атак. Улучшается технологиями «Осквернение реальности» и «Демонический ужас»."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Союзные слуги Кхорна, Нерасколотого Хаоса и космодесантники Хаоса получают +1 очко передвижения в начале хода и +10% к числу атак. Улучшается технологиями «Осквернение реальности» и «Демонический ужас»."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemy" value="Территория крови — гнёт"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Враги теряют больше морали и получают −10% к числу атак. «Демонический ужас» наносит урон каждый ход."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRival" value="Территория крови — чужая земля"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Tzeentch" value="Территория перемен — благословение"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="Слуги Тзинча: +10% к дистанционной точности и +17% к сокращению дистанционного урона. Улучшается технологиями: Corrupt Realspace (союзники), Daemonic Terror (враги). Те же бонусы получают союзные слуги Нерасколотого Хаоса и космодесантники Хаоса."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemy" value="Территория перемен — гнёт"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyDescription" value="Враги: −17% к общей точности и −17% к сокращению дистанционного урона. Daemonic Terror наносит урон каждый ход."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRival" value="Территория перемен — чужая земля"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Slaanesh" value="Территория излишеств — благословение"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="Слуги Слаанеш: +10% к урону и +17% к сокращению ближнего урона. Улучшается технологиями: Corrupt Realspace (союзники), Daemonic Terror (враги). Те же бонусы получают союзные слуги Нерасколотого Хаоса и космодесантники Хаоса."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemy" value="Территория излишеств — гнёт"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyDescription" value="Враги: −1 к скорости и −10% к урону. Daemonic Terror наносит урон каждый ход."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRival" value="Территория излишеств — чужая земля"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Nurgle" value="Территория чумы — благословение"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="Слуги Нургла: усиленное лечение и +1 к броне. Улучшается технологиями: Corrupt Realspace (союзники), Daemonic Terror (враги). Те же бонусы получают союзные слуги Нерасколотого Хаоса и космодесантники Хаоса."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemy" value="Территория чумы — гнёт"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyDescription" value="Враги: снижены броня и лечение. Daemonic Terror наносит урон каждый ход."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRival" value="Территория чумы — чужая земля"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/BloodDuelEnemy" value="Кровавая дуэль"/>
 	<entry name="ChaosDaemons_MT/BloodDuelEnemyDescription" value="Не может отойти больше чем на 1 клетку. Наносит героям Кхорна на 30% больше урона."/>
 	<entry name="ChaosDaemons_MT/BloodDuelEnemyFlavor" value="Кхорну всё равно, откуда льётся кровь, лишь бы она лилась. Вестник вызывает чемпиона, и ни один враг не вправе отказаться."/>

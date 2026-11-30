@@ -15,9 +15,12 @@
 	<entry name="ChaosDaemons_MT/InfernalGateway" value="<string name='Traits/ChaosDaemons_MT/InfernalGateway'/>"/>
 	<entry name="ChaosDaemons_MT/InfernalGatewayDescription" value="Наносит урон вражескому отряду и проклинает окружающую область, нанося урон каждый ход и ограничивая передвижение."/>
 	<entry name="ChaosDaemons_MT/InfernalGatewayFlavor" value="<string name='Traits/ChaosDaemons_MT/InfernalGatewayFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/EldritchStrength" value="<string name='Traits/ChaosDaemons_MT/EldritchStrength'/>"/>
-	<entry name="ChaosDaemons_MT/EldritchStrengthDescription" value="Увеличивает количество атак союзного не-геройского отряда демонов Хаоса."/>
-	<entry name="ChaosDaemons_MT/EldritchStrengthFlavor" value="<string name='Traits/ChaosDaemons_MT/EldritchStrengthFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilence'/>"/>
+	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Приносит население в жертву Нурглу. Повышает производство пищи в Переработчиках и Залах Вечноизбранных, рост населения в штабе и скорость производства в Залах Вечноизбранных на 33%."/>
+	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/SummonBlueHorrors" value="Призыв синих ужасов"/>
+	<entry name="ChaosDaemons_MT/SummonBlueHorrorsDescription" value="Призывает отряд синих ужасов на 3 хода. Перезарядка по рангам — 5/4/3 хода."/>
+	<entry name="ChaosDaemons_MT/SummonBlueHorrorsFlavor" value="Вестник призывает малых демонов Тзинча из варпа."/>
 	<entry name="ChaosDaemons_MT/WeaponCurse" value="<string name='Traits/ChaosDaemons_MT/WeaponCurse'/>"/>
 	<entry name="ChaosDaemons_MT/WeaponCurseDescription" value="Проклинает врага. Его атаки наносят урон ему самому."/>
 	<entry name="ChaosDaemons_MT/WeaponCurseFlavor" value="<string name='Traits/ChaosDaemons_MT/WeaponCurseFlavor'/>"/>
@@ -197,46 +200,40 @@
 
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorne" value="Создать: территория крови"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneDescription" value="Создаёт варп-территорию. Стоит 2 ед. руды. Заменяет варп-территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHero" value="Создать: территория крови"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHeroDescription" value="Создаёт варп-территорию на выбранной и соседних клетках. Стоит 7 ед. руды. Заменяет варп-территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentch" value="Создать: территория перемен"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchDescription" value="Создаёт варп-территорию. Стоит 2 ед. энергии. Заменяет варп-территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHero" value="Создать: территория перемен"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHeroDescription" value="Создаёт варп-территорию на выбранной и соседних клетках. Стоит 7 ед. энергии. Заменяет варп-территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaanesh" value="Создать: территория излишеств"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshDescription" value="Создаёт варп-территорию. Стоит 2 ед. влияния. Заменяет варп-территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHero" value="Создать: территория излишеств"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHeroDescription" value="Создаёт варп-территорию на выбранной и соседних клетках. Стоит 7 ед. влияния. Заменяет варп-территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgle" value="Создать: территория чумы"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleDescription" value="Создаёт варп-территорию. Стоит 2 ед. пищи. Заменяет варп-территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHero" value="Создать: территория чумы"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroDescription" value="Создаёт варп-территорию на выбранной и соседних клетках. Стоит 7 ед. пищи. Заменяет варп-территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeep" value="Ритуалы Хаоса"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeepDescription" value="Продлевает действие существующей варп-территории поблизости до 3 ходов. Не расходует очки действия или движения. Цена — по 1 ед. еды, руды, энергии и влияния."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeepFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/MantleOfShadows" value="Покров теней"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/MantleOfShadowsDescription" value="Каждый ход продлевает действие существующей варп-территории в радиусе 3 клеток до 3 ходов."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/MantleOfShadowsFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpDetonation" value="Варп-детонация"/>
 	<entry name="ChaosDaemons_MT/WarpDetonationDescription" value="Свободное действие. На 1 ход оглушает все подразделения в радиусе 3 клеток, включая свои и союзные войска и технику. Сам Владыка Перемен не оглушается. Создаёт в этом радиусе территорию перемен на 3 хода, заменяя территории других богов. Поражает врагов в этом радиусе с базовым уроном 1/2/3 по рангам."/>
-	<entry name="ChaosDaemons_MT/WarpDetonationFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/WarpDetonationFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/BloodTide" value="Кровавый прилив"/>
 	<entry name="ChaosDaemons_MT/BloodTideDescription" value="Свободное действие. Не расходует очки действия и передвижения. Поражает врагов в радиусе 2 клеток, игнорируя броню. Базовый урон по рангам — 1/2/3. Повышает мораль союзных слуг Кхорна и создаёт в этом радиусе территорию крови на 3 хода, заменяя обычную варп-территорию другого бога. Мгновенно добивает врагов, у которых до удара осталось 20% максимального здоровья или меньше."/>
-	<entry name="ChaosDaemons_MT/BloodTideFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/BloodTideFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/PavaneOfExcess" value="Павана излишеств"/>
 	<entry name="ChaosDaemons_MT/PavaneOfExcessDescription" value="Создаёт территорию излишеств в радиусе 2 и ранит врагов. Заменяет варп-территорию другого бога. Урон удара возрастает на 0/25/50% по рангам."/>
-	<entry name="ChaosDaemons_MT/PavaneOfExcessFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/PavaneOfExcessFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/CreepingBlight" value="Ползущая скверна"/>
 	<entry name="ChaosDaemons_MT/CreepingBlightDescription" value="Каждый ход распространяет территорию чумы на соседние плитки. Заменяет варп-территорию другого бога. Поражает врагов в этом радиусе с базовым уроном 1/2/3 по рангам."/>
-	<entry name="ChaosDaemons_MT/CreepingBlightFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни. Без слуги Хаоса рядом она угасает."/>
+	<entry name="ChaosDaemons_MT/CreepingBlightFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/BloodDuel" value="Кровавая дуэль"/>
 	<entry name="ChaosDaemons_MT/BloodDuelDescription" value="Бросает вызов врагу в радиусе 2 клеток на 2-3 хода. Он не может отойти больше чем на 1 клетку, а он и Повелитель Крови наносят друг другу на 30% больше урона."/>
 	<entry name="ChaosDaemons_MT/BloodDuelFlavor" value="Кхорну всё равно, откуда льётся кровь, лишь бы она лилась. Вестник вызывает чемпиона, и ни один враг не вправе отказаться."/>
@@ -268,9 +265,6 @@
 	<entry name="ChaosDaemons_MT/CultistSacrificeTzeentchDescription" value="Приносит отряд культистов в жертву, увеличивая рост населения выбранного города на 33% на 10 ходов. Город также получает +25% к производству энергии на тот же срок."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeSlaanesh" value="Жертвование культистов"/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeSlaaneshDescription" value="Приносит отряд культистов в жертву, увеличивая рост населения выбранного города на 33% на 10 ходов. Город также получает +25% к производству влияния на тот же срок."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeepGreatUncleanOne" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeep'/>"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeepGreatUncleanOneDescription" value="Пассивная способность. Если Великий Нечистый перемещался в этом ходу, обновляет срок действия существующей варп-территории в радиусе 3 клеток до 3 ходов. Цена — по 1 ед. еды, руды, энергии и влияния."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeepGreatUncleanOneFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/WarpTerritoryUpkeepFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CursedRelicShotKhorne" value="Выстрел проклятыми реликвиями"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CursedRelicShotKhorneDescription" value="Создаёт варп-территорию на одной выбранной клетке на расстоянии до 3 клеток. Стоит 2 ед. руды. Заменяет варп-территорию другого бога."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CursedRelicShotKhorneFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateKhorneFlavor'/>"/>

@@ -19,9 +19,6 @@
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Grants allies within 1 tile 15% / 30% / 45% life steal by rank."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceFlavor" value="An Infernal Enrapturess can play music so dissonant that it causes physical harm to enemies while captivating other daemonic entities beyond the veil of reality."/>
 
-	<entry name="ChaosDaemons_MT/EldritchStrength" value="Eldritch Strength"/>
-	<entry name="ChaosDaemons_MT/EldritchStrengthDescription" value="Increase attacks."/>
-	<entry name="ChaosDaemons_MT/EldritchStrengthFlavor" value="The caster imbues their minions with supernatural might."/>
 
 	<entry name="ChaosDaemons_MT/WeaponCurse" value="Weapon Curse"/>
 	<entry name="ChaosDaemons_MT/WeaponCurseDescription" value="Take damage when attacking."/>
@@ -244,7 +241,7 @@
 	<entry name="ChaosDaemons_MT/RiteOfChangeFlavor" value="<string name='Traits/ChaosSpaceMarines/RiteOfChangeFlavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilence'/>"/>
-	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilenceDescription'/>"/>
+	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="<string name='Actions/ChaosDaemons_MT/RiteOfPestilenceDescription'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/CultistSacrifice/CultistSacrifice" value="<string name='Actions/ChaosSpaceMarines/CultistSacrifice'/>"/>
@@ -352,41 +349,41 @@
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% damage."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="At the height of its power a greater daemon stands against war engines and titans."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Blood Territory — Favour"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Allied Khorne servants, Chaos Undivided units and Chaos Space Marines gain +1 movement and +10% attacks. Corrupt Realspace and Daemonic Terror improve its effects."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Allied Khorne servants, Chaos Undivided units and Chaos Space Marines gain +1 movement at the start of each turn and +10% attacks. Corrupt Realspace and Daemonic Terror improve its effects."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemy" value="Blood Territory — Affliction"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Enemies suffer increased morale loss and −10% attacks. Daemonic Terror deals damage each turn."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRival" value="Blood Territory — Rival's Ground"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalDescription" value="Servants of the rival god lose morale each turn."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Tzeentch" value="Flux Territory — Favour"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="Allied Tzeentch servants: +10% ranged accuracy and +17% ranged damage reduction. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies). Allied Chaos Undivided units and Chaos Space Marines receive the same bonuses."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemy" value="Flux Territory — Affliction"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyDescription" value="Enemies: −17% accuracy and −17% ranged damage reduction. Daemonic Terror deals damage each turn."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRival" value="Flux Territory — Rival's Ground"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalDescription" value="Servants of the rival god lose morale each turn."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Slaanesh" value="Excess Territory — Favour"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="Allied Slaanesh servants: +10% damage and +17% melee damage reduction. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies). Allied Chaos Undivided units and Chaos Space Marines receive the same bonuses."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemy" value="Excess Territory — Affliction"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyDescription" value="Enemies: −1 movement and −10% damage. Daemonic Terror deals damage each turn."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRival" value="Excess Territory — Rival's Ground"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalDescription" value="Servants of the rival god lose morale each turn."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Nurgle" value="Plague Territory — Favour"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="Allied Nurgle servants: increased healing and +1 armour. Technologies improve it: Corrupt Realspace (allies); Daemonic Terror (enemies). Allied Chaos Undivided units and Chaos Space Marines receive the same bonuses."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemy" value="Plague Territory — Affliction"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyDescription" value="Enemies: reduced armor and healing. Daemonic Terror deals damage each turn."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRival" value="Plague Territory — Rival's Ground"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalDescription" value="Servants of the rival god lose morale each turn."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root. It fades unless a servant of Chaos stands near to feed it."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/BloodDuelEnemy" value="Blood Duel"/>
 	<entry name="ChaosDaemons_MT/BloodDuelEnemyDescription" value="Cannot move more than 1 tile. Deals 30% more damage to Khorne heroes."/>
 	<entry name="ChaosDaemons_MT/BloodDuelEnemyFlavor" value="Khorne cares not from whence the blood flows, only that it flows. The Herald calls out a champion, and no foe may refuse."/>

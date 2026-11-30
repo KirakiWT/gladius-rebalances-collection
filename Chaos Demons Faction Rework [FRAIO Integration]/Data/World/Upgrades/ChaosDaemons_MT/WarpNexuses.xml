@@ -1,2 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<upgrade position="5" icon="Units/ChaosSpaceMarines/NoctilithCrown"/>
+<upgrade position="5" icon="Units/ChaosSpaceMarines/NoctilithCrown">
+	<requiredUpgrades>
+		<upgrade name="ChaosDaemons_MT/NoctilithCrown"/>
+	</requiredUpgrades>
+</upgrade>
