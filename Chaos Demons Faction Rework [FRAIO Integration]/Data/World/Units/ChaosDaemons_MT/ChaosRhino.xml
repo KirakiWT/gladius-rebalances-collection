@@ -10,7 +10,7 @@
 				<projectileWeapon muzzleBone=".Muzzle" muzzleCount="2" effectFaceWeight="0"/>
 			</model>
 		</weapon>
-		<weapon name="HavocLauncher" requiredUpgrade="ChaosDaemons_MT/SmokeLauncher">
+		<weapon name="HavocLauncher">
 			<model>
 				<missileWeapon bone="Bone001" muzzleBone=".Muzzle" muzzleCount="6" missileScale="0.5" mesh="Weapons/ChaosSpaceMarines/ChaosRhinoHavocLauncher" material="Units/ChaosSpaceMarines/ChaosRhino"/>
 			</model>
