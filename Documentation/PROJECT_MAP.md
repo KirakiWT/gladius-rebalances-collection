@@ -16,7 +16,7 @@
 | `Faction Reworks - Suppressive Neutrals Addon`, `NeutralsPackReference` | нейтралы и справочник по ним |
 | `Documentation` | эта документация (правила — `DOC_RULES.md`) |
 | `README.md` | общий README репозитория |
-| `PROJECT_CONTEXT.md` | краткая карта и проверенные факты (писали нейросети, сверять с XML) |
+| `PROJECT_CONTEXT.md` | историческая справка о старом пакете демонов |
 
 ## Структура мода
 

@@ -9,7 +9,7 @@
 1. Нужен тег — каталоги `08`–`12` (эффекты, условия, действия, контейнеры, корневые типы).
 2. Нужна конструкция под задачу — `13_examples_index.md`.
 3. Нужно понять устройство — `01`–`07`.
-4. Любое утверждение проверять по образцу `файл:строка`; открыть образец и соседние блоки.
+4. Открыть образец `файл:строка` и соседние блоки. Если файл переместился или строки сместились, искать по имени объекта и XML-контексту. В указателе `13_examples_index.md` дан фрагмент для поиска.
 
 ## Содержание
 
@@ -31,5 +31,6 @@
 
 ## Пределы метода
 
+- Каталоги `08`–`12` считают успешно разобранные файлы `.xml` из `World/` в V+A+D. Файлы `.xml.ext` и ошибки разбора в счётчики не входят. В указателе `13_examples_index.md` есть отдельные образцы расширений из D и S.
 - Справочник описывает записанное в XML. Логика действий (`jumpPack`, `webwayTravel`, `dimensionalCorridor` и т.д.) заложена в движок; XML задаёт параметры. Своих тегов движок не принимает [ВИКИ].
 - Строгий парсер не принимает часть файлов даже в оригинале: `V:Upgrades/Tau/RipykaVa.xml`, `V:Items/UltraWidebandAuspex.xml`, `V:Traits/OrkoidFungusFood.xml`, `V:Traits/ChaosSpaceMarines/RunesOfTheBloodGod.xml`; в AIO — `A:Units/SistersOfBattle/Dialogus.xml`, `A:Units/Eldar/Wraithblade.xml`, `A:Units/Tyranids/HiveTyrant.xml`, `A:Traits/Tyranids/BioAdaptationSporeburstCarapace.xml`, `A:Traits/Tyranids/BioAdaptationSporeburstCarapaceAura.xml`, `A:Traits/Tyranids/MassIncubation.xml` [ОБРАЗЕЦ]. `Dialogus.xml` работает в игре [ТЕСТ].

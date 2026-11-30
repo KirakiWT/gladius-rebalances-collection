@@ -1,8 +1,9 @@
 # Каталог эффектов (`<effects>`)
 
-> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-11-30, HEAD `fe7850c`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
+> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-11-30, HEAD `f6850ec`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
 
-Колонка «Где»: V — оригинал игры, A — AllInOne, D — Chaos Demons Rework; `·` — нет в этом источнике. Число в скобках у атрибута — сколько раз он встречается. Примеры: `V:`/`A:`/`D:` + путь внутри `World/` соответствующего пакета + номер строки. Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.
+Колонка «Где»: V — оригинал игры, A — AllInOne, D — Chaos Demons Rework; `·` — нет в этом источнике. Число в скобках у атрибута — сколько раз он встречается. Примеры: `V:`/`A:`/`D:` + путь внутри `World/` соответствующего пакета + номер строки. Если путь или строка изменились, ищите тег в указанном XML-контексте. Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.
+Учитываются только файлы `.xml` под `World/` в V+A+D, которые разбирает строгий парсер. Файлы `.xml.ext` и ошибки разбора в подсчёт не входят.
 
 Все теги — прямые дети `<effects>`. Группа — условная (для поиска), не из игры. Колонка «Назначение» заполнена только там, где смысл подтверждён; «—» значит: описание следует только из названия, поведение не проверялось.
 
@@ -77,7 +78,7 @@
 | `groupSizeMax` | add(11) | ·A· | 11 | — | `A:Traits/AdeptusMechanicus/ElectromancerHighVoltage.xml:7` |
 | `circumstanceMeleeDamage` | mul(10) | VAD | 10 | — | `V:Traits/FuriousCharge.xml:6` |
 | `witchfireDamageReduction` | add(5), min(5) | V·D | 10 | — | `V:Traits/PsychicHood.xml:6` |
-| `actionPoints` | add(8) | VAD | 8 | — | `V:Units/Drukhari/Archon.xml:298` |
+| `actionPoints` | add(8) | VAD | 8 | — | `V:Units/Drukhari/Archon.xml:308` |
 | `preventOverwatch` | add(7) | VA· | 7 | — | `V:Traits/Barrage.xml:7` |
 | `cityDamageReduction` | add(6) | VA· | 6 | — | `V:Traits/City.xml:11` |
 | `influencePerCombatFromUpkeepFactor` | mul(4), add(2) | VA· | 6 | — | `V:Traits/Orks/MightMakesRight.xml:6` |

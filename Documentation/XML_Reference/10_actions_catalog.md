@@ -1,8 +1,9 @@
 # Каталог типов действий (`<actions>`)
 
-> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-11-30, HEAD `fe7850c`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
+> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-11-30, HEAD `f6850ec`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
 
-Колонка «Где»: V — оригинал игры, A — AllInOne, D — Chaos Demons Rework; `·` — нет в этом источнике. Число в скобках у атрибута — сколько раз он встречается. Примеры: `V:`/`A:`/`D:` + путь внутри `World/` соответствующего пакета + номер строки. Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.
+Колонка «Где»: V — оригинал игры, A — AllInOne, D — Chaos Demons Rework; `·` — нет в этом источнике. Число в скобках у атрибута — сколько раз он встречается. Примеры: `V:`/`A:`/`D:` + путь внутри `World/` соответствующего пакета + номер строки. Если путь или строка изменились, ищите тег в указанном XML-контексте. Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.
+Учитываются только файлы `.xml` под `World/` в V+A+D, которые разбирает строгий парсер. Файлы `.xml.ext` и ошибки разбора в подсчёт не входят.
 
 Тег — тип действия; его логика заложена в движок, XML задаёт параметры. Для нового поведения использовать существующий тип действия с образцом (V/A), а не придумывать тип.
 
@@ -162,12 +163,12 @@
 | `constructTidewallGunrig` | cooldown(2), icon(2), requiredUpgrade(2) | beginTargets, model, modifiers | VA· | 2 | — | `V:Units/Tau/BuilderDrone.xml:136` |
 | `constructVoidShieldGenerator` | cooldown(2), icon(2), requiredUpgrade(2) | beginTargets, model, modifiers | VA· | 2 | — | `V:Units/AstraMilitarum/TechpriestEnginseer.xml:261` |
 | `consumeTile` | costScalesWithPace(2), icon(2), name(2) | beginTargets, model, modifiers | VA· | 2 | — | `V:Units/Tyranids/Malanthrope.xml:119` |
-| `convertWildlife` | cooldown(2), name(2) | beginTargets, model | VA· | 2 | — | `V:Factions/Tau.xml:55` |
+| `convertWildlife` | cooldown(2), name(2) | beginTargets, model | VA· | 2 | — | `V:Factions/Tau.xml:286` |
 | `daJump` | cooldownMax(2), cooldownMin(2), elite(2), levelUpPriority(2), name(2), radius(2), rank(2), rankMax(2) | model | VA· | 2 | Дальний телепорт [ОБРАЗЕЦ: `V:Units/Orks/Weirdboy.xml`] | `V:Units/Orks/Weirdboy.xml:183` |
 | `defensiveProtocols` | consumedActionPoints(2), consumedMovement(2), cooldown(2), levelUpPriority(2), name(2), rank(2), rankMax(2), requiredActionPoints(2) | beginTargets, model | VA· | 2 | — | `V:Units/Necrons/Lord.xml:185` |
 | `deployAquilaMacroCannon` | cooldown(2), icon(2), name(2), requiredUpgrade(2), unit(2) | beginTargets, model, modifiers | VA· | 2 | — | `V:Factions/SpaceMarines.xml:343` |
 | `deployCity` | charges(2) | model | VA· | 2 | — | `V:Factions/SpaceMarines.xml:308` |
-| `deployFortress` | cooldown(2), cooldownScalesWithPace(2), icon(2), scaleInfluenceCost(2), unit(2) | beginTargets, model, modifiers | VA· | 2 | — | `V:Factions/SpaceMarines.xml:52` |
+| `deployFortress` | cooldown(2), cooldownScalesWithPace(2), icon(2), scaleInfluenceCost(2), unit(2) | beginTargets, model, modifiers | VA· | 2 | — | `V:Factions/SpaceMarines.xml:313` |
 | `deployGravInhibitorDrone` | consumedActionPoints(2), consumedMovement(2), cooldown(2), name(2), requiredActionPoints(2), unitType(2), requiredUpgrade(1) | beginTargets, model, sharedCooldowns, modifiers | VA· | 2 | — | `V:Units/Tau/Pathfinder.xml:258` |
 | `deployInterceptorDrone` | consumedActionPoints(2), consumedMovement(2), cooldown(2), name(2), requiredActionPoints(2), unitType(2) | beginTargets, model | VA· | 2 | — | `V:Units/Tau/SunSharkBomber.xml:118` |
 | `deployPulseAcceleratorDrone` | consumedActionPoints(2), consumedMovement(2), cooldown(2), name(2), requiredActionPoints(2), unitType(2), requiredUpgrade(1) | beginTargets, model, sharedCooldowns, modifiers | VA· | 2 | — | `V:Units/Tau/Pathfinder.xml:213` |
@@ -302,7 +303,7 @@
 | `faolchusWing` | consumedMovement(1), cooldown(1) | beginTargets, model | V·· | 1 | — | `V:Items/FaolchusWing.xml:4` |
 | `flankSpeed` | consumedActionPoints(1), consumedMovement(1), cooldown(1), name(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Units/SistersOfBattle/CerastusKnightLancer.xml:113` |
 | `forbiddenKnowledge` | charges(1), consumedActionPoints(1), consumedMovement(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Items/ForbiddenKnowledge.xml:4` |
-| `jokaeroDigitalWeapon` | consumedActionPoints(1), consumedMovement(1), cooldown(1), icon(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Items/JokaeroDigitalWeapon.xml` |
+| `jokaeroDigitalWeapon` | consumedActionPoints(1), consumedMovement(1), cooldown(1), icon(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Items/JokaeroDigitalWeapon.xml:4` |
 | `laurelsOfCommand` | consumedActionPoints(1), consumedMovement(1), cooldown(1), icon(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Items/LaurelsOfCommand.xml:4` |
 | `onslaught` | consumedActionPoints(1), consumedMovement(1), cooldown(1), name(1), rank(1), rankMax(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Units/Tyranids/HiveTyrant.xml:260` |
 | `senseOfStone` | consumedActionPoints(1), consumedMovement(1), cooldown(1), levelUpPriority(1), name(1), rank(1), rankMax(1), requiredActionPoints(1) | beginTargets, model, sharedCooldowns | V·· | 1 | — | `V:Units/Tau/Ethereal.xml:217` |
@@ -313,7 +314,7 @@
 | `temporaryShield` | charges(1), consumedActionPoints(1), consumedMovement(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Items/TemporaryShield.xml:4` |
 | `theEmperorsDeliverance` | consumedActionPoints(1), consumedMovement(1), cooldown(1), name(1), requiredActionPoints(1) | beginTargets, conditions, model, modifiers | V·· | 1 | — | `V:Units/SistersOfBattle/Seraphim.xml:145` |
 | `transcendentBliss` | cooldown(1), durationInSeconds(1), interfaceSound(1), name(1), requiredUpgrade(1) | actorModifiers, modifiers | V·· | 1 | — | `V:Cities/Eldar.xml:33` |
-| `uncreatorGauntlet` | consumedActionPoints(1), consumedMovement(1), cooldown(1), icon(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Items/UncreatorGauntlet.xml` |
+| `uncreatorGauntlet` | consumedActionPoints(1), consumedMovement(1), cooldown(1), icon(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Items/UncreatorGauntlet.xml:4` |
 | `verseOfHolyPiety` | consumedActionPoints(1), consumedMovement(1), cooldown(1), name(1), rank(1), rankMax(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Units/SistersOfBattle/Dialogus.xml:175` |
 | `warHymn` | consumedActionPoints(1), consumedMovement(1), cooldown(1), elite(1), levelUpPriority(1), name(1), rank(1), rankMax(1), +1 | beginTargets, model | V·· | 1 | — | `V:Units/SistersOfBattle/Dialogus.xml:282` |
 | `willOfAsuryan` | consumedActionPoints(1), consumedMovement(1), cooldown(1), name(1), rank(1), rankMax(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Units/Eldar/FarseerSkyrunner.xml:246` |

@@ -9,6 +9,9 @@ import glob
 import os
 import re
 import sys
+from xml.parsers.expat import ExpatError
+
+from build_catalogs import tag_lines
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.abspath(os.path.join(HERE, '..'))
@@ -21,6 +24,9 @@ PFX = {
 }
 GENERATED = {'08_effects_catalog.md', '09_conditions_catalog.md', '10_actions_catalog.md',
              '11_containers_catalog.md', '12_object_types_catalog.md', '13_examples_index.md'}
+CATALOG_PARENTS = {'08_effects_catalog.md': 'effects', '09_conditions_catalog.md': 'conditions',
+                   '10_actions_catalog.md': 'actions', '11_containers_catalog.md': None}
+EXAMPLE_REF = r'`([VADS]):([^`:\n]+?)(?::(\d+))?`'
 LABELS = ['[ОБРАЗЕЦ]', '[ТЕСТ]', '[ВИКИ]', '[ФОРУМ]', '[НЕ ПРОВЕРЕНО]', '[НЕТ ОБРАЗЦА]']
 # Лимиты строк для рукописных файлов (путь относительно Documentation/). Превышение — замечание.
 CAPS = {
@@ -62,14 +68,37 @@ for f in files:
         if re.search(pat, text):
             bad(f'{r}: запрещённый маркер {pat}')
     # 4. ссылки-образцы V:/A:/D:/S:
-    for m in re.finditer(r'`([VADS]):([^`:\n]+?)(?::(\d+))?`', text):
-        p = os.path.join(ROOT, PFX[m.group(1)], m.group(2))
-        if not os.path.exists(p):
-            bad(f'{r}: не найден образец {m.group(0)}')
-        elif m.group(3):
-            n = len(open(p, encoding='utf-8', errors='replace').read().split('\n'))
-            if int(m.group(3)) > n:
-                bad(f'{r}: строка вне файла {m.group(0)} (в файле {n})')
+    for line in ls:
+        for m in re.finditer(EXAMPLE_REF, line):
+            p = os.path.join(ROOT, PFX[m.group(1)], m.group(2))
+            if not os.path.isfile(p):
+                bad(f'{r}: не найден образец {m.group(0)}')
+                continue
+            is_sample = line.startswith('| ') and line[m.end():] == ' |'
+            if not m.group(3):
+                if is_sample and (name in CATALOG_PARENTS or name == '13_examples_index.md'):
+                    bad(f'{r}: не найдена строка образца {m.group(0)}')
+                continue
+            number = int(m.group(3))
+            with open(p, encoding='utf-8', errors='replace') as source:
+                source_lines = source.read().splitlines()
+            if not 1 <= number <= len(source_lines):
+                bad(f'{r}: строка вне файла {m.group(0)} (в файле {len(source_lines)})')
+                continue
+            if is_sample and name in CATALOG_PARENTS:
+                tag = line[2:].split(' | ', 1)[0].strip('`')
+                parent = CATALOG_PARENTS[name]
+                context = (parent, *tag.split('/')) if parent else (tag,)
+                try:
+                    locations = tag_lines(p).get(context, ())
+                except ExpatError:
+                    locations = ()
+                if number not in locations:
+                    bad(f'{r}: образец {m.group(0)} не указывает на {"/".join(context)}')
+            elif is_sample and name == '13_examples_index.md':
+                needle = line[:m.start()].rsplit(' | ', 2)[-2].strip('`')
+                if needle not in source_lines[number - 1]:
+                    bad(f'{r}: не найден фрагмент {needle} в {m.group(0)}')
     # 5. неизвестные метки достоверности
     for m in re.finditer(r'\[([А-ЯЁ ]{3,})\]', text):
         tag = '[' + m.group(1) + ']'

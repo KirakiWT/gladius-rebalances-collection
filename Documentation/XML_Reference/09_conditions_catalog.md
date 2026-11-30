@@ -1,8 +1,9 @@
 # Каталог условий (`<conditions>`)
 
-> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-11-30, HEAD `fe7850c`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
+> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-11-30, HEAD `f6850ec`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
 
-Колонка «Где»: V — оригинал игры, A — AllInOne, D — Chaos Demons Rework; `·` — нет в этом источнике. Число в скобках у атрибута — сколько раз он встречается. Примеры: `V:`/`A:`/`D:` + путь внутри `World/` соответствующего пакета + номер строки. Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.
+Колонка «Где»: V — оригинал игры, A — AllInOne, D — Chaos Demons Rework; `·` — нет в этом источнике. Число в скобках у атрибута — сколько раз он встречается. Примеры: `V:`/`A:`/`D:` + путь внутри `World/` соответствующего пакета + номер строки. Если путь или строка изменились, ищите тег в указанном XML-контексте. Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.
+Учитываются только файлы `.xml` под `World/` в V+A+D, которые разбирает строгий парсер. Файлы `.xml.ext` и ошибки разбора в подсчёт не входят.
 
 Запись `unit/allied` = тег `<allied/>` внутри `<unit>` внутри `<conditions>`.
 
@@ -18,20 +19,20 @@
 | `building/populationLimit` | greater(2) | — | VA· | 2 | — | `V:Traits/Orks/CityPopulationLimit.xml:7` |
 | `building/production` | greater(6) | — | VA· | 6 | — | `V:Traits/AdeptusMechanicus/LucianSpecialisation.xml:15` |
 | `building/research` | greater(8) | — | VA· | 8 | — | `V:Traits/AdeptusMechanicus/AdjacencyIntegration.xml:7` |
-| `building/trait` | name(2) | — | V·· | 2 | — | `V:Traits/Tau/SubvertCity.xml:2` |
+| `building/trait` | name(2) | — | V·· | 2 | — | `V:Traits/Tau/SubvertCity.xml:7` |
 | `building/type` | name(244) | — | VAD | 244 | — | `V:Traits/AstraMilitarumAircraftProductionEdict.xml:7` |
 | `encounter/opponent` | match(32) | trait, noTrait, noAttacking, attacking, faction | VAD | 130 | — | `V:Traits/AversionToLight.xml:8` |
 | `encounter/opponentTile` | — | land | V·D | 4 | — | `V:Traits/ChaosSpaceMarines/Possession.xml:10` |
 | `encounter/self` | — | attacking, allied, destroyed, faction, firingMeleeWeapons | VA· | 24 | — | `V:Traits/Blinding.xml:7` |
 | `encounter/weapon` | match(2) | noTrait, trait, additionalMembersHit | V·· | 7 | — | `V:Traits/AversionToLight.xml:11` |
 | `player/aiControlled` | — | — | ··D | 46 | — | `D:Traits/Reinforcements_MT/MeleeHero.xml:6` |
-| `player/faction` | name(37) | — | VA· | 37 | — | `V:Factions/Drukhari.xml:2` |
+| `player/faction` | name(37) | — | VA· | 37 | — | `V:Factions/Drukhari.xml:354` |
 | `player/influence` | greater(10), less(10) | — | V·· | 20 | — | `V:Traits/Drukhari/BetrayalCulture.xml:7` |
 | `player/noFaction` | name(17) | — | VA· | 17 | — | `V:Features/Forest.xml:24` |
 | `player/noTrait` | name(42) | — | VA· | 42 | — | `V:Factions/SistersOfBattle.xml:398` |
 | `player/notAIControlled` | — | — | ··D | 27 | — | `D:Units/ChaosDaemons_MT/BeastOfNurgle.xml:60` |
 | `player/outposts` | equal(19), greater(1) | — | V·· | 20 | — | `V:Traits/Drukhari/CorsairOutposts.xml:7` |
-| `player/trait` | name(14) | — | VA· | 14 | — | `V:Factions/SistersOfBattle.xml:409` |
+| `player/trait` | name(14) | — | VA· | 14 | — | `V:Factions/SistersOfBattle.xml:421` |
 | `player/upgrade` | name(100) | — | VAD | 100 | — | `V:Factions/SistersOfBattle.xml:397` |
 | `quests/completed` | name(110) | — | VA· | 110 | — | `V:Factions/AdeptusMechanicus.xml:79` |
 | `tile/affiliatedCity` | — | — | VA· | 5 | — | `V:Factions/AdeptusMechanicus.xml:420` |
@@ -54,7 +55,7 @@
 | `unit/destroyed` | — | — | VA· | 5 | — | `V:Traits/Necrons/VengeanceOfTheEnchained.xml:7` |
 | `unit/enemy` | — | — | VAD | 197 | Цель — противник [ВИКИ] | `V:Factions/AdeptusMechanicus.xml:458` |
 | `unit/enemyMajorityInRange` | range(4) | — | VAD | 4 | — | `V:Traits/Rampage.xml:7` |
-| `unit/faction` | name(159) | — | VAD | 159 | — | `V:Factions/ChaosSpaceMarines.xml:2` |
+| `unit/faction` | name(159) | — | VAD | 159 | — | `V:Factions/ChaosSpaceMarines.xml:302` |
 | `unit/hitpointsFraction` | less(5), greater(2), equal(1) | — | VAD | 8 | — | `V:Traits/AntiGravUpwash.xml:7` |
 | `unit/level` | greater(22) | — | V·D | 22 | — | `V:Traits/Drukhari/PowerFromPain.xml:7` |
 | `unit/missingBoonOfChaos` | — | — | VA· | 2 | — | `V:Units/ChaosSpaceMarines/DaemonPrince.xml:165` |
@@ -78,5 +79,5 @@
 | `unit/unitsInRange` | count(95), range(95) | trait, allied, noTrait, type, enemy | VAD | 95 | Считает юнитов в радиусе `range`, подходящих под дочерние фильтры; `count` — порог [ОБРАЗЕЦ]. В расчёте найма для юнита вне карты вызвал вылет [ТЕСТ]. Фильтр «тот же владелец» внутри не найден [НЕ ПРОВЕРЕНО] | `V:Traits/ConvergentTargeting.xml:7` |
 | `weapon/additionalMembersHit` | equal(1), greater(1) | — | V·· | 2 | — | `V:Traits/RepulsorGrid.xml:14` |
 | `weapon/noTrait` | name(11) | — | V·D | 11 | — | `V:Traits/GetsHot.xml:7` |
-| `weapon/trait` | name(29) | — | VAD | 29 | — | `V:Traits/BolterDrill.xml:2` |
+| `weapon/trait` | name(29) | — | VAD | 29 | — | `V:Traits/BolterDrill.xml:7` |
 | `weapon/type` | name(25) | — | VAD | 25 | — | `V:Traits/ChaosSpaceMarines/MultiLeggedTerror.xml:7` |

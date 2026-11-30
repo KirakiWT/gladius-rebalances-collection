@@ -8,12 +8,13 @@
 """
 import collections
 import datetime
+import functools
 import json
 import os
-import re
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
+from xml.parsers import expat
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.environ.get('GLADIUS_ROOT') or os.path.join(HERE, '..', '..'))
@@ -28,7 +29,10 @@ CENSUS = 'VAD'  # источники, по которым строится пе�
 GL = json.load(open(os.path.join(HERE, 'gloss.json'), encoding='utf-8'))
 LEG = ("Колонка «Где»: V — оригинал игры, A — AllInOne, D — Chaos Demons Rework; `·` — нет в этом источнике. "
        "Число в скобках у атрибута — сколько раз он встречается. Примеры: `V:`/`A:`/`D:` + путь внутри `World/` "
-       "соответствующего пакета + номер строки. Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.")
+       "соответствующего пакета + номер строки. Если путь или строка изменились, ищите тег в указанном XML-контексте. "
+       "Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.")
+COVERAGE = ('Учитываются только файлы `.xml` под `World/` в V+A+D, которые разбирает строгий парсер. '
+            'Файлы `.xml.ext` и ошибки разбора в подсчёт не входят.')
 
 
 def head():
@@ -59,21 +63,26 @@ def parse(p):
         return None
 
 
-_LN = {}
+@functools.lru_cache(maxsize=None)
+def tag_lines(path):
+    """Номера строк начала элементов по тегу и цепочке до двух родителей."""
+    parser = expat.ParserCreate()
+    stack = []
+    result = collections.defaultdict(list)
 
+    def start(name, _attrs):
+        stack.append(name)
+        for depth in range(1, min(len(stack), 3) + 1):
+            result[tuple(stack[-depth:])].append(parser.CurrentLineNumber)
 
-def lines(p):
-    if p not in _LN:
-        _LN[p] = open(p, encoding='utf-8', errors='replace').read().split('\n')
-    return _LN[p]
+    def end(_name):
+        stack.pop()
 
-
-def find_line(rel, tag):
-    pat = re.compile(r'<' + re.escape(tag) + r'[\s/>]')
-    for i, l in enumerate(lines(os.path.join(ROOT, rel)), 1):
-        if pat.search(l):
-            return i
-    return None
+    parser.StartElementHandler = start
+    parser.EndElementHandler = end
+    with open(path, 'rb') as source:
+        parser.ParseFile(source)
+    return result
 
 
 def short(rel):
@@ -83,12 +92,12 @@ def short(rel):
     return rel
 
 
-def ex(d, tag):
+def ex(d, *context):
     for k in CENSUS:
         if k in d['ex']:
             rel = d['ex'][k]
-            n = find_line(rel, tag.split('/')[-1])
-            return '`' + short(rel) + (f':{n}' if n else '') + '`'
+            n = tag_lines(os.path.join(ROOT, rel))[context][0]
+            return f'`{short(rel)}:{n}`'
     return '—'
 
 
@@ -184,7 +193,7 @@ def write(name, text):
 def main():
     allt, eff, cond, act, roots, by_root = census()
     # 08 эффекты
-    out = ['# Каталог эффектов (`<effects>`)', '', banner('08'), LEG, '',
+    out = ['# Каталог эффектов (`<effects>`)', '', banner('08'), LEG, COVERAGE, '',
            'Все теги — прямые дети `<effects>`. Группа — условная (для поиска), не из игры. Колонка «Назначение» заполнена '
            'только там, где смысл подтверждён; «—» значит: описание следует только из названия, поведение не проверялось.', '',
            'Атрибуты значения числовых эффектов: `base`, `add`, `mul`, `set` (устарел, см. `02_modifiers_effects.md`), `min`, `max`, '
@@ -194,19 +203,19 @@ def main():
         out += [f'## {g}', '', '| Тег | Атрибуты | Где | Всего | Назначение | Пример |', '|---|---|---|---:|---|---|']
         for t, d in rows:
             if egroup(t) == g:
-                out.append(f"| `{t}` | {attrs(d)} | {where(d)} | {sum(d['n'].values())} | {GL['eff'].get(t, '—')} | {ex(d, t)} |")
+                out.append(f"| `{t}` | {attrs(d)} | {where(d)} | {sum(d['n'].values())} | {GL['eff'].get(t, '—')} | {ex(d, 'effects', t)} |")
         out.append('')
     write('08_effects_catalog.md', '\n'.join(out))
     # 09 условия
-    out = ['# Каталог условий (`<conditions>`)', '', banner('09'), LEG, '',
+    out = ['# Каталог условий (`<conditions>`)', '', banner('09'), LEG, COVERAGE, '',
            'Запись `unit/allied` = тег `<allied/>` внутри `<unit>` внутри `<conditions>`.', '',
            '| Условие | Атрибуты | Дочерние | Где | Всего | Назначение | Пример |', '|---|---|---|---|---:|---|---|']
     for t, d in sorted(cond.items()):
         kids = ', '.join(k for k, _ in sorted(d['kids'].items(), key=lambda x: (-x[1], x[0]))[:5]) or '—'
-        out.append(f"| `{t}` | {attrs(d)} | {kids} | {where(d)} | {sum(d['n'].values())} | {GL['cond'].get(t, '—')} | {ex(d, t)} |")
+        out.append(f"| `{t}` | {attrs(d)} | {kids} | {where(d)} | {sum(d['n'].values())} | {GL['cond'].get(t, '—')} | {ex(d, 'conditions', *t.split('/'))} |")
     write('09_conditions_catalog.md', '\n'.join(out))
     # 10 действия
-    out = ['# Каталог типов действий (`<actions>`)', '', banner('10'), LEG, '',
+    out = ['# Каталог типов действий (`<actions>`)', '', banner('10'), LEG, COVERAGE, '',
            'Тег — тип действия; его логика заложена в движок, XML задаёт параметры. Для нового поведения использовать существующий '
            'тип действия с образцом (V/A), а не придумывать тип.', '',
            '## По корням (кроме `unit`)', '',
@@ -217,10 +226,10 @@ def main():
     out += ['', '## Все типы', '', '| Тип | Атрибуты | Блоки | Где | Всего | Назначение | Пример |', '|---|---|---|---|---:|---|---|']
     for t, d in sorted(act.items(), key=lambda x: (-sum(x[1]['n'].values()), x[0])):
         kids = ', '.join(k for k, _ in sorted(d['kids'].items(), key=lambda x: (-x[1], x[0]))[:6]) or '—'
-        out.append(f"| `{t}` | {attrs(d, 8)} | {kids} | {where(d)} | {sum(d['n'].values())} | {GL['act'].get(t, '—')} | {ex(d, t)} |")
+        out.append(f"| `{t}` | {attrs(d, 8)} | {kids} | {where(d)} | {sum(d['n'].values())} | {GL['act'].get(t, '—')} | {ex(d, 'actions', t)} |")
     write('10_actions_catalog.md', '\n'.join(out))
     # 11 контейнеры
-    out = ['# Каталог контейнеров и событий', '', banner('11'), LEG, '',
+    out = ['# Каталог контейнеров и событий', '', banner('11'), LEG, COVERAGE, '',
            'Контейнер — тег, внутри которого лежат `<modifier>`, `<area>`, цели или условия. «Назначение» — выводы из названия и '
            'примеров; фактический момент срабатывания событий (`on…`) в репозитории не подтверждён, кроме отмеченных случаев.', '',
            '| Контейнер | Родитель | Внутри | Атрибуты | Где | Всего | Назначение | Пример |', '|---|---|---|---|---|---:|---|---|']
@@ -233,8 +242,8 @@ def main():
         out.append(f"| `{t}` | {par} | {kids} | {attrs(d)} | {where(d)} | {sum(d['n'].values())} | {note} | {ex(d, t)} |")
     write('11_containers_catalog.md', '\n'.join(out))
     # 12 корневые типы
-    out = ['# Корневые типы объектов: атрибуты и блоки', '', banner('12'),
-           'Подсчёт по всем XML из `World/` источников V+A+D: корневые атрибуты и прямые дочерние блоки с числом вхождений. '
+    out = ['# Корневые типы объектов: атрибуты и блоки', '', banner('12'), COVERAGE,
+           'Учтены корневые атрибуты и прямые дочерние блоки с числом вхождений. '
            'Назначение блоков — в `01_file_types.md`, `06`, `07`.', '',
            '| Корень | Файлов | Атрибуты корня | Дочерние блоки |', '|---|---:|---|---|']
     for t in ['unit', 'weapon', 'trait', 'building', 'city', 'faction', 'feature', 'upgrade', 'item', 'unitTypeManager']:
@@ -247,9 +256,9 @@ def main():
     write('12_object_types_catalog.md', '\n'.join(out))
     # 13 указатель образцов
     out = ['# Указатель образцов: задача → где смотреть', '', banner('13'),
-           'Строки проверены при сборке. Номер строки может сместиться после правок файла — искать по ключевой строке. '
+           'Путь и номер строки могут измениться после правок. Ищите пример по фрагменту из колонки «Что искать». '
            'Образцами правильности считаются только `V` и `A`; `D` и `S` показывают состояние модов, но не доказывают конструкцию.', '',
-           '| Нужно | Образец |', '|---|---|']
+           '| Нужно | Что искать | Образец |', '|---|---|---|']
     for title, key, rel, needle in GL['examples']:
         p = os.path.join(ROOT, PFX[key], rel)
         ln = None
@@ -258,9 +267,10 @@ def main():
                 if needle in l:
                     ln = i
                     break
-            out.append(f"| {title} | `{key}:{rel}{':' + str(ln) if ln else ''}` |")
+            example = f'`{key}:{rel}:{ln}`' if ln else f'ФРАГМЕНТ НЕ НАЙДЕН `{key}:{rel}`'
         else:
-            out.append(f"| {title} | ФАЙЛ НЕ НАЙДЕН `{key}:{rel}` |")
+            example = f'ФАЙЛ НЕ НАЙДЕН `{key}:{rel}`'
+        out.append(f'| {title} | `{needle}` | {example} |')
     out += ['', 'Обозначения: `V` — `ORIGINAL VANILLA FILES/World/`; `A` — `Faction Reworks All-In-One Fixed + Eradication Integrated/Data/World/`; '
             '`D` — `Chaos Demons Faction Rework [FRAIO Integration]/Data/World/`; `S` — `Faction Reworks - Suppressive Neutrals Addon/Data/World/`.']
     write('13_examples_index.md', '\n'.join(out))

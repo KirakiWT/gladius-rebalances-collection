@@ -34,7 +34,9 @@
 
 ### Ранги
 
-Трейт задаёт `rankMax`, эффект — пару Min/Max: `V:Traits/SistersOfBattle/SaintlyBlessings.xml:12` [ОБРАЗЕЦ]. Способность, выдающая такой трейт, держит `rank="-1" rankMax="N"` [ОБРАЗЕЦ: `V:Units/SistersOfBattle/SaintCelestine.xml:253`]. Что значение промежуточного ранга линейно между Min и Max — [НЕ ПРОВЕРЕНО]. Перед правкой проверять, что Min меньше Max.
+Трейт задаёт `rankMax`, эффект — пару Min/Max: `V:Traits/SistersOfBattle/SaintlyBlessings.xml:12` [ОБРАЗЕЦ]. Способность, выдающая такой трейт, держит `rank="-1" rankMax="N"` [ОБРАЗЕЦ: `V:Units/SistersOfBattle/SaintCelestine.xml:253`]. Линейность изменения между рангами [НЕ ПРОВЕРЕНО].
+
+Число в Min может быть больше числа в Max: `addMin="-2" addMax="-6"` [ОБРАЗЕЦ: `V:Units/SpaceMarines/Chaplain.xml:164`]. При правке сохранять задуманное направление изменения эффекта по рангам.
 
 ## Эффекты-действия
 

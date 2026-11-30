@@ -1,6 +1,6 @@
 # Контекст репозитория
 
-> Состояние документации: 21 ноября 2026 года. Это краткая карта структуры и проверяемых XML-фактов, а не план разработки или история переписки.
+> Историческая справка от 21 ноября 2026 года. Приведённые ниже данные относятся к прежнему пакету демонов. Рабочие пакеты перечислены в [карте репозитория](./Documentation/PROJECT_MAP.md).
 
 ## Источник истины и границы изменений
 
@@ -20,26 +20,24 @@
 
 Отдельный пакет контента фракции Chaos Daemons, рассчитанный на интеграцию поверх AIO и не предназначенный для автономной игры. AIO — обязательная основа; Chaos Daemons не является альтернативной заменой AIO. При этом он остаётся отдельной фракцией и не тождественен Chaos Space Marines внутри AIO. В Data/World находятся его faction-specific определения; локализация находится в Data/Core/Languages.
 
-Проверенные значения текущего XML:
+Значения XML прежнего пакета:
 
 - Data/World/Factions/ChaosDaemons_MT.xml: фракция отмечена playable="1", имеет dlc="Supplement3"; стартовые ресурсы — 25 Energy, 25 Food, 25 Influence и 50 Ore.
 - Тот же файл задаёт стартовый состав: 1 ChaosCultist, 1 ChaosSpaceMarine и 1 Be'lakor.
 - Data/World/Buildings/ChaosDaemons_MT/Headquarters.xml: здание добавляет +17 Loyalty, +6 Energy, Food, Influence, Ore, Research и Population Limit.
 - В faction XML объявлены действия марок Khorne, Nurgle, Slaanesh и Tzeentch.
 
-Сравнение зданий с AIO / Chaos Space Marines показывает, что пять базовых ресурсных зданий совпадают по содержимому XML; Construction и Cult имеют подтверждённые отличия. Ссылки Chaos Daemons на общие сущности AIO ожидаемы и не должны автоматически считаться дефектами. Подробная запись с путями и цифрами находится в [Balance-Audit-2026-11-21.md](Chaos%20Demons%20Faction%20%5BFRAIO%20Integration%5D/Balance-Audit-2026-11-21.md).
+На момент сравнения с AIO / Chaos Space Marines пять базовых ресурсных зданий совпадали по содержимому XML, а Construction и Cult различались. Пакет ссылался на общие сущности AIO.
 
-SteamID.txt содержит Workshop ID: **3773456041** — [страница мода в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3773456041).
-
-Эти значения описывают текущее содержимое XML. Сравнение с Chaos Space Marines в AIO — ориентир между разными фракционными пакетами, а не утверждение, что фракции должны иметь одинаковую экономику.
+Актуальный Workshop ID указан в [корневом README](./README.md#chaos-daemons-current-xml-data).
 
 ### ORIGINAL VANILLA FILES
 
 Справочная копия оригинальных данных игры. Не является рабочим модом и не должна использоваться для перезаписи интегрированных файлов.
 
-### Fallen Battle Sisters for Chaos и Models-to-be-added
+### Fallen Battle Sisters for Chaos
 
-Игнорируются в рамках документации и баланса текущей коллекции. Их файлы не изменяются.
+Дополнение ведётся отдельно от баланса текущей коллекции.
 
 ## Рабочие правила
 
