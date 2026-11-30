@@ -11,6 +11,7 @@
 2026-11-30 | PITFALLS.md, XML_Reference/02 | исправлено правило о числовом порядке ранговых значений | `[ОБРАЗЕЦ]` `V:Units/SpaceMarines/Chaplain.xml:164`
 2026-11-30 | README.md, XML_Reference/README.md, каталоги, tools/ | уточнён охват; указатели проверяются по XML-контексту или фрагменту из индекса | сверка с `f6850ec`
 2026-11-30 | корневой README.md, PROJECT_MAP.md, PROJECT_CONTEXT.md | указан рабочий пакет Chaos Daemons и отмечена историческая справка | сверка с `f6850ec`
+2026-11-30 | PITFALLS.md | добавлено правило раздельной проверки условий эффектов ауры | `[ОБРАЗЕЦ]` `V:Traits/Outpost.xml:4` и `V:Traits/Outpost.xml:19`
 
 ## Источники
 
