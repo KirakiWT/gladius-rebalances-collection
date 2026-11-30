@@ -16,6 +16,7 @@
 			</conditions>
 			<effects>
 				<attacks mul="0.10"/>
+				<moraleRegeneration mul="0.25"/>
 			</effects>
 		</modifier>
 		<modifier requiredUpgrade="ChaosDaemons_MT/CorruptRealspace">
@@ -33,23 +34,4 @@
 			</effects>
 		</modifier>
 	</modifiers>
-	<perTurnModifiers endure="0">
-		<modifier>
-			<conditions>
-				<unit>
-					<allied/>
-					<noTrait name="ChaosDaemons_MT/WarpTerritory/MarkedStructure"/>
-				</unit>
-				<unit match="Any">
-					<trait name="ChaosDaemons_MT/Khorne"/>
-					<type name="ChaosDaemons_MT/Belakor"/>
-					<trait name="ChaosDaemons_MT/Undivided"/>
-					<faction name="ChaosSpaceMarines"/>
-				</unit>
-			</conditions>
-			<effects>
-				<movement add="1"/>
-			</effects>
-		</modifier>
-	</perTurnModifiers>
 </trait>
