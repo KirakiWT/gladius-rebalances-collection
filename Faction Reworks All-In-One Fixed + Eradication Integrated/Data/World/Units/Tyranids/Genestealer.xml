@@ -69,7 +69,25 @@
 						soundCount="4"/>
 			</model>
 		</move>
-		<subterraneanAssault name="Tyranids/SubterraneanAssault"/>
+		<subterraneanAssault name="Tyranids/SubterraneanAssault">
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="20"/>
+					</effects>
+				</modifier>
+				<modifier requiredUpgrade="Tyranids/SubterraneanAssault1">
+					<effects>
+						<influenceCost mul="-0.25"/>
+					</effects>
+				</modifier>
+				<modifier requiredUpgrade="Tyranids/SubterraneanAssault2">
+					<effects>
+						<influenceCost mul="-0.25"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</subterraneanAssault>
 	</actions>
 	<traits>
 		<trait name="ExtraInfantryArmour" requiredUpgrade="Tyranids/ExtraInfantryArmour"/>
