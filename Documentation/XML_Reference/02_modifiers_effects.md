@@ -38,6 +38,8 @@
 
 Число в Min может быть больше числа в Max: `addMin="-2" addMax="-6"` [ОБРАЗЕЦ: `V:Units/SpaceMarines/Chaplain.xml:164`]. При правке сохранять задуманное направление изменения эффекта по рангам.
 
+`addUnit` принимает `levelMin`/`levelMax` [ОБРАЗЕЦ] `V:Units/Tyranids/Tervigon.xml:205`. Смена `levelMax` меняет уровень призыва на старшем ранге [НЕ ПРОВЕРЕНО].
+
 ## Эффекты-действия
 
 `addTrait`, `removeTrait`, `addFeature`, `removeFeature`, `addUnit`, `removeUnit`, `changePlayer`, `foundCity`, `processUse`, `consumeResources`, `reveal`, `effect` — описание в `08_effects_catalog.md`.

@@ -17,6 +17,9 @@
 Образцы: `ORIGINAL VANILLA FILES/Core/Languages/English/Actions.xml` (стр. ~1164), `Upgrades.xml` (~2135), `Units.xml` (~823).
 
 - Ключ = имя объекта; `Description` — краткое описание, `Flavor` — лор. Объекты разных типов лежат в своих файлах: способности — `Actions.xml`, трейты — `Traits.xml`, технологии — `Upgrades.xml`, юниты — `Units.xml`, здания — `Buildings.xml`, оружие — `Weapons.xml`, Feature — `Features.xml`.
+- Имя юнита в подсказке берётся из `Units.xml`; там ключ юнита ссылается на ключ `Buildings.xml` [ОБРАЗЕЦ] `ORIGINAL VANILLA FILES/Core/Languages/English/Units.xml` (стр. 195), `Buildings.xml` (стр. 105).
+- Новому юниту, в том числе второму типу штаба, нужны ключи в обоих файлах; запись только в `Buildings.xml` оставила «?» в подсказке [ТЕСТ].
+- Ключ способности и ключ трейта могут совпадать: они лежат в разных файлах [ОБРАЗЕЦ] `ORIGINAL VANILLA FILES/Core/Languages/English/Actions.xml` (стр. 983), `Traits.xml` (стр. 1871).
 - Значение может ссылаться на другой ключ: `value="<string name='Traits/BlastDescription'/>"` (в значении допускается сырой тег `<string …/>`; строгие XML-парсеры такие файлы не принимают, игра принимает [ОБРАЗЕЦ]).
 - Список языков — `Languages.xml` (`English`, `Russian`, `French`, `German`, `SimplifiedChinese`, `Spanish`). В AIO есть English, French, Russian; в Rework — по составу пакета.
 - Нет `Description`/`Flavor` у нового элемента: вылет при открытии компендиума [ВИКИ].

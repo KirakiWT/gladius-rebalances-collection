@@ -72,7 +72,7 @@
 				requiredActionPoints="0"
 				consumedActionPoints="0"
 				consumedMovement="0"
-				rank="0"
+				rank="-1"
 				rankMax="0">
 			<model>
 				<action animation="Units/Neutral/KrootHoundAttack"
@@ -90,7 +90,7 @@
 										</unit>
 									</conditions>
 									<effects>
-										<morale addMin="2" addMax="6"/>
+										<morale add="2"/>
 									</effects>
 								</modifier>
 								<modifier>
@@ -100,7 +100,8 @@
 										</unit>
 									</conditions>
 									<effects>
-										<morale addMin="-2" addMax="-6"/>
+										<morale add="-1"/>
+										<addTrait name="RoarOfWrath" duration="1"/>
 									</effects>
 								</modifier>
 							</modifiers>

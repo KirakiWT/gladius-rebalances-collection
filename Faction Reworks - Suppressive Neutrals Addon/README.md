@@ -17,17 +17,19 @@ Values below are the raw XML values, shown as All-In-One → addon. HP values ar
 | Enslaver | HP 12 → 14. |
 | Horror | HP 3 → 5, morale 6 → 8, melee armour penetration 4 → 3. |
 | Magna Deamonus Pyros | Morale 6 → 10. |
-| Neophyte Hybrid | Armour 4 → 5, melee accuracy 6 → 3, strength damage 1 → 2, movement 3 → 4, ranged accuracy 6 → 8. |
+| Neophyte Hybrid | Armour 4 → 5, melee accuracy 6 → 3, strength damage 1 → 2, movement 3 → 4, ranged accuracy 6 → 8, Autogun ranged damage 1 → 0.75. |
+| Domina Kroot Hound | Roar of Wrath rewritten as a single-rank ability: adjacent allies restore 2 morale; adjacent enemies lose 2 morale and 10% melee and ranged accuracy for 1 turn. |
 | Vespid Stingwing | Armour 3 → 1, HP 2.5 → 3. |
 
 **Root Snare** immobilises one adjacent enemy unit for 1 turn. It has a 1-turn cooldown and consumes neither action points nor movement. Its action text is available in English and Russian.
 
-**Weapons.** The addon supplies shared `Autogun.xml` and `NeutronBlaster.xml` definitions used by Neophyte Hybrid and Vespid Stingwing, respectively. Both weapons have Assault and Rapid Fire, two base attacks and range 2. The Autogun has 1 ranged damage and 0 armour penetration. The Neutron Blaster has 0.6 ranged damage and 4 armour penetration, and retains the conditional Tau Las Damage trait. These are shared weapon IDs, so their overrides can also affect other units using the same weapons.
+**Weapons.** The addon supplies shared `Autogun.xml` and `NeutronBlaster.xml` definitions used by Neophyte Hybrid and Vespid Stingwing, respectively. Both weapons have Assault and Rapid Fire, two base attacks and range 2. The Autogun has 0.75 ranged damage and 0 armour penetration. The Neutron Blaster has 0.6 ranged damage and 4 armour penetration, and retains the conditional Tau Las Damage trait. These are shared weapon IDs, so their overrides can also affect other units using the same weapons.
 
 ## Included files
 
 - `Data/World/Units/Neutral/` contains 37 unit definitions, including nine artefact definitions. Vespid Stingwing and Kroot Hound retain their Tau faction attribute. The wildlife configuration includes Kroot Hound in a pack with Domina Kroot Hound.
 - `Data/World/Weapons/` contains eight weapon definitions.
+- `Data/World/Traits/RoarOfWrath.xml` is the 1-turn accuracy debuff applied by the Domina Kroot Hound's Roar of Wrath; its text is in `Data/Core/Languages/*/Traits.xml`.
 - `Data/World/Blueprints/WorldGenerator/Wildlife.xml.ext` carries over the wildlife spawn groups from All-In-One.
 - `Data/Core/Languages/` contains the English and Russian Root Snare text.
 
