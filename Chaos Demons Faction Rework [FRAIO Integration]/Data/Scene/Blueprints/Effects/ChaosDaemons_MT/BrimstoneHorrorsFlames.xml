@@ -2,7 +2,7 @@
 <simpleParticleSystem enabled="1"
 		material="Effects/ChaosFire"
 		particleOrientation="AxisBillboarded"
-		position="0 0 16"
+		position="0 0 20"
 		relativeParticles="1"
 		variationCount="2 2">
 	<updateQueues>
@@ -12,31 +12,34 @@
 		<renderQueue name="GlowingSimpleParticleSystems"/>
 	</renderQueues>
 	<emitters>
-		<sphereEmitter emissionVolumeMin="-180 18 8"
-				emissionVolumeMax="180 54 22"
-				particleLifeTimeMin="0.32"
-				particleLifeTimeMax="0.58"
-				particleSizeMin="10 25"
-				particleSizeMax="17 42"
-				particleVelocityMin="80"
-				particleVelocityMax="135"
-				spawns="4"
-				interval="0.18"/>
+		<sphereEmitter emissionVolumeMin="-180 30 6"
+				emissionVolumeMax="180 62 16"
+				particleLifeTimeMin="0.48"
+				particleLifeTimeMax="0.72"
+				particleSizeMin="24 66"
+				particleSizeMax="38 96"
+				particleVelocityMin="125"
+				particleVelocityMax="175"
+				particleSizeSquared="0"
+				randomSpawnTimes="0"
+				spawns="9"
+				interval="0.92"/>
 	</emitters>
 	<affectors>
 		<colorAffector>
 			<colors>
-				<color value="1 0.83 0.5 0" progress="0.0"/>
-				<color value="1 0.83 0.53 0.9" progress="0.10"/>
-				<color value="1 0.5 0.2 0.8" progress="0.45"/>
-				<color value="0.8 0.19 0.05 0" progress="1.0"/>
+				<color value="1 0.69 0.32 0" progress="0.0"/>
+				<color value="1.45 1.08 0.58 1" progress="0.12"/>
+				<color value="1.25 0.52 0.15 0.95" progress="0.42"/>
+				<color value="0.94 0.26 0.07 0.46" progress="0.72"/>
+				<color value="0.65 0.14 0.04 0" progress="1.0"/>
 			</colors>
 		</colorAffector>
 		<scaleAffector>
 			<scales>
-				<scale value="0.4 0.55" progress="0.0"/>
-				<scale value="0.9 1.0" progress="0.24"/>
-				<scale value="0.35 0.7" progress="1.0"/>
+				<scale value="0.35 0.25" progress="0.0"/>
+				<scale value="1.0 1.0" progress="0.28"/>
+				<scale value="0.55 0.95" progress="1.0"/>
 			</scales>
 		</scaleAffector>
 	</affectors>
