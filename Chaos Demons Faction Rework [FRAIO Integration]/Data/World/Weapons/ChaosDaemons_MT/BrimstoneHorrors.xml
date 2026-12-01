@@ -8,7 +8,8 @@
 			<effects>
 				<attacks add="1"/>
 				<rangedAccuracy min="12" max="12"/>
-				<rangedDamage add="2"/>
+				<rangedArmorPenetration add="99"/>
+				<rangedDamage add="4"/>
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
@@ -16,5 +17,6 @@
 	<traits>
 		<trait name="PsychicPower"/>
 		<trait name="Witchfire"/>
+		<trait name="IgnoresCover"/>
 	</traits>
 </weapon>

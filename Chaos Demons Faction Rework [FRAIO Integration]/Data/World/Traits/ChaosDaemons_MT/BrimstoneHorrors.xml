@@ -15,5 +15,51 @@
 				<weaponDamage weapon="ChaosDaemons_MT/BrimstoneHorrors"/>
 			</effects>
 		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<noFaction name="ChaosDaemons_MT"/>
+					<noTrait name="SoulBlazed"/>
+				</unit>
+				<unit match="Any">
+					<enemy/>
+					<noFaction name="ChaosSpaceMarines"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addTrait name="SoulBlazed" duration="2"/>
+			</effects>
+		</modifier>
 	</onTileEnteredModifiers>
+	<perTurnModifiers endure="0">
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<noFaction name="ChaosDaemons_MT"/>
+				</unit>
+				<unit match="Any">
+					<enemy/>
+					<noFaction name="ChaosSpaceMarines"/>
+				</unit>
+			</conditions>
+			<effects>
+				<weaponDamage weapon="ChaosDaemons_MT/BrimstoneHorrors"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<noFaction name="ChaosDaemons_MT"/>
+					<noTrait name="SoulBlazed"/>
+				</unit>
+				<unit match="Any">
+					<enemy/>
+					<noFaction name="ChaosSpaceMarines"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addTrait name="SoulBlazed" duration="2"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
 </trait>
