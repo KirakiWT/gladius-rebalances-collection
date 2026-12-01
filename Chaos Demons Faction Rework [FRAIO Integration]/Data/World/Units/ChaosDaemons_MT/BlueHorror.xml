@@ -425,7 +425,9 @@
 								<modifier visible="0">
 									<effects>
 										<removeFeature name="ChaosDaemons_MT/BrimstoneHorrors"/>
+										<removeFeature name="ChaosDaemons_MT/BrimstoneHorrorsFlames"/>
 										<addFeature name="ChaosDaemons_MT/BrimstoneHorrors" duration="3"/>
+										<addFeature name="ChaosDaemons_MT/BrimstoneHorrorsFlames" duration="3"/>
 									</effects>
 								</modifier>
 							</modifiers>
