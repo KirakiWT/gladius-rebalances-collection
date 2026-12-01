@@ -11,23 +11,23 @@
 		<renderQueue name="GlowingSimpleParticleSystems"/>
 	</renderQueues>
 	<emitters>
-		<sphereEmitter emissionVolumeMin="-180 4 36"
-				emissionVolumeMax="180 16 66"
-				particleLifeTimeMin="1.15"
-				particleLifeTimeMax="1.55"
+		<sphereEmitter emissionVolumeMin="-180 0 5"
+				emissionVolumeMax="180 10 30"
+				particleLifeTimeMin="1.4"
+				particleLifeTimeMax="1.8"
 				particleSizeMin="12 12"
 				particleSizeMax="22 22"
-				particleVelocityMin="4"
-				particleVelocityMax="8"
+				particleVelocityMin="50"
+				particleVelocityMax="70"
 				spawns="2"
-				interval="0.095"/>
+				interval="0.09"/>
 	</emitters>
 	<affectors>
 		<colorAffector>
 			<colors>
 				<color value="1 0.91 0.78 0" progress="0.0"/>
-				<color value="1 0.99 0.95 1" progress="0.12"/>
-				<color value="1 0.95 0.84 0.9" progress="0.75"/>
+				<color value="1 0.99 0.95 1" progress="0.08"/>
+				<color value="1 0.95 0.84 0.9" progress="0.8"/>
 				<color value="1 0.88 0.72 0" progress="1.0"/>
 			</colors>
 		</colorAffector>
@@ -38,14 +38,5 @@
 				<scale value="0.65 0.65" progress="1.0"/>
 			</scales>
 		</scaleAffector>
-		<rotationAffector particleOrigin="0">
-			<rotations>
-				<rotation value="0 0 1 0" progress="0.0"/>
-				<rotation value="0 0 1 90" progress="0.25"/>
-				<rotation value="0 0 1 180" progress="0.5"/>
-				<rotation value="0 0 1 270" progress="0.75"/>
-				<rotation value="0 0 1 360" progress="1.0"/>
-			</rotations>
-		</rotationAffector>
 	</affectors>
 </simpleParticleSystem>
