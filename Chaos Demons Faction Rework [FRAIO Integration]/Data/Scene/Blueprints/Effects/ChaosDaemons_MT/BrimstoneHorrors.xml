@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <simpleParticleSystem enabled="1"
 		material="Effects/Flames"
-		position="0 0 36"
+		position="-40 -24 34"
 		relativeParticles="1"
 		variationCount="2 2">
 	<updateQueues>
@@ -11,17 +11,16 @@
 		<renderQueue name="GlowingSimpleParticleSystems"/>
 	</renderQueues>
 	<emitters>
-		<sphereEmitter emissionVolumeMin="-180 0 4"
-				emissionVolumeMax="180 17 22"
-				particleLifeTimeMin="0.62"
-				particleLifeTimeMax="0.85"
+		<sphereEmitter emissionVolumeMin="-180 0 8"
+				emissionVolumeMax="180 17 24"
+				particleLifeTimeMin="0.48"
+				particleLifeTimeMax="0.62"
 				particleSizeMin="12 12"
 				particleSizeMax="22 22"
 				particleVelocityMin="105"
-				particleVelocityMax="145"
-				randomSpawnTimes="0"
-				spawns="4"
-				interval="0.125"/>
+				particleVelocityMax="135"
+				spawns="2"
+				interval="0.12"/>
 	</emitters>
 	<affectors>
 		<colorAffector>
