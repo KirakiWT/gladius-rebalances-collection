@@ -11,16 +11,16 @@
 		<renderQueue name="SimpleParticleSystemsBelowFog"/>
 	</renderQueues>
 	<emitters>
-		<sphereEmitter emissionVolumeMin="-180 0 22"
-				emissionVolumeMax="180 12 42"
+		<sphereEmitter emissionVolumeMin="-180 0 8"
+				emissionVolumeMax="180 12 102"
 				particleLifeTimeMin="3.6"
 				particleLifeTimeMax="4.8"
 				particleSizeMin="58 58"
 				particleSizeMax="88 88"
 				particleVelocityMin="5"
 				particleVelocityMax="9"
-				spawns="1"
-				interval="0.22"/>
+				spawns="3"
+				interval="0.26"/>
 	</emitters>
 	<affectors>
 		<colorAffector>
