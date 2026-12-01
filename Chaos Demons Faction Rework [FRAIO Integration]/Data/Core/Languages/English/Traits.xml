@@ -445,7 +445,7 @@
 	<entry name="ChaosDaemons_MT/SplitHorrorsDescription" value="When destroyed, leaves one unit of Blue Horrors belonging to the same player on this tile."/>
 	<entry name="ChaosDaemons_MT/SplitHorrorsFlavor" value="<string name='Units/Neutral/HorrorFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrors" value="Brimstone Horror Rampage"/>
-	<entry name="ChaosDaemons_MT/BrimstoneHorrorsDescription" value="On entry and each turn a unit remains on the tile, deals 6 base witchfire damage with 6 armor penetration. When Split creates the surface under a unit, deals 4 base witchfire damage with 99 armor penetration. Both hits ignore cover and apply Soul Blaze. Chaos Daemons and allied Chaos Space Marines are immune."/>
+	<entry name="ChaosDaemons_MT/BrimstoneHorrorsDescription" value="Deals 6 base witchfire damage with 6 armor penetration, ignores cover, and applies Soul Blaze. Triggers on entry, when Split creates the surface under a unit, and each turn a unit remains on the tile. Chaos Daemons and allied Chaos Space Marines are immune."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsFlavor" value="A swarm of tiny white flames dances across the ground."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" value="Brimstone Split"/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription" value="When destroyed, this unit leaves Brimstone Horror Rampage on its tile for 3 turns."/>

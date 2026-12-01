@@ -14,7 +14,7 @@
 			<effects>
 				<removeFeature name="ChaosDaemons_MT/BrimstoneHorrorsImpact"/>
 				<addFeature name="ChaosDaemons_MT/BrimstoneHorrorsImpact" duration="1"/>
-				<weaponDamage weapon="ChaosDaemons_MT/BrimstoneHorrorsSurface"/>
+				<weaponDamage weapon="ChaosDaemons_MT/BrimstoneHorrors"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">
@@ -45,7 +45,7 @@
 				</unit>
 			</conditions>
 			<effects>
-				<weaponDamage weapon="ChaosDaemons_MT/BrimstoneHorrorsSurface"/>
+				<weaponDamage weapon="ChaosDaemons_MT/BrimstoneHorrors"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">
