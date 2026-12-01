@@ -15,27 +15,27 @@
 				emissionVolumeMax="180 11 105"
 				particleLifeTimeMin="0.46"
 				particleLifeTimeMax="0.68"
-				particleSizeMin="18 18"
+				particleSizeMin="15 15"
 				particleSizeMax="30 30"
 				particleVelocityMin="-150"
-				particleVelocityMax="-105"
-				spawns="3"
-				interval="0.175"/>
+				particleVelocityMax="150"
+				spawns="5"
+				interval="0.12"/>
 	</emitters>
 	<affectors>
 		<colorAffector>
 			<colors>
 				<color value="1 0.419607843 0.180392157 0" progress="0.0"/>
-				<color value="1 0.419607843 0.180392157 1" progress="0.05"/>
+				<color value="1 0.419607843 0.180392157 1" progress="0.35"/>
 				<color value="1 0.419607843 0.180392157 0.9" progress="0.72"/>
 				<color value="1 0.419607843 0.180392157 0" progress="1.0"/>
 			</colors>
 		</colorAffector>
 		<scaleAffector>
 			<scales>
-				<scale value="0.45 0.45" progress="0.0"/>
-				<scale value="1.0 1.0" progress="0.2"/>
-				<scale value="0.65 0.65" progress="1.0"/>
+				<scale value="1.65 1.65" progress="0.0"/>
+				<scale value="2.0 2.0" progress="0.2"/>
+				<scale value="1.65 1.65" progress="1.0"/>
 			</scales>
 		</scaleAffector>
 	</affectors>
