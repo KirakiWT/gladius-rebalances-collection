@@ -11,23 +11,24 @@
 		<renderQueue name="GlowingSimpleParticleSystems"/>
 	</renderQueues>
 	<emitters>
-		<sphereEmitter emissionVolumeMin="-180 0 5"
-				emissionVolumeMax="180 10 30"
-				particleLifeTimeMin="1.4"
-				particleLifeTimeMax="1.8"
+		<sphereEmitter emissionVolumeMin="-180 0 4"
+				emissionVolumeMax="180 17 22"
+				particleLifeTimeMin="0.62"
+				particleLifeTimeMax="0.85"
 				particleSizeMin="12 12"
 				particleSizeMax="22 22"
-				particleVelocityMin="50"
-				particleVelocityMax="70"
-				spawns="2"
-				interval="0.09"/>
+				particleVelocityMin="105"
+				particleVelocityMax="145"
+				randomSpawnTimes="0"
+				spawns="4"
+				interval="0.125"/>
 	</emitters>
 	<affectors>
 		<colorAffector>
 			<colors>
 				<color value="1 0.91 0.78 0" progress="0.0"/>
-				<color value="1 0.99 0.95 1" progress="0.08"/>
-				<color value="1 0.95 0.84 0.9" progress="0.8"/>
+				<color value="1 0.99 0.95 1" progress="0.05"/>
+				<color value="1 0.95 0.84 0.9" progress="0.72"/>
 				<color value="1 0.88 0.72 0" progress="1.0"/>
 			</colors>
 		</colorAffector>
