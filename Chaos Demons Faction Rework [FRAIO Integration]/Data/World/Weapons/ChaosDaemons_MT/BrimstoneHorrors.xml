@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <weapon attributesModifiedByUnit="0" icon="Traits/SoulBlaze">
+	<model>
+		<weapon explosionsBlueprint="Effects/LavaExplosions"/>
+	</model>
 	<modifiers>
 		<modifier>
 			<effects>
