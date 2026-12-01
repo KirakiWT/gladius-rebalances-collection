@@ -1,6 +1,6 @@
 # Каталог типов действий (`<actions>`)
 
-> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-11-30, HEAD `f6850ec`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
+> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-12-01, HEAD `323f454`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
 
 Колонка «Где»: V — оригинал игры, A — AllInOne, D — Chaos Demons Rework; `·` — нет в этом источнике. Число в скобках у атрибута — сколько раз он встречается. Примеры: `V:`/`A:`/`D:` + путь внутри `World/` соответствующего пакета + номер строки. Если путь или строка изменились, ищите тег в указанном XML-контексте. Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.
 Учитываются только файлы `.xml` под `World/` в V+A+D, которые разбирает строгий парсер. Файлы `.xml.ext` и ошибки разбора в подсчёт не входят.
@@ -12,7 +12,7 @@
 Где встречаются типы действий в зданиях, городах, фракциях и предметах. Тип без образца в нужном корне — «нет образца».
 
 - **`building`**: `produceUnit` (VAD), `constructBuilding` (VAD), `acquireTile` (VAD), `clearTile` (VAD), `rapidRise` (VA), `reclaimUnit` (VA), `constructFeature` (VA)
-- **`city`**: `tactic` (VA), `asuryaniArrivals` (VA), `riteOfBlood` (VD), `riteOfChange` (VD), `riteOfPestilence` (VD), `riteOfUnholyPleasure` (VD), `transcendentBliss` (V)
+- **`city`**: `tactic` (VAD), `asuryaniArrivals` (VA), `riteOfBlood` (VD), `riteOfChange` (VD), `riteOfPestilence` (VD), `riteOfUnholyPleasure` (VD), `transcendentBliss` (V)
 - **`faction`**: `installSupportSystem` (VA), `doctrina` (VAD), `tactic` (VA), `genericPlayerAbility` (VAD), `soulHunger` (VA), `canticle` (V), `litanyOfTheElectromancer` (VA), `activateWebwayGate` (VA), `webwayRedoubt` (VA), `markOfKhorne` (VAD), `markOfNurgle` (VAD), `markOfSlaanesh` (VAD), `markOfTzeentch` (VAD), `orbitalScan` (VA), `powerSurge` (VA), `purchaseEnergy` (VA), `purchaseOre` (VA), `archonsInspection` (VA), `convertWildlife` (VA), `deployAquilaMacroCannon` (VA), `deployCity` (VA), `deployFortress` (VA), `forTheGreaterGood` (VA), `iconOfDespair` (VA), `iconOfExcess` (VA), `iconOfFlame` (VA), `iconOfVengeance` (VA), `iconOfWrath` (VA), `orbitalBombardment` (VA), `purchaseFood` (VA), `purchasePopulation` (VA), `purchaseResearch` (VA), `webwayArtillery` (VA), `subvertCity` (V)
 - **`item`**: `genericUnitAbility` (V), `poweredBolas` (V), `blightGrenade` (V), `blindGrenade` (V), `combatStimulant` (V), `dimensionalKey` (V), `faolchusWing` (V), `forbiddenKnowledge` (V), `jokaeroDigitalWeapon` (V), `laurelsOfCommand` (V), `mediPack` (V), `stunGrenade` (V), `temporaryShield` (V), `uncreatorGauntlet` (V)
 
@@ -20,30 +20,30 @@
 
 | Тип | Атрибуты | Блоки | Где | Всего | Назначение | Пример |
 |---|---|---|---|---:|---|---|
-| `die` | — | model | VAD | 723 | Служебное: анимация и звук гибели в `<model><action/>` [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/ArchaeopterStratoraptor.xml:74` |
-| `attack` | — | model | VAD | 714 | Служебное: анимации и звук атаки [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/ArchaeopterStratoraptor.xml:68` |
-| `move` | — | model | VAD | 670 | Служебное: анимации и звук движения [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/ArchaeopterStratoraptor.xml:82` |
-| `produceUnit` | unit(664), requiredUpgrade(506), enabled(2), visible(2) | — | VAD | 664 | Производство юнита `unit`; `requiredUpgrade` — технология [ОБРАЗЕЦ] | `V:Buildings/AdeptusMechanicus/Aircraft.xml:37` |
-| `genericUnitAbility` | name(496), icon(277), cooldown(266), consumedActionPoints(255), consumedMovement(255), passive(242), useConditionsForVisiblity(177), rank(89), +14 | beginTargets, model, modifiers, conditions, perTurnProcessUseConditions, endTargets | VAD | 513 | `passive="1"` — пассивная; цели и эффекты в `beginTargets` [ОБРАЗЕЦ: `V:Units/Tyranids/Zoanthrope.xml`]. В зданиях, городах и фракциях V/A не встречается [ОБРАЗЕЦ] | `V:Items/AdamantiumWeaveVest.xml:4` |
+| `die` | — | model | VAD | 724 | Служебное: анимация и звук гибели в `<model><action/>` [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/ArchaeopterStratoraptor.xml:74` |
+| `attack` | — | model | VAD | 715 | Служебное: анимации и звук атаки [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/ArchaeopterStratoraptor.xml:68` |
+| `move` | — | model | VAD | 671 | Служебное: анимации и звук движения [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/ArchaeopterStratoraptor.xml:82` |
+| `produceUnit` | unit(665), requiredUpgrade(506), enabled(2), visible(2) | — | VAD | 665 | Производство юнита `unit`; `requiredUpgrade` — технология [ОБРАЗЕЦ] | `V:Buildings/AdeptusMechanicus/Aircraft.xml:37` |
 | `idle` | — | model | VAD | 485 | Служебное: анимация покоя [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/ArchaeopterStratoraptor.xml:81` |
+| `genericUnitAbility` | name(457), passive(243), icon(238), cooldown(224), consumedActionPoints(214), consumedMovement(214), useConditionsForVisiblity(181), rank(90), +13 | beginTargets, model, modifiers, conditions, perTurnProcessUseConditions, endTargets | VAD | 474 | `passive="1"` — пассивная; цели и эффекты в `beginTargets` [ОБРАЗЕЦ: `V:Units/Tyranids/Zoanthrope.xml`]. В зданиях, городах и фракциях V/A не встречается [ОБРАЗЕЦ] | `V:Items/AdamantiumWeaveVest.xml:4` |
 | `constructBuilding` | building(306), requiredUpgrade(157) | — | VAD | 306 | Постройка здания `building`; `requiredUpgrade` — технология [ОБРАЗЕЦ] | `V:Buildings/AdeptusMechanicus/Construction.xml:57` |
 | `throwGrenade` | cooldown(242), weaponSlotName(242), requiredUpgrade(237), consumedActionPoints(4), requiredActionPoints(4) | model | VAD | 242 | Бросок гранаты из слота `weaponSlotName` [ОБРАЗЕЦ] | `V:Units/AstraMilitarum/AttilanRoughRider.xml:86` |
-| `hammerOfWrath` | consumedActionPoints(156), consumedMovement(156), cooldown(156), requiredUpgrade(146), requiredActionPoints(39), name(35), icon(33), useConditionsForVisiblity(33), +2 | beginTargets, model, conditions, sharedCooldowns | VAD | 156 | — | `V:Units/AdeptusMechanicus/ArmigerHelverin.xml:80` |
+| `hammerOfWrath` | consumedActionPoints(156), consumedMovement(156), cooldown(156), requiredUpgrade(146), requiredActionPoints(72), name(35), icon(33), useConditionsForVisiblity(33), +2 | beginTargets, model, conditions, sharedCooldowns | VAD | 156 | — | `V:Units/AdeptusMechanicus/ArmigerHelverin.xml:80` |
 | `auraOfFear` | passive(138), enabled(2), visible(2) | beginTargets | VAD | 138 | Пассивная аура страха (`passive="1"`) [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/KnightCrusader.xml:102` |
-| `useWeapon` | cooldown(135), weaponSlotName(135), consumedActionPoints(67), requiredActionPoints(66), requiredUpgrade(56), psychicPower(20), consumedMovement(5), requiredMovement(5), +7 | model, sharedCooldowns, modifiers | VAD | 135 | Применение оружия из слота `weaponSlotName` [ОБРАЗЕЦ]. Пустую клетку не принимает, выбираются цели-противники [ТЕСТ] | `V:Units/AstraMilitarum/ArmouredSentinel.xml:130` |
+| `useWeapon` | cooldown(135), weaponSlotName(135), consumedActionPoints(67), requiredActionPoints(67), requiredUpgrade(56), psychicPower(20), consumedMovement(5), requiredMovement(5), +7 | model, sharedCooldowns, modifiers | VAD | 135 | Применение оружия из слота `weaponSlotName` [ОБРАЗЕЦ]. Пустую клетку не принимает, выбираются цели-противники [ТЕСТ] | `V:Units/AstraMilitarum/ArmouredSentinel.xml:130` |
 | `jink` | consumedActionPoints(101), consumedMovement(101), cooldown(101), requiredActionPoints(101), enabled(4), name(4), visible(4) | beginTargets, conditions, model | VAD | 101 | — | `V:Units/AdeptusMechanicus/ArchaeopterStratoraptor.xml:89` |
 | `webwayTravel` | name(89) | model, modifiers, endTargets | VA· | 89 | Встроенный проход по сети порталов. `webwayGate` фракции указывает юнита-портал (видимость, ИИ его не атакует) [ВИКИ]; для собственного юнита вероятная причина вылета при старте матча [ТЕСТ], причина не подтверждена [НЕ ПРОВЕРЕНО] | `V:Units/Drukhari/Archon.xml:106` |
 | `shop` | — | — | VAD | 80 | Служебное действие героя [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/SkitariiMarshal.xml:216` |
 | `levelUp` | — | — | VAD | 79 | Служебное действие героя [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/SkitariiMarshal.xml:215` |
 | `necrodermisRepair` | consumedActionPoints(70), consumedMovement(70), cooldown(70), name(70), requiredActionPoints(70), requiredUpgrade(12) | beginTargets, conditions, model, modifiers | VA· | 70 | — | `V:Units/Drukhari/Raider.xml:110` |
 | `orbitalDeployment` | requiredUpgrade(29) | model, modifiers | VA· | 59 | — | `V:Units/SpaceMarines/Apothecary.xml:135` |
+| `quantumShielding` | cooldown(58), name(58), passive(58), icon(49), useConditionsForVisiblity(29), requiredUpgrade(24), visible(20), consumedActionPoints(12), +3 | beginTargets, perTurnProcessUseConditions, conditions | VAD | 58 | Носитель пассивной способности с `perTurnProcessUseConditions` [ОБРАЗЕЦ: `A:Units/ChaosSpaceMarines/KhorneBerzerker.xml`]. С `cooldown="1"` срабатывал раз в два хода [ТЕСТ] | `V:Units/Necrons/AnnihilationBarge.xml:146` |
 | `createSmokeScreen` | cooldown(57), icon(57), requiredUpgrade(57), name(5), useConditionsForVisiblity(5) | beginTargets, model, conditions, sharedCooldowns | VAD | 57 | — | `V:Units/AstraMilitarum/ArmouredSentinel.xml:85` |
-| `quantumShielding` | cooldown(57), name(57), passive(57), icon(48), useConditionsForVisiblity(28), requiredUpgrade(24), visible(20), consumedActionPoints(12), +3 | beginTargets, perTurnProcessUseConditions, conditions | VAD | 57 | Носитель пассивной способности с `perTurnProcessUseConditions` [ОБРАЗЕЦ: `A:Units/ChaosSpaceMarines/KhorneBerzerker.xml`]. С `cooldown="1"` срабатывал раз в два хода [ТЕСТ] | `V:Units/Necrons/AnnihilationBarge.xml:146` |
-| `dimensionalCorridor` | cooldown(52), name(52), icon(28), requiredUpgrade(24) | model, modifiers, conditions | VAD | 52 | Встроенный телепорт; цели ищет по трейту-метке; вариант с меткой назначения работал [ТЕСТ] | `V:Units/Necrons/Cryptek.xml:131` |
+| `dimensionalCorridor` | cooldown(53), name(53), icon(29), requiredUpgrade(24) | model, modifiers, conditions | VAD | 53 | Встроенный телепорт; цели ищет по трейту-метке; вариант с меткой назначения работал [ТЕСТ] | `V:Units/Necrons/Cryptek.xml:131` |
 | `subterraneanAssault` | name(51) | modifiers | VA· | 51 | — | `V:Units/Tyranids/Biovore.xml:154` |
 | `combatDrugs` | consumedActionPoints(50), consumedMovement(50), cooldown(50), name(50), requiredUpgrade(22) | beginTargets, model, modifiers, sharedCooldowns | VA· | 50 | — | `V:Units/Drukhari/Archon.xml:138` |
+| `tactic` | name(49), cooldown(43), durationInSeconds(43), interfaceSound(43), requiredUpgrade(40), icon(9), passive(6) | modifiers, playerModifiers, actorModifiers, conditions, sharedCooldowns, model | VAD | 49 | — | `V:Cities/AstraMilitarum.xml:4` |
 | `cycleWeapon` | interfaceSound(48), weaponSlotNames(48) | — | VAD | 48 | — | `V:Units/AstraMilitarum/AttilanRoughRider.xml:84` |
-| `tactic` | name(48), cooldown(42), durationInSeconds(42), interfaceSound(42), requiredUpgrade(39), icon(9), passive(6) | modifiers, playerModifiers, actorModifiers, conditions, sharedCooldowns, model | VA· | 48 | — | `V:Cities/AstraMilitarum.xml:4` |
 | `setRallyPoint` | — | — | VAD | 34 | — | `V:Units/AdeptusMechanicus/Headquarters.xml:62` |
 | `instinctiveBehaviourOverride` | consumedActionPoints(32), consumedMovement(32), cooldown(32), name(32), requiredActionPoints(32) | beginTargets, conditions, model, modifiers | VA· | 32 | — | `V:Units/Tyranids/Biovore.xml:117` |
 | `jumpPack` | cooldown(32), name(3) | model, modifiers, beginTargets, endTargets | VAD | 32 | Прыжок с блоками `beginTargets`/`endTargets` [ОБРАЗЕЦ] | `V:Units/AdeptusMechanicus/PteraxiiSterylizor.xml:88` |
@@ -80,7 +80,7 @@
 | `ammoRunt` | consumedActionPoints(7), consumedMovement(7), cooldown(7), requiredUpgrade(7) | beginTargets, model | VA· | 7 | — | `V:Units/Orks/BigMek.xml:174` |
 | `cultistSacrifice` | name(7), icon(5), useConditionsForVisiblity(5) | beginTargets, endTargets, model, conditions | VAD | 7 | — | `V:Units/ChaosSpaceMarines/ChaosCultist.xml:136` |
 | `endlessCrusade` | consumedActionPoints(7), consumedMovement(7), cooldown(7), name(7), requiredActionPoints(7), requiredMovement(7) | beginTargets, conditions, model, modifiers | VA· | 7 | — | `V:Units/SistersOfBattle/Dialogus.xml:131` |
-| `crucibleOfMalediction` | name(6), rank(6), rankMax(6), cooldown(5), cooldownMax(1), cooldownMin(1), elite(1), icon(1), +2 | beginTargets, model, modifiers | VAD | 6 | — | `V:Units/Drukhari/Haemonculus.xml:248` |
+| `crucibleOfMalediction` | name(6), rank(6), rankMax(6), cooldown(5), consumedActionPoints(1), consumedMovement(1), cooldownMax(1), cooldownMin(1), +5 | beginTargets, model, modifiers | VAD | 6 | — | `V:Units/Drukhari/Haemonculus.xml:248` |
 | `heavyBombClusters` | consumedActionPoints(6), cooldown(6), requiredActionPoints(6), weaponSlotName(6) | model | VA· | 6 | — | `V:Units/AstraMilitarum/MarauderBomber.xml:153` |
 | `huntersFromHyperspace` | consumedActionPoints(6), cooldown(6), name(6), requiredActionPoints(6), consumedMovement(2) | model, modifiers, endTargets | VA· | 6 | — | `V:Units/Necrons/Deathmark.xml:148` |
 | `infernalPower` | consumedActionPoints(6), consumedMovement(6), cooldown(6), name(6), icon(4), levelUpPriority(2), rank(2), rankMax(2), +1 | beginTargets, model, conditions | VAD | 6 | — | `V:Units/ChaosSpaceMarines/MasterOfPossession.xml:172` |
@@ -148,7 +148,6 @@
 | `warpIn` | — | model | VAD | 3 | — | `V:Units/Neutral/LordOfSkulls.xml:132` |
 | `warpOut` | — | model | VAD | 3 | — | `V:Units/Neutral/LordOfSkulls.xml:137` |
 | `whirlingDeath` | consumedActionPoints(3), consumedMovement(3), cooldown(3), levelUpPriority(3), name(3), rank(3), rankMax(3), requiredActionPoints(3), +2 | beginTargets, model, modifiers | VAD | 3 | — | `V:Units/Drukhari/Succubus.xml:256` |
-| `aggressionOverride` | consumedActionPoints(2), consumedMovement(2), cooldown(2), name(2), rank(2), rankMax(2), requiredActionPoints(2), icon(1) | beginTargets, model | V·D | 2 | — | `V:Units/AdeptusMechanicus/SkitariiMarshal.xml:123` |
 | `archonsInspection` | cooldown(2), icon(2), interfaceSound(2), name(2), requiredUpgrade(2) | beginTargets, modifiers | VA· | 2 | — | `V:Factions/Drukhari.xml:463` |
 | `beaconOfFaith` | consumedActionPoints(2), consumedMovement(2), cooldown(2), name(2), rank(2), rankMax(2), requiredActionPoints(2) | beginTargets, model | VA· | 2 | — | `V:Units/SistersOfBattle/SaintCelestine.xml:188` |
 | `bloodyCrusade` | levelUpPriority(2), name(2), passive(2), rank(2), rankMax(2) | beginTargets | VA· | 2 | — | `V:Units/Necrons/DestroyerLord.xml:194` |
@@ -280,6 +279,7 @@
 | `warpJumpGenerator` | consumedActionPoints(2), consumedMovement(2), cooldown(2), name(2), range(2), requiredActionPoints(2), requiredMovement(2) | endTargets, model | VA· | 2 | Пользовательский фильтр цели не сработал: предлагались все видимые клетки [ТЕСТ] | `V:Units/Eldar/WarpSpider.xml:96` |
 | `warpath` | cooldown(2), name(2), consumedActionPoints(1), levelUpPriority(1), rank(1), rankMax(1) | beginTargets, model | VA· | 2 | — | `V:Units/Orks/Weirdboy.xml:130` |
 | `webwayArtillery` | cooldown(2), durationInSeconds(2), interfaceSound(2), name(2), requiredUpgrade(2) | beginTargets, modifiers | VA· | 2 | — | `V:Factions/Drukhari.xml:604` |
+| `aggressionOverride` | consumedActionPoints(1), consumedMovement(1), cooldown(1), name(1), rank(1), rankMax(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Units/AdeptusMechanicus/SkitariiMarshal.xml:123` |
 | `agile` | consumedActionPoints(1), consumedMovement(1), cooldown(1), name(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Units/SistersOfBattle/LightningFighter.xml:77` |
 | `ancientEvil` | consumedActionPoints(1), consumedMovement(1), cooldown(1), name(1), rank(1), rankMax(1), requiredActionPoints(1) | beginTargets, model | V·· | 1 | — | `V:Units/Drukhari/Archon.xml:218` |
 | `attackSquig` | levelUpPriority(1), rank(1), rankMax(1), weaponSlotName(1) | modifiers | V·· | 1 | — | `V:Units/Orks/Warboss.xml:138` |

@@ -11,6 +11,8 @@
 
 ## Пассивные способности
 
+- Пассивный `genericUnitAbility` без эффектов в оригинале сохраняет `beginTargets/selfTarget/areas` с пустым `areas`. Пример отключён и скрыт [ОБРАЗЕЦ] `V:Units/Necrons/TriarchStalker.xml:149`.
+- Отображение включённой пассивной подсказки с пустым `areas` требует отдельной проверки в игре [НЕ ПРОВЕРЕНО].
 - `passive="1"` — применяется без нажатия [ОБРАЗЕЦ: `V:Units/Tyranids/Zoanthrope.xml:88`: `genericUnitAbility` → `beginTargets/selfTarget/areas/area` → `addTrait`].
 - Условия запуска по ходу — `perTurnProcessUseConditions`, носитель — `quantumShielding` [ОБРАЗЕЦ: `A:Units/ChaosSpaceMarines/KhorneBerzerker.xml:122`].
 - Пассивка в конце хода с `cooldown="1"` срабатывала раз в два хода; без `cooldown` — только при перемещении; `cooldown add="-1"` и `notMovedThisTurn` не помогли [ТЕСТ]. Способа «каждый ход» не найдено; не обещать.
