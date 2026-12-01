@@ -19,7 +19,7 @@
 						fireSoundCount="0"/>
 			</model>
 		</weapon>
-		<weapon name="ChaosDaemons_MT/CoruscatingBlueFlames">
+		<weapon name="ChaosDaemons_MT/CoruscatingBlueFlames" slotName="HellBreath" enabled="0">
 			<model>
 				<flamerWeapon muzzleBone="Muzzle" fireInterval="1.0" muzzleCount="4"/>
 			</model>		
@@ -35,9 +35,9 @@
 				<strengthDamage base="0.53333333"/>
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
-				<productionCost base="18"/>
-				<foodCost base="10"/>
-				<energyCost base="25"/>
+				<productionCost base="36"/>
+				<foodCost base="6.66666667"/>
+				<energyCost base="16.66666667"/>
 				<energyUpkeep base="2.5"/>
 				<rangedAccuracy base="8"/>
 			</effects>
@@ -71,17 +71,23 @@
 	<actions>
 		<attack>
 			<model>
-				<action animation="Units/Reinforcements_MT/BlueHorror/Range"
-						chargeAnimation="Units/Reinforcements_MT/BlueHorror/Charge"
+				<action chargeAnimation="Units/Reinforcements_MT/BlueHorror/Charge"
 						chargeBeginFire="0.67"
 						chargeEndFire="0.833"						
 						meleeAnimation="Units/Reinforcements_MT/BlueHorror/Melee"
 						meleeBeginSwing="0"
-						meleeEndSwing="0.5"
-						beginFire="0.5"
-						endFire="1.33"/>
+						meleeEndSwing="0.5"/>
 			</model>			
 		</attack>
+		<flameBreath cooldown="3"
+				psychicPower="1"
+				weaponSlotName="HellBreath">
+			<model>
+				<action animation="Units/Reinforcements_MT/BlueHorror/Range"
+						beginFire="0.5"
+						endFire="1.33"/>
+			</model>
+		</flameBreath>
 		<die>
 			<model>
 				<action animation="Units/Reinforcements_MT/BlueHorror/Die"
