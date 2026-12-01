@@ -11,7 +11,7 @@
 				normalWeight="0.1"
 				bloodBone="Waist"/>
 	</model>
-	<group size="8" rowSize="4" memberDeltaX="70" memberDeltaY="50"/>
+	<group size="12" rowSize="4" memberDeltaX="70" memberDeltaY="50"/>
 	<weapons>
 		<weapon name="CloseCombatWeapon">
 			<model>
@@ -29,10 +29,10 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="4"/>
-				<hitpointsMax base="2.0"/>
+				<hitpointsMax base="1.33333333"/>
 				<meleeAccuracy base="6"/>
 				<meleeAttacks base="1"/>
-				<strengthDamage base="0.8"/>
+				<strengthDamage base="0.53333333"/>
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
 				<productionCost base="36"/>
