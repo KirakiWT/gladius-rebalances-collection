@@ -1,45 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <simpleParticleSystem enabled="1"
-		material="Effects/ChaosFire"
-		particleOrientation="AxisBillboarded"
-		position="0 0 20"
+		material="Effects/Smoke"
+		position="0 0 15"
 		relativeParticles="1"
 		variationCount="2 2">
 	<updateQueues>
 		<updateQueue name="Parallel3"/>
 	</updateQueues>
 	<renderQueues>
-		<renderQueue name="GlowingSimpleParticleSystems"/>
+		<renderQueue name="SimpleParticleSystemsBelowFog"/>
 	</renderQueues>
 	<emitters>
-		<sphereEmitter emissionVolumeMin="-180 30 6"
-				emissionVolumeMax="180 62 16"
-				particleLifeTimeMin="0.48"
-				particleLifeTimeMax="0.72"
-				particleSizeMin="24 66"
-				particleSizeMax="38 96"
-				particleVelocityMin="125"
-				particleVelocityMax="175"
-				particleSizeSquared="0"
-				randomSpawnTimes="0"
-				spawns="9"
-				interval="0.92"/>
+		<sphereEmitter emissionVolumeMin="-180 0 22"
+				emissionVolumeMax="180 12 42"
+				particleLifeTimeMin="3.6"
+				particleLifeTimeMax="4.8"
+				particleSizeMin="58 58"
+				particleSizeMax="88 88"
+				particleVelocityMin="5"
+				particleVelocityMax="9"
+				spawns="1"
+				interval="0.22"/>
 	</emitters>
 	<affectors>
 		<colorAffector>
 			<colors>
-				<color value="1 0.69 0.32 0" progress="0.0"/>
-				<color value="1.45 1.08 0.58 1" progress="0.12"/>
-				<color value="1.25 0.52 0.15 0.95" progress="0.42"/>
-				<color value="0.94 0.26 0.07 0.46" progress="0.72"/>
-				<color value="0.65 0.14 0.04 0" progress="1.0"/>
+				<color value="1 0.9 0.78 0" progress="0.0"/>
+				<color value="1 0.96 0.88 0.3" progress="0.18"/>
+				<color value="1 0.98 0.94 0.38" progress="0.43"/>
+				<color value="1 0.93 0.83 0.28" progress="0.72"/>
+				<color value="1 0.9 0.78 0" progress="1.0"/>
 			</colors>
 		</colorAffector>
 		<scaleAffector>
 			<scales>
-				<scale value="0.35 0.25" progress="0.0"/>
-				<scale value="1.0 1.0" progress="0.28"/>
-				<scale value="0.55 0.95" progress="1.0"/>
+				<scale value="0.85 0.85" progress="0.0"/>
+				<scale value="1.1 1.1" progress="0.45"/>
+				<scale value="1.42 1.42" progress="1.0"/>
 			</scales>
 		</scaleAffector>
 	</affectors>
