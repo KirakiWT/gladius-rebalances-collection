@@ -402,7 +402,13 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" passive="1" icon="Actions/ChaosSpaceMarines/BoonOfMutation"/>
+		<genericUnitAbility name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" passive="1" icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+			<beginTargets>
+				<selfTarget>
+					<areas/>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 </actions>
 	<traits>
 		<trait name="Daemon"/>

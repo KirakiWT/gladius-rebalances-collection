@@ -397,7 +397,13 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/SplitHorrors" passive="1" icon="Units/Neutral/Horror"/>
+		<genericUnitAbility name="ChaosDaemons_MT/SplitHorrors" passive="1" icon="Units/Neutral/Horror">
+			<beginTargets>
+				<selfTarget>
+					<areas/>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 </actions>
 	<traits>
 		<trait name="Daemon"/>
