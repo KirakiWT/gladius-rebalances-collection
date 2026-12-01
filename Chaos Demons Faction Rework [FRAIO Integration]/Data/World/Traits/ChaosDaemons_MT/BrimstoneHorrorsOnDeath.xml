@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+	<onUnitDisappearedModifiers>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<destroyed/>
+				</unit>
+			</conditions>
+			<effects>
+				<removeFeature name="ChaosDaemons_MT/BrimstoneHorrors"/>
+				<addFeature name="ChaosDaemons_MT/BrimstoneHorrors" duration="3"/>
+			</effects>
+		</modifier>
+	</onUnitDisappearedModifiers>
+</trait>

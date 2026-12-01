@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon attributesModifiedByUnit="0" icon="Traits/SoulBlaze">
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="1"/>
+				<rangedAccuracy min="12" max="12"/>
+				<rangedDamage add="2"/>
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="PsychicPower"/>
+		<trait name="Witchfire"/>
+	</traits>
+</weapon>

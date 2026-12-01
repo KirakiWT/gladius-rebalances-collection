@@ -36,8 +36,8 @@
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
 				<productionCost base="18"/>
-				<foodCost base="20"/>
-				<energyCost base="50"/>
+				<foodCost base="10"/>
+				<energyCost base="25"/>
 				<energyUpkeep base="2.5"/>
 				<rangedAccuracy base="8"/>
 			</effects>
@@ -402,6 +402,51 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
+		<genericUnitAbility name="ChaosDaemons_MT/SplitBlueHorrors"
+				cooldown="0"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				requiredMovement="0"
+				consumedMovement="0"
+				icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<conditions>
+				<unit>
+					<hitpointsFraction greater="0.25"/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<target rangeMax="1">
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/BrimstoneHorrors"/>
+										<addFeature name="ChaosDaemons_MT/BrimstoneHorrors" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<hitpointsFactorFromMax add="-0.25"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 </actions>
 	<traits>
 		<trait name="Daemon"/>
@@ -411,5 +456,6 @@
 		<trait name="ChaosDaemons_MT/WarpTravelFromNexuses" requiredUpgrade="ChaosDaemons_MT/WarpNexuses"/>
 		<trait name="ChaosDaemons_MT/WarpTravelFromRifts" requiredUpgrade="ChaosDaemons_MT/WarpRift"/>
 		<trait name="ChaosDaemons_MT/DaemonicResilience" requiredUpgrade="ChaosDaemons_MT/ExtraInfantryArmour"/>
+		<trait name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath"/>
 	</traits>
 </unit>
