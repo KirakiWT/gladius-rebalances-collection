@@ -12,6 +12,8 @@
 				</unit>
 			</conditions>
 			<effects>
+				<removeFeature name="ChaosDaemons_MT/BrimstoneHorrorsImpact"/>
+				<addFeature name="ChaosDaemons_MT/BrimstoneHorrorsImpact" duration="1"/>
 				<weaponDamage weapon="ChaosDaemons_MT/BrimstoneHorrors"/>
 			</effects>
 		</modifier>
