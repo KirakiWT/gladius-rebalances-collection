@@ -37,5 +37,33 @@
 		<produceUnit unit="ChaosDaemons_MT/WarDogStalker" requiredUpgrade="ChaosDaemons_MT/WarDogStalker"/>
 		<produceUnit unit="ChaosDaemons_MT/ChaosRhino"/>
 		<produceUnit unit="ChaosDaemons_MT/Warpsmith" requiredUpgrade="ChaosDaemons_MT/Warpsmith"/>
+		<produceUnit unit="ChaosDaemons_MT/SkullcannonKhorne" requiredUpgrade="ChaosDaemons_MT/Skullcannon" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Khorne"/>
+				</player>
+			</conditions>
+		</produceUnit>
+		<produceUnit unit="ChaosDaemons_MT/SkullcannonNurgle" requiredUpgrade="ChaosDaemons_MT/Skullcannon" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Nurgle"/>
+				</player>
+			</conditions>
+		</produceUnit>
+		<produceUnit unit="ChaosDaemons_MT/SkullcannonSlaanesh" requiredUpgrade="ChaosDaemons_MT/Skullcannon" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Slaanesh"/>
+				</player>
+			</conditions>
+		</produceUnit>
+		<produceUnit unit="ChaosDaemons_MT/SkullcannonTzeentch" requiredUpgrade="ChaosDaemons_MT/Skullcannon" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Tzeentch"/>
+				</player>
+			</conditions>
+		</produceUnit>
 	</actions>
 </building>

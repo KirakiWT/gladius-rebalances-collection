@@ -209,7 +209,7 @@
 				cooldownMin="5"
 				cooldownMax="3"
 				consumedActionPoints="1"
-				consumedMovement="0"
+				consumedMovement="10"
 				requiredActionPoints="1"
 				rank="-1"
 				rankMax="2">
@@ -218,7 +218,7 @@
 						sound="Actions/AggressionOverride"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="2">
+				<target rangeMax="1">
 					<conditions>
 						<tile>
 							<land/>

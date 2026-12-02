@@ -123,11 +123,11 @@
 	<entry name="ChaosDaemons_MT/SeekerFlavor" value="<string name='Units/ChaosDaemons_MT/SeekerFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/Skullcannon" value="<string name='Units/ChaosDaemons_MT/Skullcannon'/>"/>
-	<entry name="ChaosDaemons_MT/SkullcannonDescription" value="recruit powerful weapons piloted by lesser daemons of the Dark Gods."/>
+	<entry name="ChaosDaemons_MT/SkullcannonDescription" value="Unlocks Skull Cannons in the Infernal Fabricator for each god you have researched."/>
 	<entry name="ChaosDaemons_MT/SkullcannonFlavor" value="<string name='Units/ChaosDaemons_MT/SkullcannonKhorneFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/SoulGrinder" value="<string name='Units/ChaosDaemons_MT/SoulGrinder'/>"/>
-	<entry name="ChaosDaemons_MT/SoulGrinderDescription" value="Recruit powerful daemon engines dedicated to the Dark Gods."/>
+	<entry name="ChaosDaemons_MT/SoulGrinderDescription" value="Unlocks Soul Grinders in the Infernal Forge for each god you have researched."/>
 	<entry name="ChaosDaemons_MT/SoulGrinderFlavor" value="<string name='Units/ChaosDaemons_MT/SoulGrinderSlaaneshFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/WarDogStalker" value="<string name='Units/ChaosDaemons_MT/WarDogStalker'/>"/>
@@ -154,11 +154,11 @@
 	<entry name="ChaosDaemons_MT/CityTier3Flavor" value="<string name='Upgrades/ChaosSpaceMarines/CityTier3Flavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/ExtraInfantryArmour" value="Warband Discipline"/>
-	<entry name="ChaosDaemons_MT/ExtraInfantryArmourDescription" value="Mortal infantry and heroes gain +10% hitpoints and +5% accuracy. Lesser daemons and daemon heroes gain +1 armor and +10% hitpoints."/>
+	<entry name="ChaosDaemons_MT/ExtraInfantryArmourDescription" value="Infantry, heroes and non-vehicle daemons gain +1 armor."/>
 	<entry name="ChaosDaemons_MT/ExtraInfantryArmourFlavor" value="<string name='Upgrades/ChaosSpaceMarines/ExtraInfantryArmourFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/ExtraVehicleArmour" value="Reinforced Hulls"/>
-	<entry name="ChaosDaemons_MT/ExtraVehicleArmourDescription" value="Vehicles gain +1 armor and +10% hitpoints. Daemonic monsters and greater daemons gain +1 armor and +10% hitpoints."/>
+	<entry name="ChaosDaemons_MT/ExtraVehicleArmourDescription" value="Vehicles gain +1 armor."/>
 	<entry name="ChaosDaemons_MT/ExtraVehicleArmourFlavor" value="<string name='Upgrades/ChaosSpaceMarines/ExtraVehicleArmourFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/HammerOfWrath" value="<string name='Upgrades/ChaosSpaceMarines/HammerOfWrath'/>"/>
@@ -174,7 +174,7 @@
 	<entry name="ChaosDaemons_MT/MeleeDamageFlavor" value="<string name='Upgrades/ChaosSpaceMarines/MeleeDamageFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/OurLivesForTheGods" value="<string name='Upgrades/ChaosSpaceMarines/OurLivesForTheGods'/>"/>
-	<entry name="ChaosDaemons_MT/OurLivesForTheGodsDescription" value="Sacrificing chaos cultist pledged to the gods grants additional boons for your cities."/>
+	<entry name="ChaosDaemons_MT/OurLivesForTheGodsDescription" value="Sacrificing Chaos Cultists grants the city a random Chaos Space Marine mutation."/>
 	<entry name="ChaosDaemons_MT/OurLivesForTheGodsFlavor" value="<string name='Upgrades/ChaosSpaceMarines/OurLivesForTheGodsFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/RiteOfBlood" value="<string name='Upgrades/ChaosSpaceMarines/RiteOfBlood'/>"/>
@@ -275,9 +275,9 @@
 	<entry name="ChaosDaemons_MT/NoctilithCrown" value="<string name='Units/ChaosSpaceMarines/NoctilithCrown'/>"/>
 	<entry name="ChaosDaemons_MT/NoctilithCrownDescription" value="Allows daemon cultists to construct Noctilith Crowns."/>
 	<entry name="ChaosDaemons_MT/NoctilithCrownFlavor" value="<string name='Units/ChaosSpaceMarines/NoctilithCrownFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/Heldrake" value="<string name='Units/ChaosDaemons_MT/Heldrake'/>"/>
-	<entry name="ChaosDaemons_MT/HeldrakeDescription" value="Unlocks Heldrake production in the Infernal Fabricator."/>
-	<entry name="ChaosDaemons_MT/HeldrakeFlavor" value="<string name='Units/ChaosDaemons_MT/HeldrakeFlavor'/>"/>
+
+
+
 	<entry name="ChaosDaemons_MT/WarpNexuses" value="Warp Nexuses"/>
 	<entry name="ChaosDaemons_MT/WarpNexusesDescription" value="City and Noctilith Crown auras expand to two rings. Crowns become Warp Travel nodes."/>
 	<entry name="ChaosDaemons_MT/WarpDominion" value="Warp Dominion"/>
@@ -309,4 +309,6 @@
 	<entry name="ChaosDaemons_MT/SmokeLauncher" value="Smoke Launchers"/>
 	<entry name="ChaosDaemons_MT/SmokeLauncherDescription" value="Unlocks smoke screens for the Chaos Rhino and Land Raider."/>
 	<entry name="ChaosDaemons_MT/SmokeLauncherFlavor" value="<string name='Upgrades/SmokeLauncherFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/EnergyConversion" value="Warp Energy Conversion"/>
+	<entry name="ChaosDaemons_MT/EnergyConversionDescription" value="Exchange 25 ore, food or influence for 25 energy."/>
 </language>

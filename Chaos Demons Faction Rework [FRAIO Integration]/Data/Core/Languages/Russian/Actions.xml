@@ -16,13 +16,13 @@
 	<entry name="ChaosDaemons_MT/InfernalGatewayDescription" value="Наносит урон вражескому отряду и проклинает окружающую область, нанося урон каждый ход и ограничивая передвижение."/>
 	<entry name="ChaosDaemons_MT/InfernalGatewayFlavor" value="<string name='Traits/ChaosDaemons_MT/InfernalGatewayFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilence'/>"/>
-	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Приносит население в жертву Нурглу. Повышает производство пищи в Переработчиках и Залах Вечноизбранных, рост населения в штабе и скорость производства в Залах Вечноизбранных на 33%."/>
+	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Приносит население в жертву Нурглу. Переработчики и Залы Вечноизбранных дают на 33% больше пищи. Культы Хаоса и Залы Вечноизбранных получают +33% к производству."/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndivided" value="Обряд Хаоса Неделимого"/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedDescription" value="Жертвует 1 ед. населения. Повышает выпуск энергии в городе и скорость производства в зданиях Кхорна, Нургла, Слаанеш и Тзинча на 33%."/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedFlavor" value="Жертва всем четырём богам Хаоса питает варп и их воинства."/>
 	<entry name="ChaosDaemons_MT/SummonPinkHorrors" value="Призыв розовых ужасов"/>
-	<entry name="ChaosDaemons_MT/SummonPinkHorrorsDescription" value="Призывает отряд розовых ужасов на 3 хода. Стоит 1 очко действия. Перезарядка по рангам — 5/4/3 хода."/>
+	<entry name="ChaosDaemons_MT/SummonPinkHorrorsDescription" value="Призывает розовых ужасов на соседнюю клетку на 3 хода. Расходует одно действие и весь остаток движения. Перезарядка по рангам — 5/4/3 хода."/>
 	<entry name="ChaosDaemons_MT/SummonPinkHorrorsFlavor" value="Вестник призывает малых демонов Тзинча из варпа."/>
 	<entry name="ChaosDaemons_MT/WeaponCurse" value="<string name='Traits/ChaosDaemons_MT/WeaponCurse'/>"/>
 	<entry name="ChaosDaemons_MT/WeaponCurseDescription" value="Проклинает врага. Его атаки наносят урон ему самому."/>
@@ -109,7 +109,7 @@
 	<entry name="ChaosDaemons_MT/ArchitectOfDeceptionDescription" value="Уменьшает точность соседних вражеских отрядов."/>
 	<entry name="ChaosDaemons_MT/ArchitectOfDeceptionFlavor" value="<string name='Traits/ChaosDaemons_MT/ArchitectOfDeceptionFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/BoonOfChange" value="<string name='Traits/ChaosDaemons_MT/BoonOfChange/BoonOfChange'/>"/>
-	<entry name="ChaosDaemons_MT/BoonOfChangeDescription" value="Дарует союзному отряду демонов Хаоса случайный дар."/>
+	<entry name="ChaosDaemons_MT/BoonOfChangeDescription" value="Даёт союзному отряду демонов Хаоса случайную мутацию космодесанта Хаоса."/>
 	<entry name="ChaosDaemons_MT/BoonOfChangeFlavor" value="<string name='Traits/ChaosDaemons_MT/BoonOfChange/BoonOfChangeFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/TreasonOfTzeentch" value="Предательство Тзинча"/>
 	<entry name="ChaosDaemons_MT/TreasonOfTzeentchDescription" value="Оглушает вражеский отряд."/>
@@ -259,15 +259,15 @@
 	<entry name="ChaosDaemons_MT/MalevolentLocusDescription" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocusDescription'/>"/>
 	<entry name="ChaosDaemons_MT/MalevolentLocusFlavor" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocusFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeUndivided" value="Жертвование культистов"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeUndividedDescription" value="Приносит отряд культистов в жертву, увеличивая рост населения выбранного города на 33% на 10 ходов."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeUndividedDescription" value="Жертва культистов даёт городу +33% к росту населения на 10 ходов. С технологией «Наша жизнь для богов» город также получает случайную мутацию."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeKhorne" value="Жертвование культистов"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeKhorneDescription" value="Приносит отряд культистов в жертву, увеличивая рост населения выбранного города на 33% на 10 ходов. Город также получает +25% к производству руды на тот же срок."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeKhorneDescription" value="Жертва культистов даёт городу +33% к росту населения на 10 ходов. С технологией «Наша жизнь для богов» город также получает случайную мутацию."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeNurgle" value="Жертвование культистов"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeNurgleDescription" value="Приносит отряд культистов в жертву, увеличивая рост населения выбранного города на 33% на 10 ходов. Город также получает +25% к росту населения на тот же срок."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeNurgleDescription" value="Жертва культистов даёт городу +33% к росту населения на 10 ходов. С технологией «Наша жизнь для богов» город также получает случайную мутацию."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeTzeentch" value="Жертвование культистов"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeTzeentchDescription" value="Приносит отряд культистов в жертву, увеличивая рост населения выбранного города на 33% на 10 ходов. Город также получает +25% к производству энергии на тот же срок."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeTzeentchDescription" value="Жертва культистов даёт городу +33% к росту населения на 10 ходов. С технологией «Наша жизнь для богов» город также получает случайную мутацию."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeSlaanesh" value="Жертвование культистов"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeSlaaneshDescription" value="Приносит отряд культистов в жертву, увеличивая рост населения выбранного города на 33% на 10 ходов. Город также получает +25% к производству влияния на тот же срок."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeSlaaneshDescription" value="Жертва культистов даёт городу +33% к росту населения на 10 ходов. С технологией «Наша жизнь для богов» город также получает случайную мутацию."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CursedRelicShotKhorne" value="Выстрел проклятыми реликвиями"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CursedRelicShotKhorneDescription" value="Создаёт варп-территорию на одной выбранной клетке на расстоянии до 3 клеток. Стоит 2 ед. руды. Заменяет варп-территорию другого бога."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CursedRelicShotKhorneFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateKhorneFlavor'/>"/>
@@ -348,4 +348,12 @@
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDuration" value="Призванный ужас"/>
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationDescription" value="Призванный отряд исчезает через 2 хода."/>
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationFlavor" value="<string name='Units/ChaosDaemons_MT/BlueHorrorFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAura" value="Отключить варп-ауру"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAuraDescription" value="Очищает варп-территорию сооружения и отключает её обновление. Для повторного включения выберите бога."/>
+	<entry name="ChaosDaemons_MT/ExchangeOre" value="Преобразование руды в энергию"/>
+	<entry name="ChaosDaemons_MT/ExchangeOreDescription" value="Обменивает 25 руды на 25 энергии."/>
+	<entry name="ChaosDaemons_MT/ExchangeFood" value="Преобразование пищи в энергию"/>
+	<entry name="ChaosDaemons_MT/ExchangeFoodDescription" value="Обменивает 25 пищи на 25 энергии."/>
+	<entry name="ChaosDaemons_MT/ExchangeInfluence" value="Преобразование влияния в энергию"/>
+	<entry name="ChaosDaemons_MT/ExchangeInfluenceDescription" value="Обменивает 25 влияния на 25 энергии."/>
 </language>

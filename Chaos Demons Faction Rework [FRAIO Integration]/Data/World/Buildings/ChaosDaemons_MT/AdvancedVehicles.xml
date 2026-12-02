@@ -33,8 +33,36 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-		<produceUnit unit="ChaosDaemons_MT/Heldrake" requiredUpgrade="ChaosDaemons_MT/Heldrake"/>
+		<produceUnit unit="ChaosDaemons_MT/Heldrake"/>
 		<produceUnit unit="ChaosDaemons_MT/LandRaider" requiredUpgrade="ChaosDaemons_MT/LandRaider"/>
 		<produceUnit unit="ChaosDaemons_MT/LordOfSkulls" requiredUpgrade="ChaosDaemons_MT/LordOfSkulls"/>
+		<produceUnit unit="ChaosDaemons_MT/SoulGrinderKhorne" requiredUpgrade="ChaosDaemons_MT/SoulGrinder" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Khorne"/>
+				</player>
+			</conditions>
+		</produceUnit>
+		<produceUnit unit="ChaosDaemons_MT/SoulGrinderNurgle" requiredUpgrade="ChaosDaemons_MT/SoulGrinder" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Nurgle"/>
+				</player>
+			</conditions>
+		</produceUnit>
+		<produceUnit unit="ChaosDaemons_MT/SoulGrinderSlaanesh" requiredUpgrade="ChaosDaemons_MT/SoulGrinder" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Slaanesh"/>
+				</player>
+			</conditions>
+		</produceUnit>
+		<produceUnit unit="ChaosDaemons_MT/SoulGrinderTzeentch" requiredUpgrade="ChaosDaemons_MT/SoulGrinder" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Tzeentch"/>
+				</player>
+			</conditions>
+		</produceUnit>
 	</actions>
 </building>

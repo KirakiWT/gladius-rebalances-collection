@@ -24,13 +24,13 @@
 	<entry name="ChaosDaemons_MT/InfernalGatewayFlavor" value="<string name='Traits/ChaosDaemons_MT/InfernalGatewayFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilence'/>"/>
-	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Sacrifices population to Nurgle. Increases food output in Renderers and Halls of the Everchosen, population growth at the headquarters and production in Halls of the Everchosen by 33%."/>
+	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Sacrifice population to Nurgle. Renderers and Halls of the Everchosen produce 33% more food. Chaos Cults and Halls of the Everchosen gain 33% production."/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndivided" value="Rite of Chaos Undivided"/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedDescription" value="Sacrifices 1 population. Boosts the city's energy output and production in the buildings of Khorne, Nurgle, Slaanesh and Tzeentch by 33%."/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedFlavor" value="An offering to all four Chaos Gods feeds the warp and their hosts."/>
 	<entry name="ChaosDaemons_MT/SummonPinkHorrors" value="Summon Pink Horrors"/>
-	<entry name="ChaosDaemons_MT/SummonPinkHorrorsDescription" value="Summons a unit of Pink Horrors for 3 turns. Costs 1 action point. Cooldown by rank is 5/4/3 turns."/>
+	<entry name="ChaosDaemons_MT/SummonPinkHorrorsDescription" value="Summons Pink Horrors on an adjacent tile for 3 turns. Uses one action and all remaining movement. Cooldown by rank is 5/4/3 turns."/>
 	<entry name="ChaosDaemons_MT/SummonPinkHorrorsFlavor" value="The Herald calls lesser daemons of Tzeentch from the warp."/>
 
 	<entry name="ChaosDaemons_MT/WeaponCurse" value="<string name='Traits/ChaosDaemons_MT/WeaponCurse'/>"/>
@@ -152,7 +152,7 @@
 	<entry name="ChaosDaemons_MT/ArchitectOfDeceptionFlavor" value="<string name='Traits/ChaosDaemons_MT/ArchitectOfDeceptionFlavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/BoonOfChange" value="<string name='Traits/ChaosDaemons_MT/BoonOfChange/BoonOfChange'/>"/>
-	<entry name="ChaosDaemons_MT/BoonOfChangeDescription" value="Grant an allied Chaos Daemon unit a random boon."/>
+	<entry name="ChaosDaemons_MT/BoonOfChangeDescription" value="Grants an allied Chaos Daemon unit a random Chaos Space Marine mutation."/>
 	<entry name="ChaosDaemons_MT/BoonOfChangeFlavor" value="<string name='Traits/ChaosDaemons_MT/BoonOfChange/BoonOfChangeFlavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/TreasonOfTzeentch" value="Treason of Tzeentch"/>
@@ -331,15 +331,15 @@
 	<entry name="ChaosDaemons_MT/MalevolentLocusDescription" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocusDescription'/>"/>
 	<entry name="ChaosDaemons_MT/MalevolentLocusFlavor" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocusFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeUndivided" value="Cultist Sacrifice"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeUndividedDescription" value="Sacrifices the cultist unit to grant the targeted city +33% population growth for 10 turns."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeUndividedDescription" value="Sacrifice the cultists for +33% city growth for 10 turns. With Our Lives for the Gods, the city also gains a random mutation."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeKhorne" value="Cultist Sacrifice"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeKhorneDescription" value="Sacrifices the cultist unit to grant the targeted city +33% population growth for 10 turns. The city also gains +25% ore output for the same duration."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeKhorneDescription" value="Sacrifice the cultists for +33% city growth for 10 turns. With Our Lives for the Gods, the city also gains a random mutation."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeNurgle" value="Cultist Sacrifice"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeNurgleDescription" value="Sacrifices the cultist unit to grant the targeted city +33% population growth for 10 turns. The city also gains +25% population growth for the same duration."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeNurgleDescription" value="Sacrifice the cultists for +33% city growth for 10 turns. With Our Lives for the Gods, the city also gains a random mutation."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeTzeentch" value="Cultist Sacrifice"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeTzeentchDescription" value="Sacrifices the cultist unit to grant the targeted city +33% population growth for 10 turns. The city also gains +25% energy output for the same duration."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeTzeentchDescription" value="Sacrifice the cultists for +33% city growth for 10 turns. With Our Lives for the Gods, the city also gains a random mutation."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeSlaanesh" value="Cultist Sacrifice"/>
-	<entry name="ChaosDaemons_MT/CultistSacrificeSlaaneshDescription" value="Sacrifices the cultist unit to grant the targeted city +33% population growth for 10 turns. The city also gains +25% influence output for the same duration."/>
+	<entry name="ChaosDaemons_MT/CultistSacrificeSlaaneshDescription" value="Sacrifice the cultists for +33% city growth for 10 turns. With Our Lives for the Gods, the city also gains a random mutation."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CursedRelicShotKhorne" value="Cursed Relic Shot"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CursedRelicShotKhorneDescription" value="Creates Warp Territory on one selected tile up to 3 tiles away. Costs 2 ore. Replaces Warp Territory belonging to another god."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CursedRelicShotKhorneFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateKhorneFlavor'/>"/>
@@ -420,4 +420,12 @@
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDuration" value="Summoned Horror"/>
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationDescription" value="This summoned unit disappears after 2 turns."/>
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationFlavor" value="<string name='Units/ChaosDaemons_MT/BlueHorrorFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAura" value="Disable Warp Aura"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAuraDescription" value="Clear this structure’s warp territory and stop renewing it. Select a god to reactivate the aura."/>
+	<entry name="ChaosDaemons_MT/ExchangeOre" value="Convert ore into energy"/>
+	<entry name="ChaosDaemons_MT/ExchangeOreDescription" value="Exchange 25 ore for 25 energy."/>
+	<entry name="ChaosDaemons_MT/ExchangeFood" value="Convert food into energy"/>
+	<entry name="ChaosDaemons_MT/ExchangeFoodDescription" value="Exchange 25 food for 25 energy."/>
+	<entry name="ChaosDaemons_MT/ExchangeInfluence" value="Convert influence into energy"/>
+	<entry name="ChaosDaemons_MT/ExchangeInfluenceDescription" value="Exchange 25 influence for 25 energy."/>
 </language>

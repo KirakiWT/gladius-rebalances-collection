@@ -31,9 +31,9 @@
 		<modifier visible="0">
 			<effects>
 				<armor set="9"/>
-				<hitpointsMax set="12.0"/>
+				<hitpointsMax set="30"/>
 				<meleeAccuracy set="5"/>
-				<meleeArmorPenetration set="3.0"/>
+				<meleeArmorPenetration set="8"/>
 				<meleeAttacks set="3"/>
 				<meleeDamage set="3"/>
 				<moraleMax set="6"/>
@@ -106,10 +106,26 @@
 				</target>
 			</beginTargets>
 		</livingIncubator>
+		<genericUnitAbility name="Neutral/PrometheanRend" icon="Traits/Rending" cooldown="3" requiredActionPoints="0" consumedActionPoints="0" consumedMovement="0">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Neutral/PrometheanRend" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 	</actions>
 	<traits>
 		<trait name="MonstrousCreature"/>
-		<trait name="Rending"/>
 		<trait name="Rampage"/>
 		<trait name="Fearless"/>
 	</traits>

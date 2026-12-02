@@ -194,6 +194,19 @@
 								</modifier>
 							</modifiers>
 						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier requiredUpgrade="ChaosDaemons_MT/OurLivesForTheGods">
+									<randomEffects count="1">
+										<addTrait name="ChaosSpaceMarines/ArcaneOcculum"/>
+										<addTrait name="ChaosSpaceMarines/CrystallineBody"/>
+										<addTrait name="ChaosSpaceMarines/Mechanoid"/>
+										<addTrait name="ChaosSpaceMarines/TemporalDistortion"/>
+										<addTrait name="ChaosSpaceMarines/WarpFrenzy"/>
+									</randomEffects>
+								</modifier>
+							</modifiers>
+						</area>
 					</areas>
 				</target>
 			</beginTargets>
@@ -241,10 +254,18 @@
 										<addTrait name="ChaosDaemons_MT/CultistSacrifice/CultistSacrifice" duration="10"/>
 									</effects>
 								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
 								<modifier requiredUpgrade="ChaosDaemons_MT/OurLivesForTheGods">
-									<effects>
-										<addTrait name="ChaosDaemons_MT/CultistSacrifice/Khorne" duration="10"/>
-									</effects>
+									<randomEffects count="1">
+										<addTrait name="ChaosSpaceMarines/ArcaneOcculum"/>
+										<addTrait name="ChaosSpaceMarines/CrystallineBody"/>
+										<addTrait name="ChaosSpaceMarines/Mechanoid"/>
+										<addTrait name="ChaosSpaceMarines/TemporalDistortion"/>
+										<addTrait name="ChaosSpaceMarines/WarpFrenzy"/>
+									</randomEffects>
 								</modifier>
 							</modifiers>
 						</area>
@@ -295,10 +316,18 @@
 										<addTrait name="ChaosDaemons_MT/CultistSacrifice/CultistSacrifice" duration="10"/>
 									</effects>
 								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
 								<modifier requiredUpgrade="ChaosDaemons_MT/OurLivesForTheGods">
-									<effects>
-										<addTrait name="ChaosDaemons_MT/CultistSacrifice/Nurgle" duration="10"/>
-									</effects>
+									<randomEffects count="1">
+										<addTrait name="ChaosSpaceMarines/ArcaneOcculum"/>
+										<addTrait name="ChaosSpaceMarines/CrystallineBody"/>
+										<addTrait name="ChaosSpaceMarines/Mechanoid"/>
+										<addTrait name="ChaosSpaceMarines/TemporalDistortion"/>
+										<addTrait name="ChaosSpaceMarines/WarpFrenzy"/>
+									</randomEffects>
 								</modifier>
 							</modifiers>
 						</area>
@@ -349,10 +378,18 @@
 										<addTrait name="ChaosDaemons_MT/CultistSacrifice/CultistSacrifice" duration="10"/>
 									</effects>
 								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
 								<modifier requiredUpgrade="ChaosDaemons_MT/OurLivesForTheGods">
-									<effects>
-										<addTrait name="ChaosDaemons_MT/CultistSacrifice/Tzeentch" duration="10"/>
-									</effects>
+									<randomEffects count="1">
+										<addTrait name="ChaosSpaceMarines/ArcaneOcculum"/>
+										<addTrait name="ChaosSpaceMarines/CrystallineBody"/>
+										<addTrait name="ChaosSpaceMarines/Mechanoid"/>
+										<addTrait name="ChaosSpaceMarines/TemporalDistortion"/>
+										<addTrait name="ChaosSpaceMarines/WarpFrenzy"/>
+									</randomEffects>
 								</modifier>
 							</modifiers>
 						</area>
@@ -403,10 +440,18 @@
 										<addTrait name="ChaosDaemons_MT/CultistSacrifice/CultistSacrifice" duration="10"/>
 									</effects>
 								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
 								<modifier requiredUpgrade="ChaosDaemons_MT/OurLivesForTheGods">
-									<effects>
-										<addTrait name="ChaosDaemons_MT/CultistSacrifice/Slaanesh" duration="10"/>
-									</effects>
+									<randomEffects count="1">
+										<addTrait name="ChaosSpaceMarines/ArcaneOcculum"/>
+										<addTrait name="ChaosSpaceMarines/CrystallineBody"/>
+										<addTrait name="ChaosSpaceMarines/Mechanoid"/>
+										<addTrait name="ChaosSpaceMarines/TemporalDistortion"/>
+										<addTrait name="ChaosSpaceMarines/WarpFrenzy"/>
+									</randomEffects>
 								</modifier>
 							</modifiers>
 						</area>

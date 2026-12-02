@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+	<onUnitDisappearedModifiers>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<destroyed/>
+				</unit>
+			</conditions>
+			<effects>
+				<removeFeature name="Neutral/BrimstoneHorrors"/>
+				<removeFeature name="Neutral/BrimstoneHorrorsFlames"/>
+				<removeFeature name="Neutral/BrimstoneHorrorsSparks"/>
+				<addFeature name="Neutral/BrimstoneHorrors" duration="3"/>
+				<addFeature name="Neutral/BrimstoneHorrorsFlames" duration="3"/>
+				<addFeature name="Neutral/BrimstoneHorrorsSparks" duration="3"/>
+			</effects>
+		</modifier>
+	</onUnitDisappearedModifiers>
+</trait>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit icon="Units/ChaosDaemons_MT/BlueHorror">
+	<model>
+		<unit mesh="Units/Reinforcements_MT/BlueHorror"
+				material="Units/Reinforcements_MT/BlueHorror"
+				idleAnimation="Units/Reinforcements_MT/BlueHorror/Idle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				walker="1"
+				scale="0.42 0.42 0.42"
+				normalWeight="0.1"
+				bloodBone="Waist"/>
+	</model>
+	<group size="8" rowSize="4" memberDeltaX="70" memberDeltaY="50"/>
+	<weapons>
+		<weapon name="CloseCombatWeapon">
+			<model>
+				<weapon fireInterval="1.0"
+						fireSoundCount="0"/>
+			</model>
+		</weapon>
+		<weapon name="Neutral/CoruscatingBlueFlames" slotName="HellBreath" enabled="0">
+			<model>
+				<flamerWeapon muzzleBone="Muzzle" fireInterval="1.0" muzzleCount="4"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="2"/>
+				<hitpointsMax base="2"/>
+				<meleeAccuracy base="6"/>
+				<meleeAttacks base="1.5"/>
+				<strengthDamage base="0.7"/>
+				<moraleMax base="8"/>
+				<movementMax base="3"/>
+				<productionCost base="30"/>
+				<energyCost base="29.86666667"/>
+				<energyUpkeep base="1.5"/>
+				<rangedAccuracy base="8"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action chargeAnimation="Units/Reinforcements_MT/BlueHorror/Charge"
+						chargeBeginFire="0.67"
+						chargeEndFire="0.833"
+						meleeAnimation="Units/Reinforcements_MT/BlueHorror/Melee"
+						meleeBeginSwing="0"
+						meleeEndSwing="0.5"/>
+			</model>
+		</attack>
+		<flameBreath cooldown="3"
+				psychicPower="1"
+				weaponSlotName="HellBreath">
+			<model>
+				<action animation="Units/Reinforcements_MT/BlueHorror/Range"
+						beginFire="0.5"
+						endFire="1.33"/>
+			</model>
+		</flameBreath>
+		<die>
+			<model>
+				<action animation="Units/Reinforcements_MT/BlueHorror/Die"
+						sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="1.0"
+						voiceSound="Units/Tyranids/MediumDie"
+						voiceSoundCount="4"/>
+			</model>
+		</die>
+		<move>
+			<model>
+				<action animation="Units/Reinforcements_MT/BlueHorror/Move"
+						sound="Units/Tyranids/InfantryMove"
+						soundCount="4"/>
+			</model>
+		</move>
+		<quantumShielding cooldown="2"
+				name="Neutral/ScintillatingLegionShield"
+				icon="Actions/Necrons/QuantumShielding"
+				passive="1"
+				useConditionsForVisiblity="1">
+			<perTurnProcessUseConditions>
+				<unit>
+					<damagedThisTurn/>
+				</unit>
+			</perTurnProcessUseConditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Neutral/ScintillatingLegionShield"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</quantumShielding>
+		<genericUnitAbility name="Neutral/BrimstoneHorrorsOnDeath" passive="1" icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+			<beginTargets>
+				<selfTarget>
+					<areas/>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<traits>
+		<trait name="Daemon"/>
+		<trait name="Neutral/Tzeentch"/>
+		<trait name="SoulBlaze"/>
+		<trait name="Neutral/BrimstoneHorrorsOnDeath"/>
+	</traits>
+</unit>

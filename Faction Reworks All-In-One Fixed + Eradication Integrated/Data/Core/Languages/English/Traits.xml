@@ -1469,4 +1469,24 @@
 	<entry name="RoarOfWrath" value="Roar of Wrath"/>
 	<entry name="RoarOfWrathDescription" value="Reduces melee and ranged accuracy by 10%."/>
 	<entry name="RoarOfWrathFlavor" value="The Domina's roar rattles the nerves of everything within earshot and sends aim wide."/>
+	<entry name="Neutral/PrometheanRend" value="Rend"/>
+	<entry name="Neutral/PrometheanRendDescription" value="Gain +2 armor penetration and +50% damage for one turn."/>
+	<entry name="Neutral/ScintillatingLegion" value="Scintillating Legion"/>
+	<entry name="Neutral/ScintillatingLegionDescription" value="Reduces ranged damage taken."/>
+	<entry name="Neutral/ScintillatingLegionFlavor" value="Capering and cackling in an endless flux of transmogrifying change, the daemonic legions of Tzeentch unleash kaleidoscopic madness upon their enemies. Malevolent Lords of Change robed in sanity-blasting unhues wield raw magic with the ease of breathing. They marshal their bedlam hordes even as they transform screaming mortals into mounds of mutant flesh or set light to reality itself."/>
+	<entry name="Neutral/ScintillatingLegionShield" value="Scintillating Legion: Shield"/>
+	<entry name="Neutral/ScintillatingLegionShieldDescription" value="Grants a shield that activates when attacked."/>
+	<entry name="Neutral/ScintillatingLegionShieldFlavor" value="<string name='Traits/Neutral/ScintillatingLegionFlavor'/>"/>
+	<entry name="Neutral/Tzeentch" value="Servant of Tzeentch"/>
+	<entry name="Neutral/TzeentchDescription" value="+17% Feel No Pain damage reduction and +50% melee damage taken."/>
+	<entry name="Neutral/TzeentchFlavor" value="Reality twists and weaves around these warriors as they become intertwined in the machinations of the Change God."/>
+	<entry name="Neutral/SplitHorrors" value="Split Horrors"/>
+	<entry name="Neutral/SplitHorrorsDescription" value="When destroyed, leaves one unit of Blue Horrors belonging to the same player on this tile. Blue Horrors left by a summoned unit last 2 turns."/>
+	<entry name="Neutral/SplitHorrorsFlavor" value="<string name='Units/Neutral/HorrorFlavor'/>"/>
+	<entry name="Neutral/BrimstoneHorrors" value="Brimstone Horror Rampage"/>
+	<entry name="Neutral/BrimstoneHorrorsDescription" value="Burns units on entry and each turn. Wildlife and allied Chaos Space Marines are immune."/>
+	<entry name="Neutral/BrimstoneHorrorsFlavor" value="A swarm of tiny white flames dances across the ground."/>
+	<entry name="Neutral/BrimstoneHorrorsOnDeath" value="Brimstone Split"/>
+	<entry name="Neutral/BrimstoneHorrorsOnDeathDescription" value="When destroyed, this unit leaves Brimstone Horror Rampage on its tile for 3 turns."/>
+	<entry name="Neutral/BrimstoneHorrorsOnDeathFlavor" value="Even death cannot snuff out the warpflame."/>
 </language>

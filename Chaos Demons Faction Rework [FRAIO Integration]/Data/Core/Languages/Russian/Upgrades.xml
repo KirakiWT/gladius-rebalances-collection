@@ -91,10 +91,10 @@
 	<entry name="ChaosDaemons_MT/SeekerDescription" value="<string name='Units/ChaosDaemons_MT/SeekerDescription'/>"/>
 	<entry name="ChaosDaemons_MT/SeekerFlavor" value="<string name='Units/ChaosDaemons_MT/SeekerFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/Skullcannon" value="<string name='Units/ChaosDaemons_MT/Skullcannon'/>"/>
-	<entry name="ChaosDaemons_MT/SkullcannonDescription" value="Нанимает мощное оружие, управляемое малыми демонами Тёмных Богов."/>
+	<entry name="ChaosDaemons_MT/SkullcannonDescription" value="Открывает в Адском конструкторе Черепные Пушки тех богов, чьи технологии изучены."/>
 	<entry name="ChaosDaemons_MT/SkullcannonFlavor" value="<string name='Units/ChaosDaemons_MT/SkullcannonKhorneFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/SoulGrinder" value="<string name='Units/ChaosDaemons_MT/SoulGrinder'/>"/>
-	<entry name="ChaosDaemons_MT/SoulGrinderDescription" value="Нанимает мощные демон-машины, посвящённые Тёмным Богам."/>
+	<entry name="ChaosDaemons_MT/SoulGrinderDescription" value="Открывает в Адской кузнице Молотители Душ тех богов, чьи технологии изучены."/>
 	<entry name="ChaosDaemons_MT/SoulGrinderFlavor" value="<string name='Units/ChaosDaemons_MT/SoulGrinderSlaaneshFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/WarDogStalker" value="<string name='Units/ChaosDaemons_MT/WarDogStalker'/>"/>
 	<entry name="ChaosDaemons_MT/WarDogStalkerDescription" value="<string name='Units/ChaosDaemons_MT/WarDogStalkerDescription'/>"/>
@@ -115,10 +115,10 @@
 	<entry name="ChaosDaemons_MT/CityTier3Description" value="<string name='Upgrades/ChaosSpaceMarines/CityTier3Description'/>"/>
 	<entry name="ChaosDaemons_MT/CityTier3Flavor" value="<string name='Upgrades/ChaosSpaceMarines/CityTier3Flavor'/>"/>
 	<entry name="ChaosDaemons_MT/ExtraInfantryArmour" value="Дисциплина отряда"/>
-	<entry name="ChaosDaemons_MT/ExtraInfantryArmourDescription" value="Смертная пехота и герои получают +10% здоровья и +5% точности. Малые демоны и герои-демоны получают +1 к броне и +10% здоровья."/>
+	<entry name="ChaosDaemons_MT/ExtraInfantryArmourDescription" value="Пехота, герои и демоны без типа «Техника» получают +1 к броне."/>
 	<entry name="ChaosDaemons_MT/ExtraInfantryArmourFlavor" value="<string name='Upgrades/ChaosSpaceMarines/ExtraInfantryArmourFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/ExtraVehicleArmour" value="Усиленные корпуса"/>
-	<entry name="ChaosDaemons_MT/ExtraVehicleArmourDescription" value="Техника получает +1 к броне и +10% здоровья. Демонические чудовища и великие демоны получают +1 к броне и +10% здоровья."/>
+	<entry name="ChaosDaemons_MT/ExtraVehicleArmourDescription" value="Техника получает +1 к броне."/>
 	<entry name="ChaosDaemons_MT/ExtraVehicleArmourFlavor" value="<string name='Upgrades/ChaosSpaceMarines/ExtraVehicleArmourFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/HammerOfWrath" value="<string name='Upgrades/ChaosSpaceMarines/HammerOfWrath'/>"/>
 	<entry name="ChaosDaemons_MT/HammerOfWrathDescription" value="Дарует Чудовищу Нургла, Бе'лакору, Кровавому Крушителю, Кровавому Писцу, Кровавому Мастеру, Хелдрейку, Извергу-Крушителю, Черепным Пушкам, Молотителям Душ, Псовому Сталкеру и Варп-Когтю способность наносить более сокрушительные атаки."/>
@@ -130,7 +130,7 @@
 	<entry name="ChaosDaemons_MT/MeleeDamageDescription" value="<string name='Upgrades/ChaosSpaceMarines/MeleeDamageDescription'/>"/>
 	<entry name="ChaosDaemons_MT/MeleeDamageFlavor" value="<string name='Upgrades/ChaosSpaceMarines/MeleeDamageFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/OurLivesForTheGods" value="<string name='Upgrades/ChaosSpaceMarines/OurLivesForTheGods'/>"/>
-	<entry name="ChaosDaemons_MT/OurLivesForTheGodsDescription" value="Принесение в жертву культистов Хаоса, посвящённых богам, дарует дополнительные дары вашим городам."/>
+	<entry name="ChaosDaemons_MT/OurLivesForTheGodsDescription" value="Жертва культистов Хаоса даёт городу случайную мутацию космодесанта Хаоса."/>
 	<entry name="ChaosDaemons_MT/OurLivesForTheGodsFlavor" value="<string name='Upgrades/ChaosSpaceMarines/OurLivesForTheGodsFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfBlood" value="<string name='Upgrades/ChaosSpaceMarines/RiteOfBlood'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfBloodDescription" value="<string name='Upgrades/ChaosSpaceMarines/RiteOfBloodDescription'/>"/>
@@ -211,9 +211,9 @@
 	<entry name="ChaosDaemons_MT/NoctilithCrown" value="<string name='Units/ChaosSpaceMarines/NoctilithCrown'/>"/>
 	<entry name="ChaosDaemons_MT/NoctilithCrownDescription" value="Позволяет культистам демонов строить Ноктилитовые короны."/>
 	<entry name="ChaosDaemons_MT/NoctilithCrownFlavor" value="<string name='Units/ChaosSpaceMarines/NoctilithCrownFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/Heldrake" value="<string name='Units/ChaosDaemons_MT/Heldrake'/>"/>
-	<entry name="ChaosDaemons_MT/HeldrakeDescription" value="Открывает производство хелдрейков в Адском конструкторе."/>
-	<entry name="ChaosDaemons_MT/HeldrakeFlavor" value="<string name='Units/ChaosDaemons_MT/HeldrakeFlavor'/>"/>
+
+
+
 	<entry name="ChaosDaemons_MT/WarpNexuses" value="Узлы варпа"/>
 	<entry name="ChaosDaemons_MT/WarpNexusesDescription" value="Аура городов и Ноктилитовых корон расширяется до двух колец. Короны становятся узлами варп-путешествия."/>
 	<entry name="ChaosDaemons_MT/WarpDominion" value="Владычество варпа"/>
@@ -245,4 +245,6 @@
 	<entry name="ChaosDaemons_MT/SmokeLauncher" value="Дымовые гранатомёты"/>
 	<entry name="ChaosDaemons_MT/SmokeLauncherDescription" value="Позволяет Носорогу Хаоса и Лэндрейдеру ставить дымовую завесу."/>
 	<entry name="ChaosDaemons_MT/SmokeLauncherFlavor" value="<string name='Upgrades/SmokeLauncherFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/EnergyConversion" value="Преобразование в варп-энергию"/>
+	<entry name="ChaosDaemons_MT/EnergyConversionDescription" value="Обменяйте 25 руды, пищи или влияния на 25 энергии."/>
 </language>

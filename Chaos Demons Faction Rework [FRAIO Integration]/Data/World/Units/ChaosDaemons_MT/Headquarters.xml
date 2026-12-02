@@ -1100,6 +1100,80 @@
 				</selfTarget>
 			</beginTargets>
 		</quantumShielding>
+		<genericUnitAbility cooldown="0" name="ChaosDaemons_MT/WarpTerritory/DisableAura" icon="Actions/ChaosSpaceMarines/IconOfDespair" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
+			<model>
+				<action sound="Interface/MarkOfChaos"/>
+			</model>
+			<conditions>
+				<unit match="Any">
+					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
+					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+					<trait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<removeTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkKhorne"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/HeadquartersKhornePulse"/>
+										<removeTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkNurgle"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/HeadquartersNurglePulse"/>
+										<removeTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkSlaanesh"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/HeadquartersSlaaneshPulse"/>
+										<removeTrait name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/HeadquartersTzeentchPulse"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityInfluence"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="2" excludeRadius="1">
+							<modifiers>
+								<modifier visible="0" requiredUpgrade="ChaosDaemons_MT/WarpNexuses">
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityInfluence"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="3" excludeRadius="2">
+							<modifiers>
+								<modifier visible="0" requiredUpgrade="ChaosDaemons_MT/WarpDominion">
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/CityInfluence"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 	</actions>
 	<traits>
 		<trait name="Fortification"/>

@@ -14,17 +14,8 @@
 		</modifier>
 		<modifier>
 			<conditions>
-				<building>
-					<type name="ChaosDaemons_MT/Headquarters"/>
-				</building>
-			</conditions>
-			<effects>
-				<growth mul="0.33"/>
-			</effects>
-		</modifier>
-		<modifier>
-			<conditions>
-				<building>
+				<building match="Any">
+					<type name="ChaosDaemons_MT/Cult"/>
 					<type name="ChaosDaemons_MT/AdvancedInfantry"/>
 				</building>
 			</conditions>

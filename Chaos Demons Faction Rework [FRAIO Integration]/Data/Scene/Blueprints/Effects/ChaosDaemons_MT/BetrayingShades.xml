@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <simpleParticleSystem enabled="0"
-		material="Effects/Flames"
+		material="Effects/Smoke"
 		particleOrientation="AxisBillboarded"
 		position="0 0 0"
 		variationCount="2 2">
@@ -8,14 +8,14 @@
 		<updateQueue name="Parallel3"/>
 	</updateQueues>
 	<renderQueues>
-		<renderQueue name="GlowingSimpleParticleSystems"/>
+		<renderQueue name="SimpleParticleSystemsBelowFog"/>
 	</renderQueues>	
 	<affectors>
 		<colorAffector>
 			<colors>
-				<color value="0.7 0.7 0.7 1" progress="0.0"/>
-				<color value="0.7 0.7 0.7 0.6" progress="0.5"/>
-				<color value="0.7 0.7 0.7 0.2" progress="1.0"/>
+				<color value="0 0 0 1" progress="0.0"/>
+				<color value="0 0 0 0.6" progress="0.5"/>
+				<color value="0 0 0 0.2" progress="1.0"/>
 			</colors>
 		</colorAffector>
 		<scaleAffector>

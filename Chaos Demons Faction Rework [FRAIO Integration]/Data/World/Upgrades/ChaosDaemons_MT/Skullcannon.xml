@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <upgrade position="4" icon="Units/ChaosDaemons_MT/Skullcannon">
+	<requiredUpgrades>
+		<upgrade name="ChaosDaemons_MT/Vehicles"/>
+	</requiredUpgrades>
 	<strategyModifiers>
 		<modifier>
 			<effects>

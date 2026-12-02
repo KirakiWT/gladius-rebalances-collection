@@ -361,7 +361,24 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-</actions>
+		<genericUnitAbility name="ChaosSpaceMarines/SkullsquirmBlight" passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" excludeRadius="0" radius="1">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="ChaosSpaceMarines/SkullsquirmBlight"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
 	<traits>
 		<trait name="Daemon"/>
 		<trait name="ChaosDaemons_MT/Nurgle"/>

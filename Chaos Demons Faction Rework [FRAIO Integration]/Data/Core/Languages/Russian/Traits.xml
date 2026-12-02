@@ -109,7 +109,7 @@
 	<entry name="ChaosDaemons_MT/ScintillatingLegionShieldDescription" value="Предоставляет щит, который активируется при атаке."/>
 	<entry name="ChaosDaemons_MT/ScintillatingLegionShieldFlavor" value="<string name='Traits/ChaosDaemons_MT/ScintillatingLegionFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/ScreamerBite" value="Укус Крикуна"/>
-	<entry name="ChaosDaemons_MT/ScreamerBiteDescription" value="Увеличивает бронепробиваемость против чудовищных существ и транспортных средств."/>
+	<entry name="ChaosDaemons_MT/ScreamerBiteDescription" value="Даёт +4 к бронепробиваемости против техники и монструозных существ."/>
 	<entry name="ChaosDaemons_MT/ShrivellingPox" value="Сморщивающая оспа"/>
 	<entry name="ChaosDaemons_MT/ShrivellingPoxDescription" value="Уменьшает наносимый урон. Получайте урон каждый ход."/>
 	<entry name="ChaosDaemons_MT/ShrivellingPoxFlavor" value="Пробормотав нечестивое песнопение на испорченном языке, демон призывает отвратительную зловредную тварь, которая проносится сквозь врагов, разрастается, как лесной пожар, и разъедает их плоть и органы, словно поток прожорливых личинок."/>
@@ -242,13 +242,13 @@
 	<entry name="ChaosDaemons_MT/HarbringerOfLustDescription" value="+50% к урону по целям со здоровьем ниже 50%."/>
 	<entry name="ChaosDaemons_MT/HarbringerOfLustFlavor" value="Последователи Слаанеш бьют туда, где добыча слабее всего."/>
 	<entry name="ChaosDaemons_MT/WarbandDiscipline" value="Дисциплина отряда"/>
-	<entry name="ChaosDaemons_MT/WarbandDisciplineDescription" value="Увеличивает здоровье на 10% и точность на 5%."/>
+	<entry name="ChaosDaemons_MT/WarbandDisciplineDescription" value="Даёт +1 к броне."/>
 	<entry name="ChaosDaemons_MT/WarbandDisciplineFlavor" value="Смертные последователи сражаются с рвением тех, кто уже проклят."/>
 	<entry name="ChaosDaemons_MT/DaemonicResilience" value="Демоническая стойкость"/>
-	<entry name="ChaosDaemons_MT/DaemonicResilienceDescription" value="Увеличивает броню на 1 и здоровье на 10%."/>
+	<entry name="ChaosDaemons_MT/DaemonicResilienceDescription" value="Даёт +1 к броне."/>
 	<entry name="ChaosDaemons_MT/DaemonicResilienceFlavor" value="Сам Варп затягивает раны своих детей."/>
 	<entry name="ChaosDaemons_MT/ReinforcedHulls" value="Усиленные корпуса"/>
-	<entry name="ChaosDaemons_MT/ReinforcedHullsDescription" value="Увеличивает броню на 1 и здоровье на 10%."/>
+	<entry name="ChaosDaemons_MT/ReinforcedHullsDescription" value="Даёт +1 к броне."/>
 	<entry name="ChaosDaemons_MT/ReinforcedHullsFlavor" value="Пластины, снятые с тысячи войн и сваренные кровью."/>
 	<entry name="ChaosDaemons_MT/KhorneAscension2" value="Аватар бойни"/>
 	<entry name="ChaosDaemons_MT/KhorneAscension2Description" value="+20% урона. Восстанавливает часть нанесённого урона."/>
@@ -361,4 +361,6 @@
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" value="Серное расщепление"/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription" value="При гибели отряда на его клетке на 3 хода возникает Буйство Серных Ужасов."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathFlavor" value="Даже смерть не может погасить варп-пламя."/>
+	<entry name="ChaosDaemons_MT/WitchfireWard" value="Защита от колдовского огня"/>
+	<entry name="ChaosDaemons_MT/WitchfireWardDescription" value="Снижает получаемый колдовской урон на 33%."/>
 </language>
