@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <unit dlc="Supplement3" icon="Buildings/ChaosDaemons_MT/Headquarters">
 	<model>
-		<structureUnit mesh="Units/ChaosSpaceMarines/Headquarters"
-				material="Buildings/ChaosSpaceMarines/Buildings"
+		<structureUnit mesh="Units/ChaosDaemons_MT/WarpGate"
+				material="Buildings/ChaosDaemons_MT/WarpGate"
 				idleAnimationCount="0"
 				heatImpactSound="Impacts/HeatConcrete"
 				heatImpactSoundCount="4"
 				kineticImpactSound="Impacts/KineticConcrete"
 				kineticImpactSoundCount="5"
 				explosionsBone="HQBone"
-				scale="0.7 0.7 0.7"/>
+				scale="16 16 16"/>
 	</model>
 	<weapons>
 		<weapon name="CombiBolter" count="5">
