@@ -62,85 +62,6 @@
 				<action animation="Units/Neutral/PoxwalkerMove" sound="Units/Tyranids/InfantryMove" soundCount="4"/>
 			</model>
 		</move>
-		<genericUnitAbility name="ChaosSpaceMarines/CultistSacrifice">
-			<model>
-			
-			</model>
-			<beginTargets>
-				<target rangeMax="1">
-					<conditions>
-						<unit>
-							<allied/>
-							<type name="ChaosDaemons_MT/Headquarters"/>
-						</unit>
-					</conditions>
-					<areas>
-						<area affects="City">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="ChaosSpaceMarines/CultistSacrifice" duration="10"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</target>
-			</beginTargets>
-			<endTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<removeUnit/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</endTargets>
-		</genericUnitAbility>
-		<constructNoctilithCrown icon="Units/ChaosSpaceMarines/NoctilithCrown" requiredUpgrade="ChaosDaemons_MT/NoctilithCrown" cooldown="10">
-			<model>
-		
-			</model>
-			<modifiers>
-				<modifier visible="0">
-					<effects>
-						<energyCost base="20"/>
-						<oreCost base="20"/>
-					</effects>
-				</modifier>
-			</modifiers>
-			<beginTargets>
-				<target rangeMax="1">
-					<conditions>
-						<tile>
-							<noFeatureCategory name="Resource"/>
-							<noFeatureCategory name="WireWeed"/>
-							<land/>
-							<noEnemyCity/>
-							<noUnit/>
-							<noFeature name="GravityWaves"/>
-						</tile>
-					</conditions>
-					<areas>
-						<area affects="Tile">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addUnit name="ChaosDaemons_MT/NoctilithCrown"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</target>
-			</beginTargets>
-		</constructNoctilithCrown>
 		<genericUnitAbility name="ChaosSpaceMarines/SkullsquirmBlight" passive="1">
 			<beginTargets>
 				<selfTarget>
@@ -416,5 +337,6 @@
 		<trait name="ChaosSpaceMarines/LeaderInRange"/>
 		<trait name="ChaosDaemons_MT/Nurgle"/>
 		<trait name="Regeneration"/>
+		<trait name="ChaosDaemons_MT/DaemonicResilience" requiredUpgrade="ChaosDaemons_MT/ExtraInfantryArmour"/>
 	</traits>
 </unit>
