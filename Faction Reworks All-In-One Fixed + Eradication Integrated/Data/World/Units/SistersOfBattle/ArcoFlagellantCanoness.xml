@@ -23,14 +23,14 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="0"/> <!-- %armor base armor=- -->
-				<hitpointsMax base="2.0"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
-				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->
+				<hitpointsMax base="1.8"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
+				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=5 -->
 				<meleeAttacks base="1"/>
-				<strengthDamage base="2"/> <!-- %strengthDamage base strength=5 -->
+				<strengthDamage base="1"/> <!-- %strengthDamage base strength=5 -->
 				<moraleMax base="8"/> <!-- %moraleMax base leadership=7 -->
-				<movementMax base="3"/>
+				<movementMax base="4"/>
 				<productionCost base="30.0"/> <!-- %productionCost base tier=5 factor=1 -->
-				<requisitionsUpkeep base="1.5"/> <!-- %requisitionsUpkeep base tier=5 factor=1 -->
+				<requisitionsUpkeep base="1.0"/> <!-- %requisitionsUpkeep base tier=5 factor=1 -->
 				<requisitionsCost base="30.0"/> <!-- %requisitionsCost base tier=5 factor=1 -->
 				<rangedAccuracy base="2"/> <!-- %rangedAccuracy base ballisticSkill=1 -->
 			</effects>
