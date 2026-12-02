@@ -3,7 +3,7 @@
 	<model>
 		<unit mesh="Units/Reinforcements_MT/FleshHound"
 				material="Units/Reinforcements_MT/FleshHound"
-				scale="30 30 30"
+				scale="26 26 26"
 				idleAnimation="Units/Reinforcements_MT/FleshHound/FleshHoundIdle"
 				idleAnimationCount="1"
 				idleContinuously="1"
@@ -28,7 +28,7 @@
 				<oreUpkeep base="0.75"/>
 				<energyCost base="14.93333333"/>
 				<oreCost base="14.93333333"/>
-				<hitpointsMax base="3.333333333333333"/>
+				<hitpointsMax base="2.666666666666667"/>
 				<meleeAccuracy base="6"/>
 				<meleeAttacks base="2"/>
 
