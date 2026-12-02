@@ -11,7 +11,7 @@
 				bloodBone="wb_spine_1"
 				walker="1"/>
 	</model>
-	<group size="8" rowSize="4" memberDeltaX="90" memberDeltaY="50"/>
+	<group size="6" rowSize="3" memberDeltaX="90" memberDeltaY="50"/>
 	<weapons>
 		<weapon name="CloseCombatWeapon">
 			<model>
@@ -23,19 +23,19 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="0"/>
-				<foodUpkeep base="0.5"/>
-				<oreUpkeep base="0.5"/>
-				<foodCost base="10"/>
-				<oreCost base="10"/>
-				<hitpointsMax base="2.0"/>
+				<armor base="4"/>
+				<energyUpkeep base="0.75"/>
+				<oreUpkeep base="0.75"/>
+				<energyCost base="14.93333333"/>
+				<oreCost base="14.93333333"/>
+				<hitpointsMax base="3.333333333333333"/>
 				<meleeAccuracy base="6"/>
 				<meleeAttacks base="2"/>
 
 				<moraleMax base="4"/>
 				<movementMax base="5"/>
-				<productionCost base="24.0"/>
-				<strengthDamage base="1"/>
+				<productionCost base="30"/>
+				<strengthDamage base="1.25"/>
 			</effects>
 		</modifier>
 	</modifiers>
