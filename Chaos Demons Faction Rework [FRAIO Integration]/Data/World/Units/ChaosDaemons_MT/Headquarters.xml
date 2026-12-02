@@ -14,21 +14,12 @@
 	<weapons>
 		<weapon name="CombiBolter" count="5">
 			<model>
-				<projectileWeapon mesh="Weapons/AstraMilitarum/HeadquartersLasguns"
-						material="Buildings/ChaosSpaceMarines/Buildings"
-						bone="HQBone"
-						fireInterval="0.1"
-						muzzleBone=".Muzzle"
-						muzzleCount="5"/>
+				<projectileWeapon muzzleBone="HQBone" fireInterval="0.1"/>
 			</model>
 		</weapon>
 		<weapon name="BattleCannon" count="1">
 			<model>
-				<projectileWeapon mesh="Weapons/AstraMilitarum/HeadquartersKrakMissileLaunchers"
-						material="Buildings/ChaosSpaceMarines/Buildings"
-						bone="HQBone"
-						fireInterval="1.0"
-						muzzleBone=".Muzzle0"/>
+				<projectileWeapon muzzleBone="HQBone" fireInterval="1.0"/>
 			</model>
 		</weapon>
 	</weapons>
