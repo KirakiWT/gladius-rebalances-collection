@@ -37,8 +37,11 @@
 		</scaleAffector>
 		<rotationAffector particleOrigin="1">
 			<rotations>
-				<rotation value="0 1 0 105" progress="0.0"/>
-				<rotation value="0 1 0 105" progress="1.0"/>
+				<rotation value="0 0 1 0" progress="0.0"/>
+				<rotation value="0 0 1 -90" progress="0.25"/>
+				<rotation value="0 0 1 -180" progress="0.5"/>
+				<rotation value="0 0 1 -270" progress="0.75"/>
+				<rotation value="0 0 1 -360" progress="1.0"/>
 			</rotations>
 		</rotationAffector>
 	</affectors>
