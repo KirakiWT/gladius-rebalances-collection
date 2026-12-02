@@ -9,7 +9,14 @@
 				kineticImpactSound="Impacts/KineticConcrete"
 				kineticImpactSoundCount="5"
 				explosionsBone="HQBone"
-				scale="16 16 16"/>
+				scale="16 16 16">
+			<effects>
+				<effect blueprint="Effects/ChaosDaemons_MT/CityWarpGate"
+						position="0 0 64"
+						rotation="0 0 1 45"
+						bone="HQBone"/>
+			</effects>
+		</structureUnit>
 	</model>
 	<weapons>
 		<weapon name="CombiBolter" count="5">
