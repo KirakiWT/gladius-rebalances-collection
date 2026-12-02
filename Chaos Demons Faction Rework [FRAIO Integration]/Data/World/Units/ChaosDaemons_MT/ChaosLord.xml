@@ -12,9 +12,15 @@
 				walker="1"/>
 	</model>
 	<weapons>
-		<weapon name="ChaosDaemons_MT/Chainsword" slotName="Chainsword">
+		<weapon name="ThunderHammer" slotName="ThunderHammer">
 			<model>
-				<weapon fireInterval="10"/>
+				<powerWeapon mesh="Weapons/ChaosSpaceMarines/ChaosLordHammer"
+						material="Units/ChaosSpaceMarines/ChaosLord"
+						bone="Bone007"
+						fireInterval="1"
+						effectBlueprint="Effects/ChaosPowerWeapon"
+						effectBoundingVolume="Blade"
+						effectBone="Bone018"/>
 			</model>
 		</weapon>
 		<weapon name="PlasmaPistol">
@@ -136,10 +142,10 @@
 			</beginTargets>
 		</quantumShielding>
 		<useWeapon cooldown="3"
-				icon="Weapons/Chainsword"
+				icon="Weapons/ThunderHammer"
 				rank="-1"
 				rankMax="2"
-				weaponSlotName="Chainsword">
+				weaponSlotName="ThunderHammer">
 			<modifiers>
 				<modifier>
 					<effects>
