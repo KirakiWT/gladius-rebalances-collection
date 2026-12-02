@@ -31,17 +31,14 @@
 		</colorAffector>
 		<scaleAffector>
 			<scales>
-				<scale value="1.1 1.1" progress="0.0"/>
+				<scale value="1.8 1.8" progress="0.0"/>
 				<scale value="0.001 0.001" progress="1.0"/>
 			</scales>
 		</scaleAffector>
 		<rotationAffector particleOrigin="1">
 			<rotations>
-				<rotation value="0 0 1 0" progress="0.0"/>
-				<rotation value="0 0 1 -90" progress="0.25"/>
-				<rotation value="0 0 1 -180" progress="0.5"/>
-				<rotation value="0 0 1 -270" progress="0.75"/>
-				<rotation value="0 0 1 -360" progress="1.0"/>
+				<rotation value="1 0 0 30" progress="0.0"/>
+				<rotation value="1 0 0 30" progress="1.0"/>
 			</rotations>
 		</rotationAffector>
 	</affectors>
