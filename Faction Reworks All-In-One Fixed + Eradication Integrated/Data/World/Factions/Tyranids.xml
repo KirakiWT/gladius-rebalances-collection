@@ -803,6 +803,43 @@
 		</installSupportSystem>
 
 
+		<genericPlayerAbility cooldown="5" name="Tyranids/BroodCall" icon="Units/Tyranids/Genestealer" costScalesWithPace="0">
+			<model>
+				<action sound="Actions/ConvertWildlife"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="30"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1">
+					<conditions>
+						<player>
+							<faction name="Neutral"/>
+						</player>
+						<unit>
+							<enemy/>
+							<noTrait name="Enslaved"/>
+							<type name="Neutral/NeophyteHybrid"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<changePlayer/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericPlayerAbility>
 </actions>
 	<startingUnits>
 		<unit type="Tyranids/Malanthrope"/>
