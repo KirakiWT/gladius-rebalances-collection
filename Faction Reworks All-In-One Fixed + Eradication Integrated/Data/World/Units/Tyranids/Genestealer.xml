@@ -88,6 +88,43 @@
 				</modifier>
 			</modifiers>
 		</subterraneanAssault>
+		<genericUnitAbility cooldown="5" name="Tyranids/BroodCall" icon="Units/Tyranids/Genestealer" requiredActionPoints="1" consumedActionPoints="1">
+			<model>
+				<action sound="Actions/ConvertWildlife"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="25"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="3">
+					<conditions>
+						<player>
+							<faction name="Neutral"/>
+						</player>
+						<unit>
+							<enemy/>
+							<noTrait name="Enslaved"/>
+							<type name="Neutral/NeophyteHybrid"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<changePlayer/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 	</actions>
 	<traits>
 		<trait name="ExtraInfantryArmour" requiredUpgrade="Tyranids/ExtraInfantryArmour"/>
