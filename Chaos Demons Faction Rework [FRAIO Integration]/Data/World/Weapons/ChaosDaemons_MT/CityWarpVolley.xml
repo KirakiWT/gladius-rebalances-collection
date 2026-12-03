@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <weapon icon="Weapons/DeathRay">
 	<model>
-		<projectileWeapon fireSound="Weapons/BioPlasmicCannon"
+		<beamWeapon beamsBlueprint="Effects/Reinforcements_MT/BoltOfChange"
+				beamsEmitterBlueprint="Effects/MoltenBeamEmitter"
+				fireInterval="0.1"
+				fireSound="Weapons/MoltenBeam"
 				fireSoundCount="3"
-				muzzleFlashesBlueprint="Effects/BioPlasmaMuzzleFlashes"
-				muzzleFlashesEmitterBlueprint="Effects/StranglethornMuzzleFlashesEmitter"
-				projectilesBlueprint="Effects/BioPlasmaProjectiles"
-				projectilesEmitterBlueprint="Effects/StranglethornProjectilesEmitter"
-				explosionsBlueprint="Effects/BioPlasmaExplosions"
-				explosionsEmitterBlueprint="Effects/NecronExplosionsEmitter"/>
+				effectFaceWeight="1"
+				muzzleFlashesBlueprint=""/>
 	</model>
 	<modifiers>
 		<modifier>
