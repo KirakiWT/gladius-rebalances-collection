@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Weapons/DeathRay">
+	<model>
+		<projectileWeapon fireSound="Weapons/BioPlasmicCannon"
+				fireSoundCount="3"
+				muzzleFlashesBlueprint="Effects/BioPlasmaMuzzleFlashes"
+				muzzleFlashesEmitterBlueprint="Effects/StranglethornMuzzleFlashesEmitter"
+				directionalMuzzleFlashesBlueprint="Effects/BioPlasmaDirectionalMuzzleFlashes"
+				directionalMuzzleFlashesEmitterBlueprint="Effects/StranglethornDirectionalMuzzleFlashesEmitter"
+				projectilesBlueprint="Effects/BioPlasmaProjectiles"
+				projectilesEmitterBlueprint="Effects/StranglethornProjectilesEmitter"
+				explosionsBlueprint="Effects/BioPlasmaExplosions"
+				explosionsEmitterBlueprint="Effects/NecronExplosionsEmitter"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="1"/>
+				<rangedArmorPenetration add="1"/>
+				<rangedDamage add="1.5"/>
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<target rangeMax="2"/>
+	<traits>
+		<trait name="AstraMilitarum/BoltDamage" requiredUpgrade="AstraMilitarum/BoltDamage"/>
+		<trait name="ChaosSpaceMarines/BoltDamage" requiredUpgrade="ChaosSpaceMarines/BoltDamage"/>
+		<trait name="SistersOfBattle/AssaultWeaponBonus" requiredUpgrade="SistersOfBattle/AssaultWeaponBonus"/>
+		<trait name="SpaceMarines/BoltDamage" requiredUpgrade="SpaceMarines/BoltDamage"/>
+		<trait name="BoltWeapon"/>
+		<trait name="RapidFire"/>
+		<trait name="TwinLinked"/>
+		<trait name="ChaosSpaceMarines/BoltDamage" requiredUpgrade="ChaosDaemons_MT/BoltDamage"/>
+	</traits>
+</weapon>

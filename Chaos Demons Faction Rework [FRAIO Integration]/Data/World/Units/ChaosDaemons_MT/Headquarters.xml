@@ -19,14 +19,14 @@
 		</structureUnit>
 	</model>
 	<weapons>
-		<weapon name="CombiBolter" count="5">
+		<weapon name="ChaosDaemons_MT/CityWarpVolley" count="5">
 			<model>
 				<projectileWeapon muzzleBone="HQBone" fireInterval="0.1"/>
 			</model>
 		</weapon>
-		<weapon name="BattleCannon" count="1">
+		<weapon name="ChaosDaemons_MT/CityWarpBeam" count="1">
 			<model>
-				<projectileWeapon muzzleBone="HQBone" fireInterval="1.0"/>
+				<beamWeapon muzzleBone="HQBone" fireInterval="1.0"/>
 			</model>
 		</weapon>
 	</weapons>

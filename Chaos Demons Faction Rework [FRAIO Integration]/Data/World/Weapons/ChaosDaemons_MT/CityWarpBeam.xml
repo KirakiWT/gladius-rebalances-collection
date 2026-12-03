@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Weapons/MoltenBeam">
+	<model>
+		<beamWeapon beamsBlueprint="Effects/Reinforcements_MT/BoltOfChange"
+				beamsEmitterBlueprint="Effects/MoltenBeamEmitter"
+				fireInterval="1.0"
+				fireSound="Weapons/MoltenBeam"
+				fireSoundCount="3"
+				effectFaceWeight="1"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="1"/>
+				<rangedArmorPenetration add="4"/>
+				<rangedDamage add="6"/>
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<target rangeMax="3"/>
+	<traits>
+		<trait name="AstraMilitarum/BlastDamage" requiredUpgrade="AstraMilitarum/BlastDamage"/>
+		<trait name="ChaosSpaceMarines/BlastDamage" requiredUpgrade="ChaosSpaceMarines/BlastDamage"/>
+		<trait name="SpaceMarines/BlastDamage" requiredUpgrade="SpaceMarines/BlastDamage"/>
+		<trait name="LargeBlast"/>
+		<trait name="Ordnance"/>
+		<trait name="ChaosSpaceMarines/BlastDamage" requiredUpgrade="ChaosDaemons_MT/BlastDamage"/>
+	</traits>
+</weapon>
