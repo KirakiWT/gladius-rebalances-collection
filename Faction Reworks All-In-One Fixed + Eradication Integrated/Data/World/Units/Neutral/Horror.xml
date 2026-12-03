@@ -75,32 +75,6 @@
 				<action animation="Units/Neutral/HorrorMove"/>
 			</model>
 		</move>
-		<quantumShielding cooldown="2"
-				name="Neutral/ScintillatingLegionShield"
-				icon="Actions/Necrons/QuantumShielding"
-				passive="1"
-				useConditionsForVisiblity="1">
-			<perTurnProcessUseConditions>
-				<unit>
-					<damagedThisTurn/>
-				</unit>
-			</perTurnProcessUseConditions>
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="Neutral/ScintillatingLegionShield"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</quantumShielding>
 		<genericUnitAbility name="Neutral/SplitHorrors" passive="1" icon="Units/Neutral/Horror">
 			<beginTargets>
 				<selfTarget>
