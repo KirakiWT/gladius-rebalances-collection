@@ -11,12 +11,10 @@
 
 ## Пассивные способности
 
-- Пассивный `genericUnitAbility` без эффектов в оригинале сохраняет `beginTargets/selfTarget/areas` с пустым `areas`. Пример отключён и скрыт [ОБРАЗЕЦ] `V:Units/Necrons/TriarchStalker.xml:149`.
-- Отображение включённой пассивной подсказки с пустым `areas` требует отдельной проверки в игре [НЕ ПРОВЕРЕНО].
 - `passive="1"` — применяется без нажатия [ОБРАЗЕЦ: `V:Units/Tyranids/Zoanthrope.xml:88`: `genericUnitAbility` → `beginTargets/selfTarget/areas/area` → `addTrait`].
-- Условия запуска по ходу — `perTurnProcessUseConditions`, носитель — `quantumShielding` [ОБРАЗЕЦ: `A:Units/ChaosSpaceMarines/KhorneBerzerker.xml:122`].
-- Пассивка в конце хода с `cooldown="1"` срабатывала раз в два хода; без `cooldown` — только при перемещении; `cooldown add="-1"` и `notMovedThisTurn` не помогли [ТЕСТ]. Способа «каждый ход» не найдено; не обещать.
-- Записи об обновлениях говорят о пассивках, «выходящих из перезарядки» [ВИКИ]; связь срабатывания пассивки с перезарядкой — вывод [НЕ ПРОВЕРЕНО].
+- Пассивка без эффектов сохраняет `beginTargets/selfTarget` с пустым `areas` (образец отключён и скрыт) [ОБРАЗЕЦ] `V:Units/Necrons/TriarchStalker.xml:149`; включённая подсказка с пустым `areas` [НЕ ПРОВЕРЕНО].
+- Запуск по ходу — `quantumShielding` с `perTurnProcessUseConditions` [ОБРАЗЕЦ: `A:Units/ChaosSpaceMarines/KhorneBerzerker.xml:122`]. Срабатывания «каждый ход» не найдено — не обещать (`14`).
+- Связь срабатывания пассивки с «выходом из перезарядки» из записей об обновлениях [ВИКИ] — вывод [НЕ ПРОВЕРЕНО].
 
 ## Перезарядка
 
@@ -28,7 +26,6 @@
 
 ## Движковые типы
 
-- `jumpPack`, `daJump`, `webwayTravel`, `dimensionalCorridor`, `warpJumpGenerator` — встроенные перемещения. Фильтр цели `warpJumpGenerator` не ограничивал выбор клеток [ТЕСТ]; `dimensionalCorridor` работал с точкой назначения, помеченной трейтом [ТЕСТ].
-- `useWeapon` выбирает цели-противники, пустую клетку не принимает [ТЕСТ].
+- `jumpPack`, `daJump`, `webwayTravel`, `dimensionalCorridor`, `warpJumpGenerator` — встроенные перемещения; фильтры целей и дальности движок может не соблюдать [ТЕСТ] (`14`).
 - `target sighted="0"` — цель не требует видимости [ВИКИ].
-- `genericUnitAbility` в зданиях, городах и фракциях в V/A не встречается [ОБРАЗЕЦ].
+- `genericUnitAbility` в зданиях, городах и фракциях V/A не встречается [ОБРАЗЕЦ].

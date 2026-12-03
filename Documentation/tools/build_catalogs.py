@@ -7,7 +7,6 @@
 Файлы 08..13 вручную не править: менять gloss.json (по прямому указанию пользователя) и пересобирать.
 """
 import collections
-import datetime
 import functools
 import json
 import os
@@ -27,12 +26,7 @@ PFX = {
 }
 CENSUS = 'VAD'  # источники, по которым строится перепись
 GL = json.load(open(os.path.join(HERE, 'gloss.json'), encoding='utf-8'))
-LEG = ("Колонка «Где»: V — оригинал игры, A — AllInOne, D — Chaos Demons Rework; `·` — нет в этом источнике. "
-       "Число в скобках у атрибута — сколько раз он встречается. Примеры: `V:`/`A:`/`D:` + путь внутри `World/` "
-       "соответствующего пакета + номер строки. Если путь или строка изменились, ищите тег в указанном XML-контексте. "
-       "Образцами правильности служат только V и A. Метки в «Назначении» — по `../DOC_RULES.md`, §2.")
-COVERAGE = ('Учитываются только файлы `.xml` под `World/` в V+A+D, которые разбирает строгий парсер. '
-            'Файлы `.xml.ext` и ошибки разбора в подсчёт не входят.')
+LEG = 'Легенда и пути слоёв — `README.md` этой папки.'
 
 
 def head():
@@ -44,8 +38,7 @@ def head():
 
 
 def banner(name):
-    return (f"> Сгенерировано `Documentation/tools/build_catalogs.py` ({datetime.date.today().isoformat()}, HEAD `{head()}`). "
-            f"Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.\n")
+    return f"> Сгенерировано `tools/build_catalogs.py` (HEAD `{head()}`), вручную не править. {LEG}\n"
 
 
 def xml_files(base):
@@ -107,7 +100,7 @@ def where(d):
 
 def attrs(d, limit=9):
     items = sorted(d['attrs'].items(), key=lambda x: (-sum(x[1].values()), x[0]))
-    s = ', '.join(f"{a}({sum(v.values())})" for a, v in items[:limit])
+    s = ', '.join(a for a, _ in items[:limit])
     if len(items) > limit:
         s += f", +{len(items) - limit}"
     return s or '—'
@@ -193,11 +186,8 @@ def write(name, text):
 def main():
     allt, eff, cond, act, roots, by_root = census()
     # 08 эффекты
-    out = ['# Каталог эффектов (`<effects>`)', '', banner('08'), LEG, COVERAGE, '',
-           'Все теги — прямые дети `<effects>`. Группа — условная (для поиска), не из игры. Колонка «Назначение» заполнена '
-           'только там, где смысл подтверждён; «—» значит: описание следует только из названия, поведение не проверялось.', '',
-           'Атрибуты значения числовых эффектов: `base`, `add`, `mul`, `set` (устарел, см. `02_modifiers_effects.md`), `min`, `max`, '
-           'пары `addMin/addMax`, `mulMin/mulMax`, `minMin/minMax` (ранги).', '']
+    out = ['# Каталог эффектов (`<effects>`)', '', banner('08'),
+           'Прямые дети `<effects>`; группы условные. Атрибуты значений — `02_modifiers_effects.md`.', '']
     rows = sorted(eff.items(), key=lambda x: (-sum(x[1]['n'].values()), x[0]))
     for g in ['Действие', 'Боевые и прочие параметры', 'Стоимость/содержание', 'Экономика/город', 'Оценка ИИ']:
         out += [f'## {g}', '', '| Тег | Атрибуты | Где | Всего | Назначение | Пример |', '|---|---|---|---:|---|---|']
@@ -207,7 +197,7 @@ def main():
         out.append('')
     write('08_effects_catalog.md', '\n'.join(out))
     # 09 условия
-    out = ['# Каталог условий (`<conditions>`)', '', banner('09'), LEG, COVERAGE, '',
+    out = ['# Каталог условий (`<conditions>`)', '', banner('09'),
            'Запись `unit/allied` = тег `<allied/>` внутри `<unit>` внутри `<conditions>`.', '',
            '| Условие | Атрибуты | Дочерние | Где | Всего | Назначение | Пример |', '|---|---|---|---|---:|---|---|']
     for t, d in sorted(cond.items()):
@@ -215,11 +205,9 @@ def main():
         out.append(f"| `{t}` | {attrs(d)} | {kids} | {where(d)} | {sum(d['n'].values())} | {GL['cond'].get(t, '—')} | {ex(d, 'conditions', *t.split('/'))} |")
     write('09_conditions_catalog.md', '\n'.join(out))
     # 10 действия
-    out = ['# Каталог типов действий (`<actions>`)', '', banner('10'), LEG, COVERAGE, '',
-           'Тег — тип действия; его логика заложена в движок, XML задаёт параметры. Для нового поведения использовать существующий '
-           'тип действия с образцом (V/A), а не придумывать тип.', '',
+    out = ['# Каталог типов действий (`<actions>`)', '', banner('10'),
            '## По корням (кроме `unit`)', '',
-           'Где встречаются типы действий в зданиях, городах, фракциях и предметах. Тип без образца в нужном корне — «нет образца».', '']
+           'Тип без образца в нужном корне — «нет образца».', '']
     for root in ['building', 'city', 'faction', 'item']:
         items = sorted(by_root[root].items(), key=lambda x: (-sum(x[1].values()), x[0]))
         out.append(f"- **`{root}`**: " + ', '.join(f"`{t}` ({''.join(k for k in CENSUS if k in c)})" for t, c in items))
@@ -229,9 +217,8 @@ def main():
         out.append(f"| `{t}` | {attrs(d, 8)} | {kids} | {where(d)} | {sum(d['n'].values())} | {GL['act'].get(t, '—')} | {ex(d, 'actions', t)} |")
     write('10_actions_catalog.md', '\n'.join(out))
     # 11 контейнеры
-    out = ['# Каталог контейнеров и событий', '', banner('11'), LEG, COVERAGE, '',
-           'Контейнер — тег, внутри которого лежат `<modifier>`, `<area>`, цели или условия. «Назначение» — выводы из названия и '
-           'примеров; фактический момент срабатывания событий (`on…`) в репозитории не подтверждён, кроме отмеченных случаев.', '',
+    out = ['# Каталог контейнеров и событий', '', banner('11'),
+           'Момент срабатывания событий (`on…`) не подтверждён, кроме отмеченного.', '',
            '| Контейнер | Родитель | Внутри | Атрибуты | Где | Всего | Назначение | Пример |', '|---|---|---|---|---|---:|---|---|']
     for t, note in GL['cont'].items():
         d = allt.get(t)
@@ -242,9 +229,8 @@ def main():
         out.append(f"| `{t}` | {par} | {kids} | {attrs(d)} | {where(d)} | {sum(d['n'].values())} | {note} | {ex(d, t)} |")
     write('11_containers_catalog.md', '\n'.join(out))
     # 12 корневые типы
-    out = ['# Корневые типы объектов: атрибуты и блоки', '', banner('12'), COVERAGE,
-           'Учтены корневые атрибуты и прямые дочерние блоки с числом вхождений. '
-           'Назначение блоков — в `01_file_types.md`, `06`, `07`.', '',
+    out = ['# Корневые типы объектов: атрибуты и блоки', '', banner('12'),
+           'В скобках — число вхождений. Назначение блоков — `01`, `06`, `07`.', '',
            '| Корень | Файлов | Атрибуты корня | Дочерние блоки |', '|---|---:|---|---|']
     for t in ['unit', 'weapon', 'trait', 'building', 'city', 'faction', 'feature', 'upgrade', 'item', 'unitTypeManager']:
         d = roots.get(t)
@@ -256,8 +242,7 @@ def main():
     write('12_object_types_catalog.md', '\n'.join(out))
     # 13 указатель образцов
     out = ['# Указатель образцов: задача → где смотреть', '', banner('13'),
-           'Путь и номер строки могут измениться после правок. Ищите пример по фрагменту из колонки «Что искать». '
-           'Образцами правильности считаются только `V` и `A`; `D` и `S` показывают состояние модов, но не доказывают конструкцию.', '',
+           'Если строка сместилась, искать по колонке «Что искать».', '',
            '| Нужно | Что искать | Образец |', '|---|---|---|']
     for title, key, rel, needle in GL['examples']:
         p = os.path.join(ROOT, PFX[key], rel)
@@ -271,8 +256,6 @@ def main():
         else:
             example = f'ФАЙЛ НЕ НАЙДЕН `{key}:{rel}`'
         out.append(f'| {title} | `{needle}` | {example} |')
-    out += ['', 'Обозначения: `V` — `ORIGINAL VANILLA FILES/World/`; `A` — `Faction Reworks All-In-One Fixed + Eradication Integrated/Data/World/`; '
-            '`D` — `Chaos Demons Faction Rework [FRAIO Integration]/Data/World/`; `S` — `Faction Reworks - Suppressive Neutrals Addon/Data/World/`.']
     write('13_examples_index.md', '\n'.join(out))
     print('готово: 08..13')
 

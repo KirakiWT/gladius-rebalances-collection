@@ -1,49 +1,11 @@
 # Контекст репозитория
 
-> Историческая справка от 21 ноября 2026 года. Приведённые ниже данные относятся к прежнему пакету демонов. Рабочие пакеты перечислены в [карте репозитория](./Documentation/PROJECT_MAP.md).
-
-## Источник истины и границы изменений
-
-- Реализация механик и числовые параметры подтверждаются XML соответствующего пакета.
-- XML разрешено читать для аудита и сверки, но не изменять. Изменения в рамках документальной поддержки ограничены файлами `.md` и `.txt`.
-- Старые заметки, аудиты, планы и описания намерений не являются доказательством текущего состояния.
-- Запись XML подтверждает наличие декларации в файле, но не всегда доказывает фактическое поведение движка. Для неоднозначных условий нужен игровой тест.
-- ORIGINAL VANILLA FILES используется только для сравнения с исходными файлами игры.
-
-## Папки репозитория
-
-### Faction Reworks All-In-One Fixed + Eradication Integrated
-
-Основной интегрированный мод и базовый ориентир баланса. Игровые определения находятся в дереве Data, в частности в Data/World. Детальная справка по отдельной части данных Necrons сохранена в [design_document.txt](Faction%20Reworks%20All-In-One%20Fixed%20%2B%20Eradication%20Integrated/design_document.txt).
-
-### Chaos Demons Faction [FRAIO Integration]
-
-Отдельный пакет контента фракции Chaos Daemons, рассчитанный на интеграцию поверх AIO и не предназначенный для автономной игры. AIO — обязательная основа; Chaos Daemons не является альтернативной заменой AIO. При этом он остаётся отдельной фракцией и не тождественен Chaos Space Marines внутри AIO. В Data/World находятся его faction-specific определения; локализация находится в Data/Core/Languages.
+> Историческая справка от 21 ноября 2026 года о прежнем пакете `Chaos Demons Faction [FRAIO Integration]`. Не описывает текущее состояние и не задаёт правил работы: они в [Documentation](./Documentation/README.md).
 
 Значения XML прежнего пакета:
 
-- Data/World/Factions/ChaosDaemons_MT.xml: фракция отмечена playable="1", имеет dlc="Supplement3"; стартовые ресурсы — 25 Energy, 25 Food, 25 Influence и 50 Ore.
-- Тот же файл задаёт стартовый состав: 1 ChaosCultist, 1 ChaosSpaceMarine и 1 Be'lakor.
-- Data/World/Buildings/ChaosDaemons_MT/Headquarters.xml: здание добавляет +17 Loyalty, +6 Energy, Food, Influence, Ore, Research и Population Limit.
-- В faction XML объявлены действия марок Khorne, Nurgle, Slaanesh и Tzeentch.
+- `Data/World/Factions/ChaosDaemons_MT.xml`: `playable="1"`, `dlc="Supplement3"`; стартовые ресурсы — 25 Energy, Food, Influence и 50 Ore; стартовый состав — ChaosCultist, ChaosSpaceMarine, Be'lakor; объявлены действия марок Khorne, Nurgle, Slaanesh, Tzeentch.
+- `Data/World/Buildings/ChaosDaemons_MT/Headquarters.xml`: +17 Loyalty, по +6 Energy, Food, Influence, Ore, Research, Population Limit.
+- Относительно AIO / Chaos Space Marines пять базовых ресурсных зданий совпадали по XML, Construction и Cult различались.
 
-На момент сравнения с AIO / Chaos Space Marines пять базовых ресурсных зданий совпадали по содержимому XML, а Construction и Cult различались. Пакет ссылался на общие сущности AIO.
-
-Актуальный Workshop ID указан в [корневом README](./README.md#chaos-daemons-current-xml-data).
-
-### ORIGINAL VANILLA FILES
-
-Справочная копия оригинальных данных игры. Не является рабочим модом и не должна использоваться для перезаписи интегрированных файлов.
-
-### Fallen Battle Sisters for Chaos
-
-Дополнение ведётся отдельно от баланса текущей коллекции.
-
-## Рабочие правила
-
-1. При описании конкретного значения указывать пакет и проверять соответствующий XML.
-2. Разделять Chaos Space Marines (в составе AIO) и отдельную фракцию Chaos Daemons.
-3. Не превращать старые гипотезы, предложения или результаты прошлых чатов в подтверждённые баги либо текущие механики.
-4. Не менять оригинальные справочные файлы ради исправления модов.
-5. XML читать можно; изменения вносить только в документацию `.md` и `.txt`.
-6. Документация должна оставаться компактной; подробности, не нужные для навигации или проверки XML, не дублировать.
+Справка по части данных Necrons в AIO — [design_document.txt](Faction%20Reworks%20All-In-One%20Fixed%20%2B%20Eradication%20Integrated/design_document.txt).

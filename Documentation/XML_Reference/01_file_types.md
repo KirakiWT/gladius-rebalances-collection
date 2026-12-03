@@ -24,7 +24,7 @@
 - Имя объекта — путь внутри папки без `.xml`: `Traits/Tyranids/SynapseLink.xml` → `Tyranids/SynapseLink`. Ссылки по имени: `<addTrait name="…"/>`, `<produceUnit unit="…"/>` [ОБРАЗЕЦ].
 - У способностей (`genericUnitAbility`, `useWeapon` и др.) своих файлов нет: имя задаёт `name` в `<actions>` юнита и служит ключом локализации [ОБРАЗЕЦ: `V:Units/Tyranids/Zoanthrope.xml:88`].
 - `requiredUpgrade="Имя"` на элементе — элемент работает при изученной технологии [ОБРАЗЕЦ: `V:Buildings/Tau/Aircraft.xml:36`].
-- Ссылка на несуществующий объект — частая причина вылета: перед удалением объекта искать все ссылки на его имя по всем слоям (процедура).
+- Ссылка на несуществующий объект — частая причина вылета.
 
 ## Расширение `.xml.ext`
 
@@ -44,5 +44,5 @@
 ## Расположение и состав мода
 
 - Мод лежит в `Documents/Proxy Studios/Gladius/Mods/<мод>/Data/` (Linux: `~/.config/Proxy Studios/Gladius/Mods/<мод>/Data/`); файлы, заменяющие оригинал, повторяют его иерархию [ВИКИ].
-- Состав `Data`: `Audio`, `Cinematics`, `Core` (тексты), `GUI`, `Scene`, `Video` (иконки, текстуры, модели, анимации), `World` [ВИКИ]. В `Video` не входить и модели не менять.
+- Состав `Data`: `Audio`, `Cinematics`, `Core` (тексты), `GUI`, `Scene`, `Video` (иконки, текстуры, модели, анимации), `World` [ВИКИ].
 - `Preview.png`/`.jpg` — миниатюра (до 1 МБ); `SteamID.txt` появляется после загрузки в Мастерскую [ВИКИ].

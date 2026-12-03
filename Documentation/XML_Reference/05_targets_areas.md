@@ -10,7 +10,7 @@
 
 ## Атрибуты `target`
 
-`rangeMax`, `rangeMin`, `range`, `lineOfSight`, `sighted="0"` (цель не требует видимости [ВИКИ]); внутри — `conditions` (фильтр цели) и `areas` [ОБРАЗЕЦ]. Значения и частоты — `12_object_types_catalog.md`, `10_actions_catalog.md`.
+`rangeMax`, `rangeMin`, `range`, `lineOfSight`, `sighted`; внутри — `conditions` (фильтр цели) и `areas` [ОБРАЗЕЦ]. Значения и частоты — `12_object_types_catalog.md`, `10_actions_catalog.md`.
 
 ## Области (`areas/area`)
 
@@ -36,5 +36,4 @@
 ## Практика
 
 - Аура юнитов: `affects="Unit"` и `addTrait`; территория: `affects="Tile"` и `addFeature`/`removeFeature` [ОБРАЗЕЦ].
-- Эффект уровня `Tile`, требующий юнита, на пустой клетке закончился вылетом [ТЕСТ]; причина [НЕ ПРОВЕРЕНО]. Ограничивать условиями на юнита или выбирать `affects="Unit"` (процедура).
-- Фильтры дальности у прыжков движок мог игнорировать [ТЕСТ].
+- Эффект, требующий юнита, не должен попадать на пустую клетку: условия на юнита или `affects="Unit"`; вылет — `14`.

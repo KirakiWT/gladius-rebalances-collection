@@ -1,41 +1,26 @@
 # PROJECT_MAP — карта репозитория
 
-> Назначение: структура репозитория, слои, границы работ и где что искать. Правка — только по `DOC_RULES.md`.
+> Назначение: структура репозитория, слои, где что искать. Правка — только по `DOC_RULES.md`.
 
-Репозиторий: `KirakiWT/gladius-rebalances-collection`, ветка `main`. Актуальность — отметка в `README.md`.
+Репозиторий: `KirakiWT/gladius-rebalances-collection`, ветка `main`.
 
 ## Папки
 
 | Папка | Роль |
 |---|---|
-| `ORIGINAL VANILLA FILES` | копия оригинальных данных игры; только чтение, эталон для сравнения |
-| `Faction Reworks All-In-One Fixed + Eradication Integrated` | базовый интегрированный мод (AIO); образцы правильного XML и ориентир баланса |
-| `Chaos Demons Faction Rework [FRAIO Integration]` | актуальный мод фракции демонов Хаоса поверх AIO; рабочий мод проекта |
+| `ORIGINAL VANILLA FILES` | оригинальные данные игры (`V`); только чтение |
+| `Faction Reworks All-In-One Fixed + Eradication Integrated` | базовый мод AIO (`A`): образцы и ориентир баланса |
+| `Chaos Demons Faction Rework [FRAIO Integration]` | рабочий мод демонов Хаоса поверх AIO (`D`) |
 | `Chaos Demons Faction [FRAIO Integration]` | устаревший пакет демонов: не менять |
-| `Fallen Battle Sisters for Chaos` | дополнение (отдельная работа); не трогать, пока задача его не называет |
-| `Faction Reworks - Suppressive Neutrals Addon`, `NeutralsPackReference` | нейтралы и справочник по ним |
-| `Documentation` | эта документация (правила — `DOC_RULES.md`) |
-| `README.md` | общий README репозитория |
-| `PROJECT_CONTEXT.md` | историческая справка о старом пакете демонов |
+| `Chaos Demons Faction ORIGINAL REF`, `*IMPORT*`, `*Waiting To Import` | референс и заготовки импорта: не трогать, пока задача не называет |
+| `Fallen Battle Sisters for Chaos` | отдельная работа: не трогать, пока задача не называет |
+| `Faction Reworks - Suppressive Neutrals Addon` (`S`), `NeutralsPackReference` | нейтралы и справочник по ним |
+| `Documentation` | эта документация |
+| `README.md`, `PROJECT_CONTEXT.md` | общий README и историческая справка |
 
-## Структура мода
+## Структура мода и слои
 
-`Мод/Data/{Core,World,Video,Scene,Audio}`, `Preview.jpg`, `SteamID.txt`. `World` — игровые объекты (`Units`, `Weapons`, `Traits`, `Upgrades`, `Buildings`, `Cities`, `Factions`, `Features`). `Core/Languages/<Язык>` — тексты. `Video` — ресурсы, не менять.
-
-## Слои и порядок
-
-Игра загружает оригинал, поверх — моды. Файл `*.xml.ext` дополняет базовый файл с тем же именем, не заменяя его (см. `XML_Reference/01_file_types.md`). Демоны Хаоса — отдельная фракция, а не замена AIO и не равна Chaos Space Marines из AIO.
-
-## Где что искать
-
-| Нужно | Смотреть |
-|---|---|
-| как устроен тег, где образец | `XML_Reference/` (начиная с `README.md`) |
-| исходное значение или структура | `ORIGINAL VANILLA FILES/World/...` |
-| правильный образец механики | AIO, затем оригинал |
-| текущее состояние рабочего мода | `Chaos Demons Faction Rework .../Data/World/...` |
-| тексты | `.../Data/Core/Languages/English` и `Russian` |
-
-## Правила имён
-
-Имя объекта — путь без `.xml` (`ChaosSpaceMarines/BloodRage`). Ссылки идут по имени; опечатка в имени — частая причина вылета. Проверять существование цели каждой новой ссылки.
+- `Мод/Data/{Core,World,Video,Scene,Audio}`, `Preview.jpg`, `SteamID.txt`. `World` — игровые объекты, `Core/Languages` — тексты, `Video` — ресурсы (не менять).
+- Игра грузит оригинал, поверх — моды; `*.xml.ext` дополняет одноимённый файл (`XML_Reference/01_file_types.md`).
+- Демоны Хаоса — отдельная фракция поверх AIO, не замена AIO и не Chaos Space Marines из AIO.
+- Имя объекта — путь без `.xml`; по нему идут все ссылки.

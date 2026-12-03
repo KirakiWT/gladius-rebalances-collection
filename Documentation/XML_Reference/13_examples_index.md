@@ -1,8 +1,8 @@
 # Указатель образцов: задача → где смотреть
 
-> Сгенерировано `Documentation/tools/build_catalogs.py` (2026-12-01, HEAD `8ccd4aa`). Вручную не править. Пояснения — в `tools/gloss.json`. Правила — `../DOC_RULES.md`.
+> Сгенерировано `tools/build_catalogs.py` (HEAD `92df7c0`), вручную не править. Легенда и пути слоёв — `README.md` этой папки.
 
-Путь и номер строки могут измениться после правок. Ищите пример по фрагменту из колонки «Что искать». Образцами правильности считаются только `V` и `A`; `D` и `S` показывают состояние модов, но не доказывают конструкцию.
+Если строка сместилась, искать по колонке «Что искать».
 
 | Нужно | Что искать | Образец |
 |---|---|---|
@@ -31,5 +31,3 @@
 | Расширение базового файла `.xml.ext` (оружие, добавление трейта) | `<trait` | `D:Weapons/HeavyStubber.xml.ext:3` |
 | Расширение списка стаи нейтралов `.xml.ext` | `<pack` | `S:Blueprints/WorldGenerator/Wildlife.xml.ext:3` |
 | Значения юнита по умолчанию (`defaultModifiers`) | `<defaultModifiers` | `V:Blueprints/UnitTypeManager.xml:3` |
-
-Обозначения: `V` — `ORIGINAL VANILLA FILES/World/`; `A` — `Faction Reworks All-In-One Fixed + Eradication Integrated/Data/World/`; `D` — `Chaos Demons Faction Rework [FRAIO Integration]/Data/World/`; `S` — `Faction Reworks - Suppressive Neutrals Addon/Data/World/`.
