@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <weapon icon="Weapons/DeathRay">
 	<model>
-		<projectileWeapon fireSound="Weapons/Boltgun"
-				fireSoundCount="13"/>
+		<projectileWeapon fireSound="Weapons/BioPlasmicCannon"
+				fireSoundCount="3"
+				muzzleFlashesBlueprint="Effects/BioPlasmaMuzzleFlashes"
+				muzzleFlashesEmitterBlueprint="Effects/StranglethornMuzzleFlashesEmitter"
+				projectilesBlueprint="Effects/BioPlasmaProjectiles"
+				projectilesEmitterBlueprint="Effects/StranglethornProjectilesEmitter"
+				explosionsBlueprint="Effects/BioPlasmaExplosions"
+				explosionsEmitterBlueprint="Effects/NecronExplosionsEmitter"/>
 	</model>
 	<modifiers>
 		<modifier>
