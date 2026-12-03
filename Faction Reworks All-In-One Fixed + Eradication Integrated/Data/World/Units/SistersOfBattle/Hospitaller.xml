@@ -20,17 +20,7 @@
 							fireInterval="0.35"/>
 			</model>
 		</weapon>
-		<weapon name="FragGrenade" slotName="FragGrenade" enabled="0">
-			<model>
-				<grenadeWeapon muzzleBone="Hand_R"/>
-			</model>		
-		</weapon>
 
-		<weapon name="MeltaBomb" slotName="MeltaBomb" enabled="0">
-			<model>
-				<grenadeWeapon muzzleBone="Hand_R"/>
-			</model>		
-		</weapon>
 
 	</weapons>
 	<modifiers>
@@ -236,21 +226,7 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<throwGrenade weaponSlotName="FragGrenade" cooldown="10"
-				requiredUpgrade="SistersOfBattle/FragGrenade">
-			<model>
-				<action animation="Units/SistersOfBattle/HospitallerGrenade"
-						beginFire="1.67"/>
-			</model>				
-		</throwGrenade>
 
-		<throwGrenade weaponSlotName="MeltaBomb" cooldown="10"
-				requiredUpgrade="SistersOfBattle/MeltaBomb">
-			<model>
-				<action animation="Units/SistersOfBattle/HospitallerGrenade"
-						beginFire="1.67"/>
-			</model>				
-		</throwGrenade>
 
 
 	</actions>
