@@ -22,6 +22,8 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
+				<foodCost base="15.0"/>
+				<energyCost base="15.0"/>
 				<armor base="0"/> <!-- %armor base armor=- -->
 				<hitpointsMax base="3.0"/> <!-- %hitpointsMax base toughness=4 wounds=1 -->
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
@@ -68,6 +70,7 @@
 		</move>
 	</actions>
 	<traits>
+		<trait name="ChaosSpaceMarines/MarkOfNurgle"/>
 		<trait name="CurseOfTheWalkingPox"/>
 		<trait name="Fearless"/>
 		<trait name="MoveThroughCover"/>
