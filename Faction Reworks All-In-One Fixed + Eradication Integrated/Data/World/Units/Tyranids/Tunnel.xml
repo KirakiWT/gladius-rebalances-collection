@@ -14,10 +14,7 @@
 <weapons>
 		<weapon name="StranglethornCannon" requiredUpgrade="Tyranids/SubterraneanAssault1">
 			<model>
-				<projectileWeapon muzzleFlashesBlueprint=""
-						directionalMuzzleFlashesBlueprint=""
-						projectilesBlueprint=""
-						explosionsBlueprint=""/>
+				<projectileWeapon muzzleBone="Bone025"/>
 			</model>
 		</weapon>
 
