@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon>
+	<model>
+		<weapon fireSound="Weapons/PowerMaul" fireSoundCount="3"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeArmorPenetration add="2"/>
+				<strengthDamage mul="1"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Concussive"/>
+		<trait name="Melee"/>
+	</traits>
+</weapon>
