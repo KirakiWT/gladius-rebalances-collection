@@ -378,7 +378,7 @@
 			</beginTargets>
 	</genericUnitAbility>
 
-		<genericUnitAbility cooldown="7"
+		<genericUnitAbility cooldown="8"
 				name="Drukhari/HonorGuard"
 				rank="-1"
 				rankMax="0"
@@ -413,6 +413,15 @@
 								<modifier>
 									<effects>
 										<addUnit name="Drukhari/Incubi" consumedAction="0" consumedMovement="0" levelMin="6"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="5" name="Summon"/>
 									</effects>
 								</modifier>
 							</modifiers>
