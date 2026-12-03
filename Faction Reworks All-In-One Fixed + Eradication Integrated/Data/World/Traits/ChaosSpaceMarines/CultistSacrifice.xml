@@ -21,7 +21,7 @@
 				<growth mul="0.25"/>
 			</effects>
 		</modifier>
-		<modifier>
+		<modifier visible="0">
 			<conditions>
 				<building>
 					<type name="ChaosSpaceMarines/Headquarters1"/>
@@ -31,7 +31,7 @@
 				<growth mul="0.35"/>
 			</effects>
 		</modifier>
-		<modifier requiredUpgrade="ChaosSpaceMarines/OurLivesForTheGods">
+		<modifier visible="0" requiredUpgrade="ChaosSpaceMarines/OurLivesForTheGods">
 			<conditions>
 				<building>
 					<type name="ChaosSpaceMarines/Headquarters1"/>
