@@ -13,12 +13,15 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<attacks add="2"/>
-				<rangedArmorPenetration add="2"/>
+				<attacks add="4"/>
+				<rangedArmorPenetration add="6"/>
 				<rangedDamage add="2"/>
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
 	</modifiers>
-	<target rangeMax="2"/>
+	<target rangeMax="1"/>
+	<traits>
+		<trait name="Luminagen"/>
+	</traits>
 </weapon>

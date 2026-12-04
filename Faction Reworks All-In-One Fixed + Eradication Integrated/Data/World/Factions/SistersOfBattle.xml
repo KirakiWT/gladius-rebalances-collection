@@ -408,6 +408,7 @@
 							<faction name="SistersOfBattle"/>
 						</unit>
 						<unit match="Any">
+							<trait name="SistersOfBattle/Crusade"/>
 							<cooldownAction name="SistersOfBattle/EndlessCrusade"/>
 							<cooldownAction name="SistersOfBattle/ThePassion"/>
 							<cooldownAction name="SistersOfBattle/SolaceInAnguish"/>
@@ -437,6 +438,60 @@
 									</effects>
 								</modifier>
 
+							</modifiers>
+						</area>
+						<!-- Mark only the selected Crusade bearer for the adjacent area, then clear the cast marker. -->
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/Crusade"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="SistersOfBattle/CrusadeMiracleTarget" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="UnitAction" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+											</unitsInRange>
+										</unit>
+										<unit match="Any">
+											<cooldownAction name="SistersOfBattle/EndlessCrusade"/>
+											<cooldownAction name="SistersOfBattle/ThePassion"/>
+											<cooldownAction name="SistersOfBattle/SolaceInAnguish"/>
+											<cooldownAction name="SistersOfBattle/LightOfTheEmperor"/>
+											<cooldownAction name="SistersOfBattle/DivineGuidance"/>
+										</unit>
+									</conditions>
+									<effects>
+										<cooldown add="-10"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+										</unit>
+									</conditions>
+									<effects>
+										<removeTrait name="SistersOfBattle/CrusadeMiracleTarget"/>
+									</effects>
+								</modifier>
 							</modifiers>
 						</area>
 					</areas>
@@ -486,6 +541,66 @@
 									</effects>
 								</modifier>
 
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/Crusade"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="SistersOfBattle/CrusadeMiracleTarget" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+											</unitsInRange>
+										</unit>
+									</conditions>
+									<effects>
+										<morale add="99"/>
+									</effects>
+								</modifier>
+								<modifier requiredUpgrade="SistersOfBattle/UpliftedMiracleOfReignitedSpirit">
+									<conditions>
+										<unit>
+											<allied/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+											</unitsInRange>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpoints add="10"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+										</unit>
+									</conditions>
+									<effects>
+										<removeTrait name="SistersOfBattle/CrusadeMiracleTarget"/>
+									</effects>
+								</modifier>
 							</modifiers>
 						</area>
 					</areas>
@@ -613,6 +728,66 @@
 
 							</modifiers>
 						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/Crusade"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="SistersOfBattle/CrusadeMiracleTarget" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+											</unitsInRange>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="SistersOfBattle/MiracleOfRighteousMomentum" duration="1"/>
+									</effects>
+								</modifier>
+								<modifier requiredUpgrade="SistersOfBattle/UpliftedMiracleOfRighteousMomentum">
+									<conditions>
+										<unit>
+											<allied/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+											</unitsInRange>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="HitAndRun" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+										</unit>
+									</conditions>
+									<effects>
+										<removeTrait name="SistersOfBattle/CrusadeMiracleTarget"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
 					</areas>
 				</target>
 			</beginTargets>
@@ -652,6 +827,55 @@
 									<effects>
 											<addTrait name="SistersOfBattle/MiracleOfPurifyingAgony" duration="3"/>
 											<addTrait name="SistersOfBattle/Agony" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/Crusade"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="SistersOfBattle/CrusadeMiracleTarget" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+											</unitsInRange>
+											<noTrait name="Vehicle"/>
+											<noTrait name="Fortification"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="SistersOfBattle/MiracleOfPurifyingAgony" duration="3"/>
+										<addTrait name="SistersOfBattle/Agony" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+										</unit>
+									</conditions>
+									<effects>
+										<removeTrait name="SistersOfBattle/CrusadeMiracleTarget"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -706,6 +930,52 @@
 								<modifier>
 									<effects>
 											<addTrait name="SistersOfBattle/MiracleOfDivineShielding" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/Crusade"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="SistersOfBattle/CrusadeMiracleTarget" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+											</unitsInRange>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="SistersOfBattle/MiracleOfDivineShielding" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="SistersOfBattle/CrusadeMiracleTarget"/>
+										</unit>
+									</conditions>
+									<effects>
+										<removeTrait name="SistersOfBattle/CrusadeMiracleTarget"/>
 									</effects>
 								</modifier>
 							</modifiers>

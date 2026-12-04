@@ -6,7 +6,7 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<meleeArmorPenetration add="2"/>
+				<meleeArmorPenetration add="6"/>
 				<strengthDamage mul="1"/>
 			</effects>
 		</modifier>
@@ -14,5 +14,7 @@
 	<traits>
 		<trait name="Concussive"/>
 		<trait name="Melee"/>
+		<trait name="SistersOfBattle/PsyShock"/>
+		<trait name="SistersOfBattle/MeleeWeaponBonus" requiredUpgrade="SistersOfBattle/MeleeWeaponBonus"/>
 	</traits>
 </weapon>

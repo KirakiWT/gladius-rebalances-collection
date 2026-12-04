@@ -17,7 +17,7 @@
 				<projectileWeapon muzzleBone="inqui_arbalete" fireInterval="0.4"/>
 			</model>
 		</weapon>
-		<weapon name="AbsolutionMaul">
+		<weapon name="AbsolutionMaul" slotName="AbsolutionMaul">
 			<model>
 				<weapon fireInterval="0.5"/>
 			</model>
@@ -27,19 +27,18 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="8"/>
-				<energyCost base="20.0"/>
 				<energyUpkeep base="1.0"/>
-				<hitpointsMax base="12.0"/>
-				<influenceCost base="80.0"/>
+				<hitpointsMax base="18"/>
+				<influenceCost base="120"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
-				<meleeAccuracy base="8"/>
-				<meleeAttacks base="3"/>
+				<meleeAccuracy base="10"/>
+				<meleeAttacks base="2"/>
 				<moraleMax base="12"/>
 				<movementMax base="3"/>
-				<productionCost base="36.0"/>
-				<rangedAccuracy base="8"/>
-				<requisitionsCost base="20.0"/>
+				<productionCost base="42"/>
+				<rangedAccuracy base="10"/>
+				<requisitionsCost base="60"/>
 				<requisitionsUpkeep base="1.0"/>
 				<strengthDamage base="1.5"/>
 			</effects>
@@ -88,12 +87,112 @@
 						soundCount="3"/>
 			</model>
 		</move>
+		<genericUnitAbility name="SistersOfBattle/InquisitorialResolve"
+				icon="Actions/SistersOfBattle/MiracleOfDivineShielding"
+				passive="1"
+				rank="-1"
+				rankMax="2">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="SistersOfBattle/InquisitorialResolve"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility cooldownMin="5"
+				cooldownMax="3"
+				name="SistersOfBattle/SummonCelestianInsidiants"
+				icon="Units/SistersOfBattle/CelestianInsidiant"
+				rank="-1"
+				rankMax="2"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0">
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<land/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="SistersOfBattle/CelestianInsidiant" consumedAction="0" consumedMovement="0" levelMin="0" levelMax="2"/>
+						</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="Summon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<useWeapon cooldown="3"
+				name="SistersOfBattle/PurgingMaul"
+				icon="Weapons/AbsolutionMaul"
+				rank="-1"
+				rankMax="2"
+				weaponSlotName="AbsolutionMaul">
+			<modifiers>
+				<modifier>
+					<effects>
+						<damage mulMin="0.5" mulMax="1.5"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</useWeapon>
+		<genericUnitAbility name="SistersOfBattle/Crusade"
+				icon="Actions/SistersOfBattle/MiracleOfRighteousMomentum"
+				passive="1"
+				rank="-1"
+				elite="1"
+				rankMax="0">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="SistersOfBattle/Crusade"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 		<levelUp/>
 		<shop/>
 	</actions>
 	<traits>
 		<trait name="SistersOfBattle/ShieldOfFaith"/>
 		<trait name="SistersOfBattle/Martyrdom"/>
+		<trait name="Fearless"/>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="SistersOfBattle/ExtraInfantryArmour"/>
 		<trait name="Hero1"/>
 	</traits>
 </unit>
