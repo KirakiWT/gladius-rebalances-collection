@@ -1,6 +1,6 @@
 # 02. Модификаторы и эффекты
 
-> Назначение: структура `modifier`/`effects`, атрибуты значений, ранги. Правка — только по `../DOC_RULES.md`.
+> Структура `modifier`/`effects`, атрибуты значений, ранги. Правка — только по `../DOC_RULES.md`.
 
 ## Структура
 
@@ -13,11 +13,11 @@
 </modifiers>
 ```
 
-[ОБРАЗЕЦ: `V:Units/Tau/Ethereal.xml` (базовые значения), `V:Traits/Tyranids/InstinctiveFire.xml:4` (условие и эффект)].
+[ОБРАЗЕЦ]: базовые значения — модификаторы юнита; условие и эффект — модификатор трейта.
 
 - `visible="0"` стоит почти на всех служебных модификаторах (базовые статы). Что он скрывает в подсказке, не проверялось [НЕ ПРОВЕРЕНО].
 - `requiredUpgrade` — модификатор действует при изученной технологии [ОБРАЗЕЦ].
-- `randomEffects count="N"` вместо `effects` — случайный выбор N эффектов [ОБРАЗЕЦ: `V:Units/ChaosSpaceMarines/MasterOfPossession.xml:263`].
+- `randomEffects count="N"` вместо `effects` — случайный выбор N эффектов [ОБРАЗЕЦ].
 - Контейнеры и события (`modifiers`, `strategyModifiers`, `perTurnModifiers`, `on…`) — `11_containers_catalog.md`.
 
 ## Атрибуты значений
@@ -34,18 +34,18 @@
 
 ### Ранги
 
-Трейт задаёт `rankMax`, эффект — пару Min/Max: `V:Traits/SistersOfBattle/SaintlyBlessings.xml:12` [ОБРАЗЕЦ]. Способность, выдающая такой трейт, держит `rank="-1" rankMax="N"` [ОБРАЗЕЦ: `V:Units/SistersOfBattle/SaintCelestine.xml:253`]. Линейность изменения между рангами [НЕ ПРОВЕРЕНО].
+Трейт задаёт `rankMax`, эффект — пару Min/Max [ОБРАЗЕЦ]. Способность, выдающая такой трейт, держит `rank="-1" rankMax="N"` [ОБРАЗЕЦ]. Линейность изменения между рангами [НЕ ПРОВЕРЕНО].
 
-Число в Min может быть больше числа в Max: `addMin="-2" addMax="-6"` [ОБРАЗЕЦ: `V:Units/SpaceMarines/Chaplain.xml:164`]. При правке сохранять задуманное направление изменения эффекта по рангам.
+Число в Min может быть больше числа в Max: `addMin="-2" addMax="-6"` [ОБРАЗЕЦ]. При правке сохранять задуманное направление изменения эффекта по рангам.
 
-`addUnit` принимает `levelMin`/`levelMax` [ОБРАЗЕЦ] `V:Units/Tyranids/Tervigon.xml:205`. Смена `levelMax` меняет уровень призыва на старшем ранге [НЕ ПРОВЕРЕНО].
+`addUnit` принимает `levelMin`/`levelMax` [ОБРАЗЕЦ]. Смена `levelMax` меняет уровень призыва на старшем ранге [НЕ ПРОВЕРЕНО].
 
 ## Эффекты-действия
 
 `addTrait`, `removeTrait`, `addFeature`, `removeFeature`, `addUnit`, `removeUnit`, `changePlayer`, `foundCity`, `processUse`, `consumeResources`, `reveal`, `effect` — описание в `08_effects_catalog.md`.
 
 - `addTrait duration="N"` — временный трейт, без `duration` — постоянный [ОБРАЗЕЦ].
-- `removeFeature` + `addFeature` разных имён [ОБРАЗЕЦ] `V:Units/Tyranids/Malanthrope.xml:154`; пара того же имени — только по `14`.
+- `removeFeature` + `addFeature` разных имён [ОБРАЗЕЦ]; пара того же имени — только по `14`.
 - `effect` (`blueprint`, `bone`, `position`) — визуальный эффект [ОБРАЗЕЦ].
 - Стоимость и содержание модифицируются трейтами и технологиями [ВИКИ].
 

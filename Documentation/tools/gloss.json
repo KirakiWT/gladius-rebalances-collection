@@ -3,8 +3,8 @@
   "addTrait": "Добавляет цели трейт `name`; `duration` — срок в ходах, без него — постоянно [ОБРАЗЕЦ]",
   "addFeature": "Создаёт Feature `name` на клетке; `duration` — срок в ходах [ОБРАЗЕЦ]",
   "removeFeature": "Удаляет Feature `name` с клетки [ОБРАЗЕЦ]; пара с `addFeature` — `14`",
-  "removeUnit": "Удаляет юнита; в `V:Traits/Summon.xml` срабатывает при снятии трейта [ОБРАЗЕЦ]",
-  "processUse": "`action` — имя способности, которую запускает эффект [ОБРАЗЕЦ: `V:Traits/ChaosSpaceMarines/Possession.xml`]",
+  "removeUnit": "Удаляет юнита; в трейте-призыве срабатывает при снятии трейта [ОБРАЗЕЦ]",
+  "processUse": "`action` — имя способности, которую запускает эффект [ОБРАЗЕЦ]",
   "consumedActionPoints": "Запись `max=\"0\"` — самый частый вид; фактическое действие в игре не проверялось [НЕ ПРОВЕРЕНО]",
   "consumedMovement": "Запись `max=\"0\"` — самый частый вид; фактическое действие в игре не проверялось [НЕ ПРОВЕРЕНО]",
   "cooldown": "Меняет перезарядку способности (`add=\"-1\"` и т.п.) [ВИКИ]",
@@ -33,7 +33,7 @@
   "webwayTravel": "Проход по сети порталов; `webwayGate` — юнит-портал [ВИКИ]; риск вылета — `14`",
   "warpJumpGenerator": "Фильтр цели не сработал [ТЕСТ]",
   "jumpPack": "Прыжок с блоками `beginTargets`/`endTargets` [ОБРАЗЕЦ]",
-  "daJump": "Дальний телепорт [ОБРАЗЕЦ: `V:Units/Orks/Weirdboy.xml`]",
+  "daJump": "Дальний телепорт [ОБРАЗЕЦ]",
   "auraOfFear": "Пассивная аура страха (`passive=\"1\"`) [ОБРАЗЕЦ]",
   "markOfKhorne": "Выбор знака бога у Chaos Space Marines [ОБРАЗЕЦ]",
   "markOfNurgle": "Выбор знака бога [ОБРАЗЕЦ]",
@@ -64,7 +64,7 @@
   "onTransportEmbarked": "Событие посадки в транспорт: блок `<area>` — по названию [НЕ ПРОВЕРЕНО]",
   "onTransportDisembarked": "Событие высадки из транспорта: блок `<area>` — по названию [НЕ ПРОВЕРЕНО]",
   "targetConditions": "Условия цели внутри трейта — по названию [НЕ ПРОВЕРЕНО]",
-  "perTurnProcessUseConditions": "Условия «обработки» пассивной способности за ход [ОБРАЗЕЦ: `A:Units/ChaosSpaceMarines/KhorneBerzerker.xml`]",
+  "perTurnProcessUseConditions": "Условия «обработки» пассивной способности за ход [ОБРАЗЕЦ]",
   "combatEndedProcessUseConditions": "Условия обработки после боя — по названию [НЕ ПРОВЕРЕНО]",
   "exploreConditions": "Условия исследования Feature — по названию [НЕ ПРОВЕРЕНО]",
   "beginUnitModifiers": "У квестов, начало — по названию [НЕ ПРОВЕРЕНО]",
@@ -72,157 +72,5 @@
   "beginTargets": "Цели способности при применении: `selfTarget`, `target` [ОБРАЗЕЦ]",
   "endTargets": "Цели в точке завершения (прыжки, проходы) [ОБРАЗЕЦ]",
   "sharedCooldowns": "Общая перезарядка группы способностей, дочерние `<action>` [ОБРАЗЕЦ]"
- },
- "examples": [
-  [
-   "Аура вокруг носителя: юниты в радиусе получают трейт (пассивка)",
-   "V",
-   "Units/Tyranids/Zoanthrope.xml",
-   "name=\"Tyranids/SynapseCreature\""
-  ],
-  [
-   "Область «без центральной клетки» (`excludeRadius=\"0\"`)",
-   "V",
-   "Units/Tyranids/Zoanthrope.xml",
-   "excludeRadius=\"0\""
-  ],
-  [
-   "Цикл `removeFeature` → `addFeature` на клетке (обновление Feature)",
-   "V",
-   "Units/Tyranids/Malanthrope.xml",
-   "<removeFeature"
-  ],
-  [
-   "Призыв юнита случайным выбором + временный трейт-призыв",
-   "V",
-   "Units/ChaosSpaceMarines/MasterOfPossession.xml",
-   "<randomEffects"
-  ],
-  [
-   "Трейт-призыв, который удаляет юнита при снятии",
-   "V",
-   "Traits/Summon.xml",
-   "onTraitRemovedModifiers"
-  ],
-  [
-   "Запуск способности эффектом `processUse`",
-   "V",
-   "Traits/ChaosSpaceMarines/Possession.xml",
-   "processUse"
-  ],
-  [
-   "Пассивка с `perTurnProcessUseConditions` и `cooldown`",
-   "A",
-   "Units/ChaosSpaceMarines/KhorneBerzerker.xml",
-   "name=\"ChaosSpaceMarines/BloodRage\""
-  ],
-  [
-   "Условие `unitsInRange` (соседи)",
-   "V",
-   "Traits/Tyranids/InstinctiveFire.xml",
-   "<unitsInRange"
-  ],
-  [
-   "Условие `unitsInRange` с большим радиусом (`range=\"999\"`, `count=\"0\"`)",
-   "V",
-   "Traits/Tyranids/SynapticBacklash.xml",
-   "<unitsInRange"
-  ],
-  [
-   "Трейт по рангам (`rankMax`, `addMin/addMax`)",
-   "V",
-   "Traits/SistersOfBattle/SaintlyBlessings.xml",
-   "addMin"
-  ],
-  [
-   "Способность с рангом (`rank`, `rankMax`) — выдаёт трейт союзникам",
-   "V",
-   "Units/SistersOfBattle/SaintCelestine.xml",
-   "name=\"SistersOfBattle/SaintlyBlessings\""
-  ],
-  [
-   "Периодический трейт (`perTurnModifiers endure=\"0\"`)",
-   "V",
-   "Traits/Tau/AutomatedRepairSystem.xml",
-   "perTurnModifiers"
-  ],
-  [
-   "Трейт со складыванием (`stacking=\"1\"`)",
-   "V",
-   "Traits/AdeptusMechanicus/RadSaturation.xml",
-   "stacking"
-  ],
-  [
-   "Дальний телепорт `daJump`",
-   "V",
-   "Units/Orks/Weirdboy.xml",
-   "<daJump"
-  ],
-  [
-   "Прыжок `jumpPack` с `endTargets`",
-   "V",
-   "Units/ChaosSpaceMarines/WarpTalon.xml",
-   "<jumpPack"
-  ],
-  [
-   "Производство юнита и технология-условие в здании",
-   "V",
-   "Buildings/Tau/Aircraft.xml",
-   "<produceUnit"
-  ],
-  [
-   "Технология (upgrade): позиция, иконка, требования",
-   "V",
-   "Upgrades/Tau/Ethereal.xml",
-   "<requiredUpgrades"
-  ],
-  [
-   "Юнит целиком: модель, оружие, модификаторы, действия, трейты",
-   "V",
-   "Units/Tau/Ethereal.xml",
-   "<unit"
-  ],
-  [
-   "Оружие: эффекты, цель, трейты",
-   "V",
-   "Weapons/Boltgun.xml",
-   "<target"
-  ],
-  [
-   "Feature с областью и модификаторами",
-   "A",
-   "Features/FermentationPool.xml",
-   "<areas"
-  ],
-  [
-   "Фракция: ресурсы, музыка, стартовые юниты",
-   "V",
-   "Factions/Tau.xml",
-   "<faction"
-  ],
-  [
-   "Расширение базового файла `.xml.ext` (трейт)",
-   "D",
-   "Traits/ChaosSpaceMarines/PrinceOfChaos.xml.ext",
-   "<trait"
-  ],
-  [
-   "Расширение базового файла `.xml.ext` (оружие, добавление трейта)",
-   "D",
-   "Weapons/HeavyStubber.xml.ext",
-   "<trait"
-  ],
-  [
-   "Расширение списка стаи нейтралов `.xml.ext`",
-   "S",
-   "Blueprints/WorldGenerator/Wildlife.xml.ext",
-   "<pack"
-  ],
-  [
-   "Значения юнита по умолчанию (`defaultModifiers`)",
-   "V",
-   "Blueprints/UnitTypeManager.xml",
-   "<defaultModifiers"
-  ]
- ]
+ }
 }

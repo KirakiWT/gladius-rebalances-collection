@@ -1,6 +1,6 @@
 # LOCALIZATION — тексты
 
-> Назначение: формат локализации и правила игровых текстов. Правка — только по `DOC_RULES.md`.
+> Формат локализации и правила игровых текстов. Правка — только по `DOC_RULES.md`.
 
 ## Формат
 
@@ -8,19 +8,19 @@
 
 ```xml
 <language>
-  <entry name="Tyranids/SynapseCreature" value="Synapse Creature"/>
-  <entry name="Tyranids/SynapseCreatureDescription" value="…"/>
-  <entry name="Tyranids/SynapseCreatureFlavor" value="…"/>
+  <entry name="Фракция/Объект" value="Название"/>
+  <entry name="Фракция/ОбъектDescription" value="…"/>
+  <entry name="Фракция/ОбъектFlavor" value="…"/>
 </language>
 ```
 
 Образцы — `ORIGINAL VANILLA FILES/Core/Languages/English/`.
 
-- Ключ = имя объекта; `Description` — краткое описание, `Flavor` — лор. Раздел по типу: `Actions`, `Traits`, `Upgrades`, `Units`, `Buildings`, `Weapons`, `Features`. Одинаковый ключ в разных разделах допустим [ОБРАЗЕЦ] `Actions.xml` (стр. 983), `Traits.xml` (стр. 1871).
-- Имя юнита в подсказке берётся из `Units.xml`, где ключ может ссылаться на `Buildings.xml` [ОБРАЗЕЦ] `Units.xml` (стр. 195). Новому юниту-зданию (штаб) нужны оба: только `Buildings.xml` дал «?» [ТЕСТ].
-- Значение может ссылаться на ключ: `value="<string name='Traits/BlastDescription'/>"`; сырой тег внутри `value` строгий парсер не принимает, игра принимает [ОБРАЗЕЦ]. Ссылки разрешаются после загрузки языковых файлов всех модов [ВИКИ].
+- Ключ = имя объекта; `Description` — краткое описание, `Flavor` — лор. Раздел по типу: `Actions`, `Traits`, `Upgrades`, `Units`, `Buildings`, `Weapons`, `Features`. Одинаковый ключ в разных разделах допустим [ОБРАЗЕЦ].
+- Имя юнита в подсказке берётся из `Units.xml`, где ключ может ссылаться на `Buildings.xml` [ОБРАЗЕЦ]. Новому юниту-зданию (штаб) нужны оба: только `Buildings.xml` дал «?» [ТЕСТ].
+- Значение может ссылаться на ключ: `value="<string name='Раздел/Ключ'/>"`; сырой тег внутри `value` строгий парсер не принимает, игра принимает [ОБРАЗЕЦ]. Ссылки разрешаются после загрузки языковых файлов всех модов [ВИКИ].
 - Внутри `value` — только одинарные кавычки; `&amp;`, `&quot;` в оригинале не используются [ОБРАЗЕЦ].
-- Список языков — `Languages.xml`; в AIO есть English, French, Russian.
+- Список языков — `Languages.xml`.
 - Нет `Description`/`Flavor` у нового элемента — вылет в компендиуме [ВИКИ].
 
 ## Правила

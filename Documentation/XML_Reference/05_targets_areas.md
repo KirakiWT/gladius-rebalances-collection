@@ -1,12 +1,12 @@
 # 05. Цели и области
 
-> Назначение: `beginTargets`, `endTargets`, `target`, `areas`, `area`. Правка — только по `../DOC_RULES.md`.
+> `beginTargets`, `endTargets`, `target`, `areas`, `area`. Правка — только по `../DOC_RULES.md`.
 
 ## Блоки целей
 
 - `beginTargets` — цели в момент применения: `selfTarget` (носитель) и `target` (выбираемая цель) [ОБРАЗЕЦ].
 - `endTargets` — цели в точке завершения (прыжки, проходы) [ОБРАЗЕЦ].
-- В оружии `target` лежит прямо в `weapon` [ОБРАЗЕЦ: `V:Weapons/Boltgun.xml:17`].
+- В оружии `target` лежит прямо в `weapon` [ОБРАЗЕЦ].
 
 ## Атрибуты `target`
 
@@ -28,7 +28,7 @@
 |---|---|
 | `affects` | `Unit`, `Tile`, `City`, `UnitAction`, `Player` [ОБРАЗЕЦ] |
 | `radius` | радиус в клетках [ОБРАЗЕЦ]; без атрибута — смысл по примерам не выяснен [НЕ ПРОВЕРЕНО] |
-| `excludeRadius` | `0`, `1`, `2`; образец `0` — `V:Units/Tyranids/Zoanthrope.xml:109`; смысл «исключить центр/внутренний круг» — [НЕ ПРОВЕРЕНО] |
+| `excludeRadius` | `0`, `1`, `2`; образец есть для `0`; смысл «исключить центр/внутренний круг» — [НЕ ПРОВЕРЕНО] |
 | `radiusMin`/`radiusMax` | редкая пара; смысл не выяснен [НЕ ПРОВЕРЕНО] |
 
 Внутри `area` — `modifiers` с обычными модификаторами; условия модификатора фильтруют, к кому применять эффект [ОБРАЗЕЦ]. Блоки событий (`onUnitDisappeared`, `onEnemyKilledSelf`, `onUnitDisembarked`, `onTransportEmbarked`) содержат `area` напрямую [ОБРАЗЕЦ].

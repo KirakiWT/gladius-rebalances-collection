@@ -1,18 +1,18 @@
 # Корневые типы объектов: атрибуты и блоки
 
-> Сгенерировано `tools/build_catalogs.py` (HEAD `92df7c0`), вручную не править. Легенда и пути слоёв — `README.md` этой папки.
+> Сгенерировано `tools/build_catalogs.py`, вручную не править. Легенда и пути слоёв — `README.md` этой папки.
 
-В скобках — число вхождений. Назначение блоков — `01`, `06`, `07`.
+Назначение блоков — `01`, `06`. Порядок по убыванию частоты.
 
-| Корень | Файлов | Атрибуты корня | Дочерние блоки |
-|---|---:|---|---|
-| `unit` | 743 | dlc(485), icon(51), spawnCountMax(26), productionWeight(20), spawnDistanceMin(20), spawnWeight(14), visible(10), faction(8), strengthModifier(2) | actions(743), model(743), modifiers(743), traits(741), weapons(718), strategyModifiers(669), group(367), responses(10) |
-| `weapon` | 779 | icon(136), attributesModifiedByUnit(27), visible(3) | traits(776), modifiers(770), model(740), target(587) |
-| `trait` | 1438 | category(935), icon(766), alwaysVisible(246), visibilityCategory(203), rankMax(153), visible(57), alwaysColored(30), stacking(11) | modifiers(1233), perTurnModifiers(96), onCombatOpponentModifiers(32), onUnitDisappearedModifiers(11), onUnitDisappeared(9), onEnemyKilledSelfModifiers(8), targetConditions(5), onCombatSelfModifiers(4), onEnemyKilledSelf(3), onTileEnteredModifiers(3), onTraitRemovedModifiers(3), onEnemyKilledOpponentTileModifiers(2), onTraitAddedModifiers(2), onUnitDisembarked(2), opponentModifiers(2), areas(1), onTransportDisembarked(1), onTransportEmbarked(1) |
-| `building` | 329 | disablable(34), icon(2) | modifiers(329), strategyModifiers(294), actions(157), productionModifiers(128), traits(121) |
-| `city` | 18 | actionsTitle(6) | traits(11), actions(6), modifiers(1) |
-| `faction` | 27 | playable(24), constructSound(23), influence(23), loyalty(23), production(23), research(23), startingInfluence(23), energy(21), startingEnergy(21), startingFood(21), startingOre(21), energyPooling(19), ore(17), actionsTitle(16), startingRequisitions(16), dlc(15), food(15), foodPooling(15), buildingVariations(13), secondaryHeadquarters(11), requisitions(4), startingCity(4), webwayGate(4), auxiliary(2), biomass(2), monolithicBuildings(2), orePooling(2), orePopulationUpkeep(2), startingBiomass(2), utopia(2), walls(2), icon(1), image(1), visible(1) | music(24), startingUnits(23), quests(22), actions(18), traits(2) |
-| `feature` | 101 | category(101), blockingSight(57), icon(45), ambientSound(34), ambientSoundLayer(34), ambientSoundPriority(34), audioEffectSystem(31), visible(21), explorable(13), exploreCooldown(2), exploreSound(2), removeOnExplore(2) | model(79), traits(53), modifiers(34), areas(26), rewards(13), vegetation(13), rocks(8), decals(6), ground(6), exploreConditions(2), items(2) |
-| `upgrade` | 1649 | icon(1554), position(1306), visible(345), dlc(162) | requiredUpgrades(622), strategyModifiers(422) |
-| `item` | 31 | — | actions(31), modifiers(31), traits(23) |
-| `unitTypeManager` | 1 | — | defaultModifiers(1) |
+| Корень | Атрибуты корня | Дочерние блоки |
+|---|---|---|
+| `unit` | dlc, icon, spawnCountMax, productionWeight, spawnDistanceMin, spawnWeight, visible, faction, strengthModifier | actions, model, modifiers, traits, weapons, strategyModifiers, group, responses |
+| `weapon` | icon, attributesModifiedByUnit, visible | traits, modifiers, model, target |
+| `trait` | category, icon, alwaysVisible, visibilityCategory, rankMax, visible, alwaysColored, stacking | modifiers, perTurnModifiers, onCombatOpponentModifiers, onUnitDisappearedModifiers, onUnitDisappeared, onEnemyKilledSelfModifiers, targetConditions, onCombatSelfModifiers, onEnemyKilledSelf, onTileEnteredModifiers, onTraitRemovedModifiers, onEnemyKilledOpponentTileModifiers, onTraitAddedModifiers, onUnitDisembarked, opponentModifiers, areas, onTransportDisembarked, onTransportEmbarked |
+| `building` | disablable, icon | modifiers, strategyModifiers, actions, productionModifiers, traits |
+| `city` | actionsTitle | traits, actions, modifiers |
+| `faction` | playable, constructSound, influence, loyalty, production, research, startingInfluence, energy, startingEnergy, startingFood, startingOre, energyPooling, ore, actionsTitle, startingRequisitions, dlc, food, foodPooling, buildingVariations, secondaryHeadquarters, requisitions, startingCity, webwayGate, auxiliary, biomass, monolithicBuildings, orePooling, orePopulationUpkeep, startingBiomass, utopia, walls, icon, image, visible | music, startingUnits, quests, actions, traits |
+| `feature` | category, blockingSight, icon, ambientSound, ambientSoundLayer, ambientSoundPriority, audioEffectSystem, visible, explorable, exploreCooldown, exploreSound, removeOnExplore | model, traits, modifiers, areas, rewards, vegetation, rocks, decals, ground, exploreConditions, items |
+| `upgrade` | icon, position, visible, dlc | requiredUpgrades, strategyModifiers |
+| `item` | — | actions, modifiers, traits |
+| `unitTypeManager` | — | defaultModifiers |

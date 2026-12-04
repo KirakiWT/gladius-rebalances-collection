@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Пересборка автогенерируемых файлов XML_Reference/08..13.
+"""Пересборка автогенерируемых файлов XML_Reference/08..12.
 
 Запуск из корня репозитория:  python3 Documentation/tools/build_catalogs.py
 (для другого расположения репозитория — переменная окружения GLADIUS_ROOT)
@@ -7,13 +7,10 @@
 Файлы 08..13 вручную не править: менять gloss.json (по прямому указанию пользователя) и пересобирать.
 """
 import collections
-import functools
 import json
 import os
-import subprocess
 import sys
 import xml.etree.ElementTree as ET
-from xml.parsers import expat
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.environ.get('GLADIUS_ROOT') or os.path.join(HERE, '..', '..'))
@@ -29,16 +26,8 @@ GL = json.load(open(os.path.join(HERE, 'gloss.json'), encoding='utf-8'))
 LEG = 'Легенда и пути слоёв — `README.md` этой папки.'
 
 
-def head():
-    try:
-        h = subprocess.check_output(['git', '-C', ROOT, 'rev-parse', '--short', 'HEAD'], text=True).strip()
-    except Exception:
-        h = 'unknown'
-    return h
-
-
 def banner(name):
-    return f"> Сгенерировано `tools/build_catalogs.py` (HEAD `{head()}`), вручную не править. {LEG}\n"
+    return f"> Сгенерировано `tools/build_catalogs.py`, вручную не править. {LEG}\n"
 
 
 def xml_files(base):
@@ -56,44 +45,6 @@ def parse(p):
         return None
 
 
-@functools.lru_cache(maxsize=None)
-def tag_lines(path):
-    """Номера строк начала элементов по тегу и цепочке до двух родителей."""
-    parser = expat.ParserCreate()
-    stack = []
-    result = collections.defaultdict(list)
-
-    def start(name, _attrs):
-        stack.append(name)
-        for depth in range(1, min(len(stack), 3) + 1):
-            result[tuple(stack[-depth:])].append(parser.CurrentLineNumber)
-
-    def end(_name):
-        stack.pop()
-
-    parser.StartElementHandler = start
-    parser.EndElementHandler = end
-    with open(path, 'rb') as source:
-        parser.ParseFile(source)
-    return result
-
-
-def short(rel):
-    for k, v in PFX.items():
-        if rel.startswith(v):
-            return k + ':' + rel[len(v):]
-    return rel
-
-
-def ex(d, *context):
-    for k in CENSUS:
-        if k in d['ex']:
-            rel = d['ex'][k]
-            n = tag_lines(os.path.join(ROOT, rel))[context][0]
-            return f'`{short(rel)}:{n}`'
-    return '—'
-
-
 def where(d):
     return ''.join(k if k in d['n'] else '·' for k in CENSUS)
 
@@ -108,7 +59,7 @@ def attrs(d, limit=9):
 
 def new():
     return {'n': collections.Counter(), 'attrs': collections.defaultdict(collections.Counter),
-            'ex': {}, 'kids': collections.Counter(), 'parents': collections.Counter()}
+            'kids': collections.Counter(), 'parents': collections.Counter()}
 
 
 def add(tbl, tag, k, e, rel, parent=None):
@@ -120,7 +71,6 @@ def add(tbl, tag, k, e, rel, parent=None):
         d['kids'][c.tag] += 1
     if parent:
         d['parents'][parent] += 1
-    d['ex'].setdefault(k, rel)
 
 
 def census():
@@ -190,19 +140,19 @@ def main():
            'Прямые дети `<effects>`; группы условные. Атрибуты значений — `02_modifiers_effects.md`.', '']
     rows = sorted(eff.items(), key=lambda x: (-sum(x[1]['n'].values()), x[0]))
     for g in ['Действие', 'Боевые и прочие параметры', 'Стоимость/содержание', 'Экономика/город', 'Оценка ИИ']:
-        out += [f'## {g}', '', '| Тег | Атрибуты | Где | Всего | Назначение | Пример |', '|---|---|---|---:|---|---|']
+        out += [f'## {g}', '', '| Тег | Атрибуты | Где | Назначение |', '|---|---|---|---|']
         for t, d in rows:
             if egroup(t) == g:
-                out.append(f"| `{t}` | {attrs(d)} | {where(d)} | {sum(d['n'].values())} | {GL['eff'].get(t, '—')} | {ex(d, 'effects', t)} |")
+                out.append(f"| `{t}` | {attrs(d)} | {where(d)} | {GL['eff'].get(t, '—')} |")
         out.append('')
     write('08_effects_catalog.md', '\n'.join(out))
     # 09 условия
     out = ['# Каталог условий (`<conditions>`)', '', banner('09'),
            'Запись `unit/allied` = тег `<allied/>` внутри `<unit>` внутри `<conditions>`.', '',
-           '| Условие | Атрибуты | Дочерние | Где | Всего | Назначение | Пример |', '|---|---|---|---|---:|---|---|']
+           '| Условие | Атрибуты | Дочерние | Где | Назначение |', '|---|---|---|---|---|']
     for t, d in sorted(cond.items()):
         kids = ', '.join(k for k, _ in sorted(d['kids'].items(), key=lambda x: (-x[1], x[0]))[:5]) or '—'
-        out.append(f"| `{t}` | {attrs(d)} | {kids} | {where(d)} | {sum(d['n'].values())} | {GL['cond'].get(t, '—')} | {ex(d, 'conditions', *t.split('/'))} |")
+        out.append(f"| `{t}` | {attrs(d)} | {kids} | {where(d)} | {GL['cond'].get(t, '—')} |")
     write('09_conditions_catalog.md', '\n'.join(out))
     # 10 действия
     out = ['# Каталог типов действий (`<actions>`)', '', banner('10'),
@@ -211,53 +161,40 @@ def main():
     for root in ['building', 'city', 'faction', 'item']:
         items = sorted(by_root[root].items(), key=lambda x: (-sum(x[1].values()), x[0]))
         out.append(f"- **`{root}`**: " + ', '.join(f"`{t}` ({''.join(k for k in CENSUS if k in c)})" for t, c in items))
-    out += ['', '## Все типы', '', '| Тип | Атрибуты | Блоки | Где | Всего | Назначение | Пример |', '|---|---|---|---|---:|---|---|']
-    for t, d in sorted(act.items(), key=lambda x: (-sum(x[1]['n'].values()), x[0])):
-        kids = ', '.join(k for k, _ in sorted(d['kids'].items(), key=lambda x: (-x[1], x[0]))[:6]) or '—'
-        out.append(f"| `{t}` | {attrs(d, 8)} | {kids} | {where(d)} | {sum(d['n'].values())} | {GL['act'].get(t, '—')} | {ex(d, 'actions', t)} |")
+    rows = sorted(act.items(), key=lambda x: (-sum(x[1]['n'].values()), x[0]))
+    out += ['', '## Описанные типы', '', '| Тип | Атрибуты | Блоки | Где | Назначение |', '|---|---|---|---|---|']
+    for t, d in rows:
+        if t in GL['act']:
+            kids = ', '.join(k for k, _ in sorted(d['kids'].items(), key=lambda x: (-x[1], x[0]))[:6]) or '—'
+            out.append(f"| `{t}` | {attrs(d, 8)} | {kids} | {where(d)} | {GL['act'][t]} |")
+    out += ['', '## Прочие типы', '', 'Назначение не описано; атрибуты и блоки смотреть в образце (`grep` по типу в слоях `V`/`A`). Формат: тип (слои).', '']
+    out.append(', '.join(f"`{t}` ({where(d)})" for t, d in sorted(rows) if t not in GL['act']))
     write('10_actions_catalog.md', '\n'.join(out))
     # 11 контейнеры
     out = ['# Каталог контейнеров и событий', '', banner('11'),
            'Момент срабатывания событий (`on…`) не подтверждён, кроме отмеченного.', '',
-           '| Контейнер | Родитель | Внутри | Атрибуты | Где | Всего | Назначение | Пример |', '|---|---|---|---|---|---:|---|---|']
+           '| Контейнер | Родитель | Внутри | Атрибуты | Где | Назначение |', '|---|---|---|---|---|---|']
     for t, note in GL['cont'].items():
         d = allt.get(t)
         if not d:
             continue
         par = ', '.join(p for p, _ in sorted(d['parents'].items(), key=lambda x: (-x[1], x[0]))[:3])
         kids = ', '.join(k for k, _ in sorted(d['kids'].items(), key=lambda x: (-x[1], x[0]))[:4]) or '—'
-        out.append(f"| `{t}` | {par} | {kids} | {attrs(d)} | {where(d)} | {sum(d['n'].values())} | {note} | {ex(d, t)} |")
+        out.append(f"| `{t}` | {par} | {kids} | {attrs(d)} | {where(d)} | {note} |")
     write('11_containers_catalog.md', '\n'.join(out))
     # 12 корневые типы
     out = ['# Корневые типы объектов: атрибуты и блоки', '', banner('12'),
-           'В скобках — число вхождений. Назначение блоков — `01`, `06`, `07`.', '',
-           '| Корень | Файлов | Атрибуты корня | Дочерние блоки |', '|---|---:|---|---|']
+           'Назначение блоков — `01`, `06`. Порядок по убыванию частоты.', '',
+           '| Корень | Атрибуты корня | Дочерние блоки |', '|---|---|---|']
     for t in ['unit', 'weapon', 'trait', 'building', 'city', 'faction', 'feature', 'upgrade', 'item', 'unitTypeManager']:
         d = roots.get(t)
         if not d:
             continue
-        a = ', '.join(f'{k}({n})' for k, n in sorted(d['attrs'].items(), key=lambda x: (-x[1], x[0]))) or '—'
-        c = ', '.join(f'{k}({n})' for k, n in sorted(d['kids'].items(), key=lambda x: (-x[1], x[0]))[:18])
-        out.append(f"| `{t}` | {d['n']} | {a} | {c} |")
+        a = ', '.join(k for k, _ in sorted(d['attrs'].items(), key=lambda x: (-x[1], x[0]))) or '—'
+        c = ', '.join(k for k, _ in sorted(d['kids'].items(), key=lambda x: (-x[1], x[0]))[:18])
+        out.append(f"| `{t}` | {a} | {c} |")
     write('12_object_types_catalog.md', '\n'.join(out))
-    # 13 указатель образцов
-    out = ['# Указатель образцов: задача → где смотреть', '', banner('13'),
-           'Если строка сместилась, искать по колонке «Что искать».', '',
-           '| Нужно | Что искать | Образец |', '|---|---|---|']
-    for title, key, rel, needle in GL['examples']:
-        p = os.path.join(ROOT, PFX[key], rel)
-        ln = None
-        if os.path.exists(p):
-            for i, l in enumerate(open(p, encoding='utf-8', errors='replace'), 1):
-                if needle in l:
-                    ln = i
-                    break
-            example = f'`{key}:{rel}:{ln}`' if ln else f'ФРАГМЕНТ НЕ НАЙДЕН `{key}:{rel}`'
-        else:
-            example = f'ФАЙЛ НЕ НАЙДЕН `{key}:{rel}`'
-        out.append(f'| {title} | `{needle}` | {example} |')
-    write('13_examples_index.md', '\n'.join(out))
-    print('готово: 08..13')
+    print('готово: 08..12')
 
 
 if __name__ == '__main__':
