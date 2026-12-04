@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait category="Buff" icon="Actions/SistersOfBattle/StirringRhetoric"
-		rankMax="2">
+<trait category="Buff" icon="Actions/SistersOfBattle/StirringRhetoric">
 	<modifiers>
 		<modifier>
 			<effects>
-				<armor addMin="2" addMax="6"/>
+				<armor add="2"/>
 			</effects>
 		</modifier>
 	</modifiers>

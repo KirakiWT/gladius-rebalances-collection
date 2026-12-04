@@ -23,7 +23,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="8"/> <!-- %armor base armor=3+ -->
+				<armor base="7"/>
 				<energyUpkeep base="1.0"/> <!-- %energyUpkeep base tier=6 factor=1 -->
 				<requisitionsUpkeep base="1.0"/> <!-- %energyUpkeep base tier=6 factor=1 -->
 				<energyCost base="20.0"/> <!-- %energyCost base tier=6 factor=0.5 -->
@@ -296,26 +296,26 @@
 				</target>
 			</beginTargets>
 		</catechismOfRepugnance>
-		<genericUnitAbility 
-		cooldown="1"
-		consumedActionPoints="1"
-		requiredActionPoints="1"
-		consumedMovement="1"
+		<genericUnitAbility cooldownMin="3"
+				cooldownMax="1"
+				consumedActionPoints="1"
+				requiredActionPoints="1"
+				consumedMovement="1"
 				name="SistersOfBattle/StirringRhetoric"
 				rank="-1"
 				rankMax="2">
 			<beginTargets>
-				<target rangeMax="2">
-					<conditions>
-						<unit>
-							<allied/>
-							<faction name="SistersOfBattle"/>
-						</unit>
-					</conditions>
+				<selfTarget>
 					<areas>
-						<area affects="Unit">
+						<area affects="Unit" radius="2">
 							<modifiers>
 								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<noTrait name="Vehicle"/>
+										</unit>
+									</conditions>
 									<effects>
 										<addTrait duration="1" name="SistersOfBattle/StirringRhetoric"/>
 									</effects>
@@ -323,9 +323,9 @@
 							</modifiers>
 						</area>
 					</areas>
-				</target>
+				</selfTarget>
 			</beginTargets>
-		</catechismOfRepugnance>
+		</genericUnitAbility>
 
 
 
