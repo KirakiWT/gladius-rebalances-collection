@@ -1,45 +1,33 @@
-# WORKFLOW — порядок работы над задачей
+# WORKFLOW
 
-> Порядок от разбора до доставки и теста. Правка — только по `DOC_RULES.md`.
+## 1. Parse
+Split the request into numbered items; identify the mod and layer. Check the current HEAD and name it in the report; keep previously agreed edits. Name any dependency on unverified behavior before starting.
 
-## 1. Разбор задачи
+## 2. Search and trace
+- Find active definitions by internal name in all layers, including `*.xml.ext`.
+- Follow the chain technology → unit/building → action → weapon/trait/effect → localization: editing one link often requires editing its neighbors.
+- For each new construct find a sample (grep V/A; XML_Reference/TAGS.md lists described tags) and check PITFALLS.md and XML_Reference/TESTED.md.
 
-Разбить запрос на нумерованные пункты; определить мод и слой. Проверить актуальный HEAD и назвать его в отчёте; ранее согласованные правки сохранять. О зависимости от неподтверждённого поведения сказать до начала.
+## 3. Edit
+Minimal and uniform; list all instances before editing; RU and EN in parallel. In `<actions>` order `produceUnit` and abilities as the buttons should appear; keep similar buttons together and check their order in game.
 
-## 2. Поиск и трассировка
+## 4. Static check
+1. XML parses with a strict parser (some original and AIO files fail it; compare with the original state).
+2. New references (`name=`, `unit=`, `requiredUpgrade=`, keys) point to existing objects.
+3. Localization keys exist in RU and EN; keys of removed objects are removed.
+4. All listed instances are handled or named as skipped; no stray changes in the diff.
+5. Numbers recomputed from the base (AI_RULES §7).
 
-- Найти активные определения по внутреннему имени во всех слоях, включая `*.xml.ext`.
-- Пройти цепочку технология → юнит/здание → действие → оружие/трейт/эффект → локализация: правка звена часто требует правки соседних.
-- Каждой новой конструкции найти образец (`grep` в `V`/`A`; каталоги `08`–`12` — какие теги бывают) и проверить `PITFALLS.md` и `14_tested_patterns.md`.
+Icons and DDS: ICONS.md.
 
-## 3. Правка
+## 5. Report
+Deviations from the request first. Per item: status (AI_RULES §4), `path:line`, sample, what to check in game.
 
-Минимальная и единообразная; список всех экземпляров — до правки; RU и EN параллельно.
+## 6. Delivery
+Commit: per AI_RULES §9; name the commit in the report. Otherwise a `.zip`: only changed and added files with repository paths; deleted ones listed in the report. Name = purpose + date. A new archive of the same task holds the accumulated result unless told otherwise.
 
-В `<actions>` располагать `produceUnit` и способности в том порядке, в котором должны появляться кнопки. Близкие по назначению кнопки ставить рядом и сверять их порядок в игре.
-
-## 4. Проверка (статическая)
-
-1. XML разбирается строгим парсером (часть файлов оригинала и AIO его не проходит — `XML_Reference/README.md`; сравнивать с исходным состоянием).
-2. Новые ссылки (`name=`, `unit=`, `requiredUpgrade=`, ключи) ведут на существующие объекты.
-3. Ключи локализации есть в RU и EN; ключи удалённых объектов убраны.
-4. Все экземпляры из списка обработаны или названы пропущенными; в diff нет постороннего.
-5. Числа пересчитаны от базы (`AI_RULES.md`, п. 7).
-6. Текстуры интерфейса: `DDS DXT5 (BC3)` с альфа-каналом, без mip-цепочки; размер — по соседним элементам того же типа и места отображения. Иконка юнита для меню — `Data/Video/Textures/Icons/Units/`, значок для карты — `Data/Video/Textures/Icons/Overlay/Units/` с тем же относительным именем. Заголовки и пути сверить с парой DDS того же типа (меню и карта) в `A` [ОБРАЗЕЦ].
-7. Сверить силуэт и контур с соседними значками при масштабе отображения (кнопка производства около `40–42 px`): ступенчатый контур иконки меню слегка сгладить по альфе, слишком мягкий контур на карте — сузить полупрозрачную кромку. В игре проверить каждое место использования: кнопку производства, исследование с общей иконкой, значок активного юнита на карте. Результаты — в `XML_Reference/14_tested_patterns.md`.
-
-## 5. Отчёт
-
-Отклонения от запроса — первой строкой. По пунктам: статус (`AI_RULES.md`, п. 4), `путь:строка`, образец, что проверить в игре.
-
-## 6. Доставка
-
-- Коммит в `main` — по `AI_RULES.md`, п. 10; назвать коммит в отчёте.
-- Иначе архив `.zip`: только изменённые и добавленные файлы с путями как в репозитории; удалённые — списком в отчёте. Имя — назначение и дата. Новый архив той же задачи содержит накопленный итог, если не просили иначе.
-
-## 7. Игровой тест и итерации
-
-- После правки Feature, трейтов, технологий начинать новую партию: часть данных мира хранится в сохранениях [ВИКИ].
-- Журнал ошибок: `Documents/Proxy Studios/Gladius/Logs/Gladius.error.log` [ВИКИ]. При вылете начинать с первой ошибки загрузчика (ресурс, файл, узел), найти причину в XML; не подменять механику «похожей» без образца.
-- Отладочная панель (`Ctrl+D`, одиночная игра) сбрасывает перезарядки, добавляет и убирает Feature [ВИКИ]. `General/TerminateWithDisableMods` в `Game.xml` управляет автоотключением модов после вылета [ВИКИ].
-- Результат теста — главный факт; после двух неудач — `AI_RULES.md`, п. 8.
+## 7. In-game test
+- After changing Features, traits, technologies start a new match: part of the world data lives in saves [W].
+- Error log: `Documents/Proxy Studios/Gladius/Logs/Gladius.error.log` [W]. On a crash start from the first loader error (resource, file, node) and find the cause in XML; do not substitute a "similar" mechanic without a sample.
+- Debug panel (`Ctrl+D`, single player) resets cooldowns, adds and removes Features [W]. `General/TerminateWithDisableMods` in `Game.xml` controls auto-disabling mods after a crash [W].
+- The test result is the main fact; after two failures see AI_RULES §8.

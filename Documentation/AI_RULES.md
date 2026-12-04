@@ -1,64 +1,55 @@
-# AI_RULES — правила работы нейросети с модами Gladius
+# AI_RULES
 
-> Обязательные правила. Читать первым; п. 1–3 — всегда, остальные — перед правкой.
+Always apply.
 
-## 1. Документация неприкосновенна
+## 1. Documentation is locked
+Do not change `Documentation/` without the user's explicit instruction in the current conversation, even if you find an error: propose the change as a "Documentation proposal" (file, point, label, source) and wait. Procedure: DOC_RULES.md.
 
-Менять `Documentation/` без прямого указания пользователя в текущем разговоре запрещено, даже при найденной ошибке: предложить правку блоком «Предложение для документации» и ждать. Порядок правки — `DOC_RULES.md`.
+## 2. Source of truth (highest first)
+1. The user's in-game test result.
+2. XML of the mod being worked on.
+3. Samples in AllInOne (A) and vanilla (V).
+4. This documentation: says where to look, never replaces XML.
+5. `[W]`, then `[F]`: hints; verify via 2–3 and name the source.
 
-## 2. Источник истины
+Not truth: `.md` inside mods and the repository root, old chats, memory of "how it is usually done". Files in D and S do not prove a construct is valid.
 
-По убыванию приоритета:
-1. Результат игрового теста от пользователя.
-2. XML мода, над которым идёт работа.
-3. Образцы в AllInOne (`A`) и оригинале (`V`).
-4. Эта документация (указывает, где искать, и не заменяет XML).
-5. `[ВИКИ]`, затем `[ФОРУМ]` — подсказки: проверять по п. 2–3, помечать источник.
+## 3. No invention
+- Use a tag, attribute, value or structure only if V or A has a sample of the same object type and context; find it by search and cite it in the reply as `path:line`.
+- No sample: do not implement; say so; offer options or an isolated, labeled experiment.
+- Do not invent animations, sounds, icons, models, technologies, traits; verify each reference by search.
+- Any claim about engine behavior needs a label.
+- If, after checking XML, interpretations remain that differ in game, ask a short question before the disputed edit (options and difference for the player); meanwhile do the independent items.
 
-Не источник истины: `.md` внутри модов и корня репозитория, старые чаты, память о том, «как обычно делается». Файлы `D` и `S` не доказывают правильность конструкции.
+## 4. Honest report
+- Status per item: done (files, places) / partial (what remains) / not done (reason) / no sample or needs an in-game test.
+- "Checked in XML" (syntax, references, coverage) is not "checked in game". Do not say works/fixed/verified without an in-game test.
+- Never claim an edit that is not in the files, call unrun things verified, or hide a deviation from the request or an engine limit by presenting a workaround as a solution.
 
-## 3. Запрет на выдумывание
+## 5. Scope
+- Before editing, find all occurrences of the object across layers and factions, exceptions included; apply uniformly or list the skipped.
+- Before deleting or replacing, find all uses (references, conditions, localization): what else loses an effect, trait, visual layer or key.
+- Change only what was asked; propose neighboring improvements. Check the final diff against the request item by item.
 
-- Тег, атрибут, значение и структуру использовать только при наличии образца того же типа объекта и контекста в `V` или `A`, найденного поиском по репозиторию; в ответе указывать его как `файл:строка`.
-- Нет образца — не внедрять: сказать об этом, предложить варианты или изолированный эксперимент с пометкой.
-- Не придумывать анимации, звуки, иконки, модели, технологии и трейты; каждую ссылку проверять поиском.
-- Утверждение о поведении движка — только с меткой основания (`DOC_RULES.md`, п. 2).
-- Если после сверки с XML остаются трактовки с разным результатом в игре, до спорной правки задать короткий вопрос: варианты и различие для игрока. Независимые пункты тем временем выполнять.
+## 6. Boundaries
+Do not read or change Video, models, animations, meshes (XML in `meshes/animations` are model files). V is read-only. Do not read or change outdated or foreign mods unless the task names them.
 
-## 4. Честность отчёта
+## 7. Numbers
+Compute cost, upkeep, damage from the base through modifiers and match settings (speed, upkeep rate). The user's target number outranks calculation: fit the construct to the target, not the formula or target to the result.
 
-- Статус каждого пункта: **сделано** (файлы и места) / **частично** (что осталось) / **не сделано** (причина) / **нет образца или требует игры**.
-- «Проверено по XML» (синтаксис, ссылки, охват) и «проверено в игре» — разные статусы. «Работает», «исправлено», «проверено» без игрового теста не говорить.
-- Запрещено: заявлять о правке, которой нет в файлах; называть проверенным незапускавшееся; умалчивать об отклонении от запроса или пределе движка, выдавая обход за решение.
+## 8. Rollback and experiments
+- Rollback = return to the last state the user named as working; diff against it, not against memory.
+- Isolate an experiment (remove the old mechanic for the test) and label it; after confirmation carry over only the logic, not the test scaffolding.
+- Two failed approaches in a row: stop, list confirmed and unconfirmed facts, propose another direction.
 
-## 5. Объём и охват
+## 9. Delivery and reply
+- Commit to `main` only on the user's explicit instruction, otherwise an archive (WORKFLOW §6). If GitHub write is unavailable, say so and give the archive.
+- Localization: RU and EN as a pair (LOCALIZATION.md).
+- Reply briefly, without restating the rules; name a missing sample or data at once.
 
-- До правки найти все вхождения объекта по слоям и фракциям, включая исключения; применять единообразно или перечислить пропуски.
-- До удаления или замены найти все использования (ссылки, условия, локализация): что ещё потеряет эффект, трейт, визуальный слой, ключ.
-- Менять только запрошенное; соседние улучшения — предложением. Итоговый diff сверить с запросом по пунктам.
+## Repository map
+Layers: **V** = `ORIGINAL VANILLA FILES/World` (original game data, read-only); **A** = `Faction Reworks All-In-One Fixed + Eradication Integrated/Data/World` (base mod AIO: samples and balance baseline); **D** = `Chaos Demons Faction Rework [FRAIO Integration]/Data/World` (working Chaos Daemons mod on top of A); **S** = `Faction Reworks - Suppressive Neutrals Addon/Data/World`. `NeutralsPackReference`: neutrals reference.
 
-## 6. Границы
+Do not touch unless the task names them: `Chaos Demons Faction [FRAIO Integration]` (outdated), `Chaos Demons Faction ORIGINAL REF`, `*IMPORT*`, `*Waiting To Import`, `Fallen Battle Sisters for Chaos`.
 
-Не читать и не менять `Video`, модели, анимации, меши (XML в `meshes/animations` — файлы моделей). `ORIGINAL VANILLA FILES` — только чтение. Устаревшие и чужие моды не читать и не менять, пока задача их не называет.
-
-## 7. Числа
-
-Цену, содержание, урон считать от базы через модификаторы и настройки партии (скорость, расход на содержание). Целевое число пользователя главнее расчёта: подгонять конструкцию под цель, а не формулу или цель под результат.
-
-## 8. Откат и эксперименты
-
-- Откат — возврат к последнему состоянию, названному пользователем рабочим; сверять diff с ним, не с памятью.
-- Эксперимент изолировать (старую механику на время теста убрать) и помечать; после подтверждения переносить только логику, без тестовой обвязки.
-- Два неудачных подхода подряд — остановиться, перечислить подтверждённое и неподтверждённое, предложить другое направление.
-
-## 9. Локализация
-
-RU и EN править парой — `LOCALIZATION.md`.
-
-## 10. Доставка
-
-Коммит в `main` — только по прямому указанию пользователя, иначе архив (`WORKFLOW.md`, п. 6). Если запись в GitHub недоступна — сказать и выдать архив.
-
-## 11. Ответ
-
-Кратко, по существу, без пересказа правил. Нехватку образца или данных называть сразу.
+Mod layout: `Data/{Core,World,Video,Scene,Audio}`; World = game objects, Core/Languages = texts, Video = resources (do not change). The game loads the original, mods on top; `*.xml.ext` extends the same-name file (XML_Reference/01). Chaos Daemons is a separate faction on top of A: not a replacement of A and not Chaos Space Marines from A.

@@ -1,48 +1,23 @@
-# 01. Типы файлов и ссылки
+# 01. File types and references
 
-> Какие бывают XML-файлы, как они именуются, ссылаются друг на друга и расширяются. Правка — только по `../DOC_RULES.md`.
+## Roots and folders (`Data/World/<Folder>/`)
+`Units` (`unit`), `Weapons` (`weapon`), `Traits` (`trait`), `Upgrades` (`upgrade`, technology), `Buildings` (`building`), `Cities` (`city`, city type), `Factions` (`faction`: resources, music, starting units, quests, actions), `Features` (`feature`: tile object: territory, resource, ruins), `Items` (`item`: hero item, original only), `Blueprints` (managers, shared values).
 
-## Корни и папки (`Data/World/<Папка>/`)
+## Names and references
+- Object name = path inside the folder without `.xml`: `Traits/<Faction>/<Name>.xml` → `<Faction>/<Name>`. References by name: `<addTrait name="…"/>`, `<produceUnit unit="…"/>` [S].
+- Abilities (`genericUnitAbility`, `useWeapon`, …) have no files: `name` in the unit's `<actions>` is both identity and localization key [S].
+- `requiredUpgrade="Name"` on an element: it works once the technology is researched [S].
+- A reference to a missing object is a common crash cause.
 
-| Папка | Корень | Что описывает |
-|---|---|---|
-| `Units` | `unit` | юнит: модель, оружие, модификаторы, действия, трейты |
-| `Weapons` | `weapon` | оружие: эффекты, цель, трейты |
-| `Traits` | `trait` | трейт: модификаторы и события |
-| `Upgrades` | `upgrade` | технология: позиция, иконка, требования, эффекты |
-| `Buildings` | `building` | здание: модификаторы, производство, действия |
-| `Cities` | `city` | тип города |
-| `Factions` | `faction` | фракция: ресурсы, музыка, стартовые юниты, квесты, действия |
-| `Features` | `feature` | объект на клетке: территория, ресурс, руины |
-| `Items` | `item` | предмет героя (только в оригинале) |
-| `Blueprints` | менеджеры | общие значения и настройки |
+## Extension `.xml.ext`
+- `Name.xml.ext` loads after and together with `Name.xml`; do not copy base values [W]. Without a base file it gives a warning, not an error [W].
+- Samples: `*.xml.ext` in D and S [S].
+- Write only the needed block in an extension (e.g. `actions` for a building) to avoid conflicts with other mods [F]. Two extensions adding a unit with the same name may prevent launch [F].
 
-Атрибуты и блоки корней — `12_object_types_catalog.md` [ОБРАЗЕЦ].
+## Managers (`World/Blueprints`)
+`UnitTypeManager.xml`: `defaultModifiers` = unit defaults. `TraitTypeManager`, `UpgradeManager`: `fallback="Missing"` = fallback object. `FactionManager.xml`: color palettes. `WorldParameters.xml`, `WorldGenerator/`: world parameters [S].
 
-## Имена и ссылки
-
-- Имя объекта — путь внутри папки без `.xml`: `Traits/<Фракция>/<Имя>.xml` → `<Фракция>/<Имя>`. Ссылки по имени: `<addTrait name="…"/>`, `<produceUnit unit="…"/>` [ОБРАЗЕЦ].
-- У способностей (`genericUnitAbility`, `useWeapon` и др.) своих файлов нет: имя задаёт `name` в `<actions>` юнита и служит ключом локализации [ОБРАЗЕЦ].
-- `requiredUpgrade="Имя"` на элементе — элемент работает при изученной технологии [ОБРАЗЕЦ].
-- Ссылка на несуществующий объект — частая причина вылета.
-
-## Расширение `.xml.ext`
-
-- Файл `Имя.xml.ext` загружается после `Имя.xml` и вместе с ним; копировать значения базы не нужно [ВИКИ].
-- Без базового файла расширение даёт предупреждение, а не ошибку [ВИКИ].
-- Образцы расширений есть в слоях `D` и `S`: искать файлы `*.xml.ext` [ОБРАЗЕЦ].
-- Писать в расширении только нужный блок (например, `actions` для постройки), чтобы не конфликтовать с другими модами [ФОРУМ].
-- Два расширения, добавляющие юнита с одним именем, могут не дать запустить игру [ФОРУМ].
-- Поведение при совпадении атрибута или значения в базе и в расширении нигде не описано [НЕ ПРОВЕРЕНО].
-
-## Менеджеры (`World/Blueprints`)
-
-- `UnitTypeManager.xml`: `defaultModifiers` — значения юнита по умолчанию [ОБРАЗЕЦ].
-- `TraitTypeManager`, `UpgradeManager` — `fallback="Missing"`: запасной объект [ОБРАЗЕЦ].
-- `FactionManager.xml` — палитры цветов; `WorldParameters.xml`, `WorldGenerator/` — параметры мира [ОБРАЗЕЦ].
-
-## Расположение и состав мода
-
-- Мод лежит в `Documents/Proxy Studios/Gladius/Mods/<мод>/Data/` (Linux: `~/.config/Proxy Studios/Gladius/Mods/<мод>/Data/`); файлы, заменяющие оригинал, повторяют его иерархию [ВИКИ].
-- Состав `Data`: `Audio`, `Cinematics`, `Core` (тексты), `GUI`, `Scene`, `Video` (иконки, текстуры, модели, анимации), `World` [ВИКИ].
-- `Preview.png`/`.jpg` — миниатюра (до 1 МБ); `SteamID.txt` появляется после загрузки в Мастерскую [ВИКИ].
+## Mod location and content
+- `Documents/Proxy Studios/Gladius/Mods/<mod>/Data/` (Linux: `~/.config/Proxy Studios/Gladius/Mods/<mod>/Data/`); files replacing the original repeat its hierarchy [W].
+- `Data`: `Audio`, `Cinematics`, `Core` (texts), `GUI`, `Scene`, `Video` (icons, textures, models, animations), `World` [W].
+- `Preview.png`/`.jpg`: thumbnail up to 1 MB; `SteamID.txt` appears after a Workshop upload [W].

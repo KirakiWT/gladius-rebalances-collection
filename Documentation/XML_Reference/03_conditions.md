@@ -1,10 +1,7 @@
-# 03. Условия
+# 03. Conditions
 
-> Блок `conditions`, логика И/ИЛИ, условие `unitsInRange`. Каталог условий — `09_conditions_catalog.md`. Правка — только по `../DOC_RULES.md`.
-
-## Структура
-
-Условия лежат в `<conditions>`: внутри модификатора, `target`, способности, квеста. Внутри — группы по объекту проверки: `unit`, `tile`, `player`, `building`, `encounter`, `weapon`, `quests` [ОБРАЗЕЦ].
+## Structure
+`<conditions>` sits inside a modifier, `target`, ability or quest. Groups by checked object: `unit`, `tile`, `player`, `building`, `encounter`, `weapon`, `quests` [S].
 
 ```xml
 <conditions>
@@ -14,17 +11,12 @@
 </conditions>
 ```
 
-[ОБРАЗЕЦ].
-
-## Логика
-
-- Несколько условий в блоке: должны выполняться все (И) [ВИКИ].
-- `match="Any"` на блоке условий или на группе (`unit`, `tile`, …): достаточно одного (ИЛИ); по умолчанию `match="All"` [ВИКИ].
-- Теги `noX` — отрицание (`noTrait`, `noFeature`, `noUnit`, `noType`, `noFaction`) [ОБРАЗЕЦ].
+## Logic
+- Several conditions in a block: all must hold (AND) [W].
+- `match="Any"` on the block or a group (`unit`, `tile`, …): one is enough (OR); default `match="All"` [W].
+- `noX` tags negate (`noTrait`, `noFeature`, `noUnit`, `noType`, `noFaction`) [S].
 
 ## `unitsInRange`
-
-- Форма: `<unitsInRange count="N" range="R">` с дочерними фильтрами (`enemy`, `allied`, `trait`, `noTrait`, `type`) [ОБРАЗЕЦ].
-- `count="0" range="999"` — «ни одного такого на карте» [ОБРАЗЕЦ].
-- Фильтр «тот же владелец» внутри не найден [НЕ ПРОВЕРЕНО]. Записи об обновлениях упоминают условие «юнит того же игрока» без названия тега [ВИКИ]: искать в образцах до утверждения, что фильтра нет.
-- В стоимости/содержании найма условия, требующие юнита на карте, не использовать: вылет [ТЕСТ]. Переносить в трейт юнита на поле.
+- Form `<unitsInRange count="N" range="R">` with child filters (`enemy`, `allied`, `trait`, `noTrait`, `type`) [S].
+- `count="0" range="999"` = "none such on the map" [S].
+- Do not use conditions that require a unit on the map in hire cost or upkeep: crash [T]; move them into a trait of the unit on the field.

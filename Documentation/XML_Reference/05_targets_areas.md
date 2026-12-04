@@ -1,18 +1,12 @@
-# 05. Цели и области
+# 05. Targets and areas
 
-> `beginTargets`, `endTargets`, `target`, `areas`, `area`. Правка — только по `../DOC_RULES.md`.
+## Target blocks
+- `beginTargets`: targets at application: `selfTarget` (bearer), `target` (chosen) [S].
+- `endTargets`: targets at the end point (jumps, passages) [S].
+- In a weapon, `target` sits directly in `weapon` [S].
+- `target` attributes: `rangeMax`, `rangeMin`, `range`, `lineOfSight`, `sighted`; inside: `conditions` (target filter), `areas` [S].
 
-## Блоки целей
-
-- `beginTargets` — цели в момент применения: `selfTarget` (носитель) и `target` (выбираемая цель) [ОБРАЗЕЦ].
-- `endTargets` — цели в точке завершения (прыжки, проходы) [ОБРАЗЕЦ].
-- В оружии `target` лежит прямо в `weapon` [ОБРАЗЕЦ].
-
-## Атрибуты `target`
-
-`rangeMax`, `rangeMin`, `range`, `lineOfSight`, `sighted`; внутри — `conditions` (фильтр цели) и `areas` [ОБРАЗЕЦ]. Значения и частоты — `12_object_types_catalog.md`, `10_actions_catalog.md`.
-
-## Области (`areas/area`)
+## Areas (`areas/area`)
 
 ```xml
 <selfTarget>
@@ -24,16 +18,10 @@
 </selfTarget>
 ```
 
-| Атрибут | Значения по данным |
-|---|---|
-| `affects` | `Unit`, `Tile`, `City`, `UnitAction`, `Player` [ОБРАЗЕЦ] |
-| `radius` | радиус в клетках [ОБРАЗЕЦ]; без атрибута — смысл по примерам не выяснен [НЕ ПРОВЕРЕНО] |
-| `excludeRadius` | `0`, `1`, `2`; образец есть для `0`; смысл «исключить центр/внутренний круг» — [НЕ ПРОВЕРЕНО] |
-| `radiusMin`/`radiusMax` | редкая пара; смысл не выяснен [НЕ ПРОВЕРЕНО] |
+- `affects`: `Unit`, `Tile`, `City`, `UnitAction`, `Player` [S].
+- `radius`: radius in tiles [S]. `excludeRadius`: `0`, `1`, `2` [S]. `radiusMin`/`radiusMax`: rare pair.
+- Inside `area`, `modifiers` hold ordinary modifiers; modifier conditions filter who gets the effect [S]. Event blocks (`onUnitDisappeared`, `onEnemyKilledSelf`, `onUnitDisembarked`, `onTransportEmbarked`) contain `area` directly [S].
 
-Внутри `area` — `modifiers` с обычными модификаторами; условия модификатора фильтруют, к кому применять эффект [ОБРАЗЕЦ]. Блоки событий (`onUnitDisappeared`, `onEnemyKilledSelf`, `onUnitDisembarked`, `onTransportEmbarked`) содержат `area` напрямую [ОБРАЗЕЦ].
-
-## Практика
-
-- Аура юнитов: `affects="Unit"` и `addTrait`; территория: `affects="Tile"` и `addFeature`/`removeFeature` [ОБРАЗЕЦ].
-- Эффект, требующий юнита, не должен попадать на пустую клетку: условия на юнита или `affects="Unit"`; вылет — `14`.
+## Practice
+- Unit aura: `affects="Unit"` + `addTrait`; territory: `affects="Tile"` + `addFeature`/`removeFeature` [S].
+- An effect that needs a unit must not hit an empty tile: conditions on the unit or `affects="Unit"`; crash: TESTED.md.

@@ -1,20 +1,18 @@
-# CHANGELOG — журнал правок документации
+# CHANGELOG — documentation edits
 
-Формат: `дата | файл | что изменено | метка/источник`. Новые строки — в конец, источники — списком внизу.
+Format: `date | files | change | label/source`. New lines at the end; sources listed below.
 
-2026-11-29…30 | все | первая версия, единый формат и метки, генератор каталогов; сведения из вики и руководств | `[ОБРАЗЕЦ]`, `[ТЕСТ]`, `[ВИКИ]`, `[ФОРУМ]`
-2026-11-30…12-03 | PITFALLS, LOCALIZATION, WORKFLOW, AI_RULES, XML_Reference | результаты тестов, ловушки аур, штабов, рангов, иконок; порядок записей производства и способностей; формат DDS только для интерфейса | `[ОБРАЗЕЦ]`, `[ТЕСТ]`, правила пользователя
-2026-12-03 | все, tools/ | сжатие: убраны дубли, частные случаи обобщены, легенда каталогов вынесена в `XML_Reference/README`; обновлены папки и правило доставки | указание пользователя
-2026-12-04 | вся документация, tools/ | по просьбе пользователя курс на минимум токенов и общие советы: убраны указатели `файл:строка`, хэши коммитов, имена файлов-образцов, счётчики; `[ОБРАЗЕЦ]` = «образец есть в `V`/`A`, искать по типу объекта и XML-контексту»; удалён `13_examples_index`, из каталогов `08`–`12` убраны «Всего» и «Пример», в `10` недокументированные типы свёрнуты в список; убраны ссылки на отсутствующие `07` и `check_docs.py`; дубли PITFALLS/AI_RULES/WORKFLOW слиты | указание пользователя
+2026-11-29…12-03 | all | first version, labels, generator, test results, traps, icons, action order; compaction rounds | `[S]`, `[T]`, `[W]`, `[F]`, user rules
+2026-12-04 | all | by user request: whole documentation in English with short labels; code locations, hashes, counts removed; reading split by task (README router, AI_RULES core, ICONS and LOCALIZATION separate); PROJECT_MAP merged into AI_RULES; catalogs 08–13 replaced by generated TAGS.md with described tags only; unverified-only notes dropped; duplicates merged | user instruction
 
-## Источники
+## Sources
 
-`[ВИКИ]`:
-- https://gladiusrelicsofwar.fandom.com/wiki/Modding:Modifiers — эффекты, ранговые пары, логика условий (2026-11-30, по выдержкам поиска)
-- https://gladiusrelicsofwar.fandom.com/wiki/Modding — расположение модов, журнал ошибок, отладочная панель, новая партия
-- https://www.gogdb.org/product/1604634952/releasenotes — `set` → `base`, `match="Any"`, расширения без базы, `webwayGate`, `startingCity`
-- https://steamcommunity.com/app/489630/discussions/0/2259060348498125383/ — обновление 1.5.4: `.ext`
+`[W]`:
+- https://gladiusrelicsofwar.fandom.com/wiki/Modding:Modifiers — effects, rank pairs, condition logic (2026-11-30, from search excerpts)
+- https://gladiusrelicsofwar.fandom.com/wiki/Modding — mod location, error log, debug panel, new match
+- https://www.gogdb.org/product/1604634952/releasenotes — `set` → `base`, `match="Any"`, extensions without base, `webwayGate`, `startingCity`
+- https://steamcommunity.com/app/489630/discussions/0/2259060348498125383/ — update 1.5.4: `.ext`
 
-`[ФОРУМ]`:
-- https://steamcommunity.com/app/489630/discussions/0/568165241142182136/ — конфликт двух `.ext` с одним юнитом
-- https://steamcommunity.com/sharedfiles/filedetails/?id=3129734749 — `.ext` только с нужным блоком
+`[F]`:
+- https://steamcommunity.com/app/489630/discussions/0/568165241142182136/ — conflict of two `.ext` with one unit
+- https://steamcommunity.com/sharedfiles/filedetails/?id=3129734749 — `.ext` with only the needed block

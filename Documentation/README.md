@@ -1,16 +1,18 @@
-# Documentation — моддинг Warhammer 40,000: Gladius
+# Documentation — Warhammer 40,000: Gladius modding
 
-> Вход для нейросетей. Правка — только по прямому указанию пользователя (`DOC_RULES.md`). Места в коде здесь не фиксируются: образец искать по типу объекта и XML-контексту.
+For AI agents. Read README → AI_RULES → WORKFLOW, then only the files the task needs. Do not edit this folder without an explicit user instruction (DOC_RULES.md). No code locations are stored here: find samples by object type and XML context.
 
-## Чтение
+## Task → file
 
-- Работа над модом: `AI_RULES.md` → `PROJECT_MAP.md` → `WORKFLOW.md` → `XML_Reference/README.md`; остальное — по задаче.
-- Правка документации: `DOC_RULES.md`; `CHANGELOG.md` — только при ней.
+| Task | Read |
+|---|---|
+| any mod edit | AI_RULES.md, WORKFLOW.md |
+| new or changed XML construct | XML_Reference/README.md, then 01–06 as needed; PITFALLS.md; XML_Reference/TESTED.md |
+| tag or attribute lookup | XML_Reference/TAGS.md (described tags), then grep V/A |
+| icons, DDS | ICONS.md |
+| game texts | LOCALIZATION.md |
+| editing this documentation | DOC_RULES.md, CHANGELOG.md |
 
-## Состав
+## Labels
 
-- `AI_RULES.md` — правила нейросети; `PROJECT_MAP.md` — репозиторий и слои; `WORKFLOW.md` — порядок задачи от разбора до теста.
-- `PITFALLS.md` — ловушки движка и XML; `LOCALIZATION.md` — игровые тексты.
-- `XML_Reference/` — справочник XML; результаты игровых тестов — `14_tested_patterns.md`.
-- `DOC_RULES.md`, `CHANGELOG.md` — правила и журнал правок документации, внешние источники.
-- `tools/` — `build_catalogs.py` (каталоги `08`–`12`), `gloss.json` (пояснения для них).
+`[S]` sample of the same object type and context exists in V/A (proves syntax, not behavior). `[T]` the user's in-game test. `[W]` official wiki or patch notes. `[F]` forum, not proof. `[?]` hypothesis. `[X]` no sample: do not use. Priority T > S > W > F. A claim without a label is unverified.

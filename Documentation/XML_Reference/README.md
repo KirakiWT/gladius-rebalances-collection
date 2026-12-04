@@ -1,28 +1,16 @@
-# XML_Reference — справочник XML Gladius
+# XML_Reference
 
-> Какая XML-конструкция существует, как устроена, чем подтверждена. Правка — только по `../DOC_RULES.md`.
+How XML constructs work and what confirms them. Layers V/A/D/S: AI_RULES.md (Repository map). Samples of correctness: V and A only.
 
-Слои: `V` — `ORIGINAL VANILLA FILES/World/`; `A` — `Faction Reworks All-In-One Fixed + Eradication Integrated/Data/World/`; `D` — `Chaos Demons Faction Rework [FRAIO Integration]/Data/World/`; `S` — `Faction Reworks - Suppressive Neutrals Addon/Data/World/`. Образцы правильности — только `V` и `A`.
-
-## Что открыть
-
-| Нужно | Файл |
+| Need | Open |
 |---|---|
-| тег или тип | `08` эффекты, `09` условия, `10` действия, `11` контейнеры, `12` корни: искать `grep` по имени, не читать целиком |
-| устройство | `01` файлы и ссылки, `02` модификаторы, `03` условия, `04` действия, `05` цели и области, `06` трейты и Feature |
-| что проверено в игре | `14_tested_patterns.md` |
-| образец конструкции | `grep` по тегу в `V`/`A`; тип без образца — `[НЕТ ОБРАЗЦА]` |
+| tag or attribute lookup | TAGS.md (generated, described tags only), then grep V/A |
+| structure | 01 files and references, 02 modifiers and effects, 03 conditions, 04 actions, 05 targets and areas, 06 traits and Features |
+| tested in game | TESTED.md |
 
-`08`–`12` генерирует `tools/build_catalogs.py`; вручную не править.
-
-## Легенда каталогов
-
-- «Где»: `V`, `A`, `D`; `·` — нет в этом слое. Атрибуты и блоки — по убыванию частоты.
-- «Назначение» заполнено лишь там, где есть основание; «—» — известно только название.
-- Учтены `.xml` под `World/` в V+A+D, разобранные строгим парсером; `.xml.ext` и ошибки разбора не считаются.
-
-## Пределы метода
-
-- Метки — `../DOC_RULES.md`, п. 2; образец подтверждает синтаксис, не поведение.
-- Логика типов действий заложена в движок, XML задаёт параметры; своих тегов движок не принимает [ВИКИ].
-- Строгий парсер не принимает часть файлов оригинала и AIO (ошибка парсера не равна ошибке игры) [ОБРАЗЕЦ]; хотя бы один такой файл AIO работает в игре [ТЕСТ]. Список не хранить, сравнивать с исходным состоянием.
+## Method limits
+- A sample confirms syntax, not behavior (labels: ../README.md).
+- Action-type logic lives in the engine; XML only sets parameters; the engine accepts no custom tags [W].
+- Check a type in the same root folder as your object (Units, Buildings, Cities, Factions, Items): a sample under another root does not count; a type without one is [X].
+- The strict parser rejects some original and AIO files; a parser error is not a game error [S], and at least one such AIO file works in game [T]. Compare with the original state; keep no list.
+- `TAGS.md` is generated from the repository by `tools/build_catalogs.py`; do not edit by hand.

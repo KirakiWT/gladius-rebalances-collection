@@ -1,31 +1,20 @@
-# 04. Действия (`<actions>`)
+# 04. Actions (`<actions>`)
 
-> Блок `actions`, пассивки, перезарядка, ограничения движка. Каталог типов — `10_actions_catalog.md`. Правка — только по `../DOC_RULES.md`.
+## General
+- The tag is the action type (`attack`, `produceUnit`, `genericUnitAbility`, …); type logic is in the engine, XML sets parameters and blocks [S][W].
+- Common ability attributes: `name` (localization key), `icon`, `cooldown`, `consumedActionPoints`, `consumedMovement`, `requiredUpgrade`, `passive`, `rank`/`rankMax`, `weaponSlotName` [S].
+- Unit service actions `attack`, `move`, `die`, `idle` set animations and sounds in `<model><action/>` [S]. Take paths only from existing samples; do not create resources in `Video`.
+- In a unit, `<actions>` follows `<modifiers>`, `<strategyModifiers>` and the model [S].
 
-## Общее
+## Passive abilities
+- `passive="1"` applies without a click [S]: `genericUnitAbility` → `beginTargets/selfTarget/areas/area` → `addTrait`.
+- A passive without effects keeps `beginTargets/selfTarget` with an empty `areas` [S].
+- Per-turn trigger: `quantumShielding` with `perTurnProcessUseConditions` [S]. "Every turn" was not found: do not promise it (TESTED.md).
 
-- Тег — тип действия (`attack`, `produceUnit`, `genericUnitAbility`…); логика типа в движке, XML задаёт параметры и блоки [ОБРАЗЕЦ] [ВИКИ].
-- Где какой тип встречается (здания, города, фракции, предметы) — раздел «По корням» в `10_actions_catalog.md`. Тип вне корней с образцом — `[НЕТ ОБРАЗЦА]`.
-- Общие атрибуты способностей: `name` (ключ локализации), `icon`, `cooldown`, `consumedActionPoints`, `consumedMovement`, `requiredUpgrade`, `passive`, `rank`/`rankMax`, `weaponSlotName` [ОБРАЗЕЦ].
-- Служебные действия юнита `attack`, `move`, `die`, `idle` задают анимации и звуки в `<model><action/>` [ОБРАЗЕЦ]. Пути брать только из существующих образцов; ресурсы в `Video` не создавать.
+## Cooldown
+`cooldown="N"`; `sharedCooldowns` = shared group cooldown [S]; effect `cooldown` (`add`, `mul`, `max`) changes it [W]; conditions `cooldownAction`/`noCooldownAction`: grep.
 
-## Пассивные способности
-
-- `passive="1"` — применяется без нажатия [ОБРАЗЕЦ]: `genericUnitAbility` → `beginTargets/selfTarget/areas/area` → `addTrait`.
-- Пассивка без эффектов сохраняет `beginTargets/selfTarget` с пустым `areas` (образец отключён и скрыт) [ОБРАЗЕЦ]; включённая подсказка с пустым `areas` [НЕ ПРОВЕРЕНО].
-- Запуск по ходу — `quantumShielding` с `perTurnProcessUseConditions` [ОБРАЗЕЦ]. Срабатывания «каждый ход» не найдено — не обещать (`14`).
-- Связь срабатывания пассивки с «выходом из перезарядки» из записей об обновлениях [ВИКИ] — вывод [НЕ ПРОВЕРЕНО].
-
-## Перезарядка
-
-`cooldown="N"`; `sharedCooldowns` — общая перезарядка группы [ОБРАЗЕЦ]; эффект `cooldown` (`add`, `mul`, `max`) меняет её [ВИКИ]; условия `cooldownAction`/`noCooldownAction` — `09_conditions_catalog.md`.
-
-## Порядок объявления
-
-В `unit` блок `<actions>` идёт после `<modifiers>`, `<strategyModifiers>` и модели [ОБРАЗЕЦ]. Влияние порядка способностей на меню повышения уровня относительно `shop`/`levelUp` — [НЕ ПРОВЕРЕНО].
-
-## Движковые типы
-
-- `jumpPack`, `daJump`, `webwayTravel`, `dimensionalCorridor`, `warpJumpGenerator` — встроенные перемещения; фильтры целей и дальности движок может не соблюдать [ТЕСТ] (`14`).
-- `target sighted="0"` — цель не требует видимости [ВИКИ].
-- `genericUnitAbility` в зданиях, городах и фракциях V/A не встречается [ОБРАЗЕЦ].
+## Engine types
+- `jumpPack`, `daJump`, `webwayTravel`, `dimensionalCorridor`, `warpJumpGenerator` are built-in movements; the engine may ignore target and range filters [T].
+- `target sighted="0"`: the target needs no visibility [W].
+- `genericUnitAbility` is not found in buildings, cities, factions of V/A [S].

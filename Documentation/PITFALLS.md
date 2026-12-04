@@ -1,18 +1,15 @@
-# PITFALLS — ловушки движка и XML
+# PITFALLS — engine and XML traps
 
-> Общие ловушки. Поведение нейросети — `AI_RULES.md`; проверенные конструкции и вылеты — `XML_Reference/14_tested_patterns.md` (смотреть до внедрения). Правка — только по `DOC_RULES.md`.
+Tested constructs and crashes: XML_Reference/TESTED.md (check before implementing).
 
-## Загрузка и вылеты
+## Loading and crashes
+- Crash causes: missing elements of `Data/Core` and `Data/World` (at launch), an error in `WorldParameters.xml` ("New game"), bad references in `Upgrades` ("Research"), an XML tag unknown to the engine [W].
 
-- Вылет вызывают: недостающие элементы `Data/Core` и `Data/World` (при запуске), ошибка в `WorldParameters.xml` («Новая игра»), плохие ссылки в `Upgrades` («Исследования»), неизвестный движку XML-тег [ВИКИ].
+## Conditions, effects, abilities
+- An action or effect needs a valid target (passive without `beginTargets`, tile effect without a unit), otherwise a crash [T]; check visuals separately from mechanics.
+- In an aura check each `modifier`'s conditions separately: `allied`/`enemy` only for effects that depend on player relations; an effect may have its own trait or marker filters [S].
+- `<type name="…"/>` matches only the exact type; a class's variants (base and numbered) are covered by the class's shared trait: `<trait name="…"/>` [S].
+- Single-rank ability available at once: `rank="0" rankMax="0"` with fixed `add` is untested [?]. With `rank="-1" rankMax="0"` a neutral's button disappeared [T]. `rank="0" rankMax="0"` with an `addMin`/`addMax` pair: do not use [X].
 
-## Условия, эффекты, способности
-
-- Действию и эффекту нужна корректная цель (пассивка без `beginTargets`, эффект клетки без юнита) — иначе вылет [ТЕСТ]; визуал проверять отдельно от механики (`14`).
-- В ауре условия каждого `modifier` сверять отдельно: `allied`/`enemy` — только эффектам, зависящим от отношений игроков; у эффекта могут быть свои фильтры по трейту или метке [ОБРАЗЕЦ].
-- `<type name="…"/>` совпадает только с точным типом; все варианты класса (базовый и нумерованные) охватывает общий трейт класса: `<trait name="…"/>` [ОБРАЗЕЦ].
-- Одноранговая способность, доступная сразу: `rank="0" rankMax="0"` и фиксированные `add`; в игре не проверено [НЕ ПРОВЕРЕНО]. При `rank="-1" rankMax="0"` кнопка нейтрала пропала [ТЕСТ]. С парой `addMin`/`addMax` `rank="0" rankMax="0"` не использовать [НЕТ ОБРАЗЦА].
-
-## Имена и тексты
-
-- У городского действия без явного `icon` сохранять штатный `name`; перед сменой `name` проверять иконку кнопки отдельно от иконок трейта и технологии [ОБРАЗЕЦ].
+## Names
+- A city action without an explicit `icon` keeps its stock `name`; before renaming check the button icon separately from the trait and technology icons [S].

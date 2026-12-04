@@ -1,31 +1,26 @@
-# LOCALIZATION — тексты
+# LOCALIZATION — game texts
 
-> Формат локализации и правила игровых текстов. Правка — только по `DOC_RULES.md`.
-
-## Формат
-
-`Data/Core/Languages/<Язык>/<Раздел>.xml`:
+Format `Data/Core/Languages/<Language>/<Section>.xml`:
 
 ```xml
 <language>
-  <entry name="Фракция/Объект" value="Название"/>
-  <entry name="Фракция/ОбъектDescription" value="…"/>
-  <entry name="Фракция/ОбъектFlavor" value="…"/>
+  <entry name="Faction/Object" value="Name"/>
+  <entry name="Faction/ObjectDescription" value="…"/>
+  <entry name="Faction/ObjectFlavor" value="…"/>
 </language>
 ```
 
-Образцы — `ORIGINAL VANILLA FILES/Core/Languages/English/`.
+Samples: `ORIGINAL VANILLA FILES/Core/Languages/English/`.
 
-- Ключ = имя объекта; `Description` — краткое описание, `Flavor` — лор. Раздел по типу: `Actions`, `Traits`, `Upgrades`, `Units`, `Buildings`, `Weapons`, `Features`. Одинаковый ключ в разных разделах допустим [ОБРАЗЕЦ].
-- Имя юнита в подсказке берётся из `Units.xml`, где ключ может ссылаться на `Buildings.xml` [ОБРАЗЕЦ]. Новому юниту-зданию (штаб) нужны оба: только `Buildings.xml` дал «?» [ТЕСТ].
-- Значение может ссылаться на ключ: `value="<string name='Раздел/Ключ'/>"`; сырой тег внутри `value` строгий парсер не принимает, игра принимает [ОБРАЗЕЦ]. Ссылки разрешаются после загрузки языковых файлов всех модов [ВИКИ].
-- Внутри `value` — только одинарные кавычки; `&amp;`, `&quot;` в оригинале не используются [ОБРАЗЕЦ].
-- Список языков — `Languages.xml`.
-- Нет `Description`/`Flavor` у нового элемента — вылет в компендиуме [ВИКИ].
+- Key = object name; `Description` = short description, `Flavor` = lore. Section by type: `Actions`, `Traits`, `Upgrades`, `Units`, `Buildings`, `Weapons`, `Features`. The same key in different sections is allowed [S].
+- A unit's name in tooltips comes from `Units.xml`, where the key may reference `Buildings.xml` [S]. A new unit-building (HQ) needs both: only `Buildings.xml` gave "?" [T].
+- A value may reference a key: `value="<string name='Section/Key'/>"`; a raw tag inside `value` fails the strict parser but the game accepts it [S]. References resolve after all mods' language files load [W].
+- Inside `value` only single quotes; `&amp;`, `&quot;` are not used in the original [S].
+- Language list: `Languages.xml`.
+- A new element without `Description`/`Flavor` crashes in the compendium [W].
 
-## Правила
-
-1. RU и EN править парой, ключи сверять; новому объекту ключи добавить, у удалённого убрать неиспользуемые.
-2. Текст короткий, игровой: без отчётных формулировок, объяснений реализации и выкладок. При сомнении сокращать.
-3. Характеристики из штатных автокарточек оверлея не вписывать и не дублировать в `Description` [ТЕСТ]. Числа, которые оверлей не выводит, но нужны игроку, сверять с XML.
-4. Не переносить лор и названия чужих фракций.
+## Rules
+1. RU and EN as a pair, check keys; add keys for a new object, remove unused keys of a deleted one.
+2. Short game-style text: no report wording, implementation notes or calculations. When in doubt, shorten.
+3. Do not write or duplicate stats from the overlay's standard auto-cards in `Description` [T]. Numbers the overlay does not show but the player needs: check against XML.
+4. Do not carry over lore or names of other factions.
