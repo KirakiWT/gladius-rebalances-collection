@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit icon="Units/Neutral/Mutant">
+	<responses>
+		<action name="DeathWail" sound="Units/Neutral/Mutant" soundCount="2"/>
+		<action name="die" sound="Units/Neutral/Mutant" soundCount="2"/>
+		<attack sound="Units/Neutral/Mutant" soundCount="2"/>
+		<move sound="Units/Neutral/Mutant" soundCount="2"/>
+		<select sound="Units/Neutral/Mutant" soundCount="2"/>
+	</responses>
+	<model>
+		<unit mesh="Units/ChaosSpaceMarines/SpawnOfSlaanesh"
+				material="Units/ChaosSpaceMarines/SpawnOfSlaanesh"
+				scale="1.0 1.0 1.0"
+				idleAnimation="Units/Neutral/MutantIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				bloodBone="Mutant:Hips"
+				walker="1"/>
+	</model>
+	<group size="4" rowSize="3" memberDeltaX="80" memberDeltaY="64"/>
+	<weapons>
+		<weapon name="CloseCombatWeapon" slotName="CloseCombatWeapon">
+			<model>
+				<weapon fireInterval="0.5"
+						fireSoundCount="0"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor set="5"/>
+				<hitpointsMax set="5.0"/>
+				<meleeAccuracy set="10"/>
+				<meleeArmorPenetration set="2.0"/>
+				<meleeAttacks set="1"/>
+				<meleeDamage set="4"/>
+				<moraleMax set="8"/>
+				<movementMax set="3"/>
+				<productionCost base="48"/>
+				<foodCost base="40"/>
+				<energyCost base="40"/>
+				<foodUpkeep base="2"/>
+				<energyUpkeep base="2"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<actions>
+		<attack>
+			<model>
+				<action chargeAnimation="Units/Neutral/MutantMove"
+						meleeAnimation="Units/Neutral/MutantAttack"
+						meleeBeginSwing="0.0"
+						meleeEndSwing="1.0"
+						meleeDefenseAnimation="Units/Neutral/MutantAttack"
+						meleeDefenseBeginSwing="0.0"
+						meleeDefenseEndSwing="1.0"
+						/>
+						<!-- MutantAttackJump -->
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Neutral/MutantDie"
+						animationCount="1"
+						/>
+			</model>
+		</die>
+		<move>
+			<model>
+				<action animation="Units/Neutral/MutantMove"
+						/>
+			</model>
+		</move>
+		<psychicScream cooldown="5"
+				name="DeathWail"
+				rank="1"
+				rankMax="1">
+			<model>
+				<action animation="Units/Neutral/MutantAttackJump"
+						bone="Mutant:Hips"
+						beginFire="0.67"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+										</unit>
+									</conditions>
+									<effects>
+										<weaponDamage weapon="DeathWail"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</psychicScream>
+		<dimensionalCorridor cooldown="5"
+				name="ChaosDaemons_MT/WarpRiftTeleport"
+				icon="Actions/Necrons/GravityPulse">
+			<model>
+				<action sound="Actions/Teleport"/>
+			</model>
+			<conditions>
+				<unit>
+					<trait name="ChaosDaemons_MT/WarpRift"/>
+				</unit>
+				<unit match="Any">
+					<trait name="ChaosDaemons_MT/WarpTravelFromNexuses"/>
+					<trait name="ChaosDaemons_MT/WarpTravelFromRifts"/>
+				</unit>
+			</conditions>
+			<modifiers>
+				<modifier requiredUpgrade="ChaosDaemons_MT/WarpSurge">
+					<effects>
+						<consumedActionPoints max="0"/>
+						<consumedMovement max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</dimensionalCorridor>
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateSlaanesh"
+				cooldown="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Actions/ChaosSpaceMarines/MarkOfSlaanesh"
+				useConditionsForVisiblity="1">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<conditions>
+				<unit>
+					<trait name="ChaosDaemons_MT/Slaanesh"/>
+					<morale greater="1"/>
+				</unit>
+			</conditions>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="2"/>
+						<consumedActionPoints max="0"/>
+						<consumedMovement max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+
+							<noEnemyCity/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+							<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
+										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
+										<addFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<traits>
+		<trait name="Rending"/>
+		<trait name="Daemon"/>
+		<trait name="ChaosDaemons_MT/Slaanesh"/>
+		<trait name="ChaosDaemons_MT/WarpRift"/>
+		<trait name="ChaosDaemons_MT/WarpTravelFromNexuses" requiredUpgrade="ChaosDaemons_MT/WarpNexuses"/>
+		<trait name="ChaosDaemons_MT/WarpTravelFromRifts" requiredUpgrade="ChaosDaemons_MT/WarpRift"/>
+		<trait name="ChaosDaemons_MT/DaemonicResilience" requiredUpgrade="ChaosDaemons_MT/ExtraInfantryArmour"/>
+	</traits>
+</unit>
