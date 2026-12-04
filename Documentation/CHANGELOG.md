@@ -4,6 +4,7 @@ Format: `date | files | change | label/source`. New lines at the end; sources li
 
 2026-11-29…12-03 | all | first version, labels, generator, test results, traps, icons, action order; compaction rounds | `[S]`, `[T]`, `[W]`, `[F]`, user rules
 2026-12-04 | all | by user request: whole documentation in English with short labels; code locations, hashes, counts removed; reading split by task (README router, AI_RULES core, ICONS and LOCALIZATION separate); PROJECT_MAP merged into AI_RULES; catalogs 08–13 replaced by generated TAGS.md with described tags only; unverified-only notes dropped; duplicates merged | user instruction
+2026-12-04 | ICONS | added concise unit icon styling notes | user-approved icon designs
 
 ## Sources
 
