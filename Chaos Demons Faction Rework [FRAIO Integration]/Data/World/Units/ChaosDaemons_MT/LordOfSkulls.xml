@@ -30,6 +30,7 @@
 						effectFaceWeight="0"/>
 			</model>
 		</weapon>
+		<weapon name="Stomp" slotName="Stomp" enabled="0"/>
 	</weapons>
 	<modifiers>
 		<modifier visible="0">
@@ -112,26 +113,10 @@
 				</selfTarget>
 			</beginTargets>
 		</hammerOfWrath>
-		<useWeapon cooldown="1"
+		<stomp consumedActionPoints="0"
+				cooldown="1"
 				requiredActionPoints="0"
-				consumedActionPoints="0"
-				weaponSlotName="GorestormCannon">	
-			<model>
-				<action	animation="Units/Neutral/LordOfSkullsAttack"
-						beginFire="0.15"
-						endFire="2.6"/>
-			</model>				
-		</useWeapon>
-		<useWeapon cooldown="1"
-				requiredActionPoints="0"
-				consumedActionPoints="0"
-				weaponSlotName="HadesGatlingCannon">
-			<model>
-				<action	animation="Units/Neutral/LordOfSkullsAttack"
-							beginFire="0.15"
-							endFire="2.6"/>
-			</model>		
-		</useWeapon>
+				weaponSlotName="Stomp"/>
 		<warpIn>
 			<model>
 				<action sound="Actions/Teleport"/>
@@ -399,12 +384,10 @@
 		<trait name="ItWillNotDie"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Rage"/>
-		<trait name="Relentless"/>
 		<!-- <trait name="Smash"/> -->
 		<trait name="Strikedown"/>
 		<trait name="SuperHeavy"/>
 		<trait name="Vehicle"/>
-		<trait name="Walker"/>
 		<trait name="ChaosDaemons_MT/Khorne"/>
 		<trait name="ChaosDaemons_MT/ReinforcedHulls" requiredUpgrade="ChaosDaemons_MT/ExtraVehicleArmour"/>
 	</traits>

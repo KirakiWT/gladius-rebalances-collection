@@ -581,6 +581,13 @@
 			<model>
 				<action sound="Actions/ConvertWildlife"/>
 			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost mul="-0.75"/>
+					</effects>
+				</modifier>
+			</modifiers>
 			<beginTargets>
 				<target rangeMax="-1">
 					<conditions>

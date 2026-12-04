@@ -35,8 +35,8 @@
 				<moraleMax base="12"/>
 				<movementMax base="3"/>
 				<productionCost base="54"/>
-				<foodCost base="100"/>
-				<energyCost base="40"/>
+				<foodCost base="60"/>
+				<energyCost base="60"/>
 				<influenceCost base="240"/>
 				<energyUpkeep base="3"/>
 				<foodUpkeep base="3"/>
@@ -321,7 +321,7 @@
 				</modifier>
 			</modifiers>
 		</dimensionalCorridor>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHero"
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateKhorneGreaterDaemon"
 				cooldown="1"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -339,7 +339,7 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<oreCost base="7"/>
+						<oreCost base="14"/>
 						<consumedActionPoints max="0"/>
 						<consumedMovement max="0"/>
 					</effects>
@@ -367,7 +367,7 @@
 						</tile>
 					</conditions>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier visible="0">
 									<conditions>
@@ -401,7 +401,7 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHero"
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchGreaterDaemon"
 				cooldown="1"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -419,7 +419,7 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<energyCost base="7"/>
+						<energyCost base="14"/>
 						<consumedActionPoints max="0"/>
 						<consumedMovement max="0"/>
 					</effects>
@@ -447,7 +447,7 @@
 						</tile>
 					</conditions>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier visible="0">
 									<conditions>
@@ -481,7 +481,7 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHero"
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshGreaterDaemon"
 				cooldown="1"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -499,7 +499,7 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<influenceCost base="7"/>
+						<influenceCost base="14"/>
 						<consumedActionPoints max="0"/>
 						<consumedMovement max="0"/>
 					</effects>
@@ -527,7 +527,7 @@
 						</tile>
 					</conditions>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier visible="0">
 									<conditions>
@@ -561,7 +561,7 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHero"
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateNurgleGreaterDaemon"
 				cooldown="1"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -579,7 +579,7 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<foodCost base="7"/>
+						<foodCost base="14"/>
 						<consumedActionPoints max="0"/>
 						<consumedMovement max="0"/>
 					</effects>
@@ -607,7 +607,7 @@
 						</tile>
 					</conditions>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier visible="0">
 									<conditions>
@@ -665,7 +665,6 @@
 		<trait name="ChaosDaemons_MT/GreaterDaemon"/>
 		<trait name="Fearless"/>
 		<trait name="Unique"/>
-		<trait name="Hero"/>
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Psyker"/>

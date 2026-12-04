@@ -10,7 +10,7 @@
 	<entry name="ChaosDaemons_MT/SpellShreddingSymphonyDescription" value="Увеличивает количество атак. Увеличивает бронепробиваемость против Псикеров."/>
 	<entry name="ChaosDaemons_MT/SpellShreddingSymphonyFlavor" value="Мерзкие мелодии пыток, исполняемые этими демоническими вестниками, настолько неприятны, что даже магия рушится под их вибрациями. То же самое, как оказалось, делают и комментаторы."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordance" value="Маэстро раздора"/>
-	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Даёт союзникам в радиусе 1 клетки вампиризм 15% / 30% / 45% по рангам."/>
+	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Даёт союзникам в радиусе 1 клетки 45% вампиризма."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceFlavor" value="Адская Восхитительница может играть музыку настолько диссонирующую, что она наносит физический вред врагам, одновременно пленяя другие демонические сущности за завесой реальности."/>
 	<entry name="ChaosDaemons_MT/WeaponCurse" value="Проклятие оружия"/>
 	<entry name="ChaosDaemons_MT/WeaponCurseDescription" value="Получайте урон при атаке."/>
@@ -33,9 +33,6 @@
 	<entry name="ChaosDaemons_MT/GiftOfDisease" value="Дар болезни"/>
 	<entry name="ChaosDaemons_MT/GiftOfDiseaseDescription" value="Восстанавливайте здоровье каждый ход. Заражайте врагов болезнью."/>
 	<entry name="ChaosDaemons_MT/GiftOfDiseaseFlavor" value="Демон облизывает сочащуюся язву, наслаждаясь острым вкусом спелой инфекции, а затем кашляет мокротой, которая окутывает их и их союзников мучительной лихорадкой."/>
-	<entry name="ChaosDaemons_MT/RancidVisitations" value="Прогорклые посещения"/>
-	<entry name="ChaosDaemons_MT/RancidVisitationsDescription" value="Наносит урон каждый ход."/>
-	<entry name="ChaosDaemons_MT/RancidVisitationsFlavor" value="Песнопя в задыхающемся от мокроты гуле, демон вызывает густое облако закупоривающего трупного газа и кусающих, ослепляющих мух, чтобы поглотить врага и оставить его в тошноте и шоке."/>
 	<entry name="ChaosDaemons_MT/ArchitectOfDeception" value="Архитектор обмана"/>
 	<entry name="ChaosDaemons_MT/ArchitectOfDeceptionDescription" value="Уменьшает точность."/>
 	<entry name="ChaosDaemons_MT/ArchitectOfDeceptionFlavor" value="Ни один враг, будь то смертный или демонический, не может доверять своему восприятию этого самого хитрого из демонов. Завеса колдовской иллюзии окутывает его так густо, что его враги могут не распознать истинного местонахождения демона, даже если они окажутся в его тени."/>
@@ -210,7 +207,7 @@
 	<entry name="ChaosDaemons_MT/HammerOfWrath/UndividedDescription" value="Увеличивает урон от оружия, не являющегося бомбой."/>
 	<entry name="ChaosDaemons_MT/HammerOfWrath/UndividedFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/Locus/LocusOfConjuration" value="Локус заклинания"/>
-	<entry name="ChaosDaemons_MT/Locus/LocusOfConjurationDescription" value="Наносит дополнительный урон при атаке."/>
+	<entry name="ChaosDaemons_MT/Locus/LocusOfConjurationDescription" value="Повышает точность, если отряд не перемещался в этом ходу."/>
 	<entry name="ChaosDaemons_MT/Locus/LocusOfConjurationFlavor" value="Этот демон — ходячий разлом, призматическая линза, через которую волнами течет колдовская энергия варпа. Близлежащие демоны Тзинча используют бесконечное излияние силы и сплетают его в свежую и мощную магию, которую можно бросать в своих врагов."/>
 	<entry name="ChaosDaemons_MT/Locus/LocusOfDelicateEvisceration" value="Локус деликатного потрошения"/>
 	<entry name="ChaosDaemons_MT/Locus/LocusOfDelicateEviscerationDescription" value="Увеличивает бронепробиваемость после перемещения."/>
@@ -257,10 +254,10 @@
 	<entry name="ChaosDaemons_MT/NurgleAscension2Description" value="+35% здоровья. Восстанавливает 4 здоровья каждый ход."/>
 	<entry name="ChaosDaemons_MT/NurgleAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/SlaaneshAscension2" value="Апофеоз Тёмного Принца"/>
-	<entry name="ChaosDaemons_MT/SlaaneshAscension2Description" value="+35% здоровья, +20% урона и +1 к передвижению."/>
+	<entry name="ChaosDaemons_MT/SlaaneshAscension2Description" value="Повышает урон на 20% и скорость на 1."/>
 	<entry name="ChaosDaemons_MT/SlaaneshAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2" value="Властелин судьбы"/>
-	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% к урону."/>
+	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="Повышает урон на 20% и даёт защиту от колдовского огня."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Территория крови — благословение"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Союзные отряды Демонов Хаоса и космодесанта Хаоса получают +25% к восстановлению морали и +10% к числу атак. «Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
@@ -363,4 +360,16 @@
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathFlavor" value="Даже смерть не может погасить варп-пламя."/>
 	<entry name="ChaosDaemons_MT/WitchfireWard" value="Защита от колдовского огня"/>
 	<entry name="ChaosDaemons_MT/WitchfireWardDescription" value="Снижает получаемый колдовской урон на 33%."/>
+	<entry name="ChaosDaemons_MT/BrassCollars" value="Медные ошейники"/>
+	<entry name="ChaosDaemons_MT/BrassCollarsDescription" value="Снижает урон от колдовского огня."/>
+	<entry name="ChaosDaemons_MT/BrassCollarsFlavor" value="Ошейники Кхорна защищают от колдовства."/>
+	<entry name="ChaosDaemons_MT/GiftOfNurgle" value="Дар Нургла"/>
+	<entry name="ChaosDaemons_MT/GiftOfNurgleDescription" value="Даёт неснижаемое сокращение урона."/>
+	<entry name="ChaosDaemons_MT/GiftOfNurgleFlavor" value="Дар Нургла делает его слуг живучими."/>
+	<entry name="ChaosDaemons_MT/DiscordantResilience" value="Стойкость раздора"/>
+	<entry name="ChaosDaemons_MT/DiscordantResilienceDescription" value="Даёт сокращение урона от нечувствительности к боли."/>
+	<entry name="ChaosDaemons_MT/DiscordantResilienceFlavor" value="Демон обращает боль в очередную ноту своей песни."/>
+	<entry name="ChaosDaemons_MT/BloodTide" value="<string name='Actions/ChaosDaemons_MT/BloodTide'/>"/>
+	<entry name="ChaosDaemons_MT/BloodTideDescription" value="<string name='Actions/ChaosDaemons_MT/BloodTideDescription'/>"/>
+	<entry name="ChaosDaemons_MT/BloodTideFlavor" value="<string name='Actions/ChaosDaemons_MT/BloodTideFlavor'/>"/>
 </language>

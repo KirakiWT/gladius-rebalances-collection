@@ -25,18 +25,19 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="6"/>
-				<hitpointsMax base="4.0"/>
+				<armor base="5"/>
+				<hitpointsMax base="6.666666666666667"/>
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="2"/>
 				<strengthDamage base="1"/>
 				<moraleMax base="8"/>
 				<movementMax base="4"/>
-				<productionCost base="39"/>
-				<foodCost base="45"/>
-				<energyCost base="45"/>
-				<energyUpkeep base="3"/>
+				<productionCost base="42"/>
+				<energyCost base="30"/>
+				<energyUpkeep base="1.5"/>
 				<rangedAccuracy base="8"/>
+				<influenceCost base="30"/>
+				<influenceUpkeep base="1.5"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">

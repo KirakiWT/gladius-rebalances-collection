@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <trait icon="Traits/ChaosSpaceMarines/ArcaneOcculum" alwaysVisible="1" category="Buff">
-	<onCombatOpponentModifiers>
+	<modifiers>
 		<modifier>
 			<conditions>
-				<encounter>
-					<opponent>
-						<noAttacking/>
-					</opponent>
-				</encounter>
+				<unit>
+					<notMovedThisTurn/>
+				</unit>
 			</conditions>
 			<effects>
-				<weaponDamage weapon="ChaosDaemons_MT/SoulBlaze"/>
+				<accuracy add="2"/>
 			</effects>
 		</modifier>
-	</onCombatOpponentModifiers>
+	</modifiers>
 </trait>

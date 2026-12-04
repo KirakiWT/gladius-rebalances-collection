@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" rankMax="2" icon="Actions/ChaosSpaceMarines/RiteOfBlood">
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks mulMin="0.08" mulMax="0.24"/>
+				<feelNoPainDamageReduction addMin="0.08" addMax="0.24"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

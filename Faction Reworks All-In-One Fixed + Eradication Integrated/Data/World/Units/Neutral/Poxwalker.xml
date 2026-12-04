@@ -33,6 +33,8 @@
 				<movementMax base="3"/>
 				<productionCost base="30.0"/> <!-- %productionCost base tier=5 factor=1 -->
 				<rangedAccuracy base="4"/> <!-- %rangedAccuracy base ballisticSkill=2 -->
+				<foodUpkeep base="0.75"/>
+				<energyUpkeep base="0.75"/>
 			</effects>
 		</modifier>
 	</modifiers>

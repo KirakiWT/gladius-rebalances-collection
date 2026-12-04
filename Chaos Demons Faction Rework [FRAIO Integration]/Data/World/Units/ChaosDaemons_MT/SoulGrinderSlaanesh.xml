@@ -18,7 +18,7 @@
 				<weapon fireInterval="0.33"/>
 			</model>
 		</weapon>
-		<weapon name="Boltgun">
+		<weapon name="ChaosDaemons_MT/SoulGrinderBoltgun">
 			<model>
 				<projectileWeapon muzzleBone="Muzzle1"/>
 			</model>
@@ -29,7 +29,7 @@
 						fireInterval="0.23"/>
 			</model>
 		</weapon>
-		<weapon name="StormBolter">
+		<weapon name="ChaosDaemons_MT/SoulGrinderStormBolter">
 			<model>
 				<projectileWeapon 
 						muzzleBone="Muzzle2"
@@ -47,20 +47,19 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="8"/> <!-- %armor base armor=12/12/10 -->
-				<hitpointsMax base="36.0"/> <!-- %hitpointsMax base armor=12/12/10 wounds=4 -->
+				<armor base="7"/>
+				<hitpointsMax base="53"/>
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
 				<meleeAttacks base="1"/>
 				<strengthDamage base="4"/> <!-- %strengthDamage base strength=8 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<productionCost base="48"/>
-				<foodCost base="45"/>
-				<oreCost base="45"/>
-				<energyCost base="45"/>
-				<oreUpkeep base="3"/>
-				<energyUpkeep base="3"/>
+				<productionCost base="54"/>
+				<oreCost base="80"/>
+				<oreUpkeep base="6"/>
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
+				<influenceCost base="40"/>
+				<influenceUpkeep base="2"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">
@@ -448,15 +447,8 @@
 </actions>
 	<traits>
 		<trait name="Daemon"/>
-		<trait name="Fearless"/>
-		<trait name="MonstrousCreature"/>
 		<trait name="Vehicle"/>
 		<trait name="Walker"/>
-		<trait name="MoveThroughCover"/>
-		<trait name="Relentless"/>
-		<trait name="Smash"/>
-		<trait name="Fleet"/>
-		<trait name="ChaosDaemons_MT/SoulGrinderSlaanesh"/>
 		<trait name="ChaosDaemons_MT/Slaanesh"/>
 		<trait name="ChaosDaemons_MT/WarpRift"/>
 		<trait name="ChaosDaemons_MT/WarpTravelFromNexuses" requiredUpgrade="ChaosDaemons_MT/WarpNexuses"/>

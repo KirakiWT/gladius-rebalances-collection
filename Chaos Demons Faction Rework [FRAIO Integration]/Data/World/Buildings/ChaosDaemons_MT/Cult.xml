@@ -14,6 +14,7 @@
 			<effects>
 				<loyalty add="2"/>
 				<production add="6"/>		
+				<populationLimit add="2"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -37,6 +38,5 @@
 		<produceUnit unit="ChaosDaemons_MT/ChaosSpaceMarine"/>
 		<produceUnit unit="ChaosDaemons_MT/Havoc" requiredUpgrade="ChaosDaemons_MT/Havoc"/>
 		<produceUnit unit="ChaosDaemons_MT/DarkDisciple" requiredUpgrade="ChaosDaemons_MT/DarkDisciple"/>
-		<produceUnit unit="ChaosDaemons_MT/ExaltedPoxwalker" requiredUpgrade="ChaosDaemons_MT/ExaltedPoxwalker"/>
 	</actions>
 </building>

@@ -31,18 +31,19 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="6"/>
+				<armor base="3"/>
 				<hitpointsMax base="36.0"/>
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="2"/>
 				<strengthDamage base="4"/>
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
-				<productionCost base="54"/>
-				<foodCost base="100"/>
+				<productionCost base="48"/>
+				<foodCost base="40"/>
 				<energyCost base="40"/>
-				<foodUpkeep base="4"/>
+				<foodUpkeep base="2"/>
 				<rangedAccuracy base="6"/>
+				<energyUpkeep base="2"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">
@@ -430,7 +431,6 @@
 		<trait name="Daemon"/>
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
-		<trait name="Relentless"/>
 		<trait name="Smash"/>
 		<trait name="ChaosDaemons_MT/GrotesqueRegeneration"/>
 		<trait name="ChaosDaemons_MT/Nurgle"/>
@@ -439,5 +439,6 @@
 		<trait name="ChaosDaemons_MT/WarpTravelFromNexuses" requiredUpgrade="ChaosDaemons_MT/WarpNexuses"/>
 		<trait name="ChaosDaemons_MT/WarpTravelFromRifts" requiredUpgrade="ChaosDaemons_MT/WarpRift"/>
 		<trait name="ChaosDaemons_MT/DaemonicResilience" requiredUpgrade="ChaosDaemons_MT/ExtraInfantryArmour"/>
+		<trait name="ChaosDaemons_MT/GiftOfNurgle"/>
 	</traits>
 </unit>

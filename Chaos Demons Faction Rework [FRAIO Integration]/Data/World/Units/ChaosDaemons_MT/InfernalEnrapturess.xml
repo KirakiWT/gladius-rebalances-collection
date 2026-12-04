@@ -31,12 +31,11 @@
 				<strengthDamage base="1.5"/>
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
-				<productionCost base="39"/>
-				<foodCost base="45"/>
-				<energyCost base="45"/>
-				<influenceCost base="90"/>
-				<energyUpkeep base="3"/>
-				<influenceUpkeep base="3"/>
+				<productionCost base="42"/>
+				<energyCost base="30"/>
+				<influenceCost base="150"/>
+				<energyUpkeep base="1.5"/>
+				<influenceUpkeep base="1.5"/>
 				<rangedAccuracy base="8"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
@@ -135,9 +134,7 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/MaestrosOfDiscordance" passive="1" icon="Attributes/LifeSteal"
-				rank="-1"
-				rankMax="2">
+		<genericUnitAbility name="ChaosDaemons_MT/MaestrosOfDiscordance" passive="1" icon="Attributes/LifeSteal">
 			<beginTargets>
 				<selfTarget>
 					<areas>
@@ -171,7 +168,7 @@
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit" radius="2">
+						<area affects="Unit" radius="3">
 							<modifiers>
 								<modifier>
 									<conditions>
@@ -186,7 +183,7 @@
 								</modifier>
 							</modifiers>
 						</area>
-						<area affects="Unit" radius="1" excludeRadius="0">
+						<area affects="Unit" radius="2" excludeRadius="0">
 							<modifiers>
 								<modifier>
 									<conditions>
@@ -204,12 +201,12 @@
 				</selfTarget>
 			</beginTargets>
 		</psychicScream>
-		<psychicScream cooldown="5"
+		<psychicScream cooldownMin="5"
+				cooldownMax="3"
 				name="ChaosDaemons_MT/CentreOfAttention"
 				icon="Actions/Eldar/MindWar"
 				rank="-1"
-				elite="1"
-				rankMax="0">
+				rankMax="2">
 			<model>
 				<action animation="Units/Reinforcements_MT/InfernalEnrapturess/Idle1"
 						bone="Bone.022"
@@ -247,6 +244,23 @@
 				</selfTarget>
 			</beginTargets>
 		</psychicScream>
+		<genericUnitAbility name="ChaosDaemons_MT/DiscordantResilience" passive="1" icon="Actions/ChaosSpaceMarines/RiteOfUnholyPleasure" rank="-1" rankMax="0" elite="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="ChaosDaemons_MT/DiscordantResilience"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 		<levelUp/>
 		<shop/>
 		<dimensionalCorridor cooldown="5"
@@ -616,7 +630,6 @@
 		<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
 		<trait name="Daemon"/>
 		<trait name="Hero"/>
-		<trait name="ChaosDaemons_MT/DaemonHero"/>
 		<trait name="Psyker"/>
 		<trait name="ChaosDaemons_MT/Slaanesh"/>
 		<trait name="ChaosDaemons_MT/HarbringerOfLust"/>

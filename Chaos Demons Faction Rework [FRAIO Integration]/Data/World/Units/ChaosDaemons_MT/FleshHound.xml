@@ -26,8 +26,8 @@
 				<armor base="4"/>
 				<energyUpkeep base="0.75"/>
 				<oreUpkeep base="0.75"/>
-				<energyCost base="14.93333333"/>
-				<oreCost base="14.93333333"/>
+				<energyCost base="15"/>
+				<oreCost base="15"/>
 				<hitpointsMax base="2.666666666666667"/>
 				<meleeAccuracy base="6"/>
 				<meleeAttacks base="2"/>
@@ -36,6 +36,7 @@
 				<movementMax base="5"/>
 				<productionCost base="30"/>
 				<strengthDamage base="1.25"/>
+				<meleeArmorPenetration base="3"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -158,5 +159,6 @@
 		<trait name="Infiltrate"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="ChaosDaemons_MT/DaemonicResilience" requiredUpgrade="ChaosDaemons_MT/ExtraInfantryArmour"/>
+		<trait name="ChaosDaemons_MT/BrassCollars"/>
 	</traits>
 </unit>

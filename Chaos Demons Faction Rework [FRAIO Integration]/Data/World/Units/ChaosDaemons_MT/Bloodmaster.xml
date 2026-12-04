@@ -29,15 +29,15 @@
 				<strengthDamage base="2"/>
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
-				<productionCost base="36"/>
-				<foodCost base="30"/>
-				<oreCost base="60"/>
-				<influenceCost base="100"/>
-				<energyUpkeep base="3"/>
-				<oreUpkeep base="3"/>
+				<productionCost base="42"/>
+				<oreCost base="30"/>
+				<influenceCost base="120"/>
+				<energyUpkeep base="1.5"/>
+				<oreUpkeep base="1.5"/>
 				<rangedAccuracy base="8"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
+				<energyCost base="30"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">
@@ -165,6 +165,9 @@
 		</hammerOfWrath>
 		<objurationMechanicum cooldownMin="5"
 				cooldownMax="3"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
 				name="ChaosDaemons_MT/BloodDuel"
 				icon="Traits/Rage"
 				rank="-1"
@@ -195,67 +198,40 @@
 				</target>
 			</beginTargets>
 		</objurationMechanicum>
-		<genericUnitAbility name="ChaosDaemons_MT/AltarOfSlaughter"
-				cooldownMin="6"
-				cooldownMax="4"
-				consumedActionPoints="0"
-				consumedMovement="0"
-				icon="Actions/ChaosSpaceMarines/LoathsomeAura"
-				rank="-1"
-				rankMax="2"
-				useConditionsForVisiblity="1">
+		<genericUnitAbility name="ChaosDaemons_MT/AltarOfSlaughter" icon="Actions/ChaosSpaceMarines/Incursion" cooldownMin="5" cooldownMax="3" consumedActionPoints="0" consumedMovement="0" requiredActionPoints="0" rank="-1" rankMax="2">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
-			<conditions>
-				<unit>
-					<trait name="ChaosDaemons_MT/Khorne"/>
-					<morale greater="1"/>
-				</unit>
-			</conditions>
-			<modifiers>
-				<modifier visible="0">
-					<effects>
-						<consumedActionPoints max="0"/>
-						<consumedMovement max="0"/>
-					</effects>
-				</modifier>
-			</modifiers>
 			<beginTargets>
-				<selfTarget>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<land/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile">
 							<modifiers>
-								<modifier visible="0">
-									<conditions>
-										<tile>
-											<noEnemyCity/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
-										</tile>
-									</conditions>
+								<modifier>
 									<effects>
-										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
-										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
-										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
-										<addFeature name="ChaosDaemons_MT/WarpTerritory/Khorne" duration="3"/>
+										<addUnit name="ChaosDaemons_MT/Bloodletter" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="Summon"/>
 									</effects>
 								</modifier>
 							</modifiers>
 						</area>
 					</areas>
-				</selfTarget>
+				</target>
 			</beginTargets>
 		</genericUnitAbility>
 		<genericUnitAbility name="ChaosDaemons_MT/SkullsBegetBlood" passive="1" icon="Traits/Tyranids/AcidBlood"
@@ -678,7 +654,6 @@
 		<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
 		<trait name="Daemon"/>
 		<trait name="Hero"/>
-		<trait name="ChaosDaemons_MT/DaemonHero"/>
 		<trait name="ChaosDaemons_MT/Khorne"/>
 		<trait name="ChaosDaemons_MT/WarpRift"/>
 		<trait name="ChaosDaemons_MT/WarpTravelFromNexuses" requiredUpgrade="ChaosDaemons_MT/WarpNexuses"/>

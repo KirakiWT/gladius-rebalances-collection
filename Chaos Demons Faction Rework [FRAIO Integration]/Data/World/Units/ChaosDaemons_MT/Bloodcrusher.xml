@@ -23,17 +23,18 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="8"/>
-				<hitpointsMax base="8.0"/>
+				<hitpointsMax base="10"/>
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="2"/>
 				<strengthDamage base="2"/>
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
 				<productionCost base="42"/>
-				<foodCost base="40"/>
-				<oreCost base="80"/>
-				<oreUpkeep base="4"/>
+				<oreCost base="30"/>
+				<oreUpkeep base="1.5"/>
 				<rangedAccuracy base="8"/>
+				<energyCost base="30"/>
+				<energyUpkeep base="1.5"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">

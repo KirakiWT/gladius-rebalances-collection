@@ -7,7 +7,7 @@
 	<entry name="ChaosDaemons_MT/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/CentreOfAttention" value="Centre of Attention"/>
-	<entry name="ChaosDaemons_MT/CentreOfAttentionDescription" value="Deal damage to adjacent enemy units and stun them."/>
+	<entry name="ChaosDaemons_MT/CentreOfAttentionDescription" value="Deals witchfire damage to adjacent enemies and stuns them."/>
 	<entry name="ChaosDaemons_MT/CentreOfAttentionFlavor" value="Such is the dazzling self-possession of this champion that many enemies cannot help but be stupefied around them."/>
 
 
@@ -53,9 +53,9 @@
 	<entry name="ChaosDaemons_MT/FleshyAbundanceHeraldFlavor" value="<string name='Traits/ChaosDaemons_MT/FleshyAbundanceFlavor'/>"/>
 
 
-	<entry name="ChaosDaemons_MT/RancidVisitations" value="<string name='Traits/ChaosDaemons_MT/RancidVisitations'/>"/>
-	<entry name="ChaosDaemons_MT/RancidVisitationsDescription" value="Infect an enemy unit with a damaging disease."/>
-	<entry name="ChaosDaemons_MT/RancidVisitationsFlavor" value="<string name='Traits/ChaosDaemons_MT/RancidVisitationsFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/RancidVisitations" value="Rancid Visitations"/>
+	<entry name="ChaosDaemons_MT/RancidVisitationsDescription" value="Summons Plaguebearers for 3 turns."/>
+	<entry name="ChaosDaemons_MT/RancidVisitationsFlavor" value="Chanting in a phlegm-choked drone, the daemon conjures forth a dense cloud of occluding corpse-gas and biting, blinding flies to engulf the enemy and leave them nauseated and reeling."/>
 
 	<entry name="ChaosDaemons_MT/WarpRiftTeleport" value="Warp Travel"/>
 	<entry name="ChaosDaemons_MT/WarpRiftTeleportDescription" value="Travels between allied headquarters, warp rifts, and Noctilith Crowns. Crowns require Warp Nexuses."/>
@@ -120,7 +120,7 @@
 	<entry name="ChaosDaemons_MT/PlagueLegionFlavor" value="<string name='Traits/ChaosDaemons_MT/PlagueLegionFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/DelightfulAgonies" value="<string name='Traits/ChaosDaemons_MT/DelightfulAgonies'/>"/>
-	<entry name="ChaosDaemons_MT/DelightfulAgoniesDescription" value="Increase damage reduction and morale regeneration for adjacent allied units."/>
+	<entry name="ChaosDaemons_MT/DelightfulAgoniesDescription" value="Increases damage reduction and morale regeneration for this unit and allies within 2 tiles."/>
 	<entry name="ChaosDaemons_MT/DelightfulAgoniesFlavor" value="<string name='Traits/ChaosDaemons_MT/DelightfulAgoniesFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/CacophonicVoice" value="Cacophonic Voice"/>
@@ -252,7 +252,7 @@
 	<entry name="ChaosDaemons_MT/LocusOfPoxesUncountedFlavor" value="<string name='Traits/ChaosDaemons_MT/Locus/LocusOfPoxesUncountedFlavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/LocusOfConjuration" value="<string name='Traits/ChaosDaemons_MT/Locus/LocusOfConjuration'/>"/>
-	<entry name="ChaosDaemons_MT/LocusOfConjurationDescription" value="Tzeentch units deal additional damage when attacking."/>
+	<entry name="ChaosDaemons_MT/LocusOfConjurationDescription" value="Increases the accuracy of Tzeentch units that have not moved this turn."/>
 	<entry name="ChaosDaemons_MT/LocusOfConjurationFlavor" value="<string name='Traits/ChaosDaemons_MT/Locus/LocusOfConjurationFlavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/LocusOfTransmogrification" value="<string name='Traits/ChaosDaemons_MT/Locus/LocusOfTransmogrification'/>"/>
@@ -301,11 +301,8 @@
 	<entry name="ChaosDaemons_MT/WarpDetonationDescription" value="Free action. Stuns all units within 3 tiles for 1 turn, including friendly units, allies and vehicles. The caster is exempt. Creates Flux Territory in that radius for 3 turns, replacing other gods’ territories. Hits enemies in this radius for 1/2/3 base damage by rank."/>
 	<entry name="ChaosDaemons_MT/WarpDetonationFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/BloodTide" value="Blood Tide"/>
-	<entry name="ChaosDaemons_MT/BloodTideDescription" value="Free action. Costs no action points or movement. Hits enemies within 2 tiles, bypassing armour. Base damage by rank is 1/2/3. Raises the morale of allied Khorne servants and creates Blood Territory in the area for 3 turns, replacing ordinary Warp Territory of other gods. Instantly kills enemies at or below 20% of maximum health before the hit."/>
+	<entry name="ChaosDaemons_MT/BloodTideDescription" value="Increases attacks and grants Feel No Pain damage reduction to this unit and allies within 2 tiles."/>
 	<entry name="ChaosDaemons_MT/BloodTideFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
-	<entry name="ChaosDaemons_MT/PavaneOfExcess" value="Pavane of Excess"/>
-	<entry name="ChaosDaemons_MT/PavaneOfExcessDescription" value="Create Excess Territory in 2 tiles and damage enemies there. Replaces Warp Territory belonging to another god. Strike damage increases by 0/25/50% with rank."/>
-	<entry name="ChaosDaemons_MT/PavaneOfExcessFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/CreepingBlight" value="Creeping Blight"/>
 	<entry name="ChaosDaemons_MT/CreepingBlightDescription" value="Every turn spread Plague Territory to adjacent tiles. Replaces Warp Territory belonging to another god. Hits enemies in this radius for 1/2/3 base damage by rank."/>
 	<entry name="ChaosDaemons_MT/CreepingBlightFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
@@ -313,10 +310,10 @@
 	<entry name="ChaosDaemons_MT/BloodDuelDescription" value="Challenge an enemy within 2 tiles for 2-3 turns. It cannot move more than 1 tile, and it and the Bloodmaster deal 30% more damage to each other."/>
 	<entry name="ChaosDaemons_MT/BloodDuelFlavor" value="Khorne cares not from whence the blood flows, only that it flows. The Herald calls out a champion, and no foe may refuse."/>
 	<entry name="ChaosDaemons_MT/AltarOfSlaughter" value="Altar of Slaughter"/>
-	<entry name="ChaosDaemons_MT/AltarOfSlaughterDescription" value="Creates Khorne Warp Territory on this tile and adjacent tiles for free, replacing Warp Territory belonging to other gods."/>
+	<entry name="ChaosDaemons_MT/AltarOfSlaughterDescription" value="Summons Bloodletters for 3 turns."/>
 	<entry name="ChaosDaemons_MT/AltarOfSlaughterFlavor" value="Where the Herald plants his banner the ground drinks deep, and the Blood God’s gaze takes root."/>
 	<entry name="ChaosDaemons_MT/PainChorus" value="Pain Chorus"/>
-	<entry name="ChaosDaemons_MT/PainChorusDescription" value="Allied units within 2 tiles regain 1-2 morale and gain +1 movement for a turn. Enemies within 1 tile lose 2 morale."/>
+	<entry name="ChaosDaemons_MT/PainChorusDescription" value="Allies within 3 tiles regain morale and gain 1 movement for a turn. Enemies within 2 tiles lose morale."/>
 	<entry name="ChaosDaemons_MT/PainChorusFlavor" value="The Enrapturess sings, and every ear within reach hears only the sweetest agony."/>
 	<entry name="ChaosDaemons_MT/RustFever" value="Rust Fever"/>
 	<entry name="ChaosDaemons_MT/RustFeverDescription" value="Curse an enemy within 3 tiles for 3 turns: it loses armour and healing and takes additional damage."/>
@@ -430,4 +427,22 @@
 	<entry name="ChaosDaemons_MT/ExchangeInfluenceDescription" value="Exchange 25 influence for 25 energy."/>
 	<entry name="ChaosDaemons_MT/ClaimCultists" value="Call of Chaos"/>
 	<entry name="ChaosDaemons_MT/ClaimCultistsDescription" value="Spend influence to recruit neutral Chaos Cultists or Poxwalkers. Cost scales with target strength. Enslaved units cannot be recruited."/>
+	<entry name="ChaosDaemons_MT/Phantasmagoria" value="<string name='Weapons/ChaosDaemons_MT/Phantasmagoria'/>"/>
+	<entry name="ChaosDaemons_MT/PhantasmagoriaDescription" value="Engulfs the target in witchfire."/>
+	<entry name="ChaosDaemons_MT/PhantasmagoriaFlavor" value="The daemon sets its foes ablaze with a single thought."/>
+	<entry name="ChaosDaemons_MT/DiscordantResilience" value="<string name='Traits/ChaosDaemons_MT/DiscordantResilience'/>"/>
+	<entry name="ChaosDaemons_MT/DiscordantResilienceDescription" value="<string name='Traits/ChaosDaemons_MT/DiscordantResilienceDescription'/>"/>
+	<entry name="ChaosDaemons_MT/DiscordantResilienceFlavor" value="<string name='Traits/ChaosDaemons_MT/DiscordantResilienceFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneGreaterDaemon" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateKhorneHero'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneGreaterDaemonDescription" value="Creates Warp Territory on the target tile and within 2 tiles of it. Costs 14 ore. Replaces Warp Territory belonging to another god."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneGreaterDaemonFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateKhorneHeroFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleGreaterDaemon" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateNurgleHero'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleGreaterDaemonDescription" value="Creates Warp Territory on the target tile and within 2 tiles of it. Costs 14 food. Replaces Warp Territory belonging to another god."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleGreaterDaemonFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshGreaterDaemon" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHero'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshGreaterDaemonDescription" value="Creates Warp Territory on the target tile and within 2 tiles of it. Costs 14 influence. Replaces Warp Territory belonging to another god."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshGreaterDaemonFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHeroFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchGreaterDaemon" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateTzeentchHero'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchGreaterDaemonDescription" value="Creates Warp Territory on the target tile and within 2 tiles of it. Costs 14 energy. Replaces Warp Territory belonging to another god."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchGreaterDaemonFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateTzeentchHeroFlavor'/>"/>
 </language>

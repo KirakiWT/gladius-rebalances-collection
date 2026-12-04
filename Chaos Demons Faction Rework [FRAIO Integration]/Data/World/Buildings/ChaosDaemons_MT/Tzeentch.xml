@@ -13,7 +13,7 @@
 		<modifier>
 			<effects>
 				<energy add="3"/>
-				<research add="3"/>
+				<research add="1"/>
 				<production add="6"/>
 			</effects>
 		</modifier>
@@ -41,5 +41,6 @@
 		<produceUnit unit="ChaosDaemons_MT/Screamer" requiredUpgrade="ChaosDaemons_MT/Screamer"/>
 		<produceUnit unit="ChaosDaemons_MT/BurningChariot" requiredUpgrade="ChaosDaemons_MT/BurningChariot"/>
 		<produceUnit unit="ChaosDaemons_MT/LordOfChange" requiredUpgrade="ChaosDaemons_MT/LordOfChange"/>
+		<produceUnit unit="ChaosDaemons_MT/Mutant" requiredUpgrade="ChaosDaemons_MT/Mutant"/>
 	</actions>
 </building>

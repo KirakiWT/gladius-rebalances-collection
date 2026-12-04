@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait icon="Attributes/LifeSteal" rankMax="2">
+<trait icon="Attributes/LifeSteal" >
 	<modifiers>
 		<modifier>
 			<conditions>
@@ -8,7 +8,7 @@
 				</unit>
 			</conditions>
 			<effects>
-				<lifeStealFactor addMin="0.15" addMax="0.45"/>
+				<lifeStealFactor add="0.45"/>
 			</effects>
 		</modifier>
 	</modifiers>

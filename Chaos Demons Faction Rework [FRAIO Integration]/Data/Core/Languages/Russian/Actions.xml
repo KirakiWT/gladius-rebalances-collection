@@ -4,7 +4,7 @@
 	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Дает способность «Летающий». Убирает способность «Летающий» после вступления в бой. Можно использовать только рядом с вражеским летающим отрядом."/>
 	<entry name="ChaosDaemons_MT/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/CentreOfAttention" value="Центр внимания"/>
-	<entry name="ChaosDaemons_MT/CentreOfAttentionDescription" value="Наносит урон соседним вражеским отрядам и оглушает их."/>
+	<entry name="ChaosDaemons_MT/CentreOfAttentionDescription" value="Наносит соседним противникам урон колдовским огнём и оглушает их."/>
 	<entry name="ChaosDaemons_MT/CentreOfAttentionFlavor" value="Ослепительная самоуверенность этого чемпиона настолько велика, что многие враги не могут не впасть в ступор рядом с ним."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordance" value="<string name='Traits/ChaosDaemons_MT/MaestrosOfDiscordance'/>"/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="<string name='Traits/ChaosDaemons_MT/MaestrosOfDiscordanceDescription'/>"/>
@@ -36,9 +36,9 @@
 	<entry name="ChaosDaemons_MT/FleshyAbundanceHerald" value="<string name='Traits/ChaosDaemons_MT/FleshyAbundance'/>"/>
 	<entry name="ChaosDaemons_MT/FleshyAbundanceHeraldDescription" value="Лечит союзный поврежденный отряд и заражает его болезнью, которая продолжает лечить его каждый ход."/>
 	<entry name="ChaosDaemons_MT/FleshyAbundanceHeraldFlavor" value="<string name='Traits/ChaosDaemons_MT/FleshyAbundanceFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/RancidVisitations" value="<string name='Traits/ChaosDaemons_MT/RancidVisitations'/>"/>
-	<entry name="ChaosDaemons_MT/RancidVisitationsDescription" value="Заражает вражеский отряд изнурительной болезнью."/>
-	<entry name="ChaosDaemons_MT/RancidVisitationsFlavor" value="<string name='Traits/ChaosDaemons_MT/RancidVisitationsFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/RancidVisitations" value="Прогорклые посещения"/>
+	<entry name="ChaosDaemons_MT/RancidVisitationsDescription" value="Призывает Чумоносителей на 3 хода."/>
+	<entry name="ChaosDaemons_MT/RancidVisitationsFlavor" value="Песнопя в задыхающемся от мокроты гуле, демон вызывает густое облако закупоривающего трупного газа и кусающих, ослепляющих мух, чтобы поглотить врага и оставить его в тошноте и шоке."/>
 	<entry name="ChaosDaemons_MT/WarpRiftTeleport" value="Путешествие по Варпу"/>
 	<entry name="ChaosDaemons_MT/WarpRiftTeleportDescription" value="Перемещает отряд между союзными штабами, варп-порталами и Ноктилитовыми коронами. Для использования корон нужны «Узлы варпа»."/>
 	<entry name="ChaosDaemons_MT/WarpRiftTeleportFlavor" value="Демонические легионы разрывают ткань реальности, злобные сущности мерцают, появляясь, как призраки из кошмара. Хуже того, по мере того как ужас и паника овладевают их жертвами, их смертные души становятся легкой добычей для сущностей, хлынувших из Варпа."/>
@@ -85,7 +85,7 @@
 	<entry name="ChaosDaemons_MT/PlagueLegionDescription" value="Увеличивает снижение урона всех слуг Нургла."/>
 	<entry name="ChaosDaemons_MT/PlagueLegionFlavor" value="<string name='Traits/ChaosDaemons_MT/PlagueLegionFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/DelightfulAgonies" value="<string name='Traits/ChaosDaemons_MT/DelightfulAgonies'/>"/>
-	<entry name="ChaosDaemons_MT/DelightfulAgoniesDescription" value="Увеличивает снижение урона и регенерацию морали для соседних союзных отрядов."/>
+	<entry name="ChaosDaemons_MT/DelightfulAgoniesDescription" value="Повышает сокращение урона и восстановление морали этого отряда и союзников в радиусе 2 клеток."/>
 	<entry name="ChaosDaemons_MT/DelightfulAgoniesFlavor" value="<string name='Traits/ChaosDaemons_MT/DelightfulAgoniesFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/CacophonicVoice" value="Какофонический голос"/>
 	<entry name="ChaosDaemons_MT/CacophonicVoiceDescription" value="Наносит урон всем соседним вражеским отрядам."/>
@@ -184,7 +184,7 @@
 	<entry name="ChaosDaemons_MT/LocusOfPoxesUncountedDescription" value="Увеличивает передвижение отрядов Нургла."/>
 	<entry name="ChaosDaemons_MT/LocusOfPoxesUncountedFlavor" value="<string name='Traits/ChaosDaemons_MT/Locus/LocusOfPoxesUncountedFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/LocusOfConjuration" value="<string name='Traits/ChaosDaemons_MT/Locus/LocusOfConjuration'/>"/>
-	<entry name="ChaosDaemons_MT/LocusOfConjurationDescription" value="Отряды Тзинча наносят дополнительный урон при атаке."/>
+	<entry name="ChaosDaemons_MT/LocusOfConjurationDescription" value="Повышает точность отрядов Тзинча, не перемещавшихся в этом ходу."/>
 	<entry name="ChaosDaemons_MT/LocusOfConjurationFlavor" value="<string name='Traits/ChaosDaemons_MT/Locus/LocusOfConjurationFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/LocusOfTransmogrification" value="<string name='Traits/ChaosDaemons_MT/Locus/LocusOfTransmogrification'/>"/>
 	<entry name="ChaosDaemons_MT/LocusOfTransmogrificationDescription" value="Атаки отрядов Тзинча лечат союзные отряды."/>
@@ -229,11 +229,8 @@
 	<entry name="ChaosDaemons_MT/WarpDetonationDescription" value="Свободное действие. На 1 ход оглушает все подразделения в радиусе 3 клеток, включая свои и союзные войска и технику. Сам Владыка Перемен не оглушается. Создаёт в этом радиусе территорию перемен на 3 хода, заменяя территории других богов. Поражает врагов в этом радиусе с базовым уроном 1/2/3 по рангам."/>
 	<entry name="ChaosDaemons_MT/WarpDetonationFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/BloodTide" value="Кровавый прилив"/>
-	<entry name="ChaosDaemons_MT/BloodTideDescription" value="Свободное действие. Не расходует очки действия и передвижения. Поражает врагов в радиусе 2 клеток, игнорируя броню. Базовый урон по рангам — 1/2/3. Повышает мораль союзных слуг Кхорна и создаёт в этом радиусе территорию крови на 3 хода, заменяя обычную варп-территорию другого бога. Мгновенно добивает врагов, у которых до удара осталось 20% максимального здоровья или меньше."/>
+	<entry name="ChaosDaemons_MT/BloodTideDescription" value="Повышает число атак и даёт этому отряду и союзникам в радиусе 2 клеток сокращение урона от нечувствительности к боли."/>
 	<entry name="ChaosDaemons_MT/BloodTideFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
-	<entry name="ChaosDaemons_MT/PavaneOfExcess" value="Павана излишеств"/>
-	<entry name="ChaosDaemons_MT/PavaneOfExcessDescription" value="Создаёт территорию излишеств в радиусе 2 и ранит врагов. Заменяет варп-территорию другого бога. Урон удара возрастает на 0/25/50% по рангам."/>
-	<entry name="ChaosDaemons_MT/PavaneOfExcessFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/CreepingBlight" value="Ползущая скверна"/>
 	<entry name="ChaosDaemons_MT/CreepingBlightDescription" value="Каждый ход распространяет территорию чумы на соседние плитки. Заменяет варп-территорию другого бога. Поражает врагов в этом радиусе с базовым уроном 1/2/3 по рангам."/>
 	<entry name="ChaosDaemons_MT/CreepingBlightFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
@@ -241,10 +238,10 @@
 	<entry name="ChaosDaemons_MT/BloodDuelDescription" value="Бросает вызов врагу в радиусе 2 клеток на 2-3 хода. Он не может отойти больше чем на 1 клетку, а он и Повелитель Крови наносят друг другу на 30% больше урона."/>
 	<entry name="ChaosDaemons_MT/BloodDuelFlavor" value="Кхорну всё равно, откуда льётся кровь, лишь бы она лилась. Вестник вызывает чемпиона, и ни один враг не вправе отказаться."/>
 	<entry name="ChaosDaemons_MT/AltarOfSlaughter" value="Алтарь резни"/>
-	<entry name="ChaosDaemons_MT/AltarOfSlaughterDescription" value="Бесплатно создаёт варп-территорию Кхорна на этой и соседних клетках, заменяя варп-территорию других богов."/>
+	<entry name="ChaosDaemons_MT/AltarOfSlaughterDescription" value="Призывает Кровавых Вестников на 3 хода."/>
 	<entry name="ChaosDaemons_MT/AltarOfSlaughterFlavor" value="Там, где Вестник водружает знамя, земля пьёт до дна, а взгляд Кровавого Бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/PainChorus" value="Хор боли"/>
-	<entry name="ChaosDaemons_MT/PainChorusDescription" value="Союзники в радиусе 2 клеток восстанавливают 1-2 морали и получают +1 к движению на ход. Враги в радиусе 1 клетки теряют 2 морали."/>
+	<entry name="ChaosDaemons_MT/PainChorusDescription" value="Союзники в радиусе 3 клеток восстанавливают мораль и получают +1 к перемещению на ход. Противники в радиусе 2 клеток теряют мораль."/>
 	<entry name="ChaosDaemons_MT/PainChorusFlavor" value="Пленительница поёт, и каждое ухо в пределах слышимости различает только сладчайшую муку."/>
 	<entry name="ChaosDaemons_MT/RustFever" value="Ржавая лихорадка"/>
 	<entry name="ChaosDaemons_MT/RustFeverDescription" value="Проклинает врага в радиусе 3 клеток на 3 хода: он теряет броню и лечение и получает дополнительный урон."/>
@@ -358,4 +355,22 @@
 	<entry name="ChaosDaemons_MT/ExchangeInfluenceDescription" value="Обменивает 25 влияния на 25 энергии."/>
 	<entry name="ChaosDaemons_MT/ClaimCultists" value="Зов Хаоса"/>
 	<entry name="ChaosDaemons_MT/ClaimCultistsDescription" value="Обращает нейтральный отряд культистов Хаоса или чумобродов на вашу сторону. Цена во влиянии зависит от силы цели. Порабощённые отряды невосприимчивы."/>
+	<entry name="ChaosDaemons_MT/Phantasmagoria" value="<string name='Weapons/ChaosDaemons_MT/Phantasmagoria'/>"/>
+	<entry name="ChaosDaemons_MT/PhantasmagoriaDescription" value="Поражает цель колдовским огнём."/>
+	<entry name="ChaosDaemons_MT/PhantasmagoriaFlavor" value="Демон поджигает врагов одной мыслью."/>
+	<entry name="ChaosDaemons_MT/DiscordantResilience" value="<string name='Traits/ChaosDaemons_MT/DiscordantResilience'/>"/>
+	<entry name="ChaosDaemons_MT/DiscordantResilienceDescription" value="<string name='Traits/ChaosDaemons_MT/DiscordantResilienceDescription'/>"/>
+	<entry name="ChaosDaemons_MT/DiscordantResilienceFlavor" value="<string name='Traits/ChaosDaemons_MT/DiscordantResilienceFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneGreaterDaemon" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateKhorneHero'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneGreaterDaemonDescription" value="Создаёт варп-территорию на выбранной клетке и в радиусе 2 клеток от неё. Стоит 14 руды. Заменяет варп-территорию другого бога."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneGreaterDaemonFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateKhorneHeroFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleGreaterDaemon" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateNurgleHero'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleGreaterDaemonDescription" value="Создаёт варп-территорию на выбранной клетке и в радиусе 2 клеток от неё. Стоит 14 еды. Заменяет варп-территорию другого бога."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleGreaterDaemonFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshGreaterDaemon" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHero'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshGreaterDaemonDescription" value="Создаёт варп-территорию на выбранной клетке и в радиусе 2 клеток от неё. Стоит 14 влияния. Заменяет варп-территорию другого бога."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshGreaterDaemonFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHeroFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchGreaterDaemon" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateTzeentchHero'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchGreaterDaemonDescription" value="Создаёт варп-территорию на выбранной клетке и в радиусе 2 клеток от неё. Стоит 14 энергии. Заменяет варп-территорию другого бога."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchGreaterDaemonFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/CreateTzeentchHeroFlavor'/>"/>
 </language>

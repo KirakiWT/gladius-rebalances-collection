@@ -37,16 +37,15 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="8"/>
-				<hitpointsMax base="20"/>
+				<hitpointsMax base="14"/>
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="1"/>
 				<strengthDamage base="1.5"/>
 				<moraleMax base="8"/>
 				<movementMax base="4"/>
-				<productionCost base="54"/>
-				<foodCost base="60"/>
-				<energyCost base="150"/>
-				<energyUpkeep base="7.5"/>
+				<productionCost base="48"/>
+				<energyCost base="80"/>
+				<energyUpkeep base="4"/>
 				<rangedAccuracy base="8"/>
 			</effects>
 		</modifier>
@@ -445,7 +444,6 @@
 		<trait name="Daemon"/>
 		<trait name="Skimmer"/>
 		<trait name="Fleet"/>
-		<trait name="Vehicle"/>
 		<trait name="ChaosDaemons_MT/Tzeentch"/>
 		<trait name="ChaosDaemons_MT/WarpRift"/>
 		<trait name="ChaosDaemons_MT/WarpTravelFromNexuses" requiredUpgrade="ChaosDaemons_MT/WarpNexuses"/>

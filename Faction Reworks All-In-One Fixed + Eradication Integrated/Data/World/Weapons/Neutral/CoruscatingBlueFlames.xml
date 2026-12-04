@@ -11,13 +11,13 @@
 		<modifier>
 			<effects>
 				<attacks add="0.75"/>
-				<rangedArmorPenetration add="5"/>
+				<rangedArmorPenetration add="3"/>
 				<rangedDamage add="3.4"/>
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
 	</modifiers>
-	<target rangeMax="2"/>
+	<target rangeMax="1"/>
 	<traits>
 		<trait name="Assault"/>
 		<trait name="Witchfire"/>

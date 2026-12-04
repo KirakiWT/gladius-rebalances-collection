@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Actions/SistersOfBattle/TheEmperorsVengeance" attributesModifiedByUnit="0">
+	<model>
+		<weapon explosionsBlueprint="Effects/LightExplosions" explosionsEmitterBlueprint="Effects/LightExplosionsEmitter"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<accuracy min="12" max="12"/>
+				<attacks add="2"/>
+				<rangedArmorPenetration add="2"/>
+				<!-- %rangedArmorPenetration add armorPiercing=2 -->
+				<rangedDamage add="2"/>
+				<!-- %rangedDamage add strength=1 -->
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<target rangeMax="5"/>
+	<traits>
+		<trait name="Barrage"/>
+		<trait name="Assault"/>
+		<trait name="Flame"/>
+		<trait name="IgnoresCover"/>
+		<trait name="NoEscape"/>
+		<trait name="PsychicPower"/>
+		<trait name="Template"/>
+		<trait name="Witchfire"/>
+		<trait name="SistersOfBattle/AssaultWeaponBonus" requiredUpgrade="SistersOfBattle/AssaultWeaponBonus"/>
+	</traits>
+</weapon>

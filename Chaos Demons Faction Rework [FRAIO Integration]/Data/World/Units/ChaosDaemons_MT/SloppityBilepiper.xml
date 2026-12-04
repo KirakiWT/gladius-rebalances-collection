@@ -26,19 +26,19 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="4"/>
-				<hitpointsMax base="14"/>
+				<armor base="3"/>
+				<hitpointsMax base="16"/>
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="1"/>
 				<strengthDamage base="1.5"/>
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
-				<productionCost base="45"/>
-				<foodCost base="75"/>
+				<productionCost base="42"/>
+				<foodCost base="30"/>
 				<energyCost base="30"/>
-				<influenceCost base="100"/>
-				<energyUpkeep base="3"/>
-				<foodUpkeep base="3"/>
+				<influenceCost base="120"/>
+				<energyUpkeep base="1.5"/>
+				<foodUpkeep base="1.5"/>
 				<rangedAccuracy base="8"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
@@ -118,31 +118,34 @@
 				</selfTarget>
 			</beginTargets>
 		</auraOfFear>
-		<giftOfContagion cooldown="3"
-				name="ChaosDaemons_MT/RancidVisitations"
-				icon="Traits/Blighted"
-				rank="-1"
-				rankMax="2">
+		<genericUnitAbility name="ChaosDaemons_MT/RancidVisitations" icon="Actions/ChaosSpaceMarines/Incursion" cooldownMin="5" cooldownMax="3" consumedActionPoints="1" consumedMovement="10" requiredActionPoints="1" rank="-1" rankMax="2">
 			<model>
-				<action	animation="Units/Reinforcements_MT/SloppityBilepiper/Range"
-						sound="Actions/ChaosDebuff"/>
+				<action animation="Units/Reinforcements_MT/SloppityBilepiper/Range" sound="Actions/ChaosDebuff"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="3">
+				<target rangeMax="1">
 					<conditions>
-						<unit>
-							<enemy/>
-							<noTrait name="ChaosDaemons_MT/RancidVisitations"/>
-							<noTrait name="Fortification"/>
-							<noTrait name="Vehicle"/>
-						</unit>
+						<tile>
+							<land/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
 					</conditions>
 					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="ChaosDaemons_MT/Plaguebearer" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
 						<area affects="Unit">
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait name="ChaosDaemons_MT/RancidVisitations" durationMin="1" durationMax="3"/>
+										<addTrait duration="3" name="Summon"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -150,7 +153,7 @@
 					</areas>
 				</target>
 			</beginTargets>
-		</giftOfContagion>
+		</genericUnitAbility>
 		<giftOfContagion cooldownMin="4"
 				cooldownMax="2"
 				name="ChaosDaemons_MT/RustFever"
@@ -614,7 +617,6 @@
 		<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
 		<trait name="Daemon"/>
 		<trait name="Hero"/>
-		<trait name="ChaosDaemons_MT/DaemonHero"/>
 		<trait name="Psyker"/>
 		<trait name="ChaosDaemons_MT/Nurgle"/>
 		<trait name="Regeneration"/>
@@ -623,5 +625,6 @@
 		<trait name="ChaosDaemons_MT/WarpTravelFromRifts" requiredUpgrade="ChaosDaemons_MT/WarpRift"/>
 		<trait name="Reinforcements_MT/SupportHero"/>
 		<trait name="ChaosDaemons_MT/DaemonicResilience" requiredUpgrade="ChaosDaemons_MT/ExtraInfantryArmour"/>
+		<trait name="ChaosDaemons_MT/GiftOfNurgle"/>
 	</traits>
 </unit>

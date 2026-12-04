@@ -40,10 +40,9 @@
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
 				<productionCost base="42"/>
-				<foodCost base="30"/>
-				<energyCost base="75"/>
-				<influenceCost base="100"/>
-				<energyUpkeep base="6"/>
+				<energyCost base="60"/>
+				<influenceCost base="120"/>
+				<energyUpkeep base="3"/>
 				<rangedAccuracy base="8"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
@@ -154,7 +153,7 @@
 				</selfTarget>
 			</beginTargets>
 		</auraOfFear>
-		<moltenBeam cooldown="2"
+		<moltenBeam cooldown="3"
 				psychicPower="1"
 				rank="-1"
 				rankMax="2"
@@ -662,7 +661,6 @@
 		<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
 		<trait name="Daemon"/>
 		<trait name="Hero"/>
-		<trait name="ChaosDaemons_MT/DaemonHero"/>
 		<trait name="Psyker"/>
 		<trait name="ChaosDaemons_MT/Tzeentch"/>
 		<trait name="SoulBlaze"/>

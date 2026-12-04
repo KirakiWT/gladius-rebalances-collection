@@ -194,7 +194,7 @@
 	<entry name="Eldar/PresenceOfKhainDescription" value="Increases the ranged attacks and ranged damage reduction of nearby Units."/>
 
 	<entry name="Eldar/Impaled" value="Impale"/>
-	<entry name="Eldar/ImpaledDescription" value="The Avatar throws his Sword dealing damage and reduces the movement speed of the target."/>
+	<entry name="Eldar/ImpaledDescription" value="Throws the Wailing Doom at an enemy, damaging it and slowing it for 1, 2 or 3 turns."/>
 
 	<entry name="Eldar/GodOfWar" value="God of War"/>
 	<entry name="Eldar/GodOfWarDescription" value="The Avatar gains a massive damage buff and life steal"/>
@@ -856,7 +856,7 @@
 
 
 
-	<entry name="SistersOfBattle/SaintlyBlessingsDescription" value="Grants this unit and adjacent allied units 10%/20%/30% melee damage reduction."/>
+	<entry name="SistersOfBattle/SaintlyBlessingsDescription" value="Grants this unit and adjacent allies 8% / 16% / 24% melee damage reduction."/>
 	<entry name="Neutral/PrometheanRend" value="Rend"/>
 	<entry name="Neutral/PrometheanRendDescription" value="Gain +2 armor penetration and +50% damage for one turn."/>
 	<entry name="Neutral/BrimstoneHorrorsOnDeath" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeath'/>"/>
@@ -867,4 +867,5 @@
 	<entry name="Neutral/SplitHorrorsFlavor" value="<string name='Traits/Neutral/SplitHorrorsFlavor'/>"/>
 	<entry name="Tyranids/BroodCall" value="Brood Call"/>
 	<entry name="Tyranids/BroodCallDescription" value="Recruit a neutral Neophyte Hybrid unit anywhere on the map. Enslaved units cannot be recruited."/>
+	<entry name="SistersOfBattle/TheEmperorsVengeanceDescription" value="Bombards the targeted enemy with a divine ray."/>
 </language>

@@ -32,17 +32,16 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="8"/> <!-- %armor base armor=12/12/10 -->
-				<hitpointsMax base="42.0"/> <!-- %hitpointsMax base armor=12/12/10 wounds=4 -->
+				<armor base="7"/>
+				<hitpointsMax base="53"/>
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
 				<meleeAttacks base="1"/>
 				<strengthDamage base="4"/> <!-- %strengthDamage base strength=8 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<productionCost base="45"/>
-				<foodCost base="30"/>
-				<oreCost base="95"/>
-				<oreUpkeep base="6"/>
+				<productionCost base="54"/>
+				<oreCost base="120"/>
+				<oreUpkeep base="8"/>
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 			</effects>
 		</modifier>
@@ -430,11 +429,9 @@
 	<traits>
 		<trait name="Daemon"/>
 		<trait name="Fearless"/>
-		<trait name="MonstrousCreature"/>
 		<trait name="Vehicle"/>
 		<trait name="Walker"/>
 		<trait name="MoveThroughCover"/>
-		<trait name="Relentless"/>
 		<trait name="Smash"/>
 		<trait name="ChaosDaemons_MT/Khorne"/>
 		<trait name="ChaosDaemons_MT/WarpRift"/>

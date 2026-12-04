@@ -10,17 +10,15 @@
 		<modifier>
 			<effects>
 				<attacks add="1"/>
-				<rangedArmorPenetration add="8"/> <!-- %rangedArmorPenetration add armorPiercing=1 -->
-				<rangedDamage add="4"/>
+				<rangedAccuracy min="10" max="10"/>
+				<rangedArmorPenetration add="14"/> <!-- %rangedArmorPenetration add armorPiercing=1 -->
+				<rangedDamage add="3"/>
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
 	</modifiers>
 	<target rangeMax="2"/>
 	<traits>
-		<trait name="Assault"/>
 	
-		<trait name="Eldar/AssaultWeaponBonus" requiredUpgrade="Eldar/AssaultWeaponBonus"/>
-		<trait name="Melta"/>
 	</traits>
 </weapon>

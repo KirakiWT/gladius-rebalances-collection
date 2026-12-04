@@ -138,7 +138,7 @@
 	<entry name="Eldar/PresenceOfKhain" value="Присутствие Кхейна"/>
 	<entry name="Eldar/PresenceOfKhainDescription" value="Повышает число дистанционных атак и снижение дистанционного урона ближайших подразделений."/>
 	<entry name="Eldar/Impaled" value="Пронзить"/>
-	<entry name="Eldar/ImpaledDescription" value="Аватар бросает свой меч, нанося урон и снижая движение цели."/>
+	<entry name="Eldar/ImpaledDescription" value="Поражает врага Воющей Смертью, замедляя его на 1, 2 или 3 хода."/>
 	<entry name="Eldar/GodOfWar" value="Бог войны"/>
 	<entry name="Eldar/GodOfWarDescription" value="Аватар получает огромный бонус к урону и похищение жизни."/>
 	<entry name="Eldar/WebwayScan" value="Сканирование Паутины"/>
@@ -574,7 +574,7 @@
 	<entry name="DaemonPathDescription" value="Повышает число атак выбранного союзного подразделения."/>
 	<entry name="PetalStorm" value="Буря лепестков"/>
 	<entry name="PetalStormFlavor" value="Гигантская Одри II использует лепестки как осколки гранат, уничтожая врагов издалека."/>
-	<entry name="SistersOfBattle/SaintlyBlessingsDescription" value="Даёт этому и смежным союзным подразделениям 10%/20%/30% сокращения урона в ближнем бою."/>
+	<entry name="SistersOfBattle/SaintlyBlessingsDescription" value="Даёт этому отряду и соседним союзникам 8% / 16% / 24% сокращения урона в ближнем бою."/>
 	<entry name="Neutral/PrometheanRend" value="Разорвать"/>
 	<entry name="Neutral/PrometheanRendDescription" value="На один ход даёт +2 к бронепробиваемости и +50% к урону."/>
 	<entry name="Neutral/BrimstoneHorrorsOnDeath" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeath'/>"/>
@@ -585,4 +585,5 @@
 	<entry name="Neutral/SplitHorrorsFlavor" value="<string name='Traits/Neutral/SplitHorrorsFlavor'/>"/>
 	<entry name="Tyranids/BroodCall" value="Зов выводка"/>
 	<entry name="Tyranids/BroodCallDescription" value="Привлекает на вашу сторону нейтральный отряд гибридов-неофитов в любой точке карты. Порабощённые отряды невосприимчивы."/>
+	<entry name="SistersOfBattle/TheEmperorsVengeanceDescription" value="Обрушивает божественный луч на выбранного противника."/>
 </language>

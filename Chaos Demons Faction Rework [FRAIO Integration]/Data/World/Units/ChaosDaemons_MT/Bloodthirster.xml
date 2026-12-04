@@ -32,21 +32,21 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="7"/>
-				<hitpointsMax base="40"/>
+				<hitpointsMax base="30"/>
 				<meleeAccuracy base="12"/>
 				<meleeAttacks base="2"/>
 				<strengthDamage base="1.8"/>
 				<moraleMax base="12"/>
 				<movementMax base="3"/>
 				<productionCost base="54"/>
-				<foodCost base="40"/>
-				<oreCost base="100"/>
+				<oreCost base="60"/>
 				<influenceCost base="240"/>
 				<energyUpkeep base="3"/>
 				<oreUpkeep base="3"/>
 				<rangedAccuracy base="10"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
+				<energyCost base="60"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">
@@ -260,91 +260,20 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-			<genericUnitAbility name="ChaosDaemons_MT/BloodTide"
-				cooldown="8"
-				requiredActionPoints="0"
-				consumedActionPoints="0"
-				requiredMovement="0"
-				consumedMovement="0"
-				icon="Actions/ChaosSpaceMarines/IconOfWrath"
-				rank="-1"
-				rankMax="2">
+		<genericUnitAbility name="ChaosDaemons_MT/BloodTide" passive="1" icon="Actions/ChaosSpaceMarines/RiteOfBlood" rank="-1" rankMax="2">
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit" radius="2" excludeRadius="0">
+						<area affects="Unit" radius="2">
 							<modifiers>
 								<modifier>
 									<conditions>
 										<unit>
 											<allied/>
-											<trait name="ChaosDaemons_MT/Khorne"/>
 										</unit>
 									</conditions>
 									<effects>
-										<morale add="3"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Unit" radius="2" excludeRadius="0">
-							<modifiers>
-								<modifier>
-									<conditions>
-										<unit>
-											<enemy/>
-										</unit>
-										<unit match="Any">
-											<hitpointsFraction less="0.2"/>
-											<hitpointsFraction equal="0.2"/>
-										</unit>
-									</conditions>
-									<effects>
-										<hitpointsFactorFromMax add="-1"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Unit" radius="2" excludeRadius="0">
-							<modifiers>
-								<modifier>
-									<conditions>
-										<unit>
-											<enemy/>
-											<hitpointsFraction greater="0.2"/>
-										</unit>
-									</conditions>
-									<effects>
-										<weaponDamage weapon="ChaosDaemons_MT/BloodTide"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Tile" radius="2">
-							<modifiers>
-								<modifier visible="0">
-									<conditions>
-										<tile>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
-											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
-										</tile>
-									</conditions>
-									<effects>
-										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
-										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
-										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Nurgle"/>
-										<addFeature name="ChaosDaemons_MT/WarpTerritory/Khorne" duration="3"/>
+										<addTrait name="ChaosDaemons_MT/BloodTide"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -376,6 +305,26 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
+		<hammerOfWrath consumedActionPoints="0" consumedMovement="0" cooldown="3" requiredActionPoints="0">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="HammerOfWrath" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</hammerOfWrath>
 		<levelUp/>
 		<shop/>
 		<dimensionalCorridor cooldown="5"
@@ -402,7 +351,7 @@
 				</modifier>
 			</modifiers>
 		</dimensionalCorridor>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHero"
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateKhorneGreaterDaemon"
 				cooldown="1"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -420,7 +369,7 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<oreCost base="7"/>
+						<oreCost base="14"/>
 						<consumedActionPoints max="0"/>
 						<consumedMovement max="0"/>
 					</effects>
@@ -448,7 +397,7 @@
 						</tile>
 					</conditions>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier visible="0">
 									<conditions>
@@ -482,7 +431,7 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHero"
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchGreaterDaemon"
 				cooldown="1"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -500,7 +449,7 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<energyCost base="7"/>
+						<energyCost base="14"/>
 						<consumedActionPoints max="0"/>
 						<consumedMovement max="0"/>
 					</effects>
@@ -528,7 +477,7 @@
 						</tile>
 					</conditions>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier visible="0">
 									<conditions>
@@ -562,7 +511,7 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHero"
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshGreaterDaemon"
 				cooldown="1"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -580,7 +529,7 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<influenceCost base="7"/>
+						<influenceCost base="14"/>
 						<consumedActionPoints max="0"/>
 						<consumedMovement max="0"/>
 					</effects>
@@ -608,7 +557,7 @@
 						</tile>
 					</conditions>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier visible="0">
 									<conditions>
@@ -642,7 +591,7 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHero"
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateNurgleGreaterDaemon"
 				cooldown="1"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -660,7 +609,7 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<foodCost base="7"/>
+						<foodCost base="14"/>
 						<consumedActionPoints max="0"/>
 						<consumedMovement max="0"/>
 					</effects>
@@ -688,7 +637,7 @@
 						</tile>
 					</conditions>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier visible="0">
 									<conditions>
@@ -746,7 +695,6 @@
 		<trait name="ChaosDaemons_MT/GreaterDaemon"/>
 		<trait name="Fearless"/>
 		<trait name="Unique"/>
-		<trait name="Hero"/>
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Smash"/>

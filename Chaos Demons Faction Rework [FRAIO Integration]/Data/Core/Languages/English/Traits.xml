@@ -16,7 +16,7 @@
 
 
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordance" value="Maestro of Discordance"/>
-	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Grants allies within 1 tile 15% / 30% / 45% life steal by rank."/>
+	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Grants allies within 1 tile 45% life steal."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceFlavor" value="An Infernal Enrapturess can play music so dissonant that it causes physical harm to enemies while captivating other daemonic entities beyond the veil of reality."/>
 
 
@@ -51,9 +51,6 @@
 	<entry name="ChaosDaemons_MT/GiftOfDiseaseFlavor" value="The daemon licks an oozing sore, savouring the tangy flavour of a ripe contagion, before coughing a phlegmy litany that wreathes them and their allies in a pain-inuring ague."/>
 
 
-	<entry name="ChaosDaemons_MT/RancidVisitations" value="Rancid Visitations"/>
-	<entry name="ChaosDaemons_MT/RancidVisitationsDescription" value="Deal damage each turn."/>
-	<entry name="ChaosDaemons_MT/RancidVisitationsFlavor" value="Chanting in a phlegm-choked drone, the daemon conjures forth a dense cloud of occluding corpse-gas and biting, blinding flies to engulf the enemy and leave them nauseated and reeling."/>
 
 	<entry name="ChaosDaemons_MT/ArchitectOfDeception" value="Architect of Deception"/>
 	<entry name="ChaosDaemons_MT/ArchitectOfDeceptionDescription" value="Decrease accuracy."/>
@@ -288,7 +285,7 @@
 	<entry name="ChaosDaemons_MT/HammerOfWrath/UndividedFlavor" value="<string name='Actions/HammerOfWrathFlavor'/>"/>
 	
 	<entry name="ChaosDaemons_MT/Locus/LocusOfConjuration" value="Locus of Conjuration"/>
-	<entry name="ChaosDaemons_MT/Locus/LocusOfConjurationDescription" value="Deal additional damage when attacking."/>
+	<entry name="ChaosDaemons_MT/Locus/LocusOfConjurationDescription" value="Increases accuracy if the unit has not moved this turn."/>
 	<entry name="ChaosDaemons_MT/Locus/LocusOfConjurationFlavor" value="This daemon is a walking rift, a prismatic lens through which the sorcerous energies of the warp flows in waves. Nearby daemons of Tzeentch harness the endless outpouring of power and weave it into fresh and potent magicks to hurl at their foes."/>
 	
 	<entry name="ChaosDaemons_MT/Locus/LocusOfDelicateEvisceration" value="Locus of Delicate Evisceration"/>
@@ -346,10 +343,10 @@
 	<entry name="ChaosDaemons_MT/NurgleAscension2Description" value="+35% hitpoints. Regenerates 4 hitpoints every turn."/>
 	<entry name="ChaosDaemons_MT/NurgleAscension2Flavor" value="At the height of its power a greater daemon stands against war engines and titans."/>
 	<entry name="ChaosDaemons_MT/SlaaneshAscension2" value="Dark Prince’s Apotheosis"/>
-	<entry name="ChaosDaemons_MT/SlaaneshAscension2Description" value="+35% hitpoints, +20% damage and +1 movement."/>
+	<entry name="ChaosDaemons_MT/SlaaneshAscension2Description" value="Increases damage by 20% and movement by 1."/>
 	<entry name="ChaosDaemons_MT/SlaaneshAscension2Flavor" value="At the height of its power a greater daemon stands against war engines and titans."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2" value="Master of Fate"/>
-	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="+20% damage."/>
+	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="Increases damage by 20% and grants immunity to witchfire damage."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="At the height of its power a greater daemon stands against war engines and titans."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Blood Territory — Favour"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Allied Chaos Daemons and Chaos Space Marines units gain +25% morale regeneration and +10% attacks. Corrupt Realspace reduces allied upkeep, and Daemonic Terror damages enemies."/>
@@ -452,4 +449,16 @@
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathFlavor" value="Even death cannot snuff out the warpflame."/>
 	<entry name="ChaosDaemons_MT/WitchfireWard" value="Witchfire Ward"/>
 	<entry name="ChaosDaemons_MT/WitchfireWardDescription" value="Reduces witchfire damage taken by 33%."/>
+	<entry name="ChaosDaemons_MT/BrassCollars" value="Brass Collars"/>
+	<entry name="ChaosDaemons_MT/BrassCollarsDescription" value="Reduces witchfire damage."/>
+	<entry name="ChaosDaemons_MT/BrassCollarsFlavor" value="The collars of Khorne ward off sorcery."/>
+	<entry name="ChaosDaemons_MT/GiftOfNurgle" value="Gift of Nurgle"/>
+	<entry name="ChaosDaemons_MT/GiftOfNurgleDescription" value="Grants invulnerable damage reduction."/>
+	<entry name="ChaosDaemons_MT/GiftOfNurgleFlavor" value="Nurgle’s gifts make his servants hard to kill."/>
+	<entry name="ChaosDaemons_MT/DiscordantResilience" value="Discordant Resilience"/>
+	<entry name="ChaosDaemons_MT/DiscordantResilienceDescription" value="Grants Feel No Pain damage reduction."/>
+	<entry name="ChaosDaemons_MT/DiscordantResilienceFlavor" value="The daemon lets pain pass through her as a note in her song."/>
+	<entry name="ChaosDaemons_MT/BloodTide" value="<string name='Actions/ChaosDaemons_MT/BloodTide'/>"/>
+	<entry name="ChaosDaemons_MT/BloodTideDescription" value="<string name='Actions/ChaosDaemons_MT/BloodTideDescription'/>"/>
+	<entry name="ChaosDaemons_MT/BloodTideFlavor" value="<string name='Actions/ChaosDaemons_MT/BloodTideFlavor'/>"/>
 </language>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait visibilityCategory="Building">
+<trait category="Buff" icon="Traits/PsychicBlock">
 	<modifiers>
 		<modifier>
 			<effects>
-				<populationLimit add="2"/>
+				<witchfireDamageReduction min="0.33"/>
 			</effects>
 		</modifier>
 	</modifiers>
