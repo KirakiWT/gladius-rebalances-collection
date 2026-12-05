@@ -128,7 +128,8 @@
 		<solaceInAnguish consumedActionPoints="0" 
 				consumedMovement="0"
 				cooldown="6"
-				name="SistersOfBattle/SolaceInAnguish"
+				name="SistersOfBattle/DominionRange"
+				icon="Actions/SistersOfBattle/SolaceInAnguish"
 				requiredActionPoints="0">
 			<model>
 				<action sound="Actions/SolaceInAnguish"/>
@@ -167,7 +168,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait duration="1" name="SistersOfBattle/SolaceInAnguish"/>
+										<addTrait duration="1" name="SistersOfBattle/DominionRange"/>
 										<addTrait duration="1" name="SistersOfBattle/UsedActOfFaith"/>
 									</effects>
 								</modifier>

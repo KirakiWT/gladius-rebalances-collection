@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Actions/SistersOfBattle/SolaceInAnguish">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon>
+					<type name="DominionFlamer"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<rangeMax add="1"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
