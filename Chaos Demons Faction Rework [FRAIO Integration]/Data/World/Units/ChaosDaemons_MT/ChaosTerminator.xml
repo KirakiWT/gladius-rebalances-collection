@@ -83,7 +83,7 @@
 				<action animation="Units/ChaosSpaceMarines/ChaosTerminatorAbility" beginFire="1.67" endFire="1.77"/>
 			</model>
 		</useWeapon>
-		<quantumShielding cooldown="2" name="ChaosDaemons_MT/ScintillatingLegionShield" icon="Actions/Necrons/QuantumShielding" passive="1" useConditionsForVisiblity="1">
+		<quantumShielding cooldown="3" name="ChaosDaemons_MT/ScintillatingLegionShield" icon="Actions/Necrons/QuantumShielding" passive="1" useConditionsForVisiblity="1">
 			<conditions>
 				<unit>
 					<trait name="ChaosDaemons_MT/ScintillatingLegion"/>

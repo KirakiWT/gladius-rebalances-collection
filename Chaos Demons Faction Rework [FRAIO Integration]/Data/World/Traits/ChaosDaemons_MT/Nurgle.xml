@@ -7,5 +7,15 @@
 			<hitpointsMax mul="0.25"/>
 			</effects>
 		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="Hero"/>
+				</unit>
+			</conditions>
+			<effects>
+				<armor add="-1"/>
+			</effects>
+		</modifier>
 	</modifiers>
 </trait>
