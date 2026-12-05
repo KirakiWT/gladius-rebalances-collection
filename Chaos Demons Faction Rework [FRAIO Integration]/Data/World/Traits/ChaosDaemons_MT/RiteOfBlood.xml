@@ -4,15 +4,8 @@
 		<modifier>
 			<conditions>
 				<building match="Any">
-					<type name="ChaosDaemons_MT/Cult"/>
-					<type name="ChaosDaemons_MT/Heroes"/>
-					<type name="ChaosDaemons_MT/Khorne"/>
-					<type name="ChaosDaemons_MT/Nurgle"/>
-					<type name="ChaosDaemons_MT/Tzeentch"/>
-					<type name="ChaosDaemons_MT/Slaanesh"/>
 					<type name="ChaosDaemons_MT/Vehicles"/>
 					<type name="ChaosDaemons_MT/AdvancedVehicles"/>
-					<type name="ChaosDaemons_MT/AdvancedInfantry"/>
 				</building>
 			</conditions>
 			<effects>

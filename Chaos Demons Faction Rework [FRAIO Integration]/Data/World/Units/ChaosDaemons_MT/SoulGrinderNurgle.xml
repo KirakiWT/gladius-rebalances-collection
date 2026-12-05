@@ -18,7 +18,7 @@
 				<weapon fireInterval="0.33"/>
 			</model>
 		</weapon>
-		<weapon name="ChaosDaemons_MT/PhlegmBombardment" count="2">
+		<weapon name="ChaosDaemons_MT/PhlegmBombardment">
 			<model>
 				<missileWeapon fireInterval="0.33" muzzleBone="Muzzle"
 						muzzleCount="2"/>
@@ -34,7 +34,7 @@
 				<meleeAttacks base="1"/>
 				<strengthDamage base="4"/> <!-- %strengthDamage base strength=8 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
-				<movementMax base="4"/>
+				<movementMax base="3"/>
 				<productionCost base="54"/>
 				<foodCost base="40"/>
 				<oreCost base="80"/>

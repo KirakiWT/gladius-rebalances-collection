@@ -37,9 +37,10 @@
 		<modifier visible="0">
 			<effects>				
 				<armor base="8"/> <!-- %armor base armor=3+ -->
-				<biomassUpkeep base="6.0"/> <!-- %biomassUpkeep base tier=9 factor=1 -->
+				<biomassUpkeep base="3"/>
 				<biomassCost base="120.0"/> <!-- %biomassCost base tier=9 factor=1 -->
 				<hitpointsMax base="30.0"/> <!-- %hitpointsMax base toughness=6 wounds=5 -->
+				<influenceUpkeep base="3"/>
 				<influenceCost base="240.0"/> <!-- %influenceCost base tier=9 factor=1.5 -->
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
@@ -307,7 +308,7 @@
 		<onslaught consumedActionPoints="0" 
 				consumedMovement="0"
 				cooldownMin="6"
-				cooldownMin="4"
+				cooldownMax="4"
 				name="Tyranids/Onslaught"
 				rank="-1"
 				rankMax="2"
