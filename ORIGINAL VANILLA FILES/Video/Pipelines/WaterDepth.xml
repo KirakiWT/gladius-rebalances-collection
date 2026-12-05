@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pipeline renderPass="DepthContinue"
+		vertexShader="Vertex/Minimal"
+		fragmentShader="Fragment/Minimal">
+	<bindings>
+		<set>
+			<vertexUniformBuffer/>
+			<fragmentUniformBuffer/>
+		</set>
+		<set/>
+	</bindings>
+	<vertexLayout>
+		<attribute size="3"/>
+	</vertexLayout>
+</pipeline>

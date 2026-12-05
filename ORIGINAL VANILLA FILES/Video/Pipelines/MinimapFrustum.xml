@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pipeline renderPass="Default"
+		vertexShader="Vertex/Default"
+		fragmentShader="Fragment/Default"
+		primitiveTopology="LineStrip">
+	<bindings>
+		<set>
+			<vertexUniformBuffer/>
+			<fragmentUniformBuffer/>
+		</set>
+	</bindings>
+	<vertexLayout>
+		<attribute size="3"/>
+	</vertexLayout>
+</pipeline>

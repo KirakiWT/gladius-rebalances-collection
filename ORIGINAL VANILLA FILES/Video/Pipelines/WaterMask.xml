@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pipeline renderPass="WaterMask"
+		vertexShader="Vertex/WaterMask"
+		fragmentShader="Fragment/WaterMask"
+		blending="0"
+		depthWrite="0">
+	<bindings>
+		<set>
+			<vertexUniformBuffer/>
+			<fragmentUniformBuffer/>
+		</set>
+		<set>
+			<texture2D/>
+		</set>
+	</bindings>
+	<vertexLayout>
+		<attribute size="3"/>
+	</vertexLayout>
+</pipeline>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<simpleParticleSystem material="Effects/ArchonsInspection"
+		variationCount="1 1">
+	<updateQueues>
+		<updateQueue name="Parallel4"/>
+	</updateQueues>
+	<renderQueues>
+		<renderQueue name="GlowingSimpleParticleSystems"/>
+	</renderQueues>	
+	<emitters>
+		<sphereEmitter emissionVolumeMin="0 0 128"
+				emissionVolumeMax="0 0 128"
+				particleSizeSquared="1"
+				particleLifeTimeMin="1.5"
+				particleLifeTimeMax="1.5"
+				particleSizeMin="128 128"
+				particleSizeMax="128 128"
+				particleVelocityMin="10"
+				particleVelocityMax="10"
+				randomSpawnTimes="0"
+				rotation="0 1 0 -90"
+				shots="4"
+				spawns="1"
+				interval="0.25"/>
+	</emitters>
+	<affectors>
+		<colorAffector>
+			<colors>
+				<color value="1 1 1 0" progress="0.0"/>
+				<color value="1 1 1 1" progress="0.25"/>
+				<color value="0.8 0.2 0.2 1" progress="0.75"/>
+				<color value="0.5 0.1 0.1 0" progress="1.0"/>
+			</colors>
+		</colorAffector>
+		<scaleAffector>
+			<scales>
+				<scale value="1.0 1.0 1.0" progress="0.0"/>
+				<scale value="1.5 1.0 1.0" progress="1.0"/>
+			</scales>
+		</scaleAffector>		
+	</affectors>
+</simpleParticleSystem>

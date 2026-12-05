@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pipeline renderPass="Default"
+		vertexShader="Vertex/SimpleParticleSystem"
+		fragmentShader="Fragment/SimpleParticleSystem"
+		cullMode="None">
+	<bindings>
+		<set>
+			<vertexUniformBuffer/>
+			<fragmentUniformBuffer/>
+		</set>
+		<set>
+			<texture2D/>
+			<texture2D/>
+		</set>
+	</bindings>
+	<vertexLayout>
+		<attribute size="3"/>
+		<attribute size="2"/>
+		<attribute size="4"/>
+	</vertexLayout>
+</pipeline>

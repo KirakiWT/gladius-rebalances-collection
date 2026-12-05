@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pipeline renderPass="Default"
+		vertexShader="Vertex/FXAA"
+		fragmentShader="Fragment/Overlay">
+	<bindings>
+		<set>
+			<vertexUniformBuffer/>
+			<fragmentUniformBuffer/>
+		</set>
+		<set>
+			<texture2D/>
+			<texture2D/>
+			<texture2D/>
+		</set>
+	</bindings>
+	<vertexLayout>
+		<attribute size="2"/>
+	</vertexLayout>
+</pipeline>

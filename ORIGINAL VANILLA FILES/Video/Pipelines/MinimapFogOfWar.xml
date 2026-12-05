@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pipeline renderPass="Default"
+		vertexShader="Vertex/MinimalColoredTextured2D"
+		fragmentShader="Fragment/MinimapFogOfWar"
+		sourceBlendFactor="One"
+		destinationBlendFactor="OneMinusSourceAlpha">
+	<bindings>
+		<set>
+			<vertexUniformBuffer/>
+			<fragmentUniformBuffer/>
+		</set>
+		<set>
+			<texture2D/>
+			<texture2D/>
+		</set>
+	</bindings>
+	<vertexLayout>
+		<attribute size="2"/>
+		<attribute size="2"/>
+		<attribute size="4"/>
+	</vertexLayout>
+</pipeline>

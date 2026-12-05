@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pipeline renderPass="Default"
+		vertexShader="Vertex/GUIFontGlowing"
+		fragmentShader="Fragment/GUIFontGlowing"
+		sourceBlendFactor="One"
+		destinationBlendFactor="OneMinusSourceAlpha"
+		depthTest="0"
+		depthWrite="0">
+	<bindings>
+		<set>
+			<vertexUniformBuffer/>
+			<fragmentUniformBuffer/>
+		</set>
+		<set>
+			<texture2D/>
+		</set>
+	</bindings>
+	<vertexLayout>
+		<attribute size="2"/>
+		<attribute size="2"/>
+		<attribute size="4"/>
+	</vertexLayout>
+</pipeline>

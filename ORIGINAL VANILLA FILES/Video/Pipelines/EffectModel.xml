@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pipeline renderPass="Default"
+		vertexShader="Vertex/DefaultTextured2D"
+		fragmentShader="Fragment/DefaultTextured"
+		sourceBlendFactor="One"
+		destinationBlendFactor="OneMinusSourceAlpha">
+	<bindings>
+		<set>
+			<vertexUniformBuffer/>
+			<fragmentUniformBuffer/>
+		</set>
+		<set>
+			<texture2D/>
+		</set>
+	</bindings>
+	<vertexLayout>
+		<attribute size="2"/>
+		<attribute size="2"/>
+	</vertexLayout>
+</pipeline>
