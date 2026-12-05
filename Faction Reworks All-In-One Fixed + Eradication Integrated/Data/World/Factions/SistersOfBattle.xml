@@ -610,55 +610,52 @@
 
 
 
-		<powerSurge cooldown="5"
-
-				requiredUpgrade="SistersOfBattle/MiracleOfWondrousProduction"
-				icon="Actions/SistersOfBattle/MiracleOfWondrousProduction"
-				name="SistersOfBattle/WarmachinesWrath">
-			<model>
-				<action sound="Actions/PowerSurge"/>
-			</model>
+		<tactic cooldown="1"
+			durationInSeconds="0.1"
+			interfaceSound="Interface/WarmachinesWrath"
+			name="SistersOfBattle/WarmachinesWrath"
+			icon="Actions/SistersOfBattle/MiracleOfWondrousProduction">
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<influenceCost base="30"/>
+						<influenceCost base="10"/>
 					</effects>
 				</modifier>
-							<modifier requiredUpgrade="SistersOfBattle/UpliftedMiracleOfWondrousProduction">
-									<effects>
-										<cooldown add="-2"/>
-									</effects>
-								</modifier>
-
-
-
+				<modifier requiredUpgrade="SistersOfBattle/RitualizedCeremonies">
+					<effects>
+						<influenceCost mul="-0.33"/>
+					</effects>
+				</modifier>
 			</modifiers>
-			<beginTargets>
-				<target rangeMax="-1">
+			<conditions>
+				<player match="Any">
+					<upgrade name="SistersOfBattle/AdditionalSacredRite"/>
+					<noTrait name="SistersOfBattle/UsedSacredRite"/>
+				</player>
+				<player match="Any">
+					<noTrait name="SistersOfBattle/UsedSacredRite"/>
+					<noTrait name="SistersOfBattle/UsedSacredRite2"/>
+				</player>
+			</conditions>
+			<playerModifiers>
+				<modifier>
 					<conditions>
-						<tile>
-							<affiliatedCity/>
-						</tile>
+						<player>
+							<trait name="SistersOfBattle/UsedSacredRite"/>
+						</player>
 					</conditions>
-					<areas>
-						<area affects="Tile">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="SistersOfBattle/MiracleOfWondrousProduction" duration="3"/>
-									</effects>
-								</modifier>
-								
-
-
-
-
-							</modifiers>
-						</area>
-					</areas>
-				</target>
-			</beginTargets>
-		</powerSurge>
+					<effects>
+						<addTrait duration="1" name="SistersOfBattle/UsedSacredRite2"/>
+					</effects>
+				</modifier>
+				<modifier>
+					<effects>
+						<addTrait duration="1" name="SistersOfBattle/WarmachinesWrath"/>
+						<addTrait duration="1" name="SistersOfBattle/UsedSacredRite"/>
+					</effects>
+				</modifier>
+			</playerModifiers>
+		</tactic>
 
 
 
