@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<framebuffer renderPass="Occluders">
-	<attachments>
-		<attachment texture="ShadowMapColor"/>
-		<attachment texture="ShadowMapDepth"/>
-	</attachments>
-</framebuffer>

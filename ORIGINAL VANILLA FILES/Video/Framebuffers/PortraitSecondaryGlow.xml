@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<framebuffer renderPass="DefaultGlowDepthContinue">
-	<attachments>
-		<attachment texture="PortraitBuffer"/>
-		<attachment texture="PortraitGlow"/>
-		<attachment texture="PortraitDepth"/>
-	</attachments>
-</framebuffer>
