@@ -10,7 +10,7 @@
 	<entry name="ChaosDaemons_MT/SpellShreddingSymphonyDescription" value="Увеличивает количество атак. Увеличивает бронепробиваемость против Псикеров."/>
 	<entry name="ChaosDaemons_MT/SpellShreddingSymphonyFlavor" value="Мерзкие мелодии пыток, исполняемые этими демоническими вестниками, настолько неприятны, что даже магия рушится под их вибрациями. То же самое, как оказалось, делают и комментаторы."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordance" value="Маэстро раздора"/>
-	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Даёт союзникам в радиусе 1 клетки 45% вампиризма."/>
+	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceDescription" value="Наделяет ближайших союзников вампиризмом."/>
 	<entry name="ChaosDaemons_MT/MaestrosOfDiscordanceFlavor" value="Адская Восхитительница может играть музыку настолько диссонирующую, что она наносит физический вред врагам, одновременно пленяя другие демонические сущности за завесой реальности."/>
 	<entry name="ChaosDaemons_MT/WeaponCurse" value="Проклятие оружия"/>
 	<entry name="ChaosDaemons_MT/WeaponCurseDescription" value="Получайте урон при атаке."/>
@@ -43,7 +43,7 @@
 	<entry name="ChaosDaemons_MT/ContemptForSorceryDescription" value="Увеличивает снижение урона от колдовского огня."/>
 	<entry name="ChaosDaemons_MT/ContemptForSorceryFlavor" value="Ненависть к колдовству, исходящая от демонов Кхорна, может разрушить даже самые могущественные заклинания."/>
 	<entry name="ChaosDaemons_MT/DarkGlory" value="Прорыв строя"/>
-	<entry name="ChaosDaemons_MT/DarkGloryDescription" value="Когда в радиусе 1 клетки есть хотя бы два врага, Лорд Хаоса наносит на 10/20/30% больше урона. За каждый уничтоженный им вражеский отряд он восстанавливает 1 очко передвижения."/>
+	<entry name="ChaosDaemons_MT/DarkGloryDescription" value="Лорд Хаоса наносит больше урона рядом с двумя или более врагами. Восстанавливает передвижение, когда уничтожает вражеский отряд."/>
 	<entry name="ChaosDaemons_MT/DarkGloryFlavor" value="Когда противник смыкает ряды, лорд выбирает, сквозь кого пройдёт первым."/>
 	<entry name="ChaosDaemons_MT/DelightfulAgonies" value="Восхитительные агонии"/>
 	<entry name="ChaosDaemons_MT/DelightfulAgoniesDescription" value="Увеличивает снижение урона и восстановление морального духа."/>
@@ -52,7 +52,7 @@
 	<entry name="ChaosDaemons_MT/DisciplineDescription" value="<string name='Traits/DisciplineDescription'/>"/>
 	<entry name="ChaosDaemons_MT/DisciplineFlavor" value="<string name='Traits/DisciplineFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/DreadMarshal" value="Грозный маршал"/>
-	<entry name="ChaosDaemons_MT/DreadMarshalDescription" value="Увеличивает урон на 17% и уменьшает потерю морали на 33%."/>
+	<entry name="ChaosDaemons_MT/DreadMarshalDescription" value="Усиливает атаки и помогает отряду сохранять боевой дух."/>
 	<entry name="ChaosDaemons_MT/DreadMarshalFlavor" value="Этот могучий воин доказал свою преданность Бе'лакору превыше всего, и его преданность была вознаграждена множеством воинов, которыми можно командовать."/>
 	<entry name="ChaosDaemons_MT/DreadMarshalKhorne" value="<string name='Traits/ChaosDaemons_MT/DreadMarshal'/>"/>
 	<entry name="ChaosDaemons_MT/DreadMarshalKhorneDescription" value="Увеличивает урон."/>
@@ -82,13 +82,13 @@
 	<entry name="ChaosDaemons_MT/GrotesqueRegenerationDescription" value="Увеличивает регенерацию здоровья."/>
 	<entry name="ChaosDaemons_MT/GrotesqueRegenerationFlavor" value="Демонов Нургла чрезвычайно трудно уничтожить, тем более в присутствии этого ходячего источника нечистой плодовитости. Обильные волны болезненной энергии катятся с демона, его гротескная щедрость — отголосок собственной силы Нургла, которая восстанавливает разорванные телесные формы, восстанавливает разорванные внутренности и утолщает кожистую плоть свежими слоями прогорклого жира."/>
 	<entry name="ChaosDaemons_MT/Khorne" value="Слуга Кхорна"/>
-	<entry name="ChaosDaemons_MT/KhorneDescription" value="+25% к атакам, +25% к снижению ближнего урона, −3 к броне."/>
+	<entry name="ChaosDaemons_MT/KhorneDescription" value="Отряд служит Кхорну."/>
 	<entry name="ChaosDaemons_MT/KhorneFlavor" value="Бог Крови вселяет слепую ярость в своих самых неистовых приверженцев."/>
 	<entry name="ChaosDaemons_MT/LegionOfExcess" value="Легион избытка"/>
 	<entry name="ChaosDaemons_MT/LegionOfExcessDescription" value="Увеличивает количество атак. Самоурон Хранителя Тайн применяется только к его обычным ударам ближнего боя."/>
 	<entry name="ChaosDaemons_MT/LegionOfExcessFlavor" value="Легионы Слаанеша бросаются в бой, словно забрызганный кровью карнавал, сошедший с ума. Это пир, где каждая полоска прозрачного шелка оплетена кричащими душами, а каждая прекрасная улыбка переходит в игольчатую ухмылку самого жестокого голода. Присутствия этих сущностей достаточно, чтобы свести смертных с ума, поскольку ужасающие свидетельства того, что их глаза воюют с запретным желанием, наполняющим их изнутри, словно желчь."/>
 	<entry name="ChaosDaemons_MT/Nurgle" value="Слуга Нургла"/>
-	<entry name="ChaosDaemons_MT/NurgleDescription" value="+25% к максимальному здоровью, −1 к передвижению."/>
+	<entry name="ChaosDaemons_MT/NurgleDescription" value="Отряд служит Нурглу."/>
 	<entry name="ChaosDaemons_MT/NurgleFlavor" value="Отец Чум дарует своим последователям дары гниения и разложения."/>
 	<entry name="ChaosDaemons_MT/NurglesRot" value="Гниль Нургла"/>
 	<entry name="ChaosDaemons_MT/NurglesRotDescription" value="Уменьшает броню."/>
@@ -106,12 +106,12 @@
 	<entry name="ChaosDaemons_MT/ScintillatingLegionShieldDescription" value="Щит активируется при атаке и снижает входящий урон в ближнем бою."/>
 	<entry name="ChaosDaemons_MT/ScintillatingLegionShieldFlavor" value="<string name='Traits/ChaosDaemons_MT/ScintillatingLegionFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/ScreamerBite" value="Укус Крикуна"/>
-	<entry name="ChaosDaemons_MT/ScreamerBiteDescription" value="Даёт +4 к бронепробиваемости против техники и монструозных существ."/>
+	<entry name="ChaosDaemons_MT/ScreamerBiteDescription" value="Пробивает броню техники и чудовищных существ."/>
 	<entry name="ChaosDaemons_MT/ShrivellingPox" value="Сморщивающая оспа"/>
 	<entry name="ChaosDaemons_MT/ShrivellingPoxDescription" value="Уменьшает наносимый урон. Получайте урон каждый ход."/>
 	<entry name="ChaosDaemons_MT/ShrivellingPoxFlavor" value="Пробормотав нечестивое песнопение на испорченном языке, демон призывает отвратительную зловредную тварь, которая проносится сквозь врагов, разрастается, как лесной пожар, и разъедает их плоть и органы, словно поток прожорливых личинок."/>
 	<entry name="ChaosDaemons_MT/Slaanesh" value="Слуга Слаанеша"/>
-	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="+1 к передвижению и −25% к максимальному здоровью."/>
+	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="Отряд служит Слаанеш."/>
 	<entry name="ChaosDaemons_MT/SlaaneshFlavor" value="Острые ощущения от битвы заставляют этих воинов атаковать с невероятной скоростью."/>
 	<entry name="ChaosDaemons_MT/SoulGlutton" value="Пожиратель душ"/>
 	<entry name="ChaosDaemons_MT/SoulGluttonDescription" value="Восстанавливает здоровье при убийстве вражеского отряда."/>
@@ -120,7 +120,7 @@
 	<entry name="ChaosDaemons_MT/SoulGrinderSlaaneshDescription" value="Увеличивает дальность атак."/>
 	<entry name="ChaosDaemons_MT/SoulGrinderSlaaneshFlavor" value="Ощущения неустанно хлынут в перевозбужденные умы врагов, пока их души не напрягутся так, что вот-вот лопнут. Едва умея думать и действовать, они отшатываются в отчаянной потребности остановить неудержимую волну."/>
 	<entry name="ChaosDaemons_MT/Tzeentch" value="Слуга Тзинча"/>
-	<entry name="ChaosDaemons_MT/TzeentchDescription" value="+17% к снижению урона от нечувствительности к боли, +50% получаемого урона в ближнем бою."/>
+	<entry name="ChaosDaemons_MT/TzeentchDescription" value="Отряд служит Тзинчу."/>
 	<entry name="ChaosDaemons_MT/TzeentchFlavor" value="Реальность извивается и переплетается вокруг этих воинов, когда они переплетаются в махинациях Бога Перемен."/>
 	<entry name="ChaosDaemons_MT/Undivided" value="Слуга Нерасколотого Хаоса"/>
 	<entry name="ChaosDaemons_MT/UndividedDescription" value="Классификация."/>
@@ -132,7 +132,7 @@
 	<entry name="ChaosDaemons_MT/WrathUndeniableDescription" value="Увеличивает урон в ближнем бою."/>
 	<entry name="ChaosDaemons_MT/WrathUndeniableFlavor" value="Даже изгоняющего удара часто недостаточно, чтобы помешать демонам Кхорна наброситься и отомстить, когда они расчленяются."/>
 	<entry name="ChaosDaemons_MT/WreathedInShades" value="Завеса проклятых"/>
-	<entry name="ChaosDaemons_MT/WreathedInShadesDescription" value="Союзные войска фракции Демонов Хаоса на клетке под завесой получают +17% к точности и +17% к снижению урона от дальних атак."/>
+	<entry name="ChaosDaemons_MT/WreathedInShadesDescription" value="Завеса помогает союзным отрядам Демонов Хаоса на этой клетке вести точный огонь и защищает их от дальних атак."/>
 	<entry name="ChaosDaemons_MT/WreathedInShadesFlavor" value="Псайкер черпает из варпа бурлящую массу проклятых теней, заброшенных поклонников Бе'лакора, теперь обреченных скрывать и защищать своих нынешних слуг."/>
 	<entry name="ChaosDaemons_MT/BoonOfChange/BoonOfChange" value="Дар перемен"/>
 	<entry name="ChaosDaemons_MT/BoonOfChange/BoonOfChangeDescription" value=""/>
@@ -171,7 +171,7 @@
 	<entry name="ChaosDaemons_MT/RiteOfChangeDescription" value="<string name='Traits/ChaosSpaceMarines/RiteOfChangeDescription'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChangeFlavor" value="<string name='Traits/ChaosSpaceMarines/RiteOfChangeFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndivided" value="<string name='Actions/ChaosDaemons_MT/RiteOfChaosUndivided'/>"/>
-	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedDescription" value="Повышает выпуск энергии в городе и скорость производства в зданиях Кхорна, Нургла, Слаанеш и Тзинча на 33%."/>
+	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedDescription" value="Повышает выработку энергии в городе и ускоряет производство в зданиях четырёх богов."/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedFlavor" value="<string name='Actions/ChaosDaemons_MT/RiteOfChaosUndividedFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Traits/ChaosSpaceMarines/RiteOfPestilence'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="<string name='Actions/ChaosDaemons_MT/RiteOfPestilenceDescription'/>"/>
@@ -225,7 +225,7 @@
 	<entry name="ChaosDaemons_MT/Locus/LocusOfUnnaturalSwiftnessDescription" value="Повышает точность после перемещения."/>
 	<entry name="ChaosDaemons_MT/Locus/LocusOfUnnaturalSwiftnessFlavor" value="Демоны Слаанеша танцуют на поле боя с грацией и скоростью, которые не поддаются вере. Их навязчивое желание сблизиться со своими смертными игрушками заставляет реальность уступать им, позволяя демонам скакать прямо в бой с криками дикого восторга."/>
 	<entry name="ChaosDaemons_MT/Locus/LocusOfUnstoppableFury" value="Локус неудержимой ярости"/>
-	<entry name="ChaosDaemons_MT/Locus/LocusOfUnstoppableFuryDescription" value="Оружие ближнего боя отрядов Кхорна получает +50% к числу атак против врагов, у которых осталось больше 50% максимального здоровья."/>
+	<entry name="ChaosDaemons_MT/Locus/LocusOfUnstoppableFuryDescription" value="Усиливает натиск в ближнем бою против врагов, сохранивших больше половины здоровья."/>
 	<entry name="ChaosDaemons_MT/Locus/LocusOfUnstoppableFuryFlavor" value="Этот демон — источник сверхъестественной ярости, ревущий берсерк, одно лишь присутствие которого катализирует его подчиненных на новые высоты апоплексической дикости и сокрушительного насилия."/>
 	<entry name="ChaosDaemons_MT/SmokeScreen/Khorne" value="Дымовая завеса: Кхорн"/>
 	<entry name="ChaosDaemons_MT/SmokeScreen/KhorneDescription" value="Увеличивает урон."/>
@@ -236,67 +236,67 @@
 	<entry name="ChaosDaemons_MT/SmokeScreen/Tzeentch" value="Дымовая завеса: Тзинч"/>
 	<entry name="ChaosDaemons_MT/SmokeScreen/TzeentchDescription" value="Увеличивает снижение дальнего урона."/>
 	<entry name="ChaosDaemons_MT/HarbringerOfLust" value="Предвестник похоти"/>
-	<entry name="ChaosDaemons_MT/HarbringerOfLustDescription" value="+50% к урону по целям со здоровьем ниже 50%."/>
+	<entry name="ChaosDaemons_MT/HarbringerOfLustDescription" value="Усиливает атаки по целям, у которых осталось меньше половины здоровья."/>
 	<entry name="ChaosDaemons_MT/HarbringerOfLustFlavor" value="Последователи Слаанеш бьют туда, где добыча слабее всего."/>
 	<entry name="ChaosDaemons_MT/WarbandDiscipline" value="Дисциплина отряда"/>
-	<entry name="ChaosDaemons_MT/WarbandDisciplineDescription" value="Даёт +1 к броне."/>
+	<entry name="ChaosDaemons_MT/WarbandDisciplineDescription" value="Укрепляет броню отряда."/>
 	<entry name="ChaosDaemons_MT/WarbandDisciplineFlavor" value="Смертные последователи сражаются с рвением тех, кто уже проклят."/>
 	<entry name="ChaosDaemons_MT/DaemonicResilience" value="Демоническая стойкость"/>
-	<entry name="ChaosDaemons_MT/DaemonicResilienceDescription" value="Даёт +1 к броне."/>
+	<entry name="ChaosDaemons_MT/DaemonicResilienceDescription" value="Укрепляет защиту отряда."/>
 	<entry name="ChaosDaemons_MT/DaemonicResilienceFlavor" value="Сам Варп затягивает раны своих детей."/>
 	<entry name="ChaosDaemons_MT/ReinforcedHulls" value="Усиленные корпуса"/>
-	<entry name="ChaosDaemons_MT/ReinforcedHullsDescription" value="Даёт +1 к броне."/>
+	<entry name="ChaosDaemons_MT/ReinforcedHullsDescription" value="Укрепляет броню машины."/>
 	<entry name="ChaosDaemons_MT/ReinforcedHullsFlavor" value="Пластины, снятые с тысячи войн и сваренные кровью."/>
 	<entry name="ChaosDaemons_MT/KhorneAscension2" value="Аватар бойни"/>
-	<entry name="ChaosDaemons_MT/KhorneAscension2Description" value="+20% урона. Восстанавливает часть нанесённого урона."/>
+	<entry name="ChaosDaemons_MT/KhorneAscension2Description" value="Кровавый Жаждущий наносит больше урона и восстанавливает здоровье, раня врагов."/>
 	<entry name="ChaosDaemons_MT/KhorneAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/NurgleAscension2" value="Гнилой колосс"/>
-	<entry name="ChaosDaemons_MT/NurgleAscension2Description" value="+35% здоровья. Восстанавливает 4 здоровья каждый ход."/>
+	<entry name="ChaosDaemons_MT/NurgleAscension2Description" value="Великий Нечистый становится живучее и восстанавливает здоровье каждый ход."/>
 	<entry name="ChaosDaemons_MT/NurgleAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/SlaaneshAscension2" value="Апофеоз Тёмного Принца"/>
-	<entry name="ChaosDaemons_MT/SlaaneshAscension2Description" value="Повышает урон на 20% и скорость на 1."/>
+	<entry name="ChaosDaemons_MT/SlaaneshAscension2Description" value="Хранитель Тайн становится быстрее и смертоноснее."/>
 	<entry name="ChaosDaemons_MT/SlaaneshAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2" value="Властелин судьбы"/>
-	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="Повышает урон на 20% и даёт защиту от колдовского огня."/>
+	<entry name="ChaosDaemons_MT/TzeentchAscension2Description" value="Владыка Перемен наносит больше урона и получает защиту от колдовского огня."/>
 	<entry name="ChaosDaemons_MT/TzeentchAscension2Flavor" value="На пике могущества великий демон выходит против боевых машин и титанов."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Территория крови — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="Союзные отряды Демонов Хаоса и космодесанта Хаоса получают +25% к восстановлению морали и +10% к числу атак. «Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="«Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemy" value="Территория крови — гнёт"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="Враги теряют больше морали и получают −10% к числу атак. «Демонический ужас» наносит урон каждый ход."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyDescription" value="«Демонический ужас» наносит урон врагам каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRival" value="Территория крови — чужая земля"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Tzeentch" value="Территория перемен — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="Союзные отряды Демонов Хаоса и космодесанта Хаоса получают +10% к дистанционной точности и +17% к сокращению дистанционного урона. «Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="«Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemy" value="Территория перемен — гнёт"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyDescription" value="Враги: −17% к общей точности и −17% к сокращению дистанционного урона. Daemonic Terror наносит урон каждый ход."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyDescription" value="«Демонический ужас» наносит урон врагам каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRival" value="Территория перемен — чужая земля"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Slaanesh" value="Территория излишеств — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="Союзные отряды Демонов Хаоса и космодесанта Хаоса получают +10% к урону и +17% к сокращению урона в ближнем бою. «Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="«Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemy" value="Территория излишеств — гнёт"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyDescription" value="Враги: −1 к скорости и −10% к урону. Daemonic Terror наносит урон каждый ход."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyDescription" value="«Демонический ужас» наносит урон врагам каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRival" value="Территория излишеств — чужая земля"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/Nurgle" value="Территория чумы — благословение"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="Союзные отряды Демонов Хаоса и космодесанта Хаоса получают усиленное лечение и +1 к броне. «Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="«Осквернение реальности» снижает содержание союзников, а «Демонический ужас» наносит урон врагам."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemy" value="Территория чумы — гнёт"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyDescription" value="Враги: снижены броня и лечение. Daemonic Terror наносит урон каждый ход."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyDescription" value="«Демонический ужас» наносит урон врагам каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleEnemyFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRival" value="Территория чумы — чужая земля"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalDescription" value="Слуги бога-соперника теряют мораль каждый ход."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleRivalFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/BloodDuelEnemy" value="Кровавая дуэль"/>
-	<entry name="ChaosDaemons_MT/BloodDuelEnemyDescription" value="Не может отойти больше чем на 1 клетку. Наносит героям Кхорна на 30% больше урона."/>
+	<entry name="ChaosDaemons_MT/BloodDuelEnemyDescription" value="Ограничивает передвижение и усиливает атаки против героев Кхорна."/>
 	<entry name="ChaosDaemons_MT/BloodDuelEnemyFlavor" value="Кхорну всё равно, откуда льётся кровь, лишь бы она лилась. Вестник вызывает чемпиона, и ни один враг не вправе отказаться."/>
 	<entry name="ChaosDaemons_MT/PainChorus" value="Хор боли"/>
 	<entry name="ChaosDaemons_MT/PainChorusDescription" value="Увеличивает передвижение."/>
@@ -319,13 +319,13 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentch'/>"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentchDescription" value="<string name='Actions/ChaosDaemons_MT/WarpTerritory/StructureMarkTzeentchDescription'/>"/>
 	<entry name="ChaosDaemons_MT/Belakor/MantleOfShadows" value="Покров теней"/>
-	<entry name="ChaosDaemons_MT/Belakor/MantleOfShadowsDescription" value="Даёт 25% непробиваемой защиты."/>
+	<entry name="ChaosDaemons_MT/Belakor/MantleOfShadowsDescription" value="Тени защищают Бе’лакора от урона."/>
 	<entry name="ChaosDaemons_MT/Belakor/MantleOfShadowsFlavor" value="<string name='Units/ChaosDaemons_MT/BelakorFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowLegion" value="<string name='Actions/ChaosDaemons_MT/ShadowLegion'/>"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowLegionDescription" value="Увеличивает максимальное передвижение на 1 и позволяет игнорировать огонь на упреждение."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowLegionDescription" value="Позволяет быстрее перемещаться и игнорировать огонь на упреждение."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowLegionFlavor" value="<string name='Actions/ChaosDaemons_MT/ShadowLegionFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Теневая сделка"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Даёт 10–20% неснижаемого сокращения урона в зависимости от ранга."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Тени Бе’лакора защищают отряд от урона."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Тени служат тому, кто знает их цену."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorne" value="Территория Короны — Кхорн (благословение)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CrownKhorneDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/KhorneDescription'/>"/>
@@ -359,7 +359,7 @@
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription" value="При гибели отряда на его клетке на 3 хода возникает Буйство Серных Ужасов."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathFlavor" value="Даже смерть не может погасить варп-пламя."/>
 	<entry name="ChaosDaemons_MT/WitchfireWard" value="Защита от колдовского огня"/>
-	<entry name="ChaosDaemons_MT/WitchfireWardDescription" value="Снижает получаемый колдовской урон на 33%."/>
+	<entry name="ChaosDaemons_MT/WitchfireWardDescription" value="Защищает от колдовского огня."/>
 	<entry name="ChaosDaemons_MT/BrassCollars" value="Медные ошейники"/>
 	<entry name="ChaosDaemons_MT/BrassCollarsDescription" value="Снижает урон от колдовского огня."/>
 	<entry name="ChaosDaemons_MT/BrassCollarsFlavor" value="Ошейники Кхорна защищают от колдовства."/>
