@@ -288,17 +288,14 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<influenceCost base="50"/>
-				
-
+						<energyCost base="25"/>
 					</effects>
 				</modifier>
 			</modifiers>
 			<playerModifiers>
 				<modifier>
 					<effects>
-						<ore add="25"/>
-						<energy add="-25"/>
+						<ore add="20"/>
 					</effects>
 				</modifier>
 			</playerModifiers>
@@ -315,17 +312,14 @@
 				<modifier visible="0">
 					<effects>
 
-						<influenceCost base="50"/>
-						
-
+						<oreCost base="25"/>
 					</effects>
 				</modifier>
 			</modifiers>
 			<playerModifiers>
 				<modifier>
 					<effects>
-						<energy add="25"/>
-						<ore add="-25"/>
+						<energy add="20"/>
 					</effects>
 				</modifier>
 			</playerModifiers>

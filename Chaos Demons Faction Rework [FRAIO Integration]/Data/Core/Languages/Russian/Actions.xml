@@ -348,11 +348,9 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAura" value="Отключить варп-ауру"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAuraDescription" value="Очищает варп-территорию сооружения и отключает её обновление. Для повторного включения выберите бога."/>
 	<entry name="ChaosDaemons_MT/ExchangeOre" value="Преобразование руды в энергию"/>
-	<entry name="ChaosDaemons_MT/ExchangeOreDescription" value="Обменивает 25 руды на 25 энергии."/>
+	<entry name="ChaosDaemons_MT/ExchangeOreDescription" value="Обменивает 25 руды на 20 энергии."/>
 	<entry name="ChaosDaemons_MT/ExchangeFood" value="Преобразование пищи в энергию"/>
-	<entry name="ChaosDaemons_MT/ExchangeFoodDescription" value="Обменивает 25 пищи на 25 энергии."/>
-	<entry name="ChaosDaemons_MT/ExchangeInfluence" value="Преобразование влияния в энергию"/>
-	<entry name="ChaosDaemons_MT/ExchangeInfluenceDescription" value="Обменивает 25 влияния на 25 энергии."/>
+	<entry name="ChaosDaemons_MT/ExchangeFoodDescription" value="Обменивает 25 пищи на 20 энергии."/>
 	<entry name="ChaosDaemons_MT/ClaimCultists" value="Зов Хаоса"/>
 	<entry name="ChaosDaemons_MT/ClaimCultistsDescription" value="Обращает нейтральный отряд культистов Хаоса или чумобродов на вашу сторону. Цена во влиянии зависит от силы цели. Порабощённые отряды невосприимчивы."/>
 	<entry name="ChaosDaemons_MT/Phantasmagoria" value="<string name='Weapons/ChaosDaemons_MT/Phantasmagoria'/>"/>
@@ -377,7 +375,7 @@
 	<entry name="ChaosDaemons_MT/SpawnSelfHealDescription" value="Восстанавливает здоровье отряда."/>
 	<entry name="ChaosDaemons_MT/SpawnSelfHealFlavor" value="Благословение Нургла позволяет отродью восстанавливаться даже после тяжёлых ран."/>
 	<entry name="ChaosDaemons_MT/RiteOfBlood" value="<string name='Actions/ChaosSpaceMarines/RiteOfBlood'/>"/>
-	<entry name="ChaosDaemons_MT/RiteOfBloodDescription" value="Приносит Кхорну в жертву 1 ед. населения. На 10 ходов ускоряет производство лёгкой и тяжёлой техники на 33%."/>
+	<entry name="ChaosDaemons_MT/RiteOfBloodDescription" value="Приносит Кхорну в жертву 1 ед. населения. На 10 ходов повышает добычу руды в городе и ускоряет производство лёгкой и тяжёлой техники на 33%."/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasure" value="<string name='Actions/ChaosSpaceMarines/RiteOfUnholyPleasure'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasureDescription" value="Приносит Слаанешу в жертву 1 ед. населения. На 10 ходов повышает производство влияния и лояльность на 33%."/>
 </language>

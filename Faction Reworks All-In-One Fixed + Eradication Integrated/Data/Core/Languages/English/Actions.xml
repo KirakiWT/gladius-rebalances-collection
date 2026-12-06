@@ -403,10 +403,10 @@
 	<entry name="Necrons/EndlessSwarmDescription" value="Reduces the melee attacks of nearby Units by 35%"/>
 
 	<entry name="Necrons/PurchaseOre" value="Matter–Conversion"/>
-	<entry name="Necrons/PurchaseOreDescription" value="Purchases ore for an energy and influence cost."/>
+	<entry name="Necrons/PurchaseOreDescription" value="Exchanges 25 energy for 20 ore."/>
 
 	<entry name="Necrons/PurchaseEnergy" value="Energy Conversion"/>
-	<entry name="Necrons/PurchaseEnergyDescription" value="Purchases energy for an ore and influence cost."/>
+	<entry name="Necrons/PurchaseEnergyDescription" value="Exchanges 25 ore for 20 energy."/>
 
 	<entry name="Necrons/HuntersFromHyperspace" value="Deep Strike"/>
 	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Teleports to target explored tile."/>
@@ -841,7 +841,7 @@
 <entry name="ShadowOfTheWarpDescription" value="Reduces the morale of adjacent enemy psyker units each turn."/>
 <entry name="ShadowOfTheWarpFlavor" value="The unfathomable presence of the Psyker radiates around it, smothering the ability of the psykers who stand before them to draw upon their void powers."/>
 <entry name="RoarOfWrath" value="Roar of Wrath"/>
-<entry name="RoarOfWrathDescription" value="Adjacent allied units restore 2 morale. Adjacent enemy units lose 1 morale and 10% accuracy for 1 turn."/>
+<entry name="RoarOfWrathDescription" value="Adjacent allied units restore 2 morale. Adjacent enemy units lose 2 morale and 10% accuracy for 1 turn."/>
 <entry name="RoarOfWrathFlavor" value="The Dominas roar echoes like thunder across the battlefield, filling the younger hounds with new strength while causing the enemy to cower in terror."/>
 <entry name="DaemonPath" value="Daemon Path"/>
 <entry name="DaemonPathDescription" value="Increases the attacks of the targeted allied unit."/>
@@ -878,4 +878,7 @@
 	<entry name="SistersOfBattle/Crusade" value="Crusade"/>
 	<entry name="SistersOfBattle/CrusadeDescription" value="Miracles cast on the Inquisitor also affect allied units within 1 tile."/>
 	<entry name="SistersOfBattle/CrusadeFlavor" value="The faithful rise at the Inquisitor’s call."/>
+	<entry name="Neutral/GiantAudreyRootSnare" value="Root Snare"/>
+	<entry name="Neutral/GiantAudreyRootSnareDescription" value="Immobilizes the selected enemy unit for 1 turn."/>
+	<entry name="Neutral/GiantAudreyRootSnareFlavor" value="Giant Audrey's tendrils coil around its prey, holding it fast in place."/>
 </language>

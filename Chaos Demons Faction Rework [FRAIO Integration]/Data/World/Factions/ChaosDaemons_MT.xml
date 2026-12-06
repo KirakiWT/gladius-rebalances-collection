@@ -580,7 +580,7 @@
 			<playerModifiers>
 				<modifier>
 					<effects>
-						<energy add="25"/>
+						<energy add="20"/>
 					</effects>
 				</modifier>
 			</playerModifiers>
@@ -596,23 +596,7 @@
 			<playerModifiers>
 				<modifier>
 					<effects>
-						<energy add="25"/>
-					</effects>
-				</modifier>
-			</playerModifiers>
-		</purchaseEnergy>
-		<purchaseEnergy cooldown="0" costScalesWithPace="0" durationInSeconds="0.1" interfaceSound="Interface/TradeGoods" requiredUpgrade="ChaosDaemons_MT/EnergyConversion" name="ChaosDaemons_MT/ExchangeInfluence" icon="Buildings/ChaosDaemons_MT/Influence">
-			<modifiers>
-				<modifier visible="0">
-					<effects>
-						<influenceCost base="25"/>
-					</effects>
-				</modifier>
-			</modifiers>
-			<playerModifiers>
-				<modifier>
-					<effects>
-						<energy add="25"/>
+						<energy add="20"/>
 					</effects>
 				</modifier>
 			</playerModifiers>

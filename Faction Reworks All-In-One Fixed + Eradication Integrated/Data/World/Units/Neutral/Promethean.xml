@@ -65,7 +65,7 @@
 				<action animation="Units/Neutral/PrometheanMove"/>
 			</model>		
 		</move>
-		<livingIncubator cooldown="35"
+		<livingIncubator cooldown="15"
 				name="LivingPrometheanIncubator"
 				rank="1"
 				rankMax="1">
@@ -97,7 +97,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addUnit name="Neutral/PrometheanYoung" consumedAction="0" consumedMovement="0" levelMin="0" levelMax="6"/>
+										<addUnit name="Neutral/PrometheanYoung" consumedAction="0" consumedMovement="0" levelMin="0" levelMax="4"/>
 									</effects>
 								</modifier>
 							</modifiers>

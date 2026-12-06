@@ -23,10 +23,10 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="3"/> <!-- %armor base armor=4+ -->
+				<armor base="1"/> <!-- %armor base armor=4+ -->
 				<foodCost base="10.0"/> <!-- %foodCost base tier=4 factor=0.5 -->
 				<foodUpkeep base="1.0"/> <!-- %foodUpkeep base tier=4 factor=1 -->
-				<hitpointsMax base="2.5"/> <!-- %hitpointsMax base toughness=4 wounds=1 -->
+				<hitpointsMax base="3"/> <!-- %hitpointsMax base toughness=4 wounds=1 -->
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
 				<meleeAttacks base="1"/>
 				<moraleMax base="4"/> <!-- %moraleMax base leadership=5 -->
@@ -100,7 +100,6 @@
 		<trait name="Bulky"/>
 		<trait name="HitAndRun"/>
 		<trait name="Tau/NanitesInRange"/>
-		<trait name="MoveThroughCover"/>
 
 		<trait name="Tau/ForestStalker"/>
 		<trait name="Tau/RuinStalker"/>

@@ -420,11 +420,9 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAura" value="Disable Warp Aura"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAuraDescription" value="Clear this structure’s warp territory and stop renewing it. Select a god to reactivate the aura."/>
 	<entry name="ChaosDaemons_MT/ExchangeOre" value="Convert ore into energy"/>
-	<entry name="ChaosDaemons_MT/ExchangeOreDescription" value="Exchange 25 ore for 25 energy."/>
+	<entry name="ChaosDaemons_MT/ExchangeOreDescription" value="Exchange 25 ore for 20 energy."/>
 	<entry name="ChaosDaemons_MT/ExchangeFood" value="Convert food into energy"/>
-	<entry name="ChaosDaemons_MT/ExchangeFoodDescription" value="Exchange 25 food for 25 energy."/>
-	<entry name="ChaosDaemons_MT/ExchangeInfluence" value="Convert influence into energy"/>
-	<entry name="ChaosDaemons_MT/ExchangeInfluenceDescription" value="Exchange 25 influence for 25 energy."/>
+	<entry name="ChaosDaemons_MT/ExchangeFoodDescription" value="Exchange 25 food for 20 energy."/>
 	<entry name="ChaosDaemons_MT/ClaimCultists" value="Call of Chaos"/>
 	<entry name="ChaosDaemons_MT/ClaimCultistsDescription" value="Spend influence to recruit neutral Chaos Cultists or Poxwalkers. Cost scales with target strength. Enslaved units cannot be recruited."/>
 	<entry name="ChaosDaemons_MT/Phantasmagoria" value="<string name='Weapons/ChaosDaemons_MT/Phantasmagoria'/>"/>
@@ -449,7 +447,7 @@
 	<entry name="ChaosDaemons_MT/SpawnSelfHealDescription" value="Restores the unit's hitpoints."/>
 	<entry name="ChaosDaemons_MT/SpawnSelfHealFlavor" value="Nurgle's blessing allows the spawn to recover even from grievous wounds."/>
 	<entry name="ChaosDaemons_MT/RiteOfBlood" value="<string name='Actions/ChaosSpaceMarines/RiteOfBlood'/>"/>
-	<entry name="ChaosDaemons_MT/RiteOfBloodDescription" value="Sacrifices 1 population to Khorne. Increases light and heavy vehicle production by 33% for 10 turns."/>
+	<entry name="ChaosDaemons_MT/RiteOfBloodDescription" value="Sacrifices 1 population to Khorne. Increases city ore output and light and heavy vehicle production by 33% for 10 turns."/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasure" value="<string name='Actions/ChaosSpaceMarines/RiteOfUnholyPleasure'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasureDescription" value="Sacrifices 1 population to Slaanesh. Increases influence output and loyalty by 33% for 10 turns."/>
 </language>

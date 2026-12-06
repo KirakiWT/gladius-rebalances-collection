@@ -274,9 +274,9 @@
 	<entry name="Necrons/EndlessSwarm" value="Бесконечный рой"/>
 	<entry name="Necrons/EndlessSwarmDescription" value="Снижает число атак в ближнем бою ближайших подразделений на 35%."/>
 	<entry name="Necrons/PurchaseOre" value="Преобразование материи"/>
-	<entry name="Necrons/PurchaseOreDescription" value="Покупает руду за энергию и влияние."/>
+	<entry name="Necrons/PurchaseOreDescription" value="Обменивает 25 энергии на 20 руды."/>
 	<entry name="Necrons/PurchaseEnergy" value="Преобразование энергии"/>
-	<entry name="Necrons/PurchaseEnergyDescription" value="Покупает энергию за руду и влияние."/>
+	<entry name="Necrons/PurchaseEnergyDescription" value="Обменивает 25 руды на 20 энергии."/>
 	<entry name="Necrons/HuntersFromHyperspace" value="Глубокий удар"/>
 	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Телепортирует на выбранную исследованную плитку."/>
 	<entry name="Necrons/HuntersFromHyperspaceFlavor" value="С орбиты, из Варпа или из тёмной пустоты эти воины обрушиваются без предупреждения — туда, где враг слабее всего."/>
@@ -566,7 +566,7 @@
 	<entry name="ShadowOfTheWarpDescription" value="Каждый ход снижает мораль соседних вражеских псайкеров."/>
 	<entry name="ShadowOfTheWarpFlavor" value="Присутствие псайкера опустошительно распространяется вокруг, снижая способность псайкеров, стоящих перед ним, использовать свои пустотные силы."/>
 	<entry name="RoarOfWrath" value="Яростный Рёв"/>
-	<entry name="RoarOfWrathDescription" value="Соседние союзные отряды восстанавливают 2 морали. Соседние вражеские отряды теряют 1 мораль и 10% точности на 1 ход."/>
+	<entry name="RoarOfWrathDescription" value="Соседние союзные отряды восстанавливают 2 морали. Соседние вражеские отряды теряют 2 морали и 10% точности на 1 ход."/>
 	<entry name="RoarOfWrathFlavor" value="Рёв Владыки Гончих эхом громыхает по полю боя, заставляя молодых гончих наполняться новой силой, а врагов опускаться в ужасе."/>
 	<entry name="DaemonPath" value="Путь демона"/>
 	<entry name="DaemonPathDescription" value="Повышает число атак выбранного союзного подразделения."/>
@@ -596,4 +596,7 @@
 	<entry name="SistersOfBattle/Crusade" value="Крестовый Поход"/>
 	<entry name="SistersOfBattle/CrusadeDescription" value="Чудеса, применённые к Инквизитору, также действуют на союзные отряды в радиусе 1 клетки."/>
 	<entry name="SistersOfBattle/CrusadeFlavor" value="Верные поднимаются по зову Инквизитора."/>
+	<entry name="Neutral/GiantAudreyRootSnare" value="Корневой захват"/>
+	<entry name="Neutral/GiantAudreyRootSnareDescription" value="Обездвиживает выбранное вражеское подразделение на 1 ход."/>
+	<entry name="Neutral/GiantAudreyRootSnareFlavor" value="Гибкие отростки Венеры Мантрап оплетают добычу, намертво удерживая её на месте."/>
 </language>
