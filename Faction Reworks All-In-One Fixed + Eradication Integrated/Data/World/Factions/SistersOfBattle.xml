@@ -630,31 +630,10 @@
 					</effects>
 				</modifier>
 			</modifiers>
-			<conditions>
-				<player match="Any">
-					<upgrade name="SistersOfBattle/AdditionalSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-				</player>
-				<player match="Any">
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite2"/>
-				</player>
-			</conditions>
 			<playerModifiers>
-				<modifier>
-					<conditions>
-						<player>
-							<trait name="SistersOfBattle/UsedSacredRite"/>
-						</player>
-					</conditions>
-					<effects>
-						<addTrait duration="1" name="SistersOfBattle/UsedSacredRite2"/>
-					</effects>
-				</modifier>
 				<modifier>
 					<effects>
 						<addTrait duration="1" name="SistersOfBattle/WarmachinesWrath"/>
-						<addTrait duration="1" name="SistersOfBattle/UsedSacredRite"/>
 					</effects>
 				</modifier>
 			</playerModifiers>
@@ -1023,32 +1002,11 @@
 					</effects>
 				</modifier>
 			</modifiers>
-			<conditions>
-				<player match="Any">
-					<upgrade name="SistersOfBattle/AdditionalSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-				</player>
-				<player match="Any">
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite2"/>
-				</player>
-			</conditions>
 			<playerModifiers>
-				<modifier>
-					<conditions>
-						<player>
-							<trait name="SistersOfBattle/UsedSacredRite"/>
-						</player>
-					</conditions>
-					<effects>
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite2"/>
-					</effects>
-				</modifier>
 				<modifier>
 					<effects>
 						<addTrait duration="5" name="SistersOfBattle/RagingFervour"/>
 					
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite"/>
 					</effects>
 				</modifier>
 			</playerModifiers>
@@ -1076,16 +1034,6 @@
 					</effects>
 				</modifier>
 			</modifiers>
-			<conditions>
-				<player match="Any">
-					<upgrade name="SistersOfBattle/AdditionalSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-				</player>
-				<player match="Any">
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite2"/>
-				</player>
-			</conditions>
 			<unitModifiers endure="0">
 				<modifier>
 					<conditions>
@@ -1099,23 +1047,6 @@
 					</effects>
 				</modifier>
 			</unitModifiers>
-			<playerModifiers>
-				<modifier>
-					<conditions>
-						<player>
-							<trait name="SistersOfBattle/UsedSacredRite"/>
-						</player>
-					</conditions>
-					<effects>
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite2"/>
-					</effects>
-				</modifier>
-				<modifier>
-					<effects>
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite"/>
-					</effects>
-				</modifier>
-			</playerModifiers>
 		</tactic>
 
 
@@ -1136,31 +1067,10 @@
 					</effects>
 				</modifier>
 			</modifiers>
-			<conditions>
-				<player match="Any">
-					<upgrade name="SistersOfBattle/AdditionalSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-				</player>
-				<player match="Any">
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite2"/>
-				</player>
-			</conditions>
 			<playerModifiers>
-				<modifier>
-					<conditions>
-						<player>
-							<trait name="SistersOfBattle/UsedSacredRite"/>
-						</player>
-					</conditions>
-					<effects>
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite2"/>
-					</effects>
-				</modifier>
 				<modifier>
 					<effects>
 						<addTrait duration="5" name="SistersOfBattle/PurifyingRecitations"/>
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite"/>
 					</effects>
 				</modifier>
 			</playerModifiers>
@@ -1182,33 +1092,6 @@
 					</effects>
 				</modifier>
 			</modifiers>
-			<conditions>
-				<player match="Any">
-					<upgrade name="SistersOfBattle/AdditionalSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-				</player>
-				<player match="Any">
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite2"/>
-				</player>
-			</conditions>
-			<playerModifiers>
-				<modifier>
-					<conditions>
-						<player>
-							<trait name="SistersOfBattle/UsedSacredRite"/>
-						</player>
-					</conditions>
-					<effects>
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite2"/>
-					</effects>
-				</modifier>
-				<modifier>
-					<effects>
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite"/>
-					</effects>
-				</modifier>
-			</playerModifiers>
 			<actorModifiers>
 				<modifier>
 					<effects>
@@ -1217,8 +1100,8 @@
 				</modifier>
 			</actorModifiers>
 		</tactic>
-		<tactic cooldown="5"
-				durationInSeconds="0.1"
+		<genericPlayerAbility cooldown="5"
+				icon="Actions/SistersOfBattle/VengefulSpirit"
 				interfaceSound="Interface/VengefulSpirit"
 				name="SistersOfBattle/VengefulSpirit"
 				requiredUpgrade="SistersOfBattle/VengefulSpirit">
@@ -1234,35 +1117,28 @@
 					</effects>
 				</modifier>
 			</modifiers>
-			<conditions>
-				<player match="Any">
-					<upgrade name="SistersOfBattle/AdditionalSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-				</player>
-				<player match="Any">
-					<noTrait name="SistersOfBattle/UsedSacredRite"/>
-					<noTrait name="SistersOfBattle/UsedSacredRite2"/>
-				</player>
-			</conditions>
-			<playerModifiers>
-				<modifier>
+			<beginTargets>
+				<target rangeMax="-1">
 					<conditions>
-						<player>
-							<trait name="SistersOfBattle/UsedSacredRite"/>
-						</player>
+						<unit>
+							<allied/>
+							<faction name="SistersOfBattle"/>
+						</unit>
 					</conditions>
-					<effects>
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite2"/>
-					</effects>
-				</modifier>
-				<modifier>
-					<effects>
-						<addTrait duration="5" name="SistersOfBattle/VengefulSpirit"/>
-						<addTrait duration="5" name="SistersOfBattle/UsedSacredRite"/>
-					</effects>
-				</modifier>
-			</playerModifiers>
-		</tactic>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="SistersOfBattle/VengefulSpirit" duration="5"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericPlayerAbility>
 	</actions>
 	<startingUnits>
 		<unit type="SistersOfBattle/Hospitaller" count="1"/>
