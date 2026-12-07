@@ -173,7 +173,7 @@
 	<entry name="Drukhari/NoEscapeDescription" value="Суккуб использует хлыст для дистанционной атаки, нанося урон и снижая точность и движение цели."/>
 	<entry name="Drukhari/NoEscapeFlavor" value="Превосходные воительницы арены, суккубы, умеют мучить своего врага и создавать для него иллюзию побега, прежде чем заманить в ловушку, чтобы все зрители насладились его страданиями и ложной надеждой."/>
 	<entry name="Drukhari/HonorGuard" value="Почётная гвардия"/>
-	<entry name="Drukhari/HonorGuardDescription" value="Призывает элитное подразделение инкубов на 5 ходов."/>
+	<entry name="Drukhari/HonorGuardDescription" value="Призывает элитный отряд инкубов."/>
 	<entry name="Drukhari/HonorGuardFlavor" value="Воля Архонта абсолютна. По его приказу лучшие убийцы Комморры выходят из теней, и их клинки жаждут крови."/>
 	<entry name="Drukhari/CrucibleOfMalediction" value="Горнило проклятия"/>
 	<entry name="Drukhari/CrucibleOfMaledictionDescription" value="Особая дальнобойная атака с высокой бронебойностью. Эффективна против техники, укреплений и монструозных существ."/>
@@ -188,16 +188,16 @@
 	<entry name="Drukhari/BridesOfDeathDescription" value="Повышает урон в ближнем бою и броню этого подразделения и соседней пехоты друкари."/>
 	<entry name="Drukhari/BridesOfDeathFlavor" value="Суккуб не просто само совершенство во внешности, бою и садизме. Эти хореографы мучений также безупречно координируют свои культы ведьм и других друкари на поле боя."/>
 	<entry name="ChaosSpaceMarines/MarkOfKhorne" value="Знак Кхорна"/>
-	<entry name="ChaosSpaceMarines/MarkOfKhorneDescription" value="Метка Хаоса: даёт подразделению Хаоса +25% к числу атак и +25% к снижению урона ближнего боя, но снижает броню на 3."/>
+	<entry name="ChaosSpaceMarines/MarkOfKhorneDescription" value="Посвящает отряд служению Кхорну."/>
 	<entry name="ChaosSpaceMarines/MarkOfKhorneFlavor" value="Знак Кхорна дарован только тем, чья безжалостная ярость и безграничная свирепость отдают уважение собственному Благословению Крови. Таким ученикам Кхорн дарует нечестивый гнев, который горит так же горячо, как и звезды."/>
 	<entry name="ChaosSpaceMarines/MarkOfNurgle" value="Знак Нургла"/>
-	<entry name="ChaosSpaceMarines/MarkOfNurgleDescription" value="Метка Хаоса: даёт подразделению Хаоса +25% к очкам здоровья и регенерацию, но снижает движение на 1."/>
+	<entry name="ChaosSpaceMarines/MarkOfNurgleDescription" value="Посвящает отряд служению Нурглу."/>
 	<entry name="ChaosSpaceMarines/MarkOfNurgleFlavor" value="Благословение Нургла проявляется не только как набор ядовитых язв и болезней, но и как нечеловеческое состояние организма, необходимое для их выживания."/>
 	<entry name="ChaosSpaceMarines/MarkOfSlaanesh" value="Знак Слаанеша"/>
-	<entry name="ChaosSpaceMarines/MarkOfSlaaneshDescription" value="Метка Хаоса: даёт подразделению Хаоса +1 к движению и +50% урона по раненым целям (ниже 50% здоровья), но снижает здоровье на 25%."/>
+	<entry name="ChaosSpaceMarines/MarkOfSlaaneshDescription" value="Посвящает отряд служению Слаанеш."/>
 	<entry name="ChaosSpaceMarines/MarkOfSlaaneshFlavor" value="У последователей Слаанеша чувства и реакции повышены до сверхъестественного уровня, чтобы впитывать экстремальные, многогранные возбудители на поле битвы. Воин, одаренный таким образом, будет двигаться со сверхъестественной грацией и скоростью, его клинок извивается, как язык змеи, когда он наслаждается уродливым зрелищем смерти."/>
 	<entry name="ChaosSpaceMarines/MarkOfTzeentch" value="Знак Тзинча"/>
-	<entry name="ChaosSpaceMarines/MarkOfTzeentchDescription" value="Метка Хаоса: даёт подразделению Хаоса снижение урона и «Пламя душ» при атаках (периодический урон в течение 2 раундов), но повышает получаемый урон ближнего боя на 50%."/>
+	<entry name="ChaosSpaceMarines/MarkOfTzeentchDescription" value="Посвящает отряд служению Тзинчу."/>
 	<entry name="ChaosSpaceMarines/MarkOfTzeentchFlavor" value="Те, кто посвятил себя Тзинчу, пользуются защитой и предвидением Магистра Обращения."/>
 	<entry name="ChaosSpaceMarines/SkullsquirmBlight" value="Чума корчащихся черепов"/>
 	<entry name="ChaosSpaceMarines/SkullsquirmBlightDescription" value="Каждый ход наносит урон смежной вражеской пехоте или монструозным существам."/>
@@ -566,7 +566,7 @@
 	<entry name="ShadowOfTheWarpDescription" value="Каждый ход снижает мораль соседних вражеских псайкеров."/>
 	<entry name="ShadowOfTheWarpFlavor" value="Присутствие псайкера опустошительно распространяется вокруг, снижая способность псайкеров, стоящих перед ним, использовать свои пустотные силы."/>
 	<entry name="RoarOfWrath" value="Яростный Рёв"/>
-	<entry name="RoarOfWrathDescription" value="Соседние союзные отряды восстанавливают 2 морали. Соседние вражеские отряды теряют 2 морали и 10% точности на 1 ход."/>
+	<entry name="RoarOfWrathDescription" value="Воодушевляет соседних союзников, а у соседних врагов подрывает боевой дух и сбивает прицел."/>
 	<entry name="RoarOfWrathFlavor" value="Рёв Владыки Гончих эхом громыхает по полю боя, заставляя молодых гончих наполняться новой силой, а врагов опускаться в ужасе."/>
 	<entry name="DaemonPath" value="Путь демона"/>
 	<entry name="DaemonPathDescription" value="Повышает число атак выбранного союзного подразделения."/>
@@ -574,7 +574,7 @@
 	<entry name="PetalStormFlavor" value="Гигантская Одри II использует лепестки как осколки гранат, уничтожая врагов издалека."/>
 	<entry name="SistersOfBattle/SaintlyBlessingsDescription" value="Даёт этому отряду и соседним союзникам 8% / 16% / 24% сокращения урона в ближнем бою."/>
 	<entry name="Neutral/PrometheanRend" value="Разорвать"/>
-	<entry name="Neutral/PrometheanRendDescription" value="На один ход даёт +2 к бронепробиваемости и +50% к урону."/>
+	<entry name="Neutral/PrometheanRendDescription" value="Усиливает атаки отряда и повышает их бронебойность."/>
 	<entry name="Neutral/BrimstoneHorrorsOnDeath" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeath'/>"/>
 	<entry name="Neutral/BrimstoneHorrorsOnDeathDescription" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeathDescription'/>"/>
 	<entry name="Neutral/BrimstoneHorrorsOnDeathFlavor" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeathFlavor'/>"/>
@@ -588,7 +588,7 @@
 	<entry name="SistersOfBattle/InquisitorialResolveDescription" value="Повышает неснижаемое сокращение урона."/>
 	<entry name="SistersOfBattle/InquisitorialResolveFlavor" value="Вера служит Инквизитору щитом."/>
 	<entry name="SistersOfBattle/SummonCelestianInsidiants" value="Призыв целестинок-инсидианток"/>
-	<entry name="SistersOfBattle/SummonCelestianInsidiantsDescription" value="Призывает отряд целестинок-инсидианток на 3 хода."/>
+	<entry name="SistersOfBattle/SummonCelestianInsidiantsDescription" value="Призывает отряд целестинок-инсидианток."/>
 	<entry name="SistersOfBattle/SummonCelestianInsidiantsFlavor" value="Ордо Еретикус зовёт охотниц на ведьм в бой."/>
 	<entry name="SistersOfBattle/PurgingMaul" value="Булава Очищения"/>
 	<entry name="SistersOfBattle/PurgingMaulDescription" value="Наносит противнику усиленный удар Булавой отпущения."/>
@@ -597,6 +597,6 @@
 	<entry name="SistersOfBattle/CrusadeDescription" value="Чудеса, применённые к Инквизитору, также действуют на союзные отряды в радиусе 1 клетки."/>
 	<entry name="SistersOfBattle/CrusadeFlavor" value="Верные поднимаются по зову Инквизитора."/>
 	<entry name="Neutral/GiantAudreyRootSnare" value="Корневой захват"/>
-	<entry name="Neutral/GiantAudreyRootSnareDescription" value="Обездвиживает выбранное вражеское подразделение на 1 ход."/>
+	<entry name="Neutral/GiantAudreyRootSnareDescription" value="Обездвиживает выбранный вражеский отряд."/>
 	<entry name="Neutral/GiantAudreyRootSnareFlavor" value="Гибкие отростки Венеры Мантрап оплетают добычу, намертво удерживая её на месте."/>
 </language>

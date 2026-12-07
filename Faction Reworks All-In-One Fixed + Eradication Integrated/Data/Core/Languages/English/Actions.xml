@@ -252,7 +252,7 @@
 	<entry name="Drukhari/NoEscapeFlavor" value="Arena fighters par excellence, a Succubus is skilled at tormenting their foe, giving it the illusion of escape before reeling it in, so that all watching may savour its suffering and false hope."/>
 
 	<entry name="Drukhari/HonorGuard" value="Honor Guard"/>
-	<entry name="Drukhari/HonorGuardDescription" value="Summons an elite unit of Incubi for 5 turns."/>
+	<entry name="Drukhari/HonorGuardDescription" value="Summons an elite unit of Incubi."/>
 	<entry name="Drukhari/HonorGuardFlavor" value="The Archon's will is absolute. At their command, the finest killers in Commorragh emerge from the shadows, blades thirsting for blood."/>
 
 	<entry name="Drukhari/CrucibleOfMalediction" value="Crucible of Malediction"/>
@@ -282,19 +282,19 @@
 
 
 	<entry name="ChaosSpaceMarines/MarkOfKhorne" value="Mark of Khorne"/>
-	<entry name="ChaosSpaceMarines/MarkOfKhorneDescription" value="Mark of Chaos - Grants an Chaos Unit +25% attacks, +25% melee damage reduction but -3 armor."/>
+	<entry name="ChaosSpaceMarines/MarkOfKhorneDescription" value="Dedicates the unit to Khorne."/>
 	<entry name="ChaosSpaceMarines/MarkOfKhorneFlavor" value="The Mark of Khorne is bestowed only upon those whose relentless rage and boundless ferocity pays due homage to the Blood Good's own. To such disciples, Khorne grants an unholy wrath that burns as hot as the stars."/>
 	
 	<entry name="ChaosSpaceMarines/MarkOfNurgle" value="Mark of Nurgle"/>
-	<entry name="ChaosSpaceMarines/MarkOfNurgleDescription" value="Mark of Chaos - Grants an Chaos Unit +25% hitpoints, regeneration but -1 movement speed."/>
+	<entry name="ChaosSpaceMarines/MarkOfNurgleDescription" value="Dedicates the unit to Nurgle."/>
 	<entry name="ChaosSpaceMarines/MarkOfNurgleFlavor" value="Nurgle's blessing manifests not only as a suite of virulent plagues and diseases, but also as the inhuman constitution needed to survive them."/>
 	
 	<entry name="ChaosSpaceMarines/MarkOfSlaanesh" value="Mark of Slaanesh"/>
-	<entry name="ChaosSpaceMarines/MarkOfSlaaneshDescription" value="Mark of Chaos - Grants an Chaos Unit +1 movement, +50% damage vs wounded units (below 50% HP) but -25% health."/>
+	<entry name="ChaosSpaceMarines/MarkOfSlaaneshDescription" value="Dedicates the unit to Slaanesh."/>
 	<entry name="ChaosSpaceMarines/MarkOfSlaaneshFlavor" value="The devotees of Slaanesh have their senses and reactions heightened to a supernatural degree, all the better to drink in the extreme, multifaceted stimuli of the battlefield. A warrior gifted in this manner will move with uncanny grace and speed, his blade lashing out like the tongue of a serpent as he revels in the ugly spectacle of death."/>
 	
 	<entry name="ChaosSpaceMarines/MarkOfTzeentch" value="Mark of Tzeentch"/>
-	<entry name="ChaosSpaceMarines/MarkOfTzeentchDescription" value="Mark of Chaos - Grants an Chaos Unit damage reduction, soulblaze on attacks (2 rounds Damage over time effect) but +50% melee damage taken."/>
+	<entry name="ChaosSpaceMarines/MarkOfTzeentchDescription" value="Dedicates the unit to Tzeentch."/>
 	<entry name="ChaosSpaceMarines/MarkOfTzeentchFlavor" value="Those dedicated to Tzeentch enjoy the protection and prescience of the Master of Manipulation."/>
 
 	<entry name="ChaosSpaceMarines/SkullsquirmBlight" value="Skullsquirm Blight"/>
@@ -841,7 +841,7 @@
 <entry name="ShadowOfTheWarpDescription" value="Reduces the morale of adjacent enemy psyker units each turn."/>
 <entry name="ShadowOfTheWarpFlavor" value="The unfathomable presence of the Psyker radiates around it, smothering the ability of the psykers who stand before them to draw upon their void powers."/>
 <entry name="RoarOfWrath" value="Roar of Wrath"/>
-<entry name="RoarOfWrathDescription" value="Adjacent allied units restore 2 morale. Adjacent enemy units lose 2 morale and 10% accuracy for 1 turn."/>
+<entry name="RoarOfWrathDescription" value="Rallies adjacent allies and disrupts the morale and aim of adjacent enemies."/>
 <entry name="RoarOfWrathFlavor" value="The Dominas roar echoes like thunder across the battlefield, filling the younger hounds with new strength while causing the enemy to cower in terror."/>
 <entry name="DaemonPath" value="Daemon Path"/>
 <entry name="DaemonPathDescription" value="Increases the attacks of the targeted allied unit."/>
@@ -856,7 +856,7 @@
 
 	<entry name="SistersOfBattle/SaintlyBlessingsDescription" value="Grants this unit and adjacent allies 8% / 16% / 24% melee damage reduction."/>
 	<entry name="Neutral/PrometheanRend" value="Rend"/>
-	<entry name="Neutral/PrometheanRendDescription" value="Gain +2 armor penetration and +50% damage for one turn."/>
+	<entry name="Neutral/PrometheanRendDescription" value="Strengthens the unit’s attacks and improves their armour penetration."/>
 	<entry name="Neutral/BrimstoneHorrorsOnDeath" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeath'/>"/>
 	<entry name="Neutral/BrimstoneHorrorsOnDeathDescription" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeathDescription'/>"/>
 	<entry name="Neutral/BrimstoneHorrorsOnDeathFlavor" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeathFlavor'/>"/>
@@ -870,7 +870,7 @@
 	<entry name="SistersOfBattle/InquisitorialResolveDescription" value="Increases invulnerable damage reduction."/>
 	<entry name="SistersOfBattle/InquisitorialResolveFlavor" value="Faith is the Inquisitor’s shield."/>
 	<entry name="SistersOfBattle/SummonCelestianInsidiants" value="Summon Celestian Insidiants"/>
-	<entry name="SistersOfBattle/SummonCelestianInsidiantsDescription" value="Summons a squad of Celestian Insidiants for 3 turns."/>
+	<entry name="SistersOfBattle/SummonCelestianInsidiantsDescription" value="Summons a squad of Celestian Insidiants."/>
 	<entry name="SistersOfBattle/SummonCelestianInsidiantsFlavor" value="The Ordo Hereticus calls its witch hunters to battle."/>
 	<entry name="SistersOfBattle/PurgingMaul" value="Purging Maul"/>
 	<entry name="SistersOfBattle/PurgingMaulDescription" value="Strikes an enemy with the Absolution Maul for increased damage."/>
@@ -879,6 +879,6 @@
 	<entry name="SistersOfBattle/CrusadeDescription" value="Miracles cast on the Inquisitor also affect allied units within 1 tile."/>
 	<entry name="SistersOfBattle/CrusadeFlavor" value="The faithful rise at the Inquisitor’s call."/>
 	<entry name="Neutral/GiantAudreyRootSnare" value="Root Snare"/>
-	<entry name="Neutral/GiantAudreyRootSnareDescription" value="Immobilizes the selected enemy unit for 1 turn."/>
+	<entry name="Neutral/GiantAudreyRootSnareDescription" value="Immobilizes the selected enemy unit."/>
 	<entry name="Neutral/GiantAudreyRootSnareFlavor" value="Giant Audrey's tendrils coil around its prey, holding it fast in place."/>
 </language>
