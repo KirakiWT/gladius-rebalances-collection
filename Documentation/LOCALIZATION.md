@@ -22,5 +22,6 @@ Samples: `ORIGINAL VANILLA FILES/Core/Languages/English/`.
 ## Rules
 1. RU and EN as a pair, check keys; add keys for a new object, remove unused keys of a deleted one.
 2. Short game-style text: no report wording, implementation notes or calculations. When in doubt, shorten.
-3. Do not write or duplicate stats from the overlay's standard auto-cards in `Description` [T]. Numbers the overlay does not show but the player needs: check against XML.
+3. In `Description`, omit everything the generated tooltip already shows, including costs, range, area radius, duration, cooldown, action or movement use, damage, buffs and debuffs. This applies to numbers and prose [T].
+   Keep the purpose and any conditions or exceptions the tooltip omits. Keep a number only if the player needs it, the tooltip omits it, and XML confirms it. Check the tooltip before removing details when in doubt.
 4. Do not carry over lore or names of other factions.
