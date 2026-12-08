@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Features/Trench">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<allied/>
+					<noTrait name="City"/>
+				</unit>
+			</conditions>
+			<effects>
+				<cityDamageReduction add="0.15"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="City"/>
+					<noTrait name="Flyer"/>
+					<noTrait name="Fortification"/>
+					<noTrait name="MonstrousCreature"/>
+					<noTrait name="Vehicle"/>
+				</unit>
+			</conditions>
+			<effects>
+				<rangedDamageReduction add="0.15"/>
+			</effects>
+		</modifier>		
+	</modifiers>
+</trait>
