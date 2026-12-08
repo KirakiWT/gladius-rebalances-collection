@@ -26,5 +26,10 @@
 				<rangedDamageReduction add="0.15"/>
 			</effects>
 		</modifier>		
+			<modifier>
+			<effects>
+				<movementCost min="3"/>
+			</effects>
+		</modifier>
 	</modifiers>
 </trait>
