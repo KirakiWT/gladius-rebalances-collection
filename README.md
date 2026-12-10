@@ -12,7 +12,7 @@ This repository contains the integrated faction reworks (AIO), the Chaos Daemons
 | [Faction Reworks - Suppressive Neutrals Addon](./Faction%20Reworks%20-%20Suppressive%20Neutrals%20Addon/) and [NeutralsPackReference](./NeutralsPackReference/) | Neutral unit add-on and reference files. |
 | [ORIGINAL VANILLA FILES](./ORIGINAL%20VANILLA%20FILES/) | **Reference only.** Original game Core and World data for comparisons. These files are not a mod package and should not replace modded files. |
 | Fallen Battle Sisters for Chaos | Outside the scope of the faction rebalance collection; ignored by this project documentation. |
-| [Documentation](./Documentation/) | Project map, modding workflow, XML reference, and documentation tools. |
+| [Documentation](./Documentation/) | Project map, modding workflow, XML reference. |
 
 ## Chaos Daemons: current XML data
 
@@ -36,11 +36,11 @@ The Rework package's `SteamID.txt` records Workshop item **3846439337**. [Steam 
 
 ## Documentation and verification
 
-- [Documentation](./Documentation/README.md) is the entry point for the project map, workflow, and XML examples.
+- [Documentation](./Documentation/README.md) is the entry point for the project map, workflow, and XML reference.
 - [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) records the earlier Chaos Daemons package as of 21 November 2026.
 - [AIO Necron XML reference](./Faction%20Reworks%20All-In-One%20Fixed%20%2B%20Eradication%20Integrated/design_document.txt) records a small selection of Necron implementation details checked against the AIO XML.
 
-When documenting a mechanic, inspect its current XML in the relevant package. Documentation maintenance covers the reference files and the tools in `Documentation/tools/`. Do not use old investigation notes, chat logs, proposed changes, or historical design text as proof of current implementation. XML declarations record configuration. Test in-game when the effect depends on undocumented engine semantics.
+When documenting a mechanic, inspect its current XML in the relevant package. Do not use old investigation notes, chat logs, proposed changes, or historical design text as proof of current implementation. XML declarations record configuration. Test in-game when the effect depends on undocumented engine semantics.
 
 ## Feedback
 
