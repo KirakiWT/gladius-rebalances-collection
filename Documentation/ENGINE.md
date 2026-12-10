@@ -1,6 +1,6 @@
 # Gladius 1.19 engine guide
 
-Source: shipped `Documents/English/Modding/ModdingGuide.md`, `ModdingReference.md` and 1.19.0 patch notes. Follow the active XML for exact nesting. XML configures registered engine behavior and AI.
+Source: shipped `Documents/English/Modding/ModdingGuide.md`, `ModdingReference.md` and 1.19.0 patch notes. For edits to existing resources, inspect the active XML to select the right node or XPath. XML configures registered engine behavior and AI.
 
 ## Loading and patches
 

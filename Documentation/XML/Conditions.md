@@ -2,7 +2,7 @@
 
 Wrappers select the object to test. Value comparisons require exactly one of `divisible`, `equal`, `greater`, `less`. These shared operators are omitted from field lists.
 
-Each group lists tags with the same fields. `—` = no extra fields. `*` = developer reference lists no shipped example. Find matching-context examples in current vanilla. Catalog is non-exhaustive. Types: `bool`, `str`, `int`, `num`, `xml` (structured child).
+Each group lists tags with the same fields. `—` = no extra fields. `*` = developer reference lists no shipped example. Documented tags can be used without a shipped example. For details, see the official reference. Types: `bool`, `str`, `int`, `num`, `xml` (structured child).
 
 ## General
 
