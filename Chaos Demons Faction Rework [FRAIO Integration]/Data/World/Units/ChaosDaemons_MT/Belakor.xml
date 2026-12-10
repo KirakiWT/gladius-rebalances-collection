@@ -40,6 +40,14 @@
 				<levelMax base="9"/>
 			</effects>
 		</modifier>
+		<modifier visible="0" requiredUpgrade="ChaosDaemons_MT/BelakorAscension">
+			<effects>
+				<meleeAccuracy add="2"/>
+				<armor add="2"/>
+				<meleeArmorPenetration add="2"/>
+				<rangedArmorPenetration add="2"/>
+			</effects>
+		</modifier>
 	</modifiers>
 	<strategyModifiers>
 		<modifier>
@@ -239,7 +247,7 @@
 		</genericUnitAbility>
 		<genericUnitAbility name="ChaosDaemons_MT/Belakor/ShadowPact"
 				icon="Actions/ChaosSpaceMarines/BoonOfMutation"
-				cooldown="4"
+				cooldown="3"
 				consumedActionPoints="0"
 				consumedMovement="0"
 				requiredActionPoints="0"
@@ -260,7 +268,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait name="ChaosDaemons_MT/Belakor/ShadowPact" duration="2"/>
+										<hitpoints addMin="6" addMax="10"/>
 									</effects>
 								</modifier>
 							</modifiers>

@@ -36,16 +36,18 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="9"/> <!-- %armor base armor=13/13/11 -->
-				<hitpointsMax base="108.0"/> <!-- %hitpointsMax base armor=13/13/11 wounds=9 -->
+				<hitpointsMax base="120"/>
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="2"/>
 				<strengthDamage base="4"/>
 				<!-- <meleeInitiative base="3"/> -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<oreCost base="240"/>
-				<oreUpkeep base="12"/>
-				<productionCost base="78.0"/> <!-- %productionCost base tier=13 factor=1 -->
+				<oreCost base="120"/>
+				<energyCost base="120"/>
+				<oreUpkeep base="6"/>
+				<energyUpkeep base="6"/>
+				<productionCost base="66"/>
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 			</effects>
 		</modifier>
@@ -127,7 +129,7 @@
 				<action sound="Actions/Teleport"/>
 			</model>
 		</warpOut>
-			<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateKhorne"
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHero"
 				cooldown="1"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -173,9 +175,27 @@
 						</tile>
 					</conditions>
 					<areas>
-						<area affects="Tile">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier visible="0">
+									<conditions>
+										<tile>
+											<noEnemyCity/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/Khorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityKhorne"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityNurgle"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch"/>
+											<noFeature name="ChaosDaemons_MT/WarpTerritory/CityTzeentch"/>
+										</tile>
+									</conditions>
 									<effects>
 										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Tzeentch"/>
 										<removeFeature name="ChaosDaemons_MT/WarpTerritory/Slaanesh"/>
@@ -378,9 +398,7 @@
 </actions>
 	<traits>
 		<trait name="Daemon"/>
-		<trait name="Fleet"/>
 		<trait name="Unique"/>
-		<trait name="FuriousCharge"/>
 		<trait name="ItWillNotDie"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Rage"/>
@@ -389,6 +407,7 @@
 		<trait name="SuperHeavy"/>
 		<trait name="Vehicle"/>
 		<trait name="ChaosDaemons_MT/Khorne"/>
+		<trait name="ChaosDaemons_MT/ContemptForSorcery"/>
 		<trait name="ChaosDaemons_MT/ReinforcedHulls" requiredUpgrade="ChaosDaemons_MT/ExtraVehicleArmour"/>
 	</traits>
 </unit>

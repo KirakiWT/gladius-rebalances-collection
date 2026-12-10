@@ -8,15 +8,15 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<attacks add="1"/>
+				<attacks add="1.6"/>
 				<rangedArmorPenetration add="4"/> <!-- %rangedArmorPenetration add armorPiercing=3 -->
-				<rangedDamage add="10"/> <!-- %rangedDamage add strength=9 -->
+				<rangedDamage add="8"/>
 				<strengthDamage base="0"/>
 				<rangedAccuracy add="2"/>
 			</effects>
 		</modifier>
 	</modifiers>
-	<target rangeMin="2" rangeMax="6"/>
+	<target rangeMin="2" rangeMax="4"/>
 	<traits>
 		<trait name="Barrage"/>
 		<trait name="Ordnance"/>

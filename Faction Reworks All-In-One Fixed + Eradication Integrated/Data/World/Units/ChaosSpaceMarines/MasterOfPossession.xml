@@ -282,6 +282,46 @@
 				</target>
 			</beginTargets>
 		</incursion>
+		<reprogramKastelanRobot cooldown="10"
+				name="ChaosSpaceMarines/BindHorror" icon="Actions/ChaosSpaceMarines/BoonOfMutation">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<player>
+							<noFaction name="Neutral"/>
+						</player>
+					</conditions>
+					<effects>
+						<influenceCost base="40"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit>
+							<enemy/>
+							<faction name="Neutral"/>
+							<trait name="Neutral/BindableHorror"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<changePlayer/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</reprogramKastelanRobot>
 		<levelUp/>
 		<shop/>
 	</actions>

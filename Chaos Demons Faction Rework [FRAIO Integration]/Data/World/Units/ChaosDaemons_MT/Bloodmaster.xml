@@ -22,11 +22,11 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="8"/>
-				<hitpointsMax base="14"/>
+				<armor base="7"/>
+				<hitpointsMax base="18"/>
 				<meleeAccuracy base="10"/>
-				<meleeAttacks base="3"/>
-				<strengthDamage base="2"/>
+				<meleeAttacks base="5"/>
+				<strengthDamage base="1.6"/>
 				<moraleMax base="8"/>
 				<movementMax base="3"/>
 				<productionCost base="42"/>
@@ -198,7 +198,7 @@
 				</target>
 			</beginTargets>
 		</objurationMechanicum>
-		<genericUnitAbility name="ChaosDaemons_MT/AltarOfSlaughter" icon="Actions/ChaosSpaceMarines/Incursion" cooldownMin="5" cooldownMax="3" consumedActionPoints="0" consumedMovement="0" requiredActionPoints="0" rank="-1" rankMax="2">
+		<genericUnitAbility name="ChaosDaemons_MT/AltarOfSlaughter" icon="Actions/ChaosSpaceMarines/Incursion" cooldownMin="5" cooldownMax="3" consumedActionPoints="1" consumedMovement="1" requiredActionPoints="1" rank="-1" rankMax="2">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>

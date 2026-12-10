@@ -16,7 +16,7 @@
 	<entry name="ChaosDaemons_MT/InfernalGatewayDescription" value="Наносит урон вражескому отряду и проклинает окружающую область, нанося урон каждый ход и ограничивая передвижение."/>
 	<entry name="ChaosDaemons_MT/InfernalGatewayFlavor" value="<string name='Traits/ChaosDaemons_MT/InfernalGatewayFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilence'/>"/>
-	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Обращается к Нурглу, чтобы увеличить выработку пищи и ускорить производство в культах Хаоса и залах Вечноизбранных."/>
+	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Увеличивает выработку пищи в пищевых зданиях и ускоряет производство в Культе Хаоса."/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndivided" value="Обряд Хаоса Неделимого"/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedDescription" value="Воздаёт почести всем четырём богам, увеличивая выработку энергии и ускоряя производство в посвящённых им зданиях."/>
@@ -48,9 +48,9 @@
 	<entry name="ChaosDaemons_MT/ShadowLegion" value="<string name='Traits/ChaosDaemons_MT/ShadowLegion/Khorne'/>"/>
 	<entry name="ChaosDaemons_MT/ShadowLegionDescription" value="Бе’лакор окутывает себя и союзные отряды Демонов Хаоса тенями, восстанавливая им часть передвижения и позволяя игнорировать огонь на упреждение."/>
 	<entry name="ChaosDaemons_MT/ShadowLegionFlavor" value="<string name='Traits/ChaosDaemons_MT/ShadowLegion/KhorneFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/WrathUndeniable" value="<string name='Traits/ChaosDaemons_MT/WrathUndeniable'/>"/>
-	<entry name="ChaosDaemons_MT/WrathUndeniableDescription" value="Увеличивает урон в ближнем бою соседних союзных отрядов."/>
-	<entry name="ChaosDaemons_MT/WrathUndeniableFlavor" value="<string name='Traits/ChaosDaemons_MT/WrathUndeniableFlavor'/>"/>
+
+
+
 	<entry name="ChaosDaemons_MT/RageUnchained" value="Необузданная ярость"/>
 	<entry name="ChaosDaemons_MT/RageUnchainedDescription" value="Атакует каждый соседний вражеский отряд."/>
 	<entry name="ChaosDaemons_MT/RageUnchainedFlavor" value="Несмотря на все ранения, это забрызганное кровью чудовище продолжает уничтожать врагов, не замечая их отчаянных ударов."/>
@@ -252,9 +252,9 @@
 	<entry name="ChaosDaemons_MT/LoathsomeAura" value="<string name='Actions/ChaosSpaceMarines/LoathsomeAura'/>"/>
 	<entry name="ChaosDaemons_MT/LoathsomeAuraDescription" value="<string name='Actions/ChaosSpaceMarines/LoathsomeAuraDescription'/>"/>
 	<entry name="ChaosDaemons_MT/LoathsomeAuraFlavor" value="<string name='Actions/ChaosSpaceMarines/LoathsomeAuraFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/MalevolentLocus" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocus'/>"/>
-	<entry name="ChaosDaemons_MT/MalevolentLocusDescription" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocusDescription'/>"/>
-	<entry name="ChaosDaemons_MT/MalevolentLocusFlavor" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocusFlavor'/>"/>
+
+
+
 	<entry name="ChaosDaemons_MT/CultistSacrificeUndivided" value="Жертвование культистов"/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeUndividedDescription" value="Жертва культистов ускоряет рост города. Технология «Наша жизнь для богов» добавляет случайную мутацию."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeKhorne" value="Жертвование культистов"/>
@@ -302,7 +302,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentch" value="<string name='Actions/ChaosDaemons_MT/Tzeentch'/> (Корона)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentchDescription" value="Меняет метку сооружения и создаёт вокруг него варп-территорию, заменяя уже существующую. Повторное применение обновляет территорию. Корона пропускает клетки с варп-территорией города."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Теневая сделка"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Укрывает выбранный союзный отряд тенями Бе’лакора."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Восстанавливает здоровье выбранного союзного отряда."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Тени служат тому, кто знает их цену."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeath'/>"/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription'/>"/>

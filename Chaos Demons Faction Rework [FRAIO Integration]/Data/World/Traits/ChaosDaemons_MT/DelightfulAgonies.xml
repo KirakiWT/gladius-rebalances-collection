@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait category="Buff" icon="Actions/ChaosSpaceMarines/RiteOfUnholyPleasure">
+<trait category="Buff" rankMax="2" icon="Actions/ChaosSpaceMarines/RiteOfUnholyPleasure">
 	<modifiers>
 		<modifier>
 			<conditions>
@@ -8,7 +8,7 @@
 				</unit>
 			</conditions>
 			<effects>
-				<feelNoPainDamageReduction add="0.24"/>
+				<feelNoPainDamageReduction addMin="0.08" addMax="0.24"/>
 				<moraleRegeneration mul="1"/>
 			</effects>
 		</modifier>

@@ -24,7 +24,7 @@
 	<entry name="ChaosDaemons_MT/InfernalGatewayFlavor" value="<string name='Traits/ChaosDaemons_MT/InfernalGatewayFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/RiteOfPestilence" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilence'/>"/>
-	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Invokes Nurgle to increase food output and speed up production in Chaos Cults and Halls of the Everchosen."/>
+	<entry name="ChaosDaemons_MT/RiteOfPestilenceDescription" value="Increases food output in food buildings and production in the Chaos Cult."/>
 	<entry name="ChaosDaemons_MT/RiteOfPestilenceFlavor" value="<string name='Actions/ChaosSpaceMarines/RiteOfPestilenceFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndivided" value="Rite of Chaos Undivided"/>
 	<entry name="ChaosDaemons_MT/RiteOfChaosUndividedDescription" value="Honours all four gods to increase energy output and speed up production in their dedicated buildings."/>
@@ -71,9 +71,8 @@
 	<entry name="ChaosDaemons_MT/ShadowLegionDescription" value="Be’lakor shrouds himself and allied Chaos Daemons, restoring some movement and letting them ignore overwatch."/>
 	<entry name="ChaosDaemons_MT/ShadowLegionFlavor" value="<string name='Traits/ChaosDaemons_MT/ShadowLegion/KhorneFlavor'/>"/>
 
-	<entry name="ChaosDaemons_MT/WrathUndeniable" value="<string name='Traits/ChaosDaemons_MT/WrathUndeniable'/>"/>
-	<entry name="ChaosDaemons_MT/WrathUndeniableDescription" value="Increase melee damage of adjacent allied units."/>
-	<entry name="ChaosDaemons_MT/WrathUndeniableFlavor" value="<string name='Traits/ChaosDaemons_MT/WrathUndeniableFlavor'/>"/>
+
+
 
 	<entry name="ChaosDaemons_MT/RageUnchained" value="Rage unchained"/>
 	<entry name="ChaosDaemons_MT/RageUnchainedDescription" value="Attack each adjacent enemy unit."/>
@@ -324,9 +323,9 @@
 	<entry name="ChaosDaemons_MT/LoathsomeAura" value="<string name='Actions/ChaosSpaceMarines/LoathsomeAura'/>"/>
 	<entry name="ChaosDaemons_MT/LoathsomeAuraDescription" value="<string name='Actions/ChaosSpaceMarines/LoathsomeAuraDescription'/>"/>
 	<entry name="ChaosDaemons_MT/LoathsomeAuraFlavor" value="<string name='Actions/ChaosSpaceMarines/LoathsomeAuraFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/MalevolentLocus" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocus'/>"/>
-	<entry name="ChaosDaemons_MT/MalevolentLocusDescription" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocusDescription'/>"/>
-	<entry name="ChaosDaemons_MT/MalevolentLocusFlavor" value="<string name='Actions/ChaosSpaceMarines/MalevolentLocusFlavor'/>"/>
+
+
+
 	<entry name="ChaosDaemons_MT/CultistSacrificeUndivided" value="Cultist Sacrifice"/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeUndividedDescription" value="Sacrificing cultists accelerates city growth. Our Lives for the Gods adds a random mutation."/>
 	<entry name="ChaosDaemons_MT/CultistSacrificeKhorne" value="Cultist Sacrifice"/>
@@ -374,7 +373,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentch" value="<string name='Actions/ChaosDaemons_MT/Tzeentch'/> (Crown)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentchDescription" value="Changes the structure’s mark and creates or replaces Warp Territory around it. Activate again to renew the territory. The Crown skips tiles with city Warp Territory."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Shadow Bargain"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Shields an allied unit with Be’lakor’s shadows."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Restores hit points to a selected allied unit."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Shadows serve those who know their price."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeath'/>"/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription'/>"/>

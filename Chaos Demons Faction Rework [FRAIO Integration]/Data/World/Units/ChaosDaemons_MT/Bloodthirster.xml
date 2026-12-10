@@ -126,23 +126,6 @@
 				</selfTarget>
 			</beginTargets>
 		</auraOfFear>
-		<genericUnitAbility name="ChaosDaemons_MT/WrathUndeniable" passive="1" icon="Actions/ChaosSpaceMarines/RiteOfBlood">
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Tile" radius="1" excludeRadius="0">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="ChaosDaemons_MT/WrathUndeniable"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</genericUnitAbility>
 		<jumpPack cooldown="3">
 			<model>
 				<action animation="Units/Reinforcements_MT/Bloodthirster/Fly"
@@ -198,7 +181,7 @@
 		</useWeapon>
 		<whirlingDeath cooldown="5"
 				name="ChaosDaemons_MT/RageUnchained"
-				icon="Actions/Drukhari/WhirlingDeath"
+				icon="Actions/ChaosSpaceMarines/BloodRage"
 				consumedMovement="1"
 				consumedActionPoints="1"
 				requiredActionPoints="1"
@@ -264,14 +247,9 @@
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit" radius="2">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier>
-									<conditions>
-										<unit>
-											<allied/>
-										</unit>
-									</conditions>
 									<effects>
 										<addTrait name="ChaosDaemons_MT/BloodTide"/>
 									</effects>

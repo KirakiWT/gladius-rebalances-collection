@@ -35,7 +35,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="8"/>
+				<armor base="7"/>
 				<hitpointsMax base="9.0"/>
 				<meleeAccuracy set="10"/>
 				<rangedAccuracy base="8"/>
@@ -81,6 +81,9 @@
 		</move>
 		<flameBreath cooldown="3"
 				psychicPower="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
 				weaponSlotName="HellBreath">
 			<model>
 				<action animation="Units/Neutral/MutantAttackJump"

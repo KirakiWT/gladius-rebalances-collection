@@ -28,7 +28,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="4"/>
+				<armor base="3"/>
 				<hitpointsMax base="2"/>
 				<meleeAccuracy base="6"/>
 				<meleeAttacks base="1.5"/>
@@ -88,5 +88,6 @@
 		<trait name="Neutral/Tzeentch"/>
 		<trait name="SoulBlaze"/>
 		<trait name="Neutral/SplitHorrors"/>
+		<trait name="Neutral/BindableHorror"/>
 	</traits>
 </unit>

@@ -3,9 +3,8 @@
 	<modifiers>
 		<modifier>
 			<conditions>
-				<building match="Any">
+				<building>
 					<type name="ChaosDaemons_MT/Food"/>
-					<type name="ChaosDaemons_MT/AdvancedInfantry"/>
 				</building>
 			</conditions>
 			<effects>
@@ -14,9 +13,8 @@
 		</modifier>
 		<modifier>
 			<conditions>
-				<building match="Any">
+				<building>
 					<type name="ChaosDaemons_MT/Cult"/>
-					<type name="ChaosDaemons_MT/AdvancedInfantry"/>
 				</building>
 			</conditions>
 			<effects>
