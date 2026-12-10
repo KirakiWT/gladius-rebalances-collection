@@ -7,9 +7,12 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				scale="1.3 1.3 1.3"
-				portraitZoomModifier="1.25"
+				portraitFocusHeightModifier="-34"
+				portraitZoomModifier="0.78"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Drukhari/TalosIdle2" modifier="0.56"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="ChainFlails">

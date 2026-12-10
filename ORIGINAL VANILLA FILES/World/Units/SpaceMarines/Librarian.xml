@@ -7,9 +7,12 @@
 				idleAnimationCount="5"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitZoomModifier="0.82"
 				scale="1 1 1"
 				bloodBone="Chest003"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/SpaceMarines/LibrarianIdle4" modifier="0.62"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="BoltPistol">

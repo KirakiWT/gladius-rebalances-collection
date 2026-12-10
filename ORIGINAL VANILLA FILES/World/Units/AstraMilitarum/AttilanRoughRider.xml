@@ -3,13 +3,17 @@
 	<model>
 		<unit mesh="Units/AstraMilitarum/AttilanRoughRider"
 				material="Units/AstraMilitarum/AttilanRoughRider"
+				portraitFocusHeightModifier="12"
+				portraitZoomModifier="0.73"
 				scale="0.7 0.7 0.7"
 				idleAnimation="Units/AstraMilitarum/AttilanRoughRiderIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
 				bloodBone="Rider_Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/AstraMilitarum/AttilanRoughRiderIdle2" modifier="0.53"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="64" memberDeltaY="64"/>
 	<weapons>

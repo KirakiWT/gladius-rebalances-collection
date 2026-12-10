@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-8"
+				portraitZoomModifier="0.85"
 				scale="1 1 1"
 				explosionsBone="WraithKnight_Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Eldar/WraithknightIdle1" modifier="0.65"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="Suncannon">

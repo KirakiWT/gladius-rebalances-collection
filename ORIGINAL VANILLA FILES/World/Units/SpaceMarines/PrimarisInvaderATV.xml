@@ -6,12 +6,14 @@
 				idleAnimation="Units/SpaceMarines/PrimarisInvaderATVIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-10"
+				portraitZoomModifier="0.84"
 				scale="0.8 0.8 0.8"
 				explosionsBone="Hull"
 				uvAnimated="0"
 				rotationSpeed="0.5"/>
 	</model>
-	<group size="2" rowSize="3" memberDeltaX="135" memberDeltaY="100"/>
+	<group size="1" rowSize="3" memberDeltaX="135" memberDeltaY="100"/>
 	<weapons>
 		<weapon name="OnslaughtGatlingCannon">
 			<model>
@@ -29,7 +31,7 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
-				<hitpointsMax base="12.0"/> <!-- %hitpointsMax base toughness=5 wounds=3 -->
+				<hitpointsMax base="16.0"/> <!-- %hitpointsMax base toughness=5 wounds=4 -->
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="1"/>
 				<!-- <meleeInitiative base="4"/> -->
@@ -138,6 +140,7 @@
 		<trait name="Bike"/>
 		<trait name="ExtraVehicleArmour" requiredUpgrade="SpaceMarines/ExtraVehicleArmour"/>
 		<trait name="LastStand" requiredUpgrade="SpaceMarines/LastStand"/>
+		<trait name="Relentless"/>
 		<trait name="VeryBulky"/>
 	</traits>
 </unit>

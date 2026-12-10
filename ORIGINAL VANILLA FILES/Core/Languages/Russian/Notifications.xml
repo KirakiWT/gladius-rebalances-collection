@@ -1,36 +1,53 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <language>
 	<!-- %1% = subject, %2% = object -->
+	<entry name="CityGrown" value="Город растёт"/>
 	<entry name="CityGrownSummary" value="Население %1% достигло %2%."/>
 	<entry name="FactionDefeated" value="Фракция побеждена"/>
 	<entry name="FactionDiscovered" value="Фракция обнаружена"/>
 	<entry name="FactionDiscoveredSummary" value="Обнаружено: %1%."/>
+	<entry name="FeatureExplored" value="Исследована особенность"/>
 	<entry name="FeatureExploredSummary" value="%1% приносит %2%."/>
+	<entry name="FeatureTypeDiscovered" value="Обнаружена особенность"/>
 	<entry name="FeatureTypeDiscoveredSummary" value="Обнаружено: %1%."/>
+	<entry name="LordOfSkullsAppeared" value="Появляется Владыка Черепов"/>
 	<entry name="LordOfSkullsAppearedSummary" value="%1% появился."/>
+	<entry name="LordOfSkullsDisappeared" value="Исчезает Владыка Черепов"/>
 	<entry name="LordOfSkullsDisappearedSummary" value="%1% исчез."/>
 	<entry name="PlayerLost" value="Поражение!"/>
 	<entry name="PlayerLostSummary" value="%1% · %2% %3% потерпели поражение!"/>
 	<entry name="PlayerWon" value="Победа!"/>
-	<entry name="PlayerWonSummary" value="%1% · %2% %3% победили!"/>
 	<entry name="PlayerWonElimination" value="&lt;string name='Notifications/PlayerWon'/&gt;"/>
 	<entry name="PlayerWonEliminationSummary" value="&lt;string name='Notifications/PlayerWonSummary'/&gt;"/>
 	<entry name="PlayerWonQuest" value="&lt;string name='Notifications/PlayerWon'/&gt;"/>
 	<entry name="PlayerWonQuestSummary" value="&lt;string name='Notifications/PlayerWonSummary'/&gt;"/>
+	<entry name="PlayerWonSummary" value="%1% · %2% %3% победили!"/>
+	<entry name="ProductionCompleted" value="Завершено производство"/>
 	<entry name="ProductionCompletedSummary" value="%1% произвёл %2%."/>
 	<entry name="QuestAdded" value="Добавлен квест"/>
 	<entry name="QuestCompleted" value="Квест завершён"/>
 	<entry name="QuestUpdated" value="Квест обновлён"/>
+	<entry name="RegionDiscovered" value="Обнаружен регион"/>
 	<entry name="RegionDiscoveredSummary" value="Обнаружено: %1%."/>
 	<entry name="ResearchCompleted" value="Исследование завершено"/>
+	<entry name="TileAcquired" value="Клетка присоединена"/>
 	<entry name="TileAcquiredSummary" value="%1% присоединили плитку."/>
+	<entry name="TileCaptured" value="Клетка захвачена"/>
 	<entry name="TileCapturedSummary" value="%1% захватили %2%."/>
+	<entry name="TileCleared" value="Клетка зачищена"/>
 	<entry name="TileClearedSummary" value="%1% очистил %2%."/>
+	<entry name="UnitAttacked" value="Подразделение атаковано"/>
 	<entry name="UnitAttackedSummary" value="%1% атаковал&lt;br/&gt;%2%."/>
+	<entry name="UnitCaptured" value="Подразделение захвачено"/>
 	<entry name="UnitCapturedSummary" value="%1% захватил&lt;br/&gt;%2%."/>
-	<entry name="UnitKilledSummary" value="%1% уничтожил&lt;br/&gt;%2%."/>
+	<entry name="UnitGainedTrait" value="Подразделение получает свойство"/>
 	<entry name="UnitGainedTraitSummary" value="%1% получил %2%."/>
+	<entry name="UnitKilled" value="Подразделение уничтожено"/>
+	<entry name="UnitKilledSummary" value="%1% уничтожил&lt;br/&gt;%2%."/>
+	<entry name="UnitTransformed" value="Подразделение преобразовано"/>
 	<entry name="UnitTransformedSummary" value="%1% превратился в %2%."/>
+	<entry name="UnitTypeDiscovered" value="Подразделение обнаружено"/>
 	<entry name="UnitTypeDiscoveredSummary" value="Обнаружено: %1%."/>
+	<entry name="UnitUsedActionOn" value="Использовано действие подразделения"/>
 	<entry name="UnitUsedActionOnSummary" value="%1% использовал %2% на %3%."/>
 </language>

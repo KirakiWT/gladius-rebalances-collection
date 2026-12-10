@@ -1,10 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <language>
-	<entry name="ConfirmDelete" value="Вы уверены, что хотите удалить “%1%”?"/>
-	<entry name="ConfirmDisband" value="Вы уверены, что хотите распустить “%1%”?"/>
-	<entry name="ConfirmOverwrite" value="Вы уверены, что хотите переписать “%1%”?"/>
-	<entry name="ConfirmRemoveItem" value="Вы уверены, что хотите уничтожить “%1%”?"/>
-	<entry name="ConfirmRestoreDefaults" value="Вы уверены, что хотите восстановить настройки по умолчанию %1% ?"/>
+	<entry name="ConfirmDelete" value="Вы уверены, что хотите удалить «%1%»?"/>
+	<entry name="ConfirmDisband" value="Вы уверены, что хотите распустить «%1%»? Затраты на производство не будут возмещены."/>
+	<entry name="ConfirmDismantle" value="Вы уверены, что хотите снести «%1%»? Затраты на строительство не будут возмещены."/>
+	<entry name="ConfirmDismantleWithQueuedProduction" value="Вы уверены, что хотите снести «%1%»? Затраты на строительство не будут возмещены, а очередь производства будет потеряна."/>
+	<entry name="ConfirmOverwrite" value="Вы уверены, что хотите перезаписать «%1%»?"/>
+	<entry name="ConfirmRemoveItem" value="Вы уверены, что хотите уничтожить «%1%»?"/>
+	<entry name="ConfirmRestoreDefaults" value="Вы уверены, что хотите сбросить настройки (%1%) по умолчанию?"/>
 	<entry name="ConfirmSurrender" value="Вы уверены, что хотите сдаться?"/>
 	<entry name="ConnectingToServer" value="Соединение с сервером..."/>
 	<entry name="ConnectionLost" value="Соединение потеряно."/>
@@ -12,36 +14,42 @@
 	<entry name="FollowOnSteam" value="Подпишитесь на нас в Steam, чтобы получать уведомления о новом контенте."/>
 	<entry name="GameLoaded" value="Игра загружена"/>
 	<entry name="GameSaved" value="Игра сохранена"/>
-	<entry name="GraphicsDriverOutdated" value="Ваш графический драйвер устарел.&lt;br/&gt;&lt;br/&gt;Пожалуйста, установите последнюю версию с nvidia.com / amd.com / intel.com для улучшения стабильности и производительности."/>
+	<entry name="GraphicsDriverOutdated" value="Ваш графический драйвер устарел.&lt;br/&gt;&lt;br/&gt;Для улучшения стабильности и производительности обновите ваш графический драйвер, посетив сайт поддержки производителя вашей графической карты."/>
 	<entry name="IncompatibleVersion" value="Несовместимая версия игры."/>
-	<entry name="Info" value="Инфо"/>
+	<entry name="Info" value="Информация"/>
+	<entry name="IntelCPUPossiblyDegraded" value="Ваша система уже использует рекомендованный Intel микрокод, но дефектные настольные процессоры 13-го и 14-го поколений могут вызывать вылеты или зависания.&lt;br/&gt;&lt;br/&gt;Если у вас происходят необъяснимые вылеты, попробуйте снизить множитель P-core. Если после этого вылеты прекратятся, свяжитесь с Intel, вашим производителем компьютера или продавцом по поводу гарантийной замены."/>
+	<entry name="IntelCPUStability" value="Некоторые настольные процессоры Intel 13-го и 14-го поколений могут вызывать необъяснимые вылеты или зависания.&lt;br/&gt;&lt;br/&gt;Если вы столкнулись с ними, обновите BIOS материнской платы до последней версии, загрузите настройки Intel по умолчанию (если доступны) и уберите разгон CPU, если он есть. Intel расширила гарантийный срок для соответствующих процессоров."/>
 	<entry name="JoinDiscord" value="Приветствую!&lt;br/&gt;&lt;br/&gt;Наше сообщество в Discord ждёт вас! У нас много игроков, обладающих схожими интересами и обсуждающих Gladius, Warhammer и многое другое.&lt;br/&gt;&lt;br/&gt;— Рок"/>
-	<entry name="Kicked" value="Вас выгнали из сервера."/>
+	<entry name="Kicked" value="Вас выбросили с сервера."/>
 	<entry name="MasterServerUnreachable" value="Не удалось подключиться к главному серверу."/>
-	<entry name="MissingDLC" value="DLC не установлено."/>
-	<entry name="ModUploading" value="Загрузка мода..."/>
+	<entry name="MissingDLC" value="Отсутствует DLC."/>
+	<entry name="ModUploading" value="Передача мода..."/>
 	<entry name="ModUploadComplete" value="Мод загружен."/>
 	<entry name="ModUploadFailed" value="Мод не загружен."/>
 	<entry name="NoFreeSlots" value="На сервере нет свободного места."/>
 	<entry name="NoGames" value="В настоящее время нет открытых игр.&lt;br/&gt;Почему бы Вам не создать самому новую игру?"/>
-	<entry name="NoMods" value="Моды не установлены."/>
+	<entry name="NoMods" value="Нет установленных модов."/>
 	<entry name="NoValidTargets" value="&lt;style color='GUI/Red'/&gt;Нет подходящих целей"/>
-	<entry name="PlayerJoined" value="%1% Присоединился."/>
-	<entry name="PlayerLeft" value="%1% Покинул игру."/>
+	<entry name="OutOfMemory" value="Игре %1% не хватило памяти. Используемая память (ОЗУ и файл подкачки): %1% — %2% ГБ, другие программы — %3% ГБ, лимит — %4% ГБ."/>
+	<entry name="OutOfMemoryOtherPrograms" value="Большую часть памяти занимают другие программы. Закройте их или перезагрузите компьютер, затем повторите попытку."/>
+	<entry name="OutOfMemoryPagingFile" value="Закройте другие программы или увеличьте размер файла подкачки Windows, затем повторите попытку."/>
+	<entry name="PlayerJoined" value="%1% присоединяется."/>
+	<entry name="PlayerLeft" value="%1% покидает игру."/>
 	<entry name="PleaseEnterYourName" value="Введите ваше имя."/>
 	<entry name="PleaseWait" value="&lt;style color='GUI/Red'/&gt;Пожалуйста, подождите"/>
 	<entry name="ReceivingInfo" value="Получение информации..."/>
 	<entry name="RestartRequired" value="Чтобы изменения вступили в силу, перезапустите игру."/>
 	<entry name="RetrievingServerList" value="Получение списка серверов..."/>
 	<entry name="ScreenShotSaveError" value="Ошибка при сохранении скриншота"/>
-	<entry name="ScreenShotSaved" value="Скриншот сохранен"/>
-	<entry name="SetBinding" value="Нажмите новую комбинацию клавиш для определения %1%."/>
-	<entry name="ServerUnreachable" value="Не удалось подключиться к серверу.&lt;br/&gt;&lt;br/&gt;Чтобы улучшить подключение, убедитесь, что вы отключили брандмауэры и включили UPnP на своем маршрутизаторе или открыли TCP порт %1% на вашей локальной машине."/>
-	<entry name="SelectTarget" value="Выбор цели действия"/>
-	<entry name="TerminatedWithDisableMods" value="Моды были отключены из-за сбоя. Посетите экран модов, чтобы снова включить их."/>
+	<entry name="ScreenShotSaved" value="Скриншот сохранён"/>
+	<entry name="SetBinding" value="%1%: введите новое сочетание кнопок."/>
+	<entry name="ServerUnreachable" value="Не удалось подключиться к серверу.&lt;br/&gt;&lt;br/&gt;Чтобы улучшить подключение, убедитесь, что вы отключили брандмауэры и включили UPnP на своём маршрутизаторе или перенаправили TCP-порт %1% к своему локальному устройству."/>
+	<entry name="SelectTarget" value="Укажите цель"/>
+	<entry name="Terminated" value="В игре %1% возникла проблема, и она будет закрыта. Обратитесь в службу поддержки, приложив файлы журнала и сохранения (%2%)."/>
+	<entry name="TerminatedWithDisableMods" value="Моды были отключены из-за сбоя. Посетите экран модов, чтобы снова их включить."/>
 	<entry name="TermsAndConditions" value="Условия и положения"/>
-	<entry name="TurnTimerPaused" value="%1% время паузы."/>
-	<entry name="TurnTimerUnpaused" value="%1% время без паузы."/>
-	<entry name="UnboundControl" value="Привязки будут удалены у %1%."/>
-	<entry name="Warning" value="Предупреждение"/>
+	<entry name="TurnTimerPaused" value="%1% ставит таймер на паузу."/>
+	<entry name="TurnTimerUnpaused" value="%1% снимает таймер с паузы."/>
+	<entry name="UnboundControl" value="%1%: назначение удалено."/>
+	<entry name="Warning" value="Внимание"/>
 </language>

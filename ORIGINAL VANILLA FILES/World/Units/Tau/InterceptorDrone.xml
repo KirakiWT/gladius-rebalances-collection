@@ -7,6 +7,8 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				position="0 0 16"
+				portraitFocusHeightModifier="-8"
+				portraitZoomModifier="0.65"
 				scale="1.0 1.0 1.0"
 				explosionsBone="BloodBone"/>
 	</model>
@@ -107,7 +109,7 @@
 	<traits>
 		<trait name="Tau/DroneControllerInRange"/>
 		<trait name="JetPack"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Tau/SupportingFire"/>
 		<trait name="ExtraInfantryArmour" requiredUpgrade="Tau/ExtraInfantryArmour"/>
 	</traits>

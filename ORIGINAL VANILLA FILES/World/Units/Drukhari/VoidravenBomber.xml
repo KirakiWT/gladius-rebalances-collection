@@ -7,11 +7,14 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="1.0"
-				portraitFocusHeightModifier="32"
-				portraitZoomModifier="1.1"
+				portraitFocusHeightModifier="36"
+				portraitZoomModifier="0.85"
 				position="0 0 16"
 				scale="0.8 0.8 0.8"
-				explosionsBone="Hull"/>
+				explosionsBone="Hull">
+			<portraitIdleZoom animation="Units/Drukhari/VoidravenBomberIdle1" modifier="0.64"/>
+			<portraitIdleZoom animation="Units/Drukhari/VoidravenBomberIdle2" modifier="0.62"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="VoidLance" count="2">

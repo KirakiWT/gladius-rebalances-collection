@@ -7,11 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				portraitFocusHeightModifier="-24"
-				portraitZoomModifier="1.6"
+				portraitFocusHeightModifier="-34"
+				portraitZoomModifier="1.33"
 				scale="0.8 0.8 0.8"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/DarkDiscipleIdle1" modifier="0.76"/>
+		</unit>
 	</model>
 	<group size="10" rowSize="5" memberDeltaX="70" memberDeltaY="50"/>
 	<weapons>

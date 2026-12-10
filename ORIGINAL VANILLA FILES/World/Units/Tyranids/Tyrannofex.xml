@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-22"
+				portraitZoomModifier="0.81"
 				scale="1 1 1"
 				bloodBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tyranids/TyrannofexIdle1" modifier="0.62"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="DesiccatorLarvae" requiredUpgrade="Tyranids/DesiccatorLarvae">
@@ -174,7 +178,7 @@
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Regeneration" requiredUpgrade="Tyranids/Regeneration"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Smash"/>
 		<!-- <trait name="Tyranids/ToxinSacs" requiredUpgrade="Tyranids/ToxinSacs"/> -->
 		<trait name="Tyranids/VehiclesUpkeep" requiredUpgrade="Tyranids/VehiclesUpkeep"/>

@@ -6,9 +6,13 @@
 				idleAnimation="Units/Necrons/CanoptekSpyderIdle"
 				idleAnimationCount="4"
 				idleContinuously="1"
+				portraitFocusHeightModifier="0"
+				portraitZoomModifier="0.83"
 				scale="1 1 1"
 				explosionsBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Necrons/CanoptekSpyderIdle3" modifier="0.68"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="CloseCombatWeapon">

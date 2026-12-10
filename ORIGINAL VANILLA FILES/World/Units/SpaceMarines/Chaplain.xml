@@ -7,9 +7,12 @@
 				idleAnimationCount="5"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitZoomModifier="0.86"
 				scale="1 1 1"
 				bloodBone="Chest002"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/SpaceMarines/ChaplainIdle4" modifier="0.67"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="Flamer" slotName="Flamer" >
@@ -242,7 +245,7 @@
 		<trait name="ExtraInfantryArmour" requiredUpgrade="SpaceMarines/ExtraInfantryArmour"/>
 		<trait name="Hero"/>
 		<trait name="LastStand" requiredUpgrade="SpaceMarines/LastStand"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Rosarius"/>
 		<trait name="TerminatorArmour"/>
 		<trait name="Zealot"/>

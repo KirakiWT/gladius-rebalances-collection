@@ -3,6 +3,8 @@
 	<model>
 		<unit mesh="Units/Tyranids/Tyrannocyte"
 				material="Units/Tyranids/Tyrannocyte"
+				portraitFocusHeightModifier="8"
+				portraitZoomModifier="0.98"
 				scale="1.3 1.3 1.3"
 				idleAnimation="Units/Tyranids/TyrannocyteIdle"
 				idleAnimationCount="3"
@@ -119,7 +121,7 @@
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Regeneration" requiredUpgrade="Tyranids/Regeneration"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<!-- <trait name="Smash"/> -->
 		<trait name="Transport"/>
 		<trait name="Tyranids/VehiclesUpkeep" requiredUpgrade="Tyranids/VehiclesUpkeep"/>

@@ -7,6 +7,8 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-26"
+				portraitZoomModifier="0.6"
 				scale="1 1 1"
 				bloodBone="Bone001"
 				walker="1"/>
@@ -253,7 +255,7 @@
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Psyker"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Shrouded"/>
 		<trait name="Smash"/>
 		<trait name="ChaosSpaceMarines/VeteransOfTheLongWar"/>

@@ -15,6 +15,8 @@
 	<entry name="Audio/MasterVolumeHint" value="调节主音量."/>
 	<entry name="Audio/MusicVolume" value="音乐音量"/>
 	<entry name="Audio/MusicVolumeHint" value="调节音乐音量."/>
+	<entry name="Audio/MuteInBackground" value="在后台静音"/>
+	<entry name="Audio/MuteInBackgroundHint" value="当游戏窗口失去焦点或最小化时将所有音频静音."/>
 	<entry name="Audio/OutputDevice" value="输出设备"/>
 	<entry name="Audio/OutputDeviceHint" value=""/>
 	<entry name="Audio/VoiceVolume" value="语音音量"/>
@@ -32,12 +34,19 @@
 	<entry name="Controls/Cargo8" value="荷载9"/>
 	<entry name="Controls/Cargo9" value="荷载10"/>
 	<entry name="Controls/Chat" value="聊天"/>
+	<entry name="Controls/DismantleBuilding" value="拆除建筑"/>
 	<entry name="Controls/ForceEndTurn" value="强制结束回合"/>
+	<entry name="Controls/LobbyAdvancedParameters" value="显示游戏大厅高级参数"/>
+	<entry name="Controls/LobbyBasicParameters" value="显示游戏大厅基础参数"/>
+	<entry name="Controls/LobbyChat" value="显示游戏大厅聊天"/>
+	<entry name="Controls/LobbyDensityParameters" value="显示游戏大厅密度参数"/>
+	<entry name="Controls/LobbyDLC" value="显示游戏大厅DLC"/>
 	<entry name="Controls/MarkTile" value="标记地点"/>
 	<entry name="Controls/NextMusicTrack" value="下一首"/>
 	<entry name="Controls/NextTask" value="下一个任务"/>
 	<entry name="Controls/OK" value="OK"/>
 	<entry name="Controls/OpenCompendiumScreen" value="打开纲要界面"/>
+	<entry name="Controls/OpenNotificationsScreen" value="打开通知界面"/>
 	<entry name="Controls/OpenQuestsScreen" value="打开任务界面"/>
 	<entry name="Controls/OpenResearchScreen" value="打开研究界面"/>
 	<entry name="Controls/PlayerAction0" value="玩家动作1"/>
@@ -63,6 +72,7 @@
 	<entry name="Controls/ScrollUp" value="向上滚动"/>
 	<entry name="Controls/SelectNext" value="选择下一个"/>
 	<entry name="Controls/SelectPrevious" value="选择上一个"/>
+	<entry name="Controls/ToggleBuilding" value="切换建筑动力"/>
 	<entry name="Controls/ToggleDebugPanel" value="切换调试面板"/>
 	<entry name="Controls/ToggleDisplayMode" value="切换显示模式"/>
 	<entry name="Controls/ToggleFPSDisplay" value="切换FPS显示"/>
@@ -104,6 +114,11 @@
 	<entry name="General/AnimationSpeedHint" value=""/>
 	<entry name="General/AutoCycleUnits" value="自动切换单位"/>
 	<entry name="General/AutoCycleUnitsHint" value="自动切换至下一个空闲单位."/>
+	<entry name="General/AutoSave" value="自动保存"/>
+	<entry name="General/AutoSave0" value="无"/>
+	<entry name="General/AutoSave1" value="每回合"/>
+	<entry name="General/AutoSaveHint" value="决定游戏自动保存的频率."/>
+	<entry name="General/AutoSaveTurns" value="每%1%回合"/>
 	<entry name="General/AutoSendReports" value="发送使用统计信息和崩溃报告"/>
 	<entry name="General/AutoSendReportsHint" value="自动将使用统计信息和崩溃报告发送给Proxy Studios以帮助改善游戏的功能, 稳定性和性能.<br/><br/><style color='GUI/Yellow'/>我们非常注重隐私, 因此我们只会收集那些有助于改进游戏的内容. 收集的数据包括与游戏的加密交互 (比如多人模式连接尝试次数和失败次数, 使用的功能, 点击的按钮以及游戏时间) 以及匿名的技术信息 (比如游戏版本和语言, 操作系统和硬件配置, 以及关于游戏崩溃和错误的基础信息). 这些数据将被用来让我们更好地制作高水准, 可靠的产品; 它最多将被保存1年并且绝对不会向第三方分享."/>
 	<entry name="General/Language" value="语言"/>
@@ -136,6 +151,8 @@
 	<entry name="Video" value="视频"/>
 	<entry name="Video/AnisotropicFiltering" value="各向异性过滤"/>
 	<entry name="Video/AnisotropicFilteringHint" value=""/>
+	<entry name="Video/AntiAliasing" value="抗锯齿"/>
+	<entry name="Video/AntiAliasingHint" value="使用FXAA或更高质量的SMAA来减少锯齿边缘. 更高质量的抗锯齿效果可能会降低性能."/>
 	<entry name="Video/Brightness" value="亮度"/>
 	<entry name="Video/BrightnessHint" value=""/>
 	<entry name="Video/CloudShadows" value="云影"/>
@@ -150,15 +167,14 @@
 	<entry name="Video/DeviceHint" value=""/>
 	<entry name="Video/DisplayMode" value="显示模式"/>
 	<entry name="Video/DisplayMode0" value="全屏"/>
-	<entry name="Video/DisplayMode1" value="窗口"/>
-	<entry name="Video/DisplayMode2" value="透明窗口"/>
+	<entry name="Video/DisplayMode1" value="无边框全屏"/>
+	<entry name="Video/DisplayMode2" value="窗口"/>
+	<entry name="Video/DisplayMode3" value="无边框窗口"/>
 	<entry name="Video/DisplayModeHint" value="允许你修改游戏的显示模式. 窗口模式可能会导致性能降低.<br/><br/><style color='GUI/Yellow'/>窗口模式适合以最佳分辨率进行屏幕录像."/>
 	<entry name="Video/FixedTimeOfDay" value="每日固定时间"/>
 	<entry name="Video/FixedTimeOfDayHint" value=""/>
 	<entry name="Video/FixedTimeOfDayAt" value="每日固定时间比例"/>
 	<entry name="Video/FixedTimeOfDayAtHint" value=""/>
-	<entry name="Video/FXAA" value="抗锯齿"/>
-	<entry name="Video/FXAAHint" value="通过FXAA来使边缘柔化, 但可能会降低游戏性能. 依赖于显卡的计算能力."/>
 	<entry name="Video/Gamma" value="Gamma值"/>
 	<entry name="Video/GammaHint" value=""/>
 	<entry name="Video/GUIScale" value="GUI缩放"/>

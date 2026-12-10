@@ -159,6 +159,9 @@
 	<entry name="AstraMilitarumGrowthEdict" value="Züchtungslizenzen"/>
 	<entry name="AstraMilitarumGrowthEdictDescription" value="Eine Verordnung, die die Wachstumsrate der Stadt erhöht."/>
 	<entry name="AstraMilitarumGrowthEdictFlavor" value="Verordnung, Departmento Munitorum: an alle registrierten Inselhüter. Für die Dauer dieser Verordnung sind eheliche Aktivitäten erwünscht. Für alle imperialen Warenlageraufseher gilt: Für die Dauer dieser Verordnung müssen sämtliche Anaphrodisiaka aus den Nahrungs- und Wasservorräten entfernt werden."/>
+	<entry name="AstraMilitarum/HotShotVolleyGun" value="<string name='Weapons/HotShotVolleyGun'/>"/>
+	<entry name="AstraMilitarum/HotShotVolleyGunDescription" value="Die Einheit führt einen wirkungsvollen Fernkampfangriff durch."/>
+	<entry name="AstraMilitarum/HotShotVolleyGunFlavor" value="Vor allem Tempestus-Truppen bringen diese hochleistungsfähigen Laserwaffen zur Bekämpfung gepanzerter Infanterie zum Einsatz und können damit fast 300 Schüsse abgeben, ohne nachladen zu müssen."/>
 	<entry name="AstraMilitarumInfantryProductionEdict" value="Inspirierende Ausbildung"/>
 	<entry name="AstraMilitarumInfantryProductionEdictDescription" value="Eine Verordnung, die die Produktionsrate der imperialen Kasernen in der Stadt erhöht."/>
 	<entry name="AstraMilitarumInfantryProductionEdictFlavor" value="Verordnung, Astra Militarum: an alle Commissars und Rekrutierungsoffiziere. Die Anzahl von Freiwilligen muss verdoppelt werden. Wer sich als widerspenstig erweist, muss sich auf die Gnade des Imperators gefasst machen."/>
@@ -509,6 +512,9 @@
 	<entry name="Eldar/EmboldenHorrify" value="Ermutigen/Verängstigen"/>
 	<entry name="Eldar/EmboldenHorrifyDescription" value="Stellt die Moral der nicht-feindlichen Zieleinheit wieder her oder verringert die Moral der feindlichen Zieleinheit."/>
 	<entry name="Eldar/EmboldenHorrifyFlavor" value="Der Phantomseher beschwört die Herrlichkeit der Schlacht herauf und flößt dadurch seinen Verbündeten Tapferkeit ein oder nimmt seinen Gegnern den Mut."/>
+	<entry name="Eldar/GrenadePackFlyover" value="Falkengranaten-Abwurf"/>
+	<entry name="Eldar/GrenadePackFlyoverDescription" value="Die Einheit führt nach dem Bewegen einen wirkungsvollen Fernkampfangriff gegen eine feindliche Bodeneinheit durch."/>
+	<entry name="Eldar/GrenadePackFlyoverFlavor" value="Kriegsfalken tragen auf ihrem Rücken Vorrichtungen mit Anti-Personen-Granaten und Panzerabwehrgranaten. Diese hochentwickelten Sprengkörper werfen sie mit großer Präzision von oben auf ihre Gegner ab. Die daraus resultierenden Plasma-Detonationen sorgen für Zerstörung, Chaos und Tod."/>
 	<entry name="Eldar/KhaineAwakened" value="Khaines Gegenwart"/>
 	<entry name="Eldar/KhaineAwakenedDescription" value="Erhöht bei angrenzenden nicht-feindlichen Einheiten der Aeldari die Anzahl der Nahkampfangriffe und den Nahkampfschaden, verringert den Moralverlust und gewährt Immunität gegen Angst und Niederhalten."/>
 	<entry name="Eldar/KhaineAwakenedFlavor" value="Wenn die Kreischende Klinge nach Blut schreit und sich der Avatar inbrünstig für die Schlacht bereit macht, fühlen sich auch Aeldari in der Nähe zu höheren Taten in seinem Namen berufen. Ohne Furcht stürzen sie sich im Kampfrausch in den Nahkampf."/>
@@ -674,6 +680,9 @@
 	<entry name="Necrons/PhaseShiftGenerator" value="Phasenverzerrungsgenerator"/>
 	<entry name="Necrons/PhaseShiftGeneratorDescription" value="Erhöht die Unverwundbar-Schadensreduktion des Gauss-Pylonen und angrenzender nicht-feindlicher Einheiten der Necrons."/>
 	<entry name="Necrons/PhaseShiftGeneratorFlavor" value="Wenn ein Gauss-Pylon aus dem Boden emporschießt, bildet er vorübergehend eine Blase, die das Raum-Zeit-Gefüge in der Gegend manipuliert. Necrons in der Nähe können dies zu ihrem Vorteil nutzen, indem sie mithilfe einer Phasenverschiebung in der Realität ihre Vernichtung abwenden."/>
+	<entry name="Necrons/Plasmacyte" value="Plasmazyte"/>
+	<entry name="Necrons/PlasmacyteDescription" value="Erhöht den Schaden und den Panzerungsdurchschlag."/>
+	<entry name="Necrons/PlasmacyteFlavor" value="Während eine Gruftwelt schlummert, besteht die Aufgabe einer Plasmazyte darin, korrumpierte Engramme aus den schlafenden Necrons abzusaugen. Auf dem Schlachtfeld hingegen verbessern diese winzigen Konstrukte die Verarbeitungsfähigkeiten anderer Necrons oder verwandeln – im Falle des Destruktorkults – deren unfokussierte Antriebskraft in eine verheerendere Raserei."/>
 	<entry name="Necrons/QuantumShielding" value="Quantenschilde"/>
 	<entry name="Necrons/QuantumShieldingDescription" value="Erhöht die Unverwundbar-Schadensreduktion. Zieht eine Abklingzeit zu Beginn der nächsten Runde nach sich, falls Schaden erlitten wurde."/>
 	<entry name="Necrons/QuantumShieldingFlavor" value="Quantenschilde der Necrons sind eine wissenschaftliche Meisterleistung, da sie nur im Moment der Schadensabsorption zu existieren scheinen. Ansonsten deutet nichts auf ihre Existenz hin. Sie sind allerdings recht unzuverlässig und neigen zu Funktionsausfällen, wenn sie überhitzen."/>
@@ -703,6 +712,9 @@
 	<entry name="Necrons/TheBoundCoalescent" value="Die fesselnden Bande"/>
 	<entry name="Necrons/TheBoundCoalescentDescription" value="Verschmilzt mit einem Obelisk, um ein Tesserakt-Verlies zu erschaffen."/>
 	<entry name="Necrons/TheBoundCoalescentFlavor" value="Die C'tan waren unglaublich mächtig, aber auch durch und durch bösartig. Diese Fragmente, die in der verzweifelten Verschwörung der Necrons zersplittert wurden, sind alles, was von ihnen übrig geblieben ist. Wenn es die Situation erfordert, dürfen sich zwei Fragmente wieder vereinen, damit daraus eine noch schlagkräftigere Waffe entsteht, aber die Necrons vergessen niemals die unbeschreibliche Macht, die den C'tan einst innewohnte."/>
+	<entry name="Necrons/TunnelingHorrors" value="Unterirdische Schrecken"/>
+	<entry name="Necrons/TunnelingHorrorsDescription" value="Teleportiert die Einheit zu einem bereits erkundeten Zielhexfeld. Kann nicht genutzt werden, wenn die Einheit an feindliche Einheiten angrenzt."/>
+	<entry name="Necrons/TunnelingHorrorsFlavor" value="Ganz gleich, ob sich die Ophys-Destruktoren mit ungezügelter Gewalt ihren Weg durch massiven Ferrobeton bahnen oder den Schleier der Realität mit flackernden Anzeichen einer dimensionalen Verschiebung durchbrechen – sie tauchen überfallartig dort auf, wo sie ihre Opfer zerhacken und zerstückeln können."/>
 	<entry name="Necrons/VoidStrike" value="Angriff der Leere"/>
 	<entry name="Necrons/VoidStrikeDescription" value="Führt einen Entropieklinge-Angriff mit erhöhter Anzahl von Angriffen durch."/>
 	<entry name="Necrons/VoidStrikeFlavor" value="„Die beste Waffe ist diejenige, welche man nie benutzen muss.“<br/> – Kanaa der Friedliebende, Necron-Cryptek, Erfinder des Angriffs der Leere"/>
@@ -743,6 +755,9 @@
 	<entry name="Orks/DoksTools" value="Schirurgischä Instrumentä"/>
 	<entry name="Orks/DoksToolsDescription" value="Stellt die Trefferpunkte der ausgewählten nicht-feindlichen Infanterieeinheit oder Monströsen Kreatur wieder her."/>
 	<entry name="Orks/DoksToolsFlavor" value="Vom Kettenskalpell über den Schädelspatel bis hin zum gut ausbalancierten Hammer: Das orktypische Operationsbesteck ist grobschlächtig, aber überraschend effektiv."/>
+	<entry name="Orks/Effigy" value="Götzenbild"/>
+	<entry name="Orks/EffigyDescription" value="Verleiht allen angrenzenden nicht-feindlichen Einheiten der Orks die Eigenschaft „Furchtlos“."/>
+	<entry name="Orks/EffigyFlavor" value="Wenn ein Boy der Orks neben dem dickbäuchigen, schwer bewaffneten Idol seiner Götter herläuft, fühlt er sich bestimmt unbesiegbar – oder er ist zumindest davon überzeugt, dass der Feind zuerst auf den großen Git schießen wird."/>
 	<entry name="Orks/ExperimentalProcedure" value="Experimentelle Prozedur"/>
 	<entry name="Orks/ExperimentalProcedureDescription" value="Erhöht den Schaden und die Schadensreduktion der ausgewählten nicht-feindlichen Infanterieeinheit oder Monströsen Kreatur."/>
 	<entry name="Orks/ExperimentalProcedureFlavor" value="„Exponat 12: Biomechanische Ork-Modifikation. 'Cyborks' werden von den Spezialisten der Spezies – den sogenannten Oddboyz – mit Ausrüstung wie dieser modifiziert, um größere Schäden zu beseitigen und/oder ihre Fähigkeiten zu verbessern. Diese Modifikation ähnelt einer imperialen Energiewaffe, abgesehen von den großen Klauen und der Aufschrift 'Grillmek war hia!', die vermutlich vom Erschaffer stammt.“<br/> – Lehrvortragsabschrift, Grigomen „Ork-Liebhaber“ Delr, Freihändler und Hobbyxenologist"/>
@@ -1108,6 +1123,9 @@
 	<entry name="Tyranids/GraspingTail" value="Greifschwanz"/>
 	<entry name="Tyranids/GraspingTailDescription" value="Verringert die Anzahl der Angriffe der feindlichen Zieleinheit."/>
 	<entry name="Tyranids/GraspingTailFlavor" value="Der Malantroph ist auf dem Schlachtfeld ein schwieriger Gegner. Sein aaliger Körper ist schwer zu treffen, mit seinem Schwanz kann er die Waffen des Gegners außer Gefecht setzen und seine hochgiftigen Fresstentakel verursachen unerträgliche Schmerzen. Gelingt es dem Malantrophen, den Gegner mit seinen Tentakeln zu lähmen, wird er sein Opfer bei lebendigem Leibe absorbieren, um an sein frisches Genmaterial zu gelangen."/>
+	<entry name="Tyranids/HarpySporeMine" value="<string name='Actions/Tyranids/SporeMine'/>"/>
+	<entry name="Tyranids/HarpySporeMineDescription" value="Die Einheit erschafft Sporenminen, wobei eine gemeinsame Abklingzeit mit Sporenminenzysten besteht."/>
+	<entry name="Tyranids/HarpySporeMineFlavor" value="<string name='Actions/Tyranids/SporeMineFlavor'/>"/>
 	<entry name="Tyranids/HiveCommander" value="Schwarmführer"/>
 	<entry name="Tyranids/HiveCommanderDescription" value="Der Schwarmtyrant erhöht den Schaden und die Schadensreduktion nicht-feindlicher Tyranideneinheiten in der Nähe."/>
 	<entry name="Tyranids/HiveCommanderFlavor" value="„Ein neuer Tyrant stürzte sich ins Getümmel und innerhalb eines Augenblicks veränderte sich der Charakter des Schwarms. Der gefräßige Berserker-Kampfrausch, der die Tyraniden bis zum Äußersten getrieben hatte, war plötzlich verschwunden, als hätte es ihn nie gegeben. An seine Stelle trat jedoch etwas Gerisseneres und Besorgniserregenderes. Und von dem Moment an wusste ich, dass die Schlacht verloren war.“<br/> – Sergeant Torias Telion, 10. Kompanie der Ultramarines"/>
@@ -1137,6 +1155,9 @@
 	<entry name="Tyranids/PsychicOverloadFlavor" value="Der Psioniker stößt Ranken psionischer Energie in das Gehirn des Ziels und lässt es explodieren!"/>
 	<entry name="Tyranids/PsychicScream" value="<string name='Weapons/PsychicScream'/>"/>
 	<entry name="Tyranids/PsychicScreamFlavor" value="<string name='Weapons/PsychicScreamFlavor'/>"/>
+	<entry name="Tyranids/PsychologicalSabotage" value="Psychologische Sabotage"/>
+	<entry name="Tyranids/PsychologicalSabotageDescription" value="Die Genauigkeit von angrenzenden feindlichen Einheiten mit gebrochener Moral ist verringert. Angrenzende feindliche Einheiten erleiden mehr Schaden durch Einheiten der Tyraniden."/>
+	<entry name="Tyranids/PsychologicalSabotageFlavor" value="Das von einem Neuroliktor erzeugte Neuralstörfeld löst selbst bei den abgebrühtesten Gegnern atavistische Angstreaktionen aus. Wer sich dann von seiner Angst vereinnahmen lässt, wird für die Organismen des Schwarmbewusstseins zur leichten Beute."/>
 	<entry name="Tyranids/RapaciousHunger" value="Rasender Hunger"/>
 	<entry name="Tyranids/RapaciousHungerDescription" value="Erhöht die Anzahl der Angriffe des Haruspex."/>
 	<entry name="Tyranids/RapaciousHungerFlavor" value="Wer den rasenden, unersättlichen Hunger eines Haruspex miterlebt, wird sich schnell bewusst, dass das letzte Stündlein geschlagen hat. Das mag einerseits an dem riesigen Maul in der Größe eines Jetbikes liegen, aber auch an etwas anderem: Kreaturen wie diese kommen für gewöhnlich in der letzten Phase einer planetaren Invasion zum Einsatz. Wer einen Haruspex zu Gesicht bekommt, weiß also, dass der Planet mit großer Wahrscheinlichkeit dem Untergang geweiht ist."/>

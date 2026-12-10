@@ -15,6 +15,8 @@
 	<entry name="Audio/MasterVolumeHint" value="Регулировка общего уровня громкости."/>
 	<entry name="Audio/MusicVolume" value="Громкость музыки"/>
 	<entry name="Audio/MusicVolumeHint" value="Регулировка громкости музыки."/>
+	<entry name="Audio/MuteInBackground" value="Заглушать в фоновом режиме"/>
+	<entry name="Audio/MuteInBackgroundHint" value="Отключать весь звук, когда окно игры свёрнуто или не в фокусе."/>
 	<entry name="Audio/OutputDevice" value="Устройство вывода"/>
 	<entry name="Audio/OutputDeviceHint" value=""/>
 	<entry name="Audio/VoiceVolume" value="Громкость голоса"/>
@@ -32,12 +34,19 @@
 	<entry name="Controls/Cargo8" value="Груз 9"/>
 	<entry name="Controls/Cargo9" value="Груз 10"/>
 	<entry name="Controls/Chat" value="Чат"/>
+	<entry name="Controls/DismantleBuilding" value="Снести здание"/>
 	<entry name="Controls/ForceEndTurn" value="Действия на конец хода"/>
+	<entry name="Controls/LobbyAdvancedParameters" value="Показать расширенные настройки игрового лобби"/>
+	<entry name="Controls/LobbyBasicParameters" value="Показать основные настройки игрового лобби"/>
+	<entry name="Controls/LobbyChat" value="Показать чат игрового лобби"/>
+	<entry name="Controls/LobbyDensityParameters" value="Показать настройки плотности игрового лобби"/>
+	<entry name="Controls/LobbyDLC" value="Показать DLC игрового лобби"/>
 	<entry name="Controls/MarkTile" value="Маркировка плитки"/>
 	<entry name="Controls/NextMusicTrack" value="Следующий музыкальный трек"/>
 	<entry name="Controls/NextTask" value="Следующая задача"/>
 	<entry name="Controls/OK" value="OK"/>
 	<entry name="Controls/OpenCompendiumScreen" value="Открыть окно справочника"/>
+	<entry name="Controls/OpenNotificationsScreen" value="Открыть экран уведомлений"/>
 	<entry name="Controls/OpenQuestsScreen" value="Открыть окно Квестов"/>
 	<entry name="Controls/OpenResearchScreen" value="Открыть окно исследований"/>
 	<entry name="Controls/PlayerAction0" value="Действие игрока 1"/>
@@ -63,6 +72,7 @@
 	<entry name="Controls/ScrollUp" value="Прокрутка вверх"/>
 	<entry name="Controls/SelectNext" value="Выбор следующего"/>
 	<entry name="Controls/SelectPrevious" value="Выбор предыдущего"/>
+	<entry name="Controls/ToggleBuilding" value="Вкл./выкл. питание здания"/>
 	<entry name="Controls/ToggleDebugPanel" value="Переключить в панель отладки"/>
 	<entry name="Controls/ToggleDisplayMode" value="Переключить режим экрана"/>
 	<entry name="Controls/ToggleFPSDisplay" value="Переключить для показа FPS"/>
@@ -104,6 +114,11 @@
 	<entry name="General/AnimationSpeedHint" value=""/>
 	<entry name="General/AutoCycleUnits" value="Автоцикл подразделений"/>
 	<entry name="General/AutoCycleUnitsHint" value="Автоматический цикл для перехода к следующему подразделению."/>
+	<entry name="General/AutoSave" value="Автосохранение"/>
+	<entry name="General/AutoSave0" value="Нет"/>
+	<entry name="General/AutoSave1" value="Каждый ход"/>
+	<entry name="General/AutoSaveHint" value="Определяет частоту автоматического сохранения игры."/>
+	<entry name="General/AutoSaveTurns" value="Каждые %1% х."/>
 	<entry name="General/AutoSendReports" value="Отправка статистики использования и отчетов о сбоях"/>
 	<entry name="General/AutoSendReportsHint" value="Автоматически отправлять статистику игры и отчеты о сбоях в Proxy Studios, чтобы помочь улучшить функциональность игры, стабильность и производительность.&lt;br/&gt;&lt;br/&gt;&lt;style color='GUI/Yellow'/&gt;Мы высоко ценим конфиденциальность. Мы стараемся собирать только те данные, которые помогают улучшить игру для всех. Собираемые данные включают анонимные данные взаимодействия игрока с игрой (например, количество попыток и сбоев сетевого подключения, типы запущенных игр, используемые функции, нажатые кнопки и время игры), а также обезличенную техническую информацию (например, версию и язык игры, конфигурацию операционной системы и аппаратного обеспечения, а также основные сведения о сбоях и ошибках). Данные обрабатываются с искренним стремлением предоставить всем качественный, надёжный продукт. Данные хранятся до 1 года и никогда не передаются третьим лицам."/>
 	<entry name="General/Language" value="Язык"/>
@@ -136,6 +151,8 @@
 	<entry name="Video" value="Видео"/>
 	<entry name="Video/AnisotropicFiltering" value="Анизотропная фильтрация"/>
 	<entry name="Video/AnisotropicFilteringHint" value=""/>
+	<entry name="Video/AntiAliasing" value="Сглаживание"/>
+	<entry name="Video/AntiAliasingHint" value="Снижает зубчатость краёв с помощью FXAA или более качественного SMAA. Более высокое качество сглаживания может снизить производительность."/>
 	<entry name="Video/Brightness" value="Яркость"/>
 	<entry name="Video/BrightnessHint" value=""/>
 	<entry name="Video/CloudShadows" value="Тени облаков"/>
@@ -150,15 +167,14 @@
 	<entry name="Video/DeviceHint" value=""/>
 	<entry name="Video/DisplayMode" value="Режим экрана"/>
 	<entry name="Video/DisplayMode0" value="Полноэкранный"/>
-	<entry name="Video/DisplayMode1" value="Оконный"/>
-	<entry name="Video/DisplayMode2" value="Оконный без рамки"/>
+	<entry name="Video/DisplayMode1" value="Полноэкранный (без рамки)"/>
+	<entry name="Video/DisplayMode2" value="Оконный"/>
+	<entry name="Video/DisplayMode3" value="Оконный без рамки"/>
 	<entry name="Video/DisplayModeHint" value="Позволяет изменять режим отображения игры. Оконный режимы может привести к снижению производительности.&lt;br/&gt;&lt;br/&gt;&lt;style color='GUI/Yellow'/&gt;Оконный режим может работать лучше для записи в родном разрешении."/>
 	<entry name="Video/FixedTimeOfDay" value="Зафиксировать время суток"/>
 	<entry name="Video/FixedTimeOfDayHint" value=""/>
 	<entry name="Video/FixedTimeOfDayAt" value="Зафиксировать время суток на"/>
 	<entry name="Video/FixedTimeOfDayAtHint" value=""/>
-	<entry name="Video/FXAA" value="Сглаживание"/>
-	<entry name="Video/FXAAHint" value="Сглаживает края изображений с помощью FXAA, что может снизить производительность. Зависит от вычислительной мощности вашей видеокарты."/>
 	<entry name="Video/Gamma" value="Гамма"/>
 	<entry name="Video/GammaHint" value=""/>
 	<entry name="Video/GUIScale" value="Масштаб интерфейса"/>

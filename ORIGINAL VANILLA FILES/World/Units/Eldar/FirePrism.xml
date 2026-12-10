@@ -7,8 +7,12 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				position="0 0 16"
+				portraitFocusHeightModifier="0"
+				portraitZoomModifier="0.8"
 				scale="0.9 0.9 0.9"
-				explosionsBone="BloodBone"/>
+				explosionsBone="BloodBone">
+			<portraitIdleZoom animation="Units/Eldar/FirePrismIdle1" modifier="0.74"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="PrismCannonLance" slotName="PrismCannonLance">

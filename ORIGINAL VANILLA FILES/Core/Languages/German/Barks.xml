@@ -797,7 +797,6 @@
 	<entry name="AstraMilitarum/TechpriestEnginseer:VictoryCount" value="1"/>
 	<entry name="AstraMilitarum/TechpriestEnginseer:WireWeed#0" value="Stahlkraut ist so schön anzusehen. Wir müssen das reproduzieren."/>
 	<entry name="AstraMilitarum/TechpriestEnginseer:WireWeedCount" value="1"/>
-	<entry name="AstraMilitarum/TempestusScion" value="AstraMilitarum/Guardsman"/>
 	<entry name="AstraMilitarum/Thunderbolt:AlliedFaction:SpaceMarines#0" value="Da unten glänzt etwas!"/>
 	<entry name="AstraMilitarum/Thunderbolt:AlliedFaction:SpaceMarinesCount" value="1"/>
 	<entry name="AstraMilitarum/Thunderbolt:AlliedUnit:AstraMilitarum/MarauderBomber#0" value="Wir von der fliegenden Zunft müssen zusammenhalten!"/>
@@ -1120,8 +1119,8 @@
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/EnslaverCount" value="1"/>
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KastelanRobot#0" value="Ahmen uns die Menschen etwa nach? Armselige Kopien…"/>
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KastelanRobotCount" value="1"/>
-	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkulls#0" value="1"/>
-	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkullsCount" value="Sensoren-Fehlfunktion! Unbekannt… unbekannt… unbekannt…"/>
+	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkulls#0" value="Sensoren-Fehlfunktion! Unbekannt… unbekannt… unbekannt…"/>
+	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkullsCount" value="1"/>
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/Psychneuein#0" value="Megafauna… Lediglich für organische Spezies eine Bedrohung."/>
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/PsychneueinCount" value="1"/>
 	<entry name="Necrons/Warrior:Hurt#0" value="Der Schaden ist höher als erwartet… Rückholprotokolle?"/>
@@ -4030,26 +4029,26 @@
 	<entry name="AdeptusMechanicus/ArmigerHelverin:ShakenCount" value="1"/>
 	<entry name="AdeptusMechanicus/ArmigerHelverin:Victory#0" value="Das, was man von einem Ritter erwartet."/>
 	<entry name="AdeptusMechanicus/ArmigerHelverin:VictoryCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Attack#0" value="Für Großvater Nurgle!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Attack#1" value="Wir verbreiten Seuchen…"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Attack#2" value="Die Pocken sollen euch holen!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Attack#3" value="Wir bringen Geschenke…"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:AttackCount" value="4"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Broken#0" value="Schwächlinge! Wie könnt ihr es wagen?!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:BrokenCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Hurt#0" value="Unsere Leiber sind empfindungslos."/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:HurtCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Idle#0" value="Wir sind ein Quell tödlicher Freuden."/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Idle#1" value="Herold Typhus hat uns gesegnet."/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Idle#2" value="Ich erinnere mich an… den Kreuzer Eisenstein…"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Idle#3" value="Eiter und Ruhm!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:IdleCount" value="4"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Shaken#0" value="Eiternde Wucherungen sind aufgeplatzt, oh!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:ShakenCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Victory#0" value="Großvater, nimm diese Seele als unser Geschenk an!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:VictoryCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:EnemyFaction:SpaceMarines#0" value=""/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:EnemyFaction:SpaceMarinesCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Attack#0" value="Für Großvater Nurgle!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Attack#1" value="Wir verbreiten Seuchen…"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Attack#2" value="Die Pocken sollen euch holen!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Attack#3" value="Wir bringen Geschenke…"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:AttackCount" value="4"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Broken#0" value="Schwächlinge! Wie könnt ihr es wagen?!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:BrokenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Hurt#0" value="Unsere Leiber sind empfindungslos."/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:HurtCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Idle#0" value="Wir sind ein Quell tödlicher Freuden."/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Idle#1" value="Herold Typhus hat uns gesegnet."/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Idle#2" value="Ich erinnere mich an… den Kreuzer Eisenstein…"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Idle#3" value="Eiter und Ruhm!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:IdleCount" value="4"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Shaken#0" value="Eiternde Wucherungen sind aufgeplatzt, oh!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:ShakenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Victory#0" value="Großvater, nimm diese Seele als unser Geschenk an!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:VictoryCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:EnemyFaction:SpaceMarines#0" value=""/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:EnemyFaction:SpaceMarinesCount" value="1"/>
 	<entry name="SistersOfBattle/Seraphim" value="SistersOfBattle/Zephyrim"/>
 	<entry name="Tau/KrootoxRider" value="Neutral/KrootoxRampager"/>
 	<entry name="Tau/KrootoxRampager:Attack#0" value="Fresst sie! Fresst sie alle!"/>
@@ -4157,7 +4156,7 @@
 	<entry name="SistersOfBattle/CelestianInsidiant:BrokenCount" value="1"/>
 	<entry name="SistersOfBattle/CelestianInsidiant:Hurt#0" value="Allen Gefahren zum Trotz bleibe ich standhaft."/>
 	<entry name="SistersOfBattle/CelestianInsidiant:HurtCount" value="1"/>
-	<entry name="SistersOfBattle/CelestianInsidiant:Idle#0" value="Ich bin das Ritual der Auslöschung!"/>
+	<entry name="SistersOfBattle/CelestianInsidiant:Idle#0" value="Das Ritual der Auslöschung möge beginnen!"/>
 	<entry name="SistersOfBattle/CelestianInsidiant:Idle#1" value="Macht aus Intoleranz eine Tugend!"/>
 	<entry name="SistersOfBattle/CelestianInsidiant:Idle#2" value="Unsanktionierte Psioniker müssen eliminiert werden."/>
 	<entry name="SistersOfBattle/CelestianInsidiant:Idle#3" value="Verratet die Ketzer. Rettet euch!"/>
@@ -4166,7 +4165,87 @@
 	<entry name="SistersOfBattle/CelestianInsidiant:ShakenCount" value="1"/>
 	<entry name="SistersOfBattle/CelestianInsidiant:Victory#0" value="In die Hölle, Häretiker!"/>
 	<entry name="SistersOfBattle/CelestianInsidiant:VictoryCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#0" value="Versucht nur zu fliehen!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#1" value="Wir schneiden euch die Herzen raus!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#2" value="Flieht, Schwächlinge, flieht!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#3" value="Wir werden diese Welt in Schutt und Asche legen!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:AttackCount" value="4"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Broken#0" value="Bezwungen und übel zugerichtet!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:BrokenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Hurt#0" value="Ich lebe, ich sterbe."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:HurtCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#0" value="Wir lassen die Motoren laufen!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#1" value="Wer hofft, irrt."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#2" value="Verdammt sei dieser Planet!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#3" value="Ich werde ihr Blut vergießen!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:IdleCount" value="4"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Shaken#0" value="Weiterfahren! Schneller!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:ShakenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Victory#0" value="Seht her, ihr lachenden Götter!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:VictoryCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Attack#0" value="Deine Schuld macht dich zum Ziel."/>
+	<entry name="Eldar/SwoopingHawk:Attack#1" value="Wir vollstrecken das Urteil!"/>
+	<entry name="Eldar/SwoopingHawk:Attack#2" value="Wir folgen Baharroths Ruf!"/>
+	<entry name="Eldar/SwoopingHawk:Attack#3" value="Wir greifen an."/>
+	<entry name="Eldar/SwoopingHawk:AttackCount" value="4"/>
+	<entry name="Eldar/SwoopingHawk:Broken#0" value="In Wolken verborgen!"/>
+	<entry name="Eldar/SwoopingHawk:BrokenCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Hurt#0" value="Wir trauern um sie."/>
+	<entry name="Eldar/SwoopingHawk:HurtCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Idle#0" value="Wisst ihr noch, die Sternschnuppen vor langer Zeit…"/>
+	<entry name="Eldar/SwoopingHawk:Idle#1" value="… der Raubvogelthron."/>
+	<entry name="Eldar/SwoopingHawk:Idle#2" value="Wir warten darauf hinabzusteigen."/>
+	<entry name="Eldar/SwoopingHawk:Idle#3" value="Mit gefalteten Flügeln harren wir der Dinge."/>
+	<entry name="Eldar/SwoopingHawk:IdleCount" value="4"/>
+	<entry name="Eldar/SwoopingHawk:Shaken#0" value="Ist unsere Zeit gekommen?"/>
+	<entry name="Eldar/SwoopingHawk:ShakenCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Victory#0" value="Jetzt sind sie Aas."/>
+	<entry name="Eldar/SwoopingHawk:VictoryCount" value="1"/>
+	<entry name="Orks/Stompa:Attack#0" value="WAAAGH!"/>
+	<entry name="Orks/Stompa:Attack#1" value="WIR SCHLAG'N ZU!"/>
+	<entry name="Orks/Stompa:Attack#2" value="DAKKA-DAKKA!"/>
+	<entry name="Orks/Stompa:Attack#3" value="GORK HAT'S AUF EUCH ABGESEH'N!"/>
+	<entry name="Orks/Stompa:AttackCount" value="4"/>
+	<entry name="Orks/Stompa:Broken#0" value="Wir beweg'n uns ja gar nich' mehr!"/>
+	<entry name="Orks/Stompa:BrokenCount" value="1"/>
+	<entry name="Orks/Stompa:EnemyUnit:AdeptusMechanicus/KnightDestrier#0" value="Ein großa Blechkopp! Das wird 'n guta Mosch, Jungz!"/>
+	<entry name="Orks/Stompa:EnemyUnit:AdeptusMechanicus/KnightDestrierCount" value="1"/>
+	<entry name="Orks/Stompa:EnemyUnit:SistersOfBattle/CerastusKnightLancer#0" value="Ein großa Blechkopp! Das wird 'n guta Mosch, Jungz!"/>
+	<entry name="Orks/Stompa:EnemyUnit:SistersOfBattle/CerastusKnightLancerCount" value="1"/>
+	<entry name="Orks/Stompa:Hurt#0" value="Gehöat das Loch da hin?"/>
+	<entry name="Orks/Stompa:HurtCount" value="1"/>
+	<entry name="Orks/Stompa:Idle#0" value="Wann geht's los?"/>
+	<entry name="Orks/Stompa:Idle#1" value="Füa den Ruhm von Mork!"/>
+	<entry name="Orks/Stompa:Idle#2" value="Hmm. Wir brauch'n mehr Wummän!"/>
+	<entry name="Orks/Stompa:Idle#3" value="Nix zum Zadeppan? Laaaangweilig!"/>
+	<entry name="Orks/Stompa:IdleCount" value="4"/>
+	<entry name="Orks/Stompa:Shaken#0" value="VERSUCH'S NUR!"/>
+	<entry name="Orks/Stompa:ShakenCount" value="1"/>
+	<entry name="Orks/Stompa:Victory#0" value="WAAAAAAGH!"/>
+	<entry name="Orks/Stompa:VictoryCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#0" value="Ein Opfer für den Imperator!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#1" value="Blut für den… Imperator."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#2" value="Euer Glaube wird auf die Probe gestellt!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#3" value="Gesalbte Klingen!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:AttackCount" value="4"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Broken#0" value="Wir sind verloren!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:BrokenCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Hurt#0" value="Gut. Mehr Blut für meinen Lord."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:HurtCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#0" value="Ich will zur Märtyrerin werden!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#1" value="Ich muss exerzieren."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#2" value="Mit dem Segen der Inquisition."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#3" value="Bitte weihe diese Klinge."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:IdleCount" value="4"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Shaken#0" value="Er ist ein Gott! Ja, das ist er!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:ShakenCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Victory#0" value="Dieser Tote ist für Euch, Herr."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:VictoryCount" value="1"/>
+	<entry name="AdeptusMechanicus/KnightDestrier" value="SistersOfBattle/CerastusKnightLancer"/>
 	<entry name="AstraMilitarum/ArmoredSentinel" value="AstraMilitarum/ScoutSentinel"/>
+	<entry name="AstraMilitarum/TempestusAquilon" value="AstraMilitarum/TempestusScion"/>
+	<entry name="Necrons/OphydianDestroyer" value="Necrons/HeavyDestroyer"/>
 	<entry name="Necrons/SeraptekHeavyConstruct" value="Necrons/CanoptekScarab"/>
 	<entry name="Tyranids/Harpy" value="Tyranids/Carnifex"/>
+	<entry name="Tyranids/Neurolictor" value="Tyranids/Carnifex"/>
 </language>

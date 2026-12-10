@@ -3,6 +3,8 @@
 	<model>
 		<unit mesh="Units/Tyranids/Genestealer"
 				material="Units/Tyranids/Genestealer"
+				portraitFocusHeightModifier="-10"
+				portraitZoomModifier="0.71"
 				scale="0.8 0.8 0.8"
 				idleAnimation="Units/Tyranids/GenestealerIdle"
 				idleAnimationCount="3"

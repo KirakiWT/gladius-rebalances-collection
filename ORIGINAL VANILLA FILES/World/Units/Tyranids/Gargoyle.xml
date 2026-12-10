@@ -3,13 +3,18 @@
 	<model>
 		<unit mesh="Units/Tyranids/Gargoyle"
 				material="Units/Tyranids/Gargoyle"
+				portraitFocusHeightModifier="0"
+				portraitZoomModifier="0.7"
 				scale="1.2 1.2 1.2"
 				idleAnimation="Units/Tyranids/GargoyleIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
 				position="0 0 48"
 				normalWeight="0.0"
-				bloodBone="BloodBone"/>
+				bloodBone="BloodBone">
+			<portraitIdleZoom animation="Units/Tyranids/GargoyleIdle1" modifier="0.56"/>
+			<portraitIdleZoom animation="Units/Tyranids/GargoyleIdle2" modifier="0.42"/>
+		</unit>
 	</model>
 	<group size="8" rowSize="4" memberDeltaX="80" memberDeltaY="60"/>
 	<weapons>

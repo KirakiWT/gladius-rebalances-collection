@@ -9,6 +9,7 @@
 	<entry name="AddPlayerHint" value="Добавить игрока."/>
 	<entry name="AdditionalContentAvailable" value="Доступен дополнительный контент"/>
 	<entry name="Advanced" value="Расширенные"/>
+	<entry name="AdvancedParametersHint" value="Расширенные настройки [&lt;control name='Controls/LobbyAdvancedParameters'/&gt;]"/>
 	<entry name="AdeptusMechanicusPlayerPowers" value="Слава Богу машин"/>
 	<entry name="Agree" value="Согласие"/>
 	<entry name="AgreeTermsAndConditionsHint" value="Я прочитал и согласен с условиями."/>
@@ -19,16 +20,19 @@
 	<entry name="AvailableNow" value="Доступно сейчас"/>
 	<entry name="Back" value="Назад"/>
 	<entry name="Basic" value="Базовые"/>
+	<entry name="BasicParametersHint" value="Основные настройки [&lt;control name='Controls/LobbyBasicParameters'/&gt;]"/>
 	<entry name="Battle" value="Битва"/>
-	<entry name="BindingHint" value="[Левая кнопка мыши], чтобы изменить привязку.&lt;br/&gt;&lt;style color='GUI/Yellow'/&gt;[Средняя кнопка мыши], чтобы добавить новую привязку.&lt;br/&gt;&lt;style color='GUI/Red'/&gt;[Правая кнопка мыши], чтобы удалить привязку."/>
+	<entry name="BindingHint" value="[ЛКМ] — изменить назначение.&lt;br/&gt;&lt;style color='GUI/Yellow'/&gt;[СКМ] — добавить новое назначение.&lt;br/&gt;&lt;style color='GUI/Red'/&gt;[ПКМ] — убрать назначение."/>
 	<entry name="Buildings" value="Здания"/>
 	<entry name="BuildingsConstructed" value="Построенные здания"/>
+	<entry name="BuildingSlotHint" value="[&lt;control name='Controls/ToggleBuilding'/&gt;] — включить/выключить питание.&lt;br/&gt;[&lt;control name='Controls/DismantleBuilding'/&gt;] — снести."/>
 	<entry name="CannotDisembarkThisTurn" value="Нельзя выгрузить на этом ходу."/>
 	<entry name="Cancel" value="Отмена"/>
 	<entry name="Cargo" value="Груз"/>
 	<entry name="Charges" value="Заряды"/>
 	<entry name="Charging" value="Зарядка"/>
 	<entry name="Chat" value="Чат"/>
+	<entry name="ChatHint" value="Чат [&lt;control name='Controls/LobbyChat'/&gt;]"/>
 	<entry name="ChooseResearch" value="Выбор исследования"/>
 	<entry name="ChooseResearchHint" value="Выбор цели исследования [&lt;control name='Controls/NextTask'/&gt;]."/>
 	<entry name="CityResources" value="Городские ресурсы"/>
@@ -38,6 +42,7 @@
 	<entry name="Community" value="Сообщество"/>
 	<entry name="Compendium" value="Справочник"/>
 	<entry name="CompendiumFlavor" value="Справочник хранит много полезной информации об игре. Здесь вы можете прочитать о фракциях, зданиях, подразделениях, перечитать советы и многое другое."/>
+	<entry name="CompendiumHint" value="&lt;style name='Heading'/&gt;&lt;string name='GUI/Compendium'/&gt; [&lt;control name='Controls/OpenCompendiumScreen'/&gt;]&lt;br/&gt;&lt;style name='Default'/&gt;Просмотреть информацию о фракциях, подразделениях, зданиях и прочем."/>
 	<entry name="Connect" value="Соединение"/>
 	<entry name="ConnectEpicAccount" value="Соединение с учетной записью Epic"/>
 	<entry name="ConsumesAction" value="&lt;icon height='20' texture='Icons/Attributes/Actions'/&gt; &lt;style color='GUI/Yellow'/&gt;Потребляет действие&lt;style color='Default'/&gt;"/>
@@ -47,11 +52,12 @@
 	<entry name="Copy" value="Копировать"/>
 	<entry name="CopyInviteCode" value="Копировать код приглашения"/>
 	<entry name="CopyInviteCodeHint" value="Копировать код приглашения, который можно передать другим игрокам для быстрого присоединения к этой игре.&lt;br/&gt;&lt;br/&gt;Учтите, что ваш публичный IP-адрес можно извлечь из этого кода."/>
-	<entry name="Cost" value="Цена"/>
+	<entry name="Cost" value="Стоимость"/>
 	<entry name="Create" value="Создать"/>
 	<entry name="Credits" value="О создателях"/>
 	<entry name="DLC" value="DLC"/>
-	<entry name="DLCNotEnabled" value="&lt;style color='GUI/Red'/&gt;%1% не доступен для этой игры. Включите его в расширенных настройках игрового лобби перед началом новой игры."/>
+	<entry name="DLCHint" value="DLC [&lt;control name='Controls/LobbyDLC'/&gt;]"/>
+	<entry name="DLCNotEnabled" value="&lt;style color='GUI/Red'/&gt;%1% не включено в этой игре. Включите его на вкладке DLC в лобби перед началом новой игры."/>
 	<entry name="DLCNotInstalled" value="&lt;style color='GUI/Red'/&gt;%1% не установлено."/>
 	<entry name="DamageDealt" value="Нанесенный урон"/>
 	<entry name="DamageTaken" value="Полученный урон"/>
@@ -59,14 +65,17 @@
 	<entry name="Default" value="По умолчанию"/>
 	<entry name="Defeated" value="Побежден"/>
 	<entry name="Delete" value="Удалить"/>
+	<entry name="Density" value="Плотность"/>
+	<entry name="DensityParametersHint" value="Настройки плотности [&lt;control name='Controls/LobbyDensityParameters'/&gt;]"/>
 	<entry name="Details" value="Подробные сведения"/>
 	<entry name="DirectConnect" value="Прямое соединение"/>
-	<entry name="DisableBuildingHint" value="Отключить здание этого типа, освободив рабочее население для других зданий."/>
+	<entry name="DisableBuildingHint" value="Отключить наименее производительное здание этого типа, освободив рабочее население для других зданий.&lt;br/&gt;&lt;br/&gt;Чтобы отключить определённое здание, взаимодействуйте со слотами для зданий на карте."/>
 	<entry name="DisableSimultaneousTurns" value="Отключить одновременные ходы"/>
 	<entry name="DisableTips" value="Отключить советы"/>
 	<entry name="DisableTipsHint" value="Не показывать всплывающие подсказки. Вы можете повторно включить их на панели настроек."/>
 	<entry name="DisconnectEpicAccount" value="Отсоединить учётную запись Epic"/>
 	<entry name="Disconnected" value="Отсоединено"/>
+	<entry name="DismantleBuildingHint" value="Снести наименее производительное здание этого типа.&lt;br/&gt;&lt;br/&gt;Чтобы снести определённое здание, взаимодействуйте со слотами для зданий на карте."/>
 	<entry name="DismissReports" value="Отклонить всё (%1%)"/>
 	<entry name="DragToChangeLoadOrder" value="Перетащите, чтобы изменить приоритет загрузки."/>
 	<entry name="DrukhariPlayerPowers" value="Тёмные дисциплины"/>
@@ -75,7 +84,7 @@
 	<entry name="EldarCityPowers" value="Путь Азуриана"/>
 	<entry name="EldarPlayerPowers" value="Контроль Паутины"/>
 	<entry name="Elite" value="Элита"/>
-	<entry name="EnableBuildingHint" value="Включить здание этого типа, назначив ему рабочее население."/>
+	<entry name="EnableBuildingHint" value="Включить наиболее производительное здание этого типа, назначив ему рабочее население.&lt;br/&gt;&lt;br/&gt;Чтобы включить определённое здание, взаимодействуйте со слотами для зданий на карте."/>
 	<entry name="EnableMod" value="Включить мод."/>
 	<entry name="EnableSimultaneousTurns" value="Включить одновременные ходы"/>
 	<entry name="EndTurn" value="Конец хода"/>
@@ -87,17 +96,17 @@
 	<entry name="ExecuteQueuedOrdersHint" value="Исполнить приказы, поставленные в очередь в предыдущий ход [&lt;control name='Controls/NextTask'/&gt;]."/>
 	<entry name="Extra" value="Особое"/>
 	<entry name="ForceEndTurnHint" value="Завершить ход [&lt;control name='Controls/ForceEndTurn'/&gt;]."/>
-	<entry name="ExitCity" value="Выход из города"/>
-	<entry name="ExitCityHint" value="Выход из экрана города [&lt;control name='Controls/NextTask'/&gt;]."/>
-	<entry name="ExitToMainMenu" value="Выйти в главное меню"/>
-	<entry name="ExitToDesktop" value="Выйти на рабочий стол"/>
+	<entry name="ExitCity" value="Выйти из города"/>
+	<entry name="ExitCityHint" value="Закрыть экран города [&lt;control name='Controls/NextTask'/&gt;]."/>
+	<entry name="ExitToMainMenu" value="В главное меню"/>
+	<entry name="ExitToDesktop" value="На рабочий стол"/>
 	<entry name="Explored" value="Исследовано"/>
 	<entry name="Factions" value="Фракции"/>
-	<entry name="Features" value="Особенности местности"/>
+	<entry name="Features" value="Особенности"/>
 	<entry name="FreeAction" value="&lt;icon height='20' texture='Icons/Attributes/Actions'/&gt; Свободное действие"/>
 	<entry name="Full" value="Полный"/>
-	<entry name="GameBrowser" value="Игровой браузер"/>
-	<entry name="GameLobby" value="Лобби игры"/>
+	<entry name="GameBrowser" value="Обзор игр"/>
+	<entry name="GameLobby" value="Игровое лобби"/>
 	<entry name="Games" value="Игры"/>
 	<entry name="Hint" value="&lt;style name='Title'/&gt;%1%%2%&lt;style name='Default'/&gt;&lt;br/&gt;%3%%4%%5%%6%%7%%8%&lt;style name='Italic'/&gt;%9%"/>
 	<entry name="HoldKeyForMeleeAttack" value="Удерж. Ctrl — максимальный урон."/>
@@ -111,23 +120,23 @@
 	<entry name="Installed" value="Установлено"/>
 	<entry name="IntroductionGame" value="Введение"/>
 	<entry name="IntroductionGameHint" value="Начать вводную игру за Космический Десант на самой лёгкой сложности."/>
-	<entry name="InvalidName" value="Неверное имя"/>
+	<entry name="InvalidName" value="Недопустимое имя."/>
 	<entry name="InviteEpicFriend" value="Пригласить друга из Epic"/>
 	<entry name="InviteSteamFriend" value="Пригласить друга из Steam"/>
-	<entry name="InviteSteamFriendHint" value="&lt;style color='GUI/Yellow'/&gt; Из Steam можно отправлять приглашение друзьям, только если настройки конфиденциальности вашего профиля (детали игры) не установлены на приватные."/>
+	<entry name="InviteSteamFriendHint" value="&lt;style color='GUI/Yellow'/&gt;Steam позволяет отправлять приглашения друзьям, только если вы не сделали игру частной в её настройках."/>
 	<entry name="InviteSteamFriendDisabledHint" value="Хост не использует версию Steam, или поиск игр в Steam недоступен."/>
-	<entry name="Invulnerable" value="Неуязвимый"/>
+	<entry name="Invulnerable" value="Неуязвимость"/>
 	<entry name="ItemShop" value="Магазин предметов"/>
 	<entry name="Items" value="Предметы"/>
 	<entry name="Join" value="Присоединиться"/>
 	<entry name="JoinDiscord" value="В Discord"/>
 	<entry name="JustOneMoreTurn" value="Подождите! Ещё... один... ход..."/>
 	<entry name="LevelHint" value="&lt;icon texture='GUI/Bullet'/&gt;%1%/%2% опыт&lt;br/&gt;&lt;icon texture='GUI/Bullet'/&gt;%3% значение опыта до смерти"/>
-	<entry name="LimitReached" value="Достигнут предел."/>
+	<entry name="LimitReached" value="Достигнут лимит."/>
 	<entry name="Load" value="Загрузить"/>
 	<entry name="LoadGame" value="Загрузить игру"/>
 	<entry name="MainMenu" value="Главное меню"/>
-	<entry name="MarkTileHint" value="&lt;style name='Heading'/&gt;Маркировка Плитки [&lt;control name='Controls/MarkTile'/&gt;]&lt;br/&gt;&lt;style name='Default'/&gt;Добавить или удалить маркер для союзников. Союзный ИИ будет стремиться перемещать свои отряды к маркерам."/>
+	<entry name="MarkTileHint" value="&lt;style name='Heading'/&gt;Пометить плитку [&lt;control name='Controls/MarkTile'/&gt;]&lt;br/&gt;&lt;style name='Default'/&gt;Разместить или удалить метку для союзников. Союзные ИИ склонны передвигать свои юниты ближе к меткам"/>
 	<entry name="MarksOfChaos" value="Знаки Хаоса"/>
 	<entry name="Max" value="макс."/>
 	<entry name="Menu" value="Меню"/>
@@ -136,19 +145,32 @@
 	<entry name="Minimap" value="Миникарта"/>
 	<entry name="Missing" value="?"/>
 	<entry name="Mixer" value="Микшер"/>
-	<entry name="ModDetailsHint" value="Открыть подробности мода"/>
-	<entry name="ModFolderHint" value="Открыть папку мода"/>
+	<entry name="ModDetailsHint" value="Открыть подробности мода."/>
+	<entry name="ModFolderHint" value="Открыть папку мода."/>
 	<entry name="Mods" value="Моды"/>
 	<entry name="More" value="Ещё"/>
 	<entry name="Multiplayer" value="Мультиплеер"/>
 	<entry name="Name" value="Имя"/>
 	<entry name="New" value="Новая"/>
 	<entry name="NewGame" value="Новая игра"/>
-	<entry name="NewGameHint" value="Выберите свою фракцию и настройте параметры мира."/>
+	<entry name="NewGameHint" value="Выбрать фракцию и изменить настройки мира."/>
 	<entry name="NewSavedGame" value="Новое сохранение"/>
 	<entry name="NoChargesRemaining" value="Зарядов не осталось."/>
 	<entry name="NoFreeItemSlots" value="Нет свободных слотов предметов."/>
-	<entry name="NoResearchSelected" value="Не выбрано исследование"/>
+	<entry name="NoResearchSelected" value="Исследование не выбрано"/>
+	<entry name="Notifications" value="Уведомления"/>
+	<entry name="NotificationsAll" value="Все"/>
+	<entry name="NotificationsCategory" value="Категория"/>
+	<entry name="NotificationsCities" value="Города"/>
+	<entry name="NotificationsCombat" value="Бой"/>
+	<entry name="NotificationsDiplomacy" value="Дипломатия"/>
+	<entry name="NotificationsEmpty" value="Нет подходящих уведомлений."/>
+	<entry name="NotificationsExploration" value="Разведка"/>
+	<entry name="NotificationsGoTo" value="Перейти к точке."/>
+	<entry name="NotificationsHint" value="&lt;style name='Heading'/&gt;&lt;string name='GUI/Notifications'/&gt; [&lt;control name='Controls/OpenNotificationsScreen'/&gt;]&lt;br/&gt;&lt;style name='Default'/&gt;Прочитать прошлые уведомления."/>
+	<entry name="NotificationsResearch" value="Исследования"/>
+	<entry name="NotificationsStory" value="Квесты"/>
+	<entry name="NotificationsTurn" value="Ход %1%"/>
 	<entry name="NoValidTargets" value="Нет доступных целей."/>
 	<entry name="NotEnoughResources" value="Недостаточно ресурсов."/>
 	<entry name="NotReady" value="Не готов"/>
@@ -156,17 +178,18 @@
 	<entry name="OK" value="OK"/>
 	<entry name="Objectives" value="Задачи"/>
 	<entry name="ObjectivesCompleted" value="Задачи выполнены"/>
+	<entry name="Off" value="Выкл."/>
 	<entry name="OnCooldown" value="Перезаряжается."/>
-	<entry name="OpenStore" value="Щёлкните, чтобы открыть магазин."/>
+	<entry name="OpenStore" value="ЛКМ — открыть магазин."/>
 	<entry name="Operations" value="Действия и тактика"/>
 	<entry name="Or" value="или"/>
-	<entry name="OrderCity" value="Действия в городах (%1%)"/>
-	<entry name="OrderCityHint" value="Выберите следующий город без производства [&lt;control name='Controls/NextTask'/&gt;]."/>
-	<entry name="OrderUnits" value="Приказ подразделению (%1%)"/>
-	<entry name="OrderUnitsHint" value="Выберите следующее подразделение [&lt;control name='Controls/NextTask'/&gt;]."/>
+	<entry name="OrderCity" value="Приказ городам (%1%)"/>
+	<entry name="OrderCityHint" value="Выбрать следующий бездействующий город [&lt;control name='Controls/NextTask'/&gt;]."/>
+	<entry name="OrderUnits" value="Приказ подразделениям (%1%)"/>
+	<entry name="OrderUnitsHint" value="Выбрать следующее бездействующее подразделение [&lt;control name='Controls/NextTask'/&gt;]."/>
 	<entry name="Overwrite" value="Перезаписать"/>
 	<entry name="PauseTurnTimer" value="Таймер паузы"/>
-	<entry name="Parameters" value="Параметры"/>
+	<entry name="Parameters" value="Настройки"/>
 	<entry name="Passive" value="Пассивный"/>
 	<entry name="PassiveAction" value="Пассивное действие"/>
 	<entry name="Paste" value="Вставить"/>
@@ -177,30 +200,32 @@
 	<entry name="Ping" value="Пинг"/>
 	<entry name="Play" value="Играть"/>
 	<entry name="Player" value="Игрок"/>
-	<entry name="PlayerXTurn" value="Ход: %1%"/>
+	<entry name="PlayerXTurn" value="Ходит %1%"/>
 	<entry name="Players" value="Игроки"/>
-	<entry name="PleaseWait" value="Пожалуйста, подождите..."/>
-	<entry name="PleaseWaitHint" value="Подождите других игроков."/>
+	<entry name="PleaseWait" value="Ожидайте..."/>
+	<entry name="PleaseWaitHint" value="Дождитесь других игроков."/>
 	<entry name="Quests" value="Квесты"/>
+	<entry name="QuestsHint" value="&lt;style name='Heading'/&gt;&lt;string name='GUI/Quests'/&gt; [&lt;control name='Controls/OpenQuestsScreen'/&gt;]&lt;br/&gt;&lt;style name='Default'/&gt;Просмотреть активные и завершённые квесты."/>
 	<entry name="QuickSelectFactionHint" value="Быстрый выбор фракции."/>
 	<entry name="Quit" value="Выход"/>
 	<entry name="RadiusTile" value="&lt;icon height='20' texture='Icons/Attributes/Radius'/&gt; Радиус в плитках: %1%"/>
 	<entry name="RadiusTiles" value="&lt;icon height='20' texture='Icons/Attributes/Radius'/&gt; Радиус в плитках: %1%"/>
-	<entry name="Random" value="Рандом"/>
-	<entry name="Randomize" value="Рандомно"/>
+	<entry name="Random" value="Случайный выбор"/>
+	<entry name="Randomize" value="Случайно"/>
 	<entry name="RangeSelf" value="&lt;icon height='20' texture='Icons/Attributes/Range'/&gt; Дальность: на себя"/>
 	<entry name="RangeTilesMax" value="&lt;icon height='20' texture='Icons/Attributes/Range'/&gt; Дальность в плитках: %1%"/>
 	<entry name="RangeTilesMinMax" value="&lt;icon height='20' texture='Icons/Attributes/Range'/&gt; Дальность в плитках: %1%—%2%"/>
 	<entry name="Ready" value="Готов"/>
 	<entry name="Refresh" value="Обновить"/>
 	<entry name="RemovePlayerHint" value="Удалить игрока."/>
-	<entry name="RenameHint" value="Переименовать."/>
-	<entry name="(Required)" value="(требуется %1%)"/>
+	<entry name="RenameHint" value="Можно переименовать."/>
+	<entry name="(Required)" value="(%1% требуется)"/>
 	<entry name="RequiredLevel" value="Требуемый уровень: %1%"/>
-	<entry name="Requires" value="Требует"/>
+	<entry name="Requires" value="Требуется"/>
 	<entry name="RequiresAction" value="&lt;icon height='20' texture='Icons/Attributes/Actions'/&gt; &lt;style color='GUI/Yellow'/&gt; Требуется действие&lt;style color='Default'/&gt;"/>
 	<entry name="RequiresMovement" value="&lt;icon height='20' texture='Icons/Attributes/Movement'/&gt; &lt;style color='GUI/Yellow'/&gt; Требуется передвижение&lt;style color='Default'/&gt;"/>
 	<entry name="Research" value="Исследования"/>
+	<entry name="ResearchHint" value="&lt;style name='Heading'/&gt;&lt;string name='GUI/Research'/&gt; [&lt;control name='Controls/OpenResearchScreen'/&gt;]&lt;br/&gt;&lt;style name='Default'/&gt;Просмотреть технологии и выбрать исследование."/>
 	<entry name="Resource" value="&lt;icon texture='GUI/Bullet'/&gt;%1%"/>
 	<entry name="ResourceAccumulated" value="&lt;icon texture='GUI/Bullet'/&gt;%1% накоплено"/>
 	<entry name="ResourceFromAdjacentBuildings" value=" &lt;icon texture='GUI/Bullet'/&gt;%1% от соседних зданий"/>
@@ -217,23 +242,24 @@
 	<entry name="ResourceFromUtopia" value=" &lt;icon texture='GUI/Bullet'/&gt;%1% от Утопии"/>
 	<entry name="ResourceLimit" value="&lt;icon texture='GUI/Bullet'/&gt;%1% от ограничений"/>
 	<entry name="ResourcePerTurn" value="&lt;icon texture='GUI/Bullet'/&gt;%1% за ход"/>
-	<entry name="ResourceShortageTitle" value="Недостаток ресурсов"/>
+	<entry name="ResourceShortageTitle" value="Нехватка ресурсов"/>
 	<entry name="ResourceShortage" value="&lt;icon texture='GUI/Bullet'/&gt;&lt;style color='GUI/Red'/&gt;%1%%%&lt;style color='Default'/&gt; %2% дефицит"/>
 	<entry name="ResourceTotal" value="&lt;icon texture='GUI/Bullet'/&gt;%1% всего"/>
 	<entry name="ResourcesAccumulated" value="Накопленные ресурсы"/>
-	<entry name="Restart" value="Рестарт"/>
-	<entry name="RestartScenario" value="Рестарт сценария"/>
-	<entry name="RestoreDefaults" value="Значения по умолчанию"/>
+	<entry name="Restart" value="Начать заново"/>
+	<entry name="RestartScenario" value="Начать сценарий заново"/>
+	<entry name="RestoreDefaults" value="Сбросить настройки"/>
 	<entry name="Rewards" value="Награды"/>
 	<entry name="RewardsReceived" value="Получены награды"/>
 	<entry name="SacredRites" value="Священнодействия"/>
 	<entry name="Save" value="Сохранить"/>
 	<entry name="SaveGame" value="Сохранить игру"/>
 	<entry name="Scenarios" value="Сценарии"/>
-	<entry name="Scores" value="Счет"/>
+	<entry name="Scores" value="Счёт"/>
+	<entry name="Search" value="Поиск"/>
 	<entry name="SelectCityHint" value="Выбрать город."/>
 	<entry name="SelectColorHint" value="Выбрать цвет."/>
-	<entry name="SelectDifficultyHint" value="Выбрать сложность."/>
+	<entry name="SelectDifficultyHint" value="Выбрать уровень сложности."/>
 	<entry name="SelectFaction" value="Выбрать фракцию"/>
 	<entry name="SelectFactionHint" value="Выбрать фракцию."/>
 	<entry name="SelectNextCityHint" value="Выбрать следующий город."/>
@@ -242,10 +268,10 @@
 	<entry name="SelectUnitHint" value="Выбрать подразделение."/>
 	<entry name="Settings" value="Настройки"/>
 	<entry name="SinglePlayer" value="Одиночная игра"/>
-	<entry name="SkipCity" value="К следующему городу (1/%1%)"/>
-	<entry name="SkipCityHint" value="Пропустить этот город [&lt;control name='Controls/NextTask'/&gt;].&lt;br/&gt;[&lt;control name='Controls/SelectNext'/&gt;]: выбрать следующий город без производства.&lt;br/&gt;[&lt;control name='Controls/SelectPrevious'/&gt;]: выбрать предыдущий город без производства."/>
-	<entry name="SkipUnit" value="Следующее подраздел. (1/%1%)"/>
-	<entry name="SkipUnitHint" value="Пропустить это подразделение [&lt;control name='Controls/NextTask'/&gt;].&lt;br/&gt;[&lt;control name='Controls/SelectNext'/&gt;]: выбрать следующее подразделение.&lt;br/&gt;[&lt;control name='Controls/SelectPrevious'/&gt;]: выбрать предыдущее подразделение."/>
+	<entry name="SkipCity" value="Пропустить город (1/%1%)"/>
+	<entry name="SkipCityHint" value="Пропустить этот город [&lt;control name='Controls/NextTask'/&gt;].&lt;br/&gt;[&lt;control name='Controls/SelectNext'/&gt;]: выбрать следующий бездействующий город.&lt;br/&gt;[&lt;control name='Controls/SelectPrevious'/&gt;]: выбрать предыдущий бездействующий город."/>
+	<entry name="SkipUnit" value="Пропустить подразделение (1/%1%)"/>
+	<entry name="SkipUnitHint" value="Пропустить это подразделение [&lt;control name='Controls/NextTask'/&gt;].&lt;br/&gt;[&lt;control name='Controls/SelectNext'/&gt;]: выбрать следующее бездействующее подразделение.&lt;br/&gt;[&lt;control name='Controls/SelectPrevious'/&gt;]: выбрать предыдущее бездействующее подразделение."/>
 	<entry name="Social" value="Соцсети"/>
 	<entry name="Spectating" value="Наблюдатель"/>
 	<entry name="Start" value="Начать"/>
@@ -253,11 +279,11 @@
 	<entry name="Steam" value="Steam"/>
 	<entry name="SteamWorkshop" value="Мастерская Steam"/>
 	<entry name="Subscribe" value="Подписаться"/>
-	<entry name="Surrender" value="Капитулировать"/>
+	<entry name="Surrender" value="Сдаться"/>
 	<entry name="TauPowers" value="Просветление и единство"/>
 	<entry name="Team" value="Команда"/>
-	<entry name="Team0" value="Нет команды"/>
-	<entry name="Team0Hint" value="Нет команды: играет в одиночку; а не частью альянса."/>
+	<entry name="Team0" value="Без команды"/>
+	<entry name="Team0Hint" value="Без команды: играет в одиночку, а не в союзе."/>
 	<entry name="Team1" value="Команда A"/>
 	<entry name="Team2" value="Команда B"/>
 	<entry name="Team3" value="Команда C"/>
@@ -266,38 +292,38 @@
 	<entry name="Team6" value="Команда F"/>
 	<entry name="Team7" value="Команда G"/>
 	<entry name="Team8" value="Команда H"/>
-	<entry name="Technology" value="Технологии"/>
-	<entry name="Tier" value="Уровень"/>
+	<entry name="Technology" value="Технология"/>
+	<entry name="Tier" value="Ранг"/>
 	<entry name="Tip" value="Совет"/>
 	<entry name="Tips" value="Советы"/>
 	<entry name="ToggleHotseatHint" value="Режим Hotseat."/>
-	<entry name="Total" value="Общий"/>
-	<entry name="Traits" value="Особенности подразделений"/>
+	<entry name="Total" value="Всего"/>
+	<entry name="Traits" value="Свойства"/>
 	<entry name="Turn" value="Ход"/>
 	<entry name="UnclaimedItems" value="Невостребованные предметы"/>
 	<entry name="Unexplored" value="Не исследовано"/>
 	<entry name="UnholyRites" value="Нечестивые обряды"/>
-	<entry name="Units" value="Подразделение"/>
-	<entry name="UnitsCreated" value="Создано подразделений"/>
-	<entry name="UnitsLost" value="Потеряно подразделений"/>
-	<entry name="UnitsKilled" value="Убито подразделений"/>
+	<entry name="Units" value="Подразделения"/>
+	<entry name="UnitsCreated" value="Созданные подразделения"/>
+	<entry name="UnitsLost" value="Потерянные подразделения"/>
+	<entry name="UnitsKilled" value="Убитые подразделения"/>
 	<entry name="UnitsKilledByPlayer" value="Вы убили: %2%"/>
 	<entry name="UnitsKilledOnGladius" value="%2% %1% убито на Гладиусе"/> <!-- E.g. "142 Tyranids killed on Gladius" -->
-	<entry name="UnpauseTurnTimer" value="Время без паузы"/>
-	<entry name="Unready" value="Не готов"/>
+	<entry name="UnpauseTurnTimer" value="Снять таймер с паузы"/>
+	<entry name="Unready" value="Отменить готовность"/>
 	<entry name="Upgrades" value="Улучшения"/>
-	<entry name="Upkeep" value="Содержание"/>
+	<entry name="Upkeep" value="Траты на содержание"/>
 	<entry name="UploadModHint" value="Загрузить мод."/>
 	<entry name="UserData" value="Данные пользователя"/>
-	<entry name="VS" value=":"/>
+	<entry name="VS" value="—"/>
 	<entry name="Version" value="Версия"/>
-	<entry name="VersionRevisionsDiffer" value="Версии игры отличаются друг от друга (локальная = %1%, серверная = %2%)."/>
+	<entry name="VersionRevisionsDiffer" value="Версии игры отличаются (локальная = %1%, сервер = %2%)."/>
 	<entry name="Victorious" value="Победа"/>
-	<entry name="WaaaghLevelHint" value="&lt;style name='Title'/&gt;Уровень Вааагх!&lt;style name='Default'/&gt;&lt;br/&gt;Каждый уровень Вааагх! увеличивает или уменьшает атаку подразделений Орков на 3%% (в пределах +/-30%%). Уровень Вааагх! рассчитывается из накопленного влияния и потребляемого подразделением влияния, и он обновляется в начале хода.&lt;br/&gt;&lt;br/&gt;&lt;icon texture='GUI/Bullet'/&gt;%1%/%2% (%3%%% атаку)&lt;br/&gt;&lt;br/&gt;&lt;style name='Italic'/&gt;&lt;string name='Traits/WaaaghFlavor'/&gt;"/>
+	<entry name="WaaaghLevelHint" value="&lt;style name='Title'/&gt;Уровень Вааагх!&lt;style name='Default'/&gt;&lt;br/&gt;Каждый уровень Вааагх! повышает или снижает атаки подразделений орков на 2%% (в пределах +/-20%%). Уровень Вааагх! рассчитывается из накопленного влияния и потребляемого подразделением влияния, и он обновляется в начале хода.&lt;br/&gt;&lt;br/&gt;&lt;icon texture='GUI/Bullet'/&gt;%1%/%2% (%3%%% атаки и лояльность)&lt;br/&gt;&lt;br/&gt;&lt;style name='Italic'/&gt;&lt;string name='Traits/WaaaghFlavor'/&gt;"/>
 	<entry name="Weapons" value="Оружие"/>
-	<entry name="WorldDataChecksumsDiffer" value="Данные мира отличаются (местные = %1%, сервер = %2%)."/>
+	<entry name="WorldDataChecksumsDiffer" value="Данные мира отличаются (локальные = %1%, сервер = %2%)."/>
 	<entry name="WorldSeedHint" value="Сид создания мира, щёлкните, чтобы скопировать."/>
-	<entry name="XTurns" value="%1% ходов"/>
+	<entry name="XTurns" value="%1% х."/>
 	<entry name="You" value="Вы"/>
 	<entry name="YourName" value="Ваше имя"/>
 </language>

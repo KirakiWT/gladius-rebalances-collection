@@ -3,6 +3,7 @@
 	<model>
 		<unit mesh="Units/Tyranids/Carnifex"
 				material="Units/Tyranids/Carnifex"
+				portraitZoomModifier="0.67"
 				scale="1.5 1.5 1.5"
 				idleAnimation="Units/Tyranids/CarnifexIdle"
 				idleAnimationCount="3"
@@ -184,7 +185,7 @@
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Regeneration" requiredUpgrade="Tyranids/Regeneration"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Smash"/>
 		<trait name="Tyranids/ToxinSacs" requiredUpgrade="Tyranids/ToxinSacs"/>
 		<trait name="Tyranids/VehiclesUpkeep" requiredUpgrade="Tyranids/VehiclesUpkeep"/>

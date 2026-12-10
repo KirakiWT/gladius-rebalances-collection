@@ -3,13 +3,16 @@
 	<model>
 		<unit mesh="Units/AstraMilitarum/Bullgryn"
 				material="Units/AstraMilitarum/Bullgryn"
+				portraitZoomModifier="0.7"
 				scale="1.5 1.5 1.5"
 				idleAnimation="Units/AstraMilitarum/BullgrynIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
 				bloodBone="ChestBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/AstraMilitarum/BullgrynIdle2" modifier="0.6"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="64" memberDeltaY="64"/>
 	<weapons>

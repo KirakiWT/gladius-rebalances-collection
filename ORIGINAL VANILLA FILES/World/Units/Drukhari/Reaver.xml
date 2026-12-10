@@ -6,11 +6,14 @@
 				idleAnimation="Units/Drukhari/ReaverIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
-				portraitZoomModifier="1.1"
+				portraitFocusHeightModifier="8"
+				portraitZoomModifier="0.77"
 				position="0 0 16"
 				scale="0.6 0.6 0.6"
 				bloodBone="Chest"
-				explosionsBone="Hull_Shake"/>
+				explosionsBone="Hull_Shake">
+			<portraitIdleZoom animation="Units/Drukhari/ReaverIdle1" modifier="0.6"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
 	<weapons>
@@ -221,7 +224,7 @@
 		<trait name="Drukhari/PowerFromPain"/>
 		<trait name="Drukhari/RaidersTactics"/>
 		<trait name="Drukhari/RaidersTacticsHealingRate" requiredUpgrade="Drukhari/RaidersTacticsHealingRate"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="VeryBulky"/>
 		<trait name="Drukhari/SoulHunger"/>
 	</traits>

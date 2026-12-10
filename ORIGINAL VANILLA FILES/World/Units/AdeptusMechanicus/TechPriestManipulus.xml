@@ -7,6 +7,8 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="21"
+				portraitZoomModifier="0.86"
 				scale="1 1 1"
 				bloodBone="Chest"
 				walker="1"/>
@@ -152,7 +154,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<hitpoints addMin="12" addMax="24"/>
+										<hitpoints addMin="8" addMax="24"/>
 									</effects>
 								</modifier>
 							</modifiers>

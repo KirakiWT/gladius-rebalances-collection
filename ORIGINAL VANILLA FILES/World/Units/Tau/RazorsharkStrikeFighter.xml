@@ -8,8 +8,12 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="1.0"
+				portraitFocusHeightModifier="-12"
+				portraitZoomModifier="0.76"
 				scale="1.2 1.2 1.2"
-				explosionsBone="Hull"/>
+				explosionsBone="Hull">
+			<portraitIdleZoom animation="Units/Tau/RazorsharkStrikeFighterIdle1" modifier="0.53"/>
+		</unit>
 	</model>	
 	<weapons>
 		<weapon name="QuadIonTurretStandard"

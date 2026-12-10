@@ -3,12 +3,16 @@
 	<model>
 		<unit mesh="Units/Neutral/LordOfSkulls"
 				material="Units/Neutral/LordOfSkulls"
+				portraitFocusHeightModifier="-26"
+				portraitZoomModifier="0.68"
 				scale="0.6 0.6 0.6"
 				idleAnimation="Units/Neutral/LordOfSkullsIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				explosionsBone="BloodBone"/>
+				explosionsBone="BloodBone">
+			<portraitIdleZoom animation="Units/Neutral/LordOfSkullsIdle1" modifier="0.64"/>
+		</unit>
 	</model>
 	<group size="1" rowSize="3" memberDeltaX="80" memberDeltaY="64"/>
 	<weapons>
@@ -148,7 +152,7 @@
 		<trait name="ItWillNotDie"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Rage"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<!-- <trait name="Smash"/> -->
 		<trait name="Strikedown"/>
 		<trait name="SuperHeavy"/>

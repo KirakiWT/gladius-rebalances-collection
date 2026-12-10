@@ -12,11 +12,15 @@
 			</effects>
 		</modifier>
 	</modifiers>
-	<onTraitRemovedModifiers>
-		<modifier>
-			<effects>
-				<removeUnit/>
-			</effects>
-		</modifier>
-	</onTraitRemovedModifiers>
+	<onTraitRemoved>
+		<area affects="Unit">
+			<modifiers>
+				<modifier>
+					<effects>
+						<removeUnit/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</area>
+	</onTraitRemoved>
 </trait>

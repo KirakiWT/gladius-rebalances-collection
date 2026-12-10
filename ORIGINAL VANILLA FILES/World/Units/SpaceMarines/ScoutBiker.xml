@@ -6,6 +6,8 @@
 				idleAnimation="Units/SpaceMarines/ScoutBikerIdle"
 				idleAnimationCount="4"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-4"
+				portraitZoomModifier="0.9"
 				scale="1.4 1.4 1.4"
 				bloodBone="Body"
 				explosionsBone="BikeFrame"
@@ -255,7 +257,7 @@
 		<trait name="Infiltrate"/>
 		<trait name="LastStand" requiredUpgrade="SpaceMarines/LastStand"/>
 		<trait name="LocatorBeacon" requiredUpgrade="SpaceMarines/LocatorBeacon"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="VeryBulky"/>
 	</traits>
 </unit>

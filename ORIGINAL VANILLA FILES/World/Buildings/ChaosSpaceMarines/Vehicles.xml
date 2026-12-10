@@ -34,6 +34,7 @@
 	</strategyModifiers>
 	<actions>
 		<produceUnit unit="ChaosSpaceMarines/ChaosRhino"/>
+		<produceUnit unit="ChaosSpaceMarines/ChaosBiker" requiredUpgrade="ChaosSpaceMarines/ChaosBiker"/>
 		<produceUnit unit="ChaosSpaceMarines/Helbrute" requiredUpgrade="ChaosSpaceMarines/Helbrute"/>
 		<produceUnit unit="ChaosSpaceMarines/Maulerfiend" requiredUpgrade="ChaosSpaceMarines/Maulerfiend"/>
 		<produceUnit unit="ChaosSpaceMarines/Forgefiend" requiredUpgrade="ChaosSpaceMarines/Forgefiend"/>

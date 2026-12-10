@@ -9,6 +9,7 @@
 	<entry name="AddPlayerHint" value="Spieler hinzufügen."/>
 	<entry name="AdditionalContentAvailable" value="Zusätzliche Inhalte erhältlich"/>
 	<entry name="Advanced" value="Erweitert"/>
+	<entry name="AdvancedParametersHint" value="Erweiterte Parameter [<control name='Controls/LobbyAdvancedParameters'/>]"/>
 	<entry name="AdeptusMechanicusPlayerPowers" value="Ruhm des Maschinengottes"/>
 	<entry name="Agree" value="Zustimmen"/>
 	<entry name="AgreeTermsAndConditionsHint" value="Ich habe die Nutzungsbedingungen gelesen und stimme ihnen zu."/>
@@ -19,16 +20,19 @@
 	<entry name="AvailableNow" value="Jetzt erhältlich"/>
 	<entry name="Back" value="Zurück"/>
 	<entry name="Basic" value="Allgemein"/>
+	<entry name="BasicParametersHint" value="Allgemeine Parameter [<control name='Controls/LobbyBasicParameters'/>]"/>
 	<entry name="Battle" value="Schlacht"/>
 	<entry name="BindingHint" value="[Linke Maustaste] zum Ändern der Tastenkombination.<br/><style color='GUI/Yellow'/>[Mittlere Maustaste] zum Hinzufügen einer neuen Tastenkombination.<br/><style color='GUI/Red'/>[Rechte Maustaste] zum Entfernen der Tastenkombination."/>
 	<entry name="Buildings" value="Gebäude"/>
 	<entry name="BuildingsConstructed" value="Gebäude errichtet"/>
+	<entry name="BuildingSlotHint" value="[<control name='Controls/ToggleBuilding'/>] zum Aktivieren/Deaktivieren<br/>[<control name='Controls/DismantleBuilding'/>] zum Abreißen"/>
 	<entry name="CannotDisembarkThisTurn" value="Kann in dieser Runde nicht ausgeladen werden."/>
 	<entry name="Cancel" value="Abbrechen"/>
 	<entry name="Cargo" value="Transport"/>
 	<entry name="Charges" value="Anzahl"/>
 	<entry name="Charging" value="Lädt auf"/>
 	<entry name="Chat" value="Chat"/>
+	<entry name="ChatHint" value="Chat [<control name='Controls/LobbyChat'/>]"/>
 	<entry name="ChooseResearch" value="Forschung auswählen"/>
 	<entry name="ChooseResearchHint" value="Forschungsschwerpunkt festlegen [<control name='Controls/NextTask'/>]."/>
 	<entry name="CityResources" value="Stadtressourcen"/>
@@ -38,6 +42,7 @@
 	<entry name="Community" value="Community"/>
 	<entry name="Compendium" value="Kompendium"/>
 	<entry name="CompendiumFlavor" value="Das Kompendium enthält eine Sammlung nützlicher Spielinformationen. Hier erfahren Sie mehr über die Fraktionen, Gebäude und Einheiten im Spiel, können sich die Spieltipps noch einmal zu Gemüte führen usw."/>
+	<entry name="CompendiumHint" value="<style name='Heading'/><string name='GUI/Compendium'/> [<control name='Controls/OpenCompendiumScreen'/>]<br/><style name='Default'/>Informationen über die Fraktionen, Einheiten, Gebäude und mehr."/>
 	<entry name="Connect" value="Verbinden"/>
 	<entry name="ConnectEpicAccount" value="Mit Epic-Konto verbinden"/>
 	<entry name="ConsumesAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>Verbraucht Aktionspunkte<style color='Default'/>"/>
@@ -51,7 +56,8 @@
 	<entry name="Create" value="Erstellen"/>
 	<entry name="Credits" value="Mitwirkende"/>
 	<entry name="DLC" value="DLC"/>
-	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>%1% für diese Partie nicht aktiviert. Aktivieren Sie diese Inhalte in den erweiterten Einstellungen der Spiel-Lobby, bevor Sie eine neue Partie starten."/>
+	<entry name="DLCHint" value="DLC [<control name='Controls/LobbyDLC'/>]"/>
+	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>%1% für diese Partie nicht aktiviert. Aktivieren Sie diese Inhalte auf dem DLC-Reiter der Spiel-Lobby, bevor Sie eine neue Partie starten."/>
 	<entry name="DLCNotInstalled" value="<style color='GUI/Red'/>„%1%“ nicht installiert."/>
 	<entry name="DamageDealt" value="Schaden verursacht"/>
 	<entry name="DamageTaken" value="Schaden erlitten"/>
@@ -59,14 +65,17 @@
 	<entry name="Default" value="Standard"/>
 	<entry name="Defeated" value="Besiegt"/>
 	<entry name="Delete" value="Löschen"/>
+	<entry name="Density" value="Dichte"/>
+	<entry name="DensityParametersHint" value="Dichte-Parameter [<control name='Controls/LobbyDensityParameters'/>]"/>
 	<entry name="Details" value="Details"/>
 	<entry name="DirectConnect" value="Direkt verbinden"/>
-	<entry name="DisableBuildingHint" value="Ein Gebäude dieses Typs deaktivieren und seine Bevölkerung für andere Gebäude freigeben."/>
+	<entry name="DisableBuildingHint" value="Das Gebäude dieses Typs mit dem geringsten Leistungspotenzial deaktivieren und seine Bevölkerung für andere Gebäude freigeben.<br/><br/>Interagieren Sie mit Gebäudefeldern auf der Karte, um ein bestimmtes Gebäude zu deaktivieren."/>
 	<entry name="DisableSimultaneousTurns" value="Gleichzeitige Züge deaktivieren"/>
 	<entry name="DisableTips" value="Tipps deaktivieren"/>
 	<entry name="DisableTipsHint" value="Blendet das Fenster mit den Tipps aus. Sie können die Funktion unter „Einstellungen“ erneut aktivieren."/>
 	<entry name="DisconnectEpicAccount" value="Von Epic-Konto abmelden"/>
 	<entry name="Disconnected" value="Nicht verbunden"/>
+	<entry name="DismantleBuildingHint" value="Das Gebäude dieses Typs mit dem geringsten Leistungspotenzial abreißen.<br/><br/>Interagieren Sie mit Gebäudefeldern auf der Karte, um ein bestimmtes Gebäude abzureißen."/>
 	<entry name="DismissReports" value="Alle ausblenden (%1%)"/>
 	<entry name="DragToChangeLoadOrder" value="Ziehen, um die Priorität beim Laden zu ändern."/>
 	<entry name="DrukhariPlayerPowers" value="Dunkle Disziplinen"/>
@@ -75,7 +84,7 @@
 	<entry name="EldarCityPowers" value="Der Pfad der Asuryani"/>
 	<entry name="EldarPlayerPowers" value="Netzkontrolle"/>
 	<entry name="Elite" value="Elite"/>
-	<entry name="EnableBuildingHint" value="Ein Gebäude dieses Typs aktivieren, wodurch ihm Bevölkerung zugewiesen wird."/>
+	<entry name="EnableBuildingHint" value="Das Gebäude dieses Typs mit dem höchsten Leistungspotenzial aktivieren, wodurch ihm Bevölkerung zugewiesen wird.<br/><br/>Interagieren Sie mit Gebäudefeldern auf der Karte, um ein bestimmtes Gebäude zu aktivieren."/>
 	<entry name="EnableMod" value="Mod aktivieren"/>
 	<entry name="EnableSimultaneousTurns" value="Gleichzeitige Züge aktivieren"/>
 	<entry name="EndTurn" value="Zug beenden"/>
@@ -149,6 +158,19 @@
 	<entry name="NoChargesRemaining" value="Keine Ladungen übrig."/>
 	<entry name="NoFreeItemSlots" value="Keine freien Felder für Gegenstände."/>
 	<entry name="NoResearchSelected" value="Keine Forschung ausgewählt."/>
+	<entry name="Notifications" value="Benachrichtigungen"/>
+	<entry name="NotificationsAll" value="Alle"/>
+	<entry name="NotificationsCategory" value="Kategorie"/>
+	<entry name="NotificationsCities" value="Städte"/>
+	<entry name="NotificationsCombat" value="Kampf"/>
+	<entry name="NotificationsDiplomacy" value="Diplomatie"/>
+	<entry name="NotificationsEmpty" value="Keine passenden Benachrichtigungen."/>
+	<entry name="NotificationsExploration" value="Erkundung"/>
+	<entry name="NotificationsGoTo" value="Zum Ort des Geschehens wechseln"/>
+	<entry name="NotificationsHint" value="<style name='Heading'/><string name='GUI/Notifications'/> [<control name='Controls/OpenNotificationsScreen'/>]<br/><style name='Default'/>Frühere Benachrichtigungen anzeigen"/>
+	<entry name="NotificationsResearch" value="Forschung"/>
+	<entry name="NotificationsStory" value="Quests"/>
+	<entry name="NotificationsTurn" value="Runde %1%"/>
 	<entry name="NoValidTargets" value="Keine gültigen Ziele."/>
 	<entry name="NotEnoughResources" value="Nicht genügend Ressourcen."/>
 	<entry name="NotReady" value="Nicht bereit"/>
@@ -156,6 +178,7 @@
 	<entry name="OK" value="OK"/>
 	<entry name="Objectives" value="Ziele"/>
 	<entry name="ObjectivesCompleted" value="Ziele erfüllt"/>
+	<entry name="Off" value="Aus"/>
 	<entry name="OnCooldown" value="Abklingzeit läuft."/>
 	<entry name="OpenStore" value="Klicken, um Shop zu öffnen."/>
 	<entry name="Operations" value="Operationen und Taktiken"/>
@@ -182,6 +205,7 @@
 	<entry name="PleaseWait" value="Bitte warten…"/>
 	<entry name="PleaseWaitHint" value="Warten auf andere Spieler…"/>
 	<entry name="Quests" value="Quests"/>
+	<entry name="QuestsHint" value="<style name='Heading'/><string name='GUI/Quests'/> [<control name='Controls/OpenQuestsScreen'/>]<br/><style name='Default'/>Aktive und abgeschlossene Quests anzeigen"/>
 	<entry name="QuickSelectFactionHint" value="Schnellauswahl der Fraktion."/>
 	<entry name="Quit" value="Verlassen"/>
 	<entry name="RadiusTile" value="<icon height='20' texture='Icons/Attributes/Radius'/> Radius: %1% Hexfeld"/>
@@ -201,6 +225,7 @@
 	<entry name="RequiresAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>Aktion benötigt<style color='Default'/>"/>
 	<entry name="RequiresMovement" value="<icon height='20' texture='Icons/Attributes/Movement'/> <style color='GUI/Yellow'/>Bewegung benötigt<style color='Default'/>"/>
 	<entry name="Research" value="Forschung"/>
+	<entry name="ResearchHint" value="<style name='Heading'/><string name='GUI/Research'/> [<control name='Controls/OpenResearchScreen'/>]<br/><style name='Default'/>Technologien anzeigen und zu erforschende Technologie auswählen"/>
 	<entry name="Resource" value="<icon texture='GUI/Bullet'/>%1%"/>
 	<entry name="ResourceAccumulated" value="<icon texture='GUI/Bullet'/>%1% generiert"/>
 	<entry name="ResourceFromAdjacentBuildings" value="    <icon texture='GUI/Bullet'/>%1% durch angrenzende Gebäude"/>
@@ -231,6 +256,7 @@
 	<entry name="SaveGame" value="Spiel speichern"/>
 	<entry name="Scenarios" value="Szenarios"/>
 	<entry name="Scores" value="Punkte"/>
+	<entry name="Search" value="Suchen"/>
 	<entry name="SelectCityHint" value="Stadt auswählen."/>
 	<entry name="SelectColorHint" value="Farbe auswählen."/>
 	<entry name="SelectDifficultyHint" value="Schwierigkeitsgrad auswählen."/>

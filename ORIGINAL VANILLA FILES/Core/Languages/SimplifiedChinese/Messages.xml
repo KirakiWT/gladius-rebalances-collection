@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <language>
 	<entry name="ConfirmDelete" value="确定删除“%1%”?"/>
-	<entry name="ConfirmDisband" value="确定解散“%1%”?"/>
+	<entry name="ConfirmDisband" value="确定解散“%1%”? 其生产费用将不予退还."/>
+	<entry name="ConfirmDismantle" value="确定要拆除“%1%”吗? 其建造费用将不予退还."/>
+	<entry name="ConfirmDismantleWithQueuedProduction" value="确定要拆除“%1%”吗? 其建造费用将不予退还且队列中的生产也将丢失."/>
 	<entry name="ConfirmOverwrite" value="确定覆盖“%1%”?"/>
 	<entry name="ConfirmRemoveItem" value="确定摧毁“%1%”?"/>
 	<entry name="ConfirmRestoreDefaults" value="是否恢复默认%1%设置?"/>
@@ -15,6 +17,8 @@
 	<entry name="GraphicsDriverOutdated" value="显卡驱动已过期.<br/><br/>请前往nvidia.com / amd.com / intel.com下载最新驱动以提升游戏性能和稳定性."/>
 	<entry name="IncompatibleVersion" value="游戏版本不匹配."/>
 	<entry name="Info" value="信息"/>
+	<entry name="IntelCPUPossiblyDegraded" value="您的系统已在使用英特尔推荐的微代码(microcode), 但对于已经受损的第13代和第14代台式机处理器仍可能出现崩溃或死机现象.<br/><br/>如果您遇到原因不明的崩溃, 请尝试降低性能核(P-core)的倍频. 如果此举能解决崩溃问题, 请联系英特尔, 您的电脑制造商或零售商以咨询保修更换事宜."/>
+	<entry name="IntelCPUStability" value="部分英特尔第13代和第14代台式机处理器可能会导致系统出现原因不明的崩溃或死机.<br/><br/>如果遇到此类问题, 请将主板BIOS更新至最新版本. 若有英特尔默认设置选项, 请将其加载. 此外, 请取消任何CPU超频或降压设置, 针对符合条件的处理器英特尔已延长了保修期限."/>
 	<entry name="JoinDiscord" value="你好!<br/><br/>请加入我们的Discord社区频道. 在那里有很多像您一样的玩家; 快来一起讨论格雷迪厄斯, 战锤和其他感兴趣的内容吧.<br/><br/>  — Rok"/>
 	<entry name="Kicked" value="你已经被踢出了服务器."/>
 	<entry name="MasterServerUnreachable" value="无法连接主服务器."/>
@@ -26,6 +30,9 @@
 	<entry name="NoGames" value="当前无可用的公共游戏.<br/>是否新建?"/>
 	<entry name="NoMods" value="未安装MOD."/>
 	<entry name="NoValidTargets" value="<style color='GUI/Red'/>无有效目标"/>
+	<entry name="OutOfMemory" value="%1%内存不足. 正在使用的内存(RAM和分页文件): %1% %2% GB, 其他程序 %3% GB, 上限 %4% GB."/>
+	<entry name="OutOfMemoryOtherPrograms" value="其他程序占用了大部分内存. 请关闭这些程序或重启电脑, 然后重试."/>
+	<entry name="OutOfMemoryPagingFile" value="请关闭其他程序或增大Windows分页文件的大小, 然后重试."/>
 	<entry name="PlayerJoined" value="%1%已加入."/>
 	<entry name="PlayerLeft" value="%1%已离开."/>
 	<entry name="PleaseEnterYourName" value="请输入你的名字."/>
@@ -38,6 +45,7 @@
 	<entry name="SetBinding" value="按下新的按键组合以绑定至%1%."/>
 	<entry name="ServerUnreachable" value="无法连接服务器.<br/><br/>为了提高连接性, 请确保开启路由器UPnP功能或者将%1%端口转发至你的设备上."/>
 	<entry name="SelectTarget" value="选择目标"/>
+	<entry name="Terminated" value="%1%遇到问题, 需要关闭. 请联系技术支持, 并提供日志文件和存档(%2%)."/>
 	<entry name="TerminatedWithDisableMods" value="MOD因游戏问题而禁用. 请前往MOD界面以重新启用."/>
 	<entry name="TermsAndConditions" value="条款与条件"/>
 	<entry name="TurnTimerPaused" value="%1%暂停了计时器."/>

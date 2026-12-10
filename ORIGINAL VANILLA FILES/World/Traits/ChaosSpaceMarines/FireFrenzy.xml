@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <trait category="Buff">
-	<onTraitRemovedModifiers>
-		<modifier visible="0">
-			<effects>
-				<movement min="999"/>
-			</effects>
-		</modifier>
-	</onTraitRemovedModifiers>
 	<modifiers>
 		<modifier>
 			<effects>
@@ -15,4 +8,15 @@
 			</effects>
 		</modifier>
 	</modifiers>
+	<onTraitRemoved>
+		<area affects="Unit">
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<movement min="999"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</area>
+	</onTraitRemoved>
 </trait>

@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-10"
+				portraitZoomModifier="0.83"
 				scale="0.8 0.8 0.8"
 				bloodBone="Bone001"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/ChaosLordIdle1" modifier="0.64"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="ThunderHammer" slotName="ThunderHammer">

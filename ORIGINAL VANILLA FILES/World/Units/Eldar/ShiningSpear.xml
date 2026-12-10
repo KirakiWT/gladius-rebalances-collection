@@ -7,6 +7,7 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				position="0 0 16"
+				portraitZoomModifier="0.93"
 				scale="1 1 1"
 				bloodBone="Spear_Chest"
 				explosionsBone="Spear_Bike"/>
@@ -213,7 +214,7 @@
 		<trait name="ExtraVehicleArmour" requiredUpgrade="Eldar/ExtraVehicleArmour"/>
 		<trait name="Jetbike"/>
 		<trait name="Outflank"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="VeryBulky"/>
 		<trait name="Eldar/SpiritPreservation"/>
 	</traits>

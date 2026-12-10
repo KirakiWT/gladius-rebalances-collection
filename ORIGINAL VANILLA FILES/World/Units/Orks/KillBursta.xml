@@ -6,9 +6,13 @@
 				idleAnimation="Units/Orks/KillBurstaIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-26"
+				portraitZoomModifier="0.95"
 				scale="1.3 1.3 1.3"
 				explosionsBone="Hull"
-				uvAnimated="1"/>
+				uvAnimated="1">
+			<portraitIdleZoom animation="Units/Orks/KillBurstaIdle1" modifier="0.72"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="BurstaKannon">

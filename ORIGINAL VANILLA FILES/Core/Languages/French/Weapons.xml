@@ -139,6 +139,8 @@
  	<entry name="ChainFlailsFlavor" value="Les fouets de chaîne sont des chaînes barbelées enroulées sous la pression gravitationnelle. Lorsqu'un Talos s'élance dans la bataille, ces chaînes se détachent de leur logement et s'élancent dans tous les sens. Lorsque les barbelés s'enfoncent dans la chair, les chaînes se réenclenchent sous l'effet de la pression gravitationnelle et s'enroulent à la vitesse de l'éclair pour briser les os et déchirer les corps."/>
 	<entry name="Chainsword" value="Epée tronçonneuse"/>
 	<entry name="ChainswordFlavor" value="Une épée tronçonneuse est une tronçonneuse fixée sur une poignée, un pommeau et une garde pour la rendre plus maniable. C'est une arme commune à travers l'Imperium, avec une réputation assez horrible sur les dégâts qu'elle inflige à la chair non-protégée."/>
+	<entry name="ChastiserGatlingCannon" value="Canon gatling Chastiser"/>
+ 	<entry name="ChastiserGatlingCannonFlavor" value="Véritable canon rotatif à plusieurs canons, le Chastiser peut inonder une zone de plastacier en un clin d’œil, tuant sans peine une douzaine de guerriers en une seule rafale. Ceux qui survivront devront ensuite affronter la lance Thundershock du Destrier…"/>
 	<entry name="Choppa" value="Kikoup'"/>
 	<entry name="ChoppaFlavor" value="Les Orks utilisent une variété d'armes à lames. Les plus grands kikoup' de poing peuvent couper en deux la plupart des ennemis d'un seul coup, tandis que ceux montés sur les Krabouillators peuvent trancher un Titan en deux."/>
 	<entry name="CombiBolter" value="Bolter combiné"/>
@@ -197,6 +199,8 @@
  	<entry name="DeathSpinnerFlavor" value="<string name='Weapons/MonofilamentFlavor'/>"/>
 	<entry name="DefensiveHeavyStubber" value="Stubber lourd défensif"/>
 	<entry name="DefensiveHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>	
+	<entry name="DeffKannon" value="Deffkannon"/>
+ 	<entry name="DeffKannonFlavor" value="Parmi son arsenal d'artillerie, un Stompa embarque au moins un énorme deffkannon. Cette arme impressionnante tire des obus hautement explosifs si imposants qu'ils sont capables de détruire des formations d'infanterie entières d'un seul tir. Impossible de rater sa cible avec un deffkannon !"/>
 	<entry name="DeffstormMegaShoota" value="Méga-Fling’ Deffstorm"/>
 	<entry name="DeffstormMegaShootaFlavor" value="<string name='Weapons/ShootaFlavor'/>"/>
 	<entry name="DemolisherCannon" value="Canon Démolisseur"/>
@@ -249,9 +253,8 @@
 	<entry name="ExorcistMissileLauncher" value="Lanceur de missiles Exorcists"/>
 	<entry name="ExorcistMissileLauncherFlavor" value="Les missiles Exorcists tirés par ces véhicules vénérés sont capables de fendre les chars de combat ennemis ou de détruire des escouades entières d'infanterie lourde en une seule salve punitive, à condition, bien sûr, que l'esprit mécanique capricieux de l'Exorciste ne fonctionne pas mal."/>	
 	<entry name="FerrumiteCannon" value="Canon ferrunite"/>
-	<entry name="FerrumiteCannonFlavor" value="Système d'arme primitif et ancien, le serviteur tireur du canon à ferumite a été intégré à l'arme pour optimiser ses performances contre les cibles de grande taille. Lorsque le canon fait feu, les obus à noyau solide décrivent un arc de cercle sur le champ de bataille, se transformant en lances en fusion au contact et chauffant à blanc tout ce qu'ils touchent."/>
+	<entry name="FerrumiteCannonFlavor" value="Système d'arme primitif et ancien, le serviteur tireur du canon à ferrumite a été intégré à l'arme pour optimiser ses performances contre les cibles de grande taille. Lorsque le canon fait feu, les obus à noyau solide décrivent un arc de cercle sur le champ de bataille, se transformant en lances en fusion au contact et chauffant à blanc tout ce qu'ils touchent."/>
 	<entry name="Flamer" value="Lance-flammes"/>
-	<entry name="FlamerFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
 	<entry name="FlameBreath" value="Souffle de flamme"/>
  	<entry name="FlameBreathFlavor" value="Un torrent de flammes psychiques jaillit des yeux et de la bouche du psyker, engloutissant la cible."/>
  	<entry name="FlamestormGauntlets" value="Gantelets tempête de feu"/>
@@ -290,15 +293,13 @@
 	<entry name="GatlingRocketLauncherFlavor" value="<string name='Weapons/IcarusArrayFlavor'/>"/>
 	<entry name="GaussAnnihilator" value="Annhilateur à fission"/>
 	<entry name="GaussAnnihilatorFlavor" value="Le Pylône à fission puise de l'énergie dans la matrice énergétique Nécron avant de la décharger à travers ses systèmes d'armes intégrés, dont une version de l'abraseur à fission habituellement montée sur les Monolithes. Plus terrible encore est l'annihilateur à fission du pylône—une version de l'éruption à particules à rayons courts qui, combinée à des systèmes de verrouillage de la cible et de guidage sophistiqués, lui permet de tirer sur les troupes à terre et les engins volants avec la même facilité."/>
-	<entry name="GaussCannon" value="Canon à fission"/>
-	<entry name="GaussCannonFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="GaussFlayer" value="Fusil à fission"/>
 	<entry name="GaussFlayerFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="GaussFlayerArray" value="Bordée à fission"/>
 	<entry name="GaussFlayerArrayFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="GaussFluxArc" value="Abraseur à fission"/>
 	<entry name="GaussFluxArcFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
-	<entry name="GaussCannon" value="Gauss Cannon"/>
+	<entry name="GaussCannon" value="Canon à fission"/>
 	<entry name="GaussCannonFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="Ghostaxe" value="Hache spectrale"/>
  	<entry name="GhostaxeFlavor" value="<string name='Weapons/GhostFlavor'/>"/>
@@ -310,6 +311,8 @@
 	<entry name="GraspingTongueFlavor" value="La langue rugueuse de cette créature attrape la proie de son choix avant de la jeter dans sa gueule."/>
 	<entry name="GreaterCleaverOfKhorne" value="Grand hachoir de Khorne"/>
 	<entry name="GreaterCleaverOfKhorneFlavor" value="Chacune de ces énormes lames cuivrées pèsent autant qu'un char de combat. Manié avec une furie psychotique par un Seigneur des Crânes, une grand hachoir peut arracher la jambe d'un Titan d'un seul coup."/>
+	<entry name="GrenadePackFlyover" value="<string name='Actions/Eldar/GrenadePackFlyover'/>"/>
+ 	<entry name="GrenadePackFlyoverFlavor" value="<string name='Actions/Eldar/GrenadePackFlyoverFlavor'/>"/>
 	<entry name="GrenadierGauntlet" value="Gantelet Grenadier"/>
 	<entry name="GrenadierGauntletFlavor" value="Ces simples gantelets lancent des bombes à fragmentation au milieu des rangs ennemis."/>
 	<entry name="HadesAutocannon" value="Autocanon Hadès"/>
@@ -359,8 +362,12 @@
 	<entry name="HonourBladeFlavor" value="Cette longue lance surmontée d’un large fer est utilisée pour régler les différents entre membres de la Caste des Éthérés, au cours de duels stylisés et sans effusion de sang. Contre les races rétrogrades de la galaxie, elle devient une arme mortelle décrivant de grands arcs élégants qui font disparaître la lame au regard de l’adversaire"/>
 	<entry name="HornetPulseLaser" value="Laser à impulsion d'Hornet"/>
 	<entry name="HornetPulseLaserFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
+	<entry name="HotShotLascarbine" value="Carabine laser Hot-Shot"/>
+ 	<entry name="HotShotLascarbineFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="HotShotLasgun" value="Fusil Radiant"/>
 	<entry name="HotShotLasgunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="HotShotVolleyGun" value="Fusil à salve Hot-Shot"/>
+ 	<entry name="HotShotVolleyGunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="Huskblade" value="Huskblade"/>
  	<entry name="HuskbladeFlavor" value="Laissant des traînées de fumée lorsqu'elle fend l'air, une lame en forme de coque évapore instantanément l'humidité de tout ce qu'elle touche, réduisant les cibles à des cadavres ratatinés et effroyables qui tombent en poussière sous l'effet de la brise."/>
 	<entry name="HunterKillerMissile" value="Missile traqueur"/>
@@ -391,7 +398,7 @@
 	<entry name="IonRifleStandard" value="Fusil à Ions (Standard)"/>
 	<entry name="IonRifleStandardFlavor" value="<string name='Weapons/IonFlavor'/>"/>
 	<entry name="IronhailHeavyStubber" value="Ironhail Heavy Stubber"/>
- 	<entry name="IronhailHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="IronhailHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
 	<entry name="JokaeroDigitalWeapon" value="<string name='Items/JokaeroDigitalWeapon'/>"/>
 	<entry name="JokaeroDigitalWeaponDescription" value="<string name='Items/JokaeroDigitalWeaponDescription'/>"/>
 	<entry name="JokaeroDigitalWeaponFlavor" value="<string name='Items/JokaeroDigitalWeaponFlavor'/>"/>
@@ -417,6 +424,8 @@
 	<entry name="KustomMegaSluggaFlavor" value="L’arme préférée d’un Mékano devient souvent son projet fétiche, nanti d’une quantité croissante de trucs et de bidules. Les bons jours, une telle arme peut trouer un Space Marine de part en part à vingt pas. Néanmoins, la puissance d’un Mega-kalibr' kustom se paie, car elle peut très bien exploser en cas de surchauffe. On considère pourtant que le risque est largement justifié par ses effets spectaculaires."/>
 	<entry name="KustomShoota" value="Kustom Shoota"/>
  	<entry name="KustomShootaFlavor" value="Même si les Kommandos sont sournois pour des Orcs, cela ne signifie pas pour autant qu'ils ne sont pas des Orcs. Leur équipement en témoigne, puisqu'ils délaissent les tirs précis des éclaireurs plus professionnels au profit de fusils à plusieurs canons personnalisés qui crachent une pluie de dakka."/>
+	<entry name="Lasblaster" value="Éclateur laser"/>
+ 	<entry name="LasblasterFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
 	<entry name="Lascannon" value="Canon laser"/>
 	<entry name="LascannonFlavor" value="<string name='Weapons/LasFlavor'/>"/>
  	<entry name="LaserLanceMelee" value="Lance laser (corps à corps)"/>
@@ -449,6 +458,8 @@
  	<entry name="MandiblastersFlavor" value="Les mandibules projettent des micro-cristaux qui conduisent un tir de laser mortel."/>
 	<entry name="MagnarailLance" value="Lance magnarail"/>
 	<entry name="ManipulusMechadendrites" value="Mécavrilles"/>
+	<entry name="MegaChoppa" value="Mega Choppa"/>
+ 	<entry name="MegaChoppaFlavor" value="<string name='Weapons/ChoppaFlavor'/>"/>
 	<entry name="MeltaBomb" value="Bombe à fusion"/>
 	<entry name="MeltaBombDescription" value="Utilisable contre les véhicules, les créatures monstrueuses ou les fortifications."/>
 	<entry name="MeltaBombFlavor" value="Les Bombes à fusion sont une charge subatomique de démolition conçues pour littéralement se fondre un chemin à travers les blindages les plus résistants."/>
@@ -483,6 +494,8 @@
 	<entry name="OnslaughtGatlingCannon" value="Canon gatling d'assaut"/>
  	<entry name="OnslaughtGatlingCannonFlavor" value="Comme de nombreuses mitrailleuses rotatives au cours de la longue histoire de Terra, l'Assaut compense son manque de pénétration du blindage par une pluie de balles de gros calibre. Compte tenu de sa relative fiabilité, l'Adeptus Mechanicus l'a montée sur de nombreux véhicules Primaris, de l'Invader léger aux versions plus lourdes des Redemptor Dreadnoughts et des Repulsor Executioners."/>
 	<entry name="OmnissianStaff" value="Bâton de l'Omnimessie"/>
+	<entry name="OphydianHyperphaseWeapons" value="Armes à hyperphase ophydiennes"/>
+ 	<entry name="OphydianHyperphaseWeaponsFlavor" value="<string name='Weapons/HyperphaseThreshersFlavor'/>"/>
 	<entry name="OrbitalBombardment" value="Bombardement orbital"/>
 	<entry name="ParagonGrenadeLauncher" value="Lance-grenades Parangon"/>
 	<entry name="ParagonGrenadeLauncherFlavor" value="Les lance-grenades jumelés intégrés à ce modèle d'Exo-harnais Parangon sont conçus pour être tirés en mouvement et répandre une série de gros obus à fragmentation sur une large zone."/>
@@ -526,6 +539,8 @@
 	<entry name="PlasmaRifleFlavor" value="Malgré son instabilité, la technologie plasma est très populaire dans la galaxie. Les T’au ont développé une variante qui sacrifie une portion de puissance d’arrêt pour assurer la sécurité de l’opérateur."/>
 	<entry name="PowerAxe" value="Hache énergétique"/>
 	<entry name="PowerAxeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="PowerBlade" value="Lame énergétique"/>
+	<entry name="PowerBladeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
 	<entry name="PowerFist" value="Gantelet énergétique"/>
 	<entry name="PowerFistFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
 	<entry name="PowerKlaw" value="Pince énergétik'"/>
@@ -685,7 +700,8 @@
  	<entry name="SplinterRifle" value="Fusil éclateur"/>
  	<entry name="SplinterRifleFlavor" value="<string name='Weapons/SplinterFlavor'/>"/>
 	<entry name="SporeMineCysts" value="Mine Kystes à spores"/>
- 	<entry name="SporeMineCystsFlavor" value="Ces horreurs flottantes possèdent une intelligence rudimentaire, mais ce n’est pas leur intelligence qui constitue la menace. Ce sont plutôt leurs corps fragiles qui regorgent de poisons, de toxines, de virus et de produits chimiques corrosifs. Lorsque leurs antennes délicates détectent un ennemi, l’ensemble du groupe de mines explose, dispersant leur contenu mortel sur une vaste zone."/>
+ 	<entry name="SporeMineCystsDescription" value="Partage le temps de recharge avec Rafale de Spores."/>
+	<entry name="SporeMineCystsFlavor" value="Ces horreurs flottantes possèdent une intelligence rudimentaire, mais ce n’est pas leur intelligence qui constitue la menace. Ce sont plutôt leurs corps fragiles qui regorgent de poisons, de toxines, de virus et de produits chimiques corrosifs. Lorsque leurs antennes délicates détectent un ennemi, l’ensemble du groupe de mines explose, dispersant leur contenu mortel sur une vaste zone."/>
 	<entry name="SporeMineLauncherFlavor" value="<string name='Weapons/SporeMineCystsFlavor'/>"/>
 	<entry name="SporeMineLauncher" value="Lance-Spore mines"/>
 	<entry name="StaffOfLight" value="Bâton de lumière"/>
@@ -707,6 +723,10 @@
  	<entry name="StormfuryMissilesFlavor" value="Ces missiles anti-blindage lourds sont portés par les gouvernes du Thunderstrike. Ils complètent le puissant arsenal antiblindage du Thunderstrike sans solliciter les systèmes d'alimentation déjà surchargés du Storm Speeder."/>
 	<entry name="StormstrikeMissile" value="Missile Stormstrike"/>
 	<entry name="StormstrikeMissileFlavor" value="Les missiles Stormstrike explosent bruyamment, laissant ceux dans la zone d'explosion désorientés."/>
+	<entry name="SupaGatler" value="Supa-Gatler"/>
+ 	<entry name="SupaGatlerFlavor" value="Les Stompas sont équipés d’un énorme canon Gatling qui tire un déluge d’obus de gros calibre à une cadence stupéfiante, fauchant en quelques secondes les escadrons de véhicules légers et les sections d’infanterie ennemies. Un ennemi avisé ferait bien de se mettre à l’abri jusqu’à ce que l’équipage déchaîné du Stompa ait inévitablement épuisé toutes ses munitions."/>
+ 	<entry name="SupaRokkit" value="Supa-Rokkit"/>
+ 	<entry name="SupaRokkitFlavor" value="Il est en effet rare qu’un Stompa parte en guerre sans que plusieurs de ces missiles géants et extrêmement instables ne soient fixés à sa coque. Lorsqu’ils sont tirés, ils virevoltent de manière incontrôlable à travers le champ de bataille dans un sillage de feu avant de s’abattre sur les lignes ennemies comme le pied piétinant d’un dieu Orc en colère."/>
 	<entry name="SquighogJaws" value="Machoires de Squighog"/>
  	<entry name="SquighogJawsFlavor" value="Comme si les puissantes mâchoires de Squighog n'étaient pas assez fortes, de nombreux Beast Snagga boyz font augmenter la mâchoire de leur monture par le Dok ou le Mek local, ce qui leur donne une morsure aussi puissante que celle d'un Ogryn. Et un Squighog deux fois plus en colère."/>
 	<entry name="StikkaMelee" value="Stikka (Mêlée)"/>
@@ -736,6 +756,8 @@
 	<entry name="TaserGoadFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
 	<entry name="TaserLance" value="Lance taser"/>
  	<entry name="TaserLanceFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
+	<entry name="TendrilsStingerAndTalons" value="Vrilles, dards et griffes"/>
+ 	<entry name="TendrilsStingerAndTalonsFlavor" value="Le Neurolictor dispose d'une gamme incroyable d'outils meurtriers, allant des griffes et des serres aux vrilles barbelées servant à se nourrir, en passant par des parasites altérant l'esprit et un dard crânien préhensile. Même son cerveau surdéveloppé est une arme."/>
 	<entry name="Tentaclids" value="Tentaclides"/>
 	<entry name="TentaclidsFlavor" value="Ces missiles vivants cherchent une proie aérienne, s'attachant à leurs cibles avec des crocs barbelés, avant d'émettre une énorme impulsion bio-électrique."/>
 	<entry name="TeslaCarbine" value="Carabine Tesla"/>
@@ -756,6 +778,8 @@
 	<entry name="ThunderHammerFlavor" value="Les Marteaux tonnerre produisent une grande explosion d'énergie quand ils frappent, renversant l'ennemi et le laissant incapacité (s'il survit). Ceci, combiné avec le poids écrasant du marteau lui-même, en fait une arme incroyablement mortel."/>
 	<entry name="ThunderfireCannon" value="Canon Thunderfire"/>
 	<entry name="ThunderfireCannonFlavor" value="Le canon Thunderfire est une arme à fûts multiples trop encombrants pour être transportée par l’infanterie, c’est pourquoi elle est emmenée au combat par une plateforme chenillée télécommandée par un Techmarine"/>
+	<entry name="ThundershockSpear" value="Lance Thundershock"/>
+ 	<entry name="ThundershockSpearFlavor" value="Une lance Thundershock ressemble beaucoup aux lances énergétiques dont sont équipés les motards des White Scars, mais elle a été agrandie pour pouvoir être portée par un Chevalier. À l’instar du Destrier lui-même, cette lance est équipée de propulseurs à fusée qui lui permettent de transpercer les blindages les plus résistants lors d’une charge."/>
 	<entry name="ThunderstrikeLasTalon" value="Las Talon Thunderstrike"/>
  	<entry name="ThunderstrikeLasTalonFlavor" value="Arme anti-blindage spécialisée utilisée principalement par les Space Marines Primaris, le Las Talon est beaucoup plus léger qu'un Lascannon équivalent. Cela réduit sa puissance brute et sa portée, mais pas sa pénétration du blindage ni les dégâts infligés, ce qui en fait une arme parfaite pour les véhicules légers comme le Storm Speeder."/>
 	<entry name="TormentGrenadeLaunchers" value="Lance-grenades de Tourment"/>

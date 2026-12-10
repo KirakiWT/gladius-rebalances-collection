@@ -6,9 +6,14 @@
 				idleAnimation="Units/Tau/RiptideBattlesuitIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="32"
+				portraitZoomModifier="0.85"
 				scale="1 1 1"
 				explosionsBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tau/RiptideBattlesuitIdle1" modifier="0.56"/>
+			<portraitIdleZoom animation="Units/Tau/RiptideBattlesuitIdle2" modifier="0.6"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="IonAcceleratorStandard"

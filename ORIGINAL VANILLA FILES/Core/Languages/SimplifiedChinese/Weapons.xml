@@ -145,6 +145,8 @@
 	<entry name="ChainFlailsFlavor" value="链锯连枷由经过了重力碾压下紧密缠绕的多段带刺链组成. 当痛苦引擎滑翔着进入战斗时这些锁链便会松开, 从外壳中猛冲而出, 疯狂地进行攻击. 当倒刺穿入肉体之中时, 链条的重力绞盘将会重新接合并以闪电般的速度卷入, 折断骨头甚至撕裂躯体."/>
 	<entry name="Chainsword" value="链锯剑"/>
 	<entry name="ChainswordFlavor" value="链锯剑本身是一把高功率的链锯, 并配以刀柄和基座使其看上去不那么笨拙. 这是帝国最为常见的武器, 以其对肉体造成的恐怖伤害闻名于世."/>
+	<entry name="ChastiserGatlingCannon" value="惩戒者加特林炮"/>
+	<entry name="ChastiserGatlingCannonFlavor" value="惩戒者是一种多管旋转式自动炮, 能在瞬息之间以塑钢弹雨覆盖一片区域, 单次齐射便足以轻易击毙十余名战士. 而那些侥幸存活下来的人, 接下来还得面对战马型机甲的雷霆震击长矛..."/>
 	<entry name="Choppa" value="切肉斧"/>
 	<entry name="ChoppaFlavor" value="欧克兽人喜欢各种拥有刀刃和链刃的武器. 最大的手持切肉斧能够轻松将敌人切成两半, 而践踏者所装备的这把武器能够将泰坦一分为二."/>
 	<entry name="CrucibleOfMalediction" value="<string name='Actions/Drukhari/CrucibleOfMalediction'/>"/>
@@ -201,6 +203,8 @@
 	<entry name="DeathstrikeMissileFlavor" value="尽管这些致命军械的数量稀少且难以预测, 但鲜有武器能与一枚死亡打击导弹所带来的毁灭相提并论. 它搭载极其致命的弹头, 可在极远距离外击中目标, 降临敌前之势宛如帝皇审判的烈焰之剑."/>
 	<entry name="DefensiveHeavyStubber" value="防卫重型机枪"/>
 	<entry name="DefensiveHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="DeffKannon" value="致命巨炮"/>
+	<entry name="DeffKannonFlavor" value="在其庞大的火炮阵列中, 践踏巨机至少装备有一门致命巨炮. 这门威力惊人的武器能够发射巨型高爆炮弹, 一发便足以摧毁整支步兵编队. 用致命巨炮开火, 想打偏都难!"/>
 	<entry name="DeffstormMegaShoota" value="死亡风暴超级机枪"/>
 	<entry name="DeffstormMegaShootaFlavor" value="<string name='Weapons/ShootaFlavor'/>"/>
 	<entry name="DemolisherCannon" value="毁灭者加农炮"/>
@@ -255,7 +259,6 @@
 	<entry name="FerrumiteCannon" value="铁石巨炮"/>
 	<entry name="FerrumiteCannonFlavor" value="作为一种原始而古老的武器系统, 铁石巨炮的伺服炮手已被硬连接至武器中以实现针对大型目标的最佳表现. 当开火时, 实心的炮弹会在战场上划出美妙弧线, 并在接触目标时变成熔化的长矛, 瞬间加热刺穿的任何东西."/>
 	<entry name="Flamer" value="火焰枪"/>
-	<entry name="FlamerFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
 	<entry name="FlameBreath" value="烈焰吐息"/>
 	<entry name="FlameBreathFlavor" value="从通灵者的眼中和口中涌出一股灵能火焰, 吞噬目标."/>
 	<entry name="FlamestormGauntlets" value="烈焰风暴手甲"/>
@@ -302,8 +305,6 @@
 	<entry name="GaussFlayerArrayFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="GaussFluxArc" value="高斯能量电弧"/>
 	<entry name="GaussFluxArcFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
-	<entry name="GaussCannon" value="高斯加农炮"/>
-	<entry name="GaussCannonFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="Ghostaxe" value="幽灵之斧"/>
 	<entry name="GhostaxeFlavor" value="<string name='Weapons/GhostFlavor'/>"/>
 	<entry name="Ghostglaive" value="幽魂战刃"/>
@@ -314,6 +315,8 @@
 	<entry name="GraspingTongueFlavor" value="这种生物如爪子般的舌头能够轻松抓住猎物, 然后将其一口吞掉."/>
 	<entry name="GreaterCleaverOfKhorne" value="恐虐巨斧"/>
 	<entry name="GreaterCleaverOfKhorneFlavor" value="每一柄这样的巨大而厚实的利斧与一辆战斗坦克重量相当. 当颅骨之主愤怒地将它挥舞, 一次劈砍就能轻松撕裂泰坦的腿部."/>
+	<entry name="GrenadePackFlyover" value="<string name='Actions/Eldar/GrenadePackFlyover'/>"/>
+	<entry name="GrenadePackFlyoverFlavor" value="<string name='Actions/Eldar/GrenadePackFlyoverFlavor'/>"/>
 	<entry name="GrenadierGauntlet" value="掷弹兵手甲"/>
 	<entry name="GrenadierGauntletFlavor" value="这些简单的手甲能够将碎片炸弹投掷到敌人之中."/>
 	<entry name="HadesAutocannon" value="哈迪斯自动加农炮"/>
@@ -367,8 +370,12 @@
 	<entry name="HonourBladeFlavor" value="荣耀之刃实际上是一把长而宽的矛, 用于程序化解决乙太族成员之间的争执. 对于银河系中未开化的种族而言它是致命的武器, 当然优雅的扫过时, 敌人在死之前甚至都看不清它的样子."/>
 	<entry name="HornetPulseLaser" value="大黄蜂脉冲激光器"/>
 	<entry name="HornetPulseLaserFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
-	<entry name="HotShotLasgun" value="热流激光枪"/>
+	<entry name="HotShotLascarbine" value="高能激光卡宾枪"/>
+	<entry name="HotShotLascarbineFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="HotShotLasgun" value="高能激光枪"/>
 	<entry name="HotShotLasgunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="HotShotVolleyGun" value="高能齐射枪"/>
+	<entry name="HotShotVolleyGunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="HunterKillerMissile" value="猎人杀手导弹"/>
 	<entry name="HunterKillerMissileFlavor" value="猎人杀手导弹多装备在帝国的载具山. 这些一次性使用的武器系统允许诸如犀牛运兵车等拥有对抗敌方载具的能力, 否则前者只有挨打的份."/>
 	<entry name="HuntingLanceFragTip" value="狩猎长枪 (破片尖端)"/>
@@ -392,8 +399,6 @@
 	<entry name="ImplosionMissileFlavor" value="爆炸后, 这些导弹会释放分子失调场, 令那些挡在其路径上的物体发生内爆并塌陷, 只留下一个烧焦的轮廓作为其存在的痕迹."/>
 	<entry name="IncendineCombustor" value="爆燃喷射器"/>
 	<entry name="IncendineCombustorFlavor" value="爆燃喷射器一般会安装在卡斯特兰战斗机器人顶部, 能够喷射出燃烧着的钷素. 只需几秒钟的时间, 任何物质都将立刻化为灰烬."/>
-	<entry name="IronhailHeavyStubber" value="铁雨重型机枪"/>
-	<entry name="IronhailHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
 	<entry name="IonAcceleratorOvercharged" value="离子加速器过载"/>
 	<entry name="IonAcceleratorOverchargedFlavor" value="<string name='Weapons/IonFlavor'/>"/>
 	<entry name="IonAcceleratorStandard" value="离子加速器标准"/>
@@ -431,6 +436,8 @@
 	<entry name="LaserLanceMeleeFlavor" value="由闪耀之矛战士所使用, 能够产生聚集的能量脉冲, 并释放出惊人的爆炸威力."/>
 	<entry name="LaserLanceRanged" value="激光战矛 (远程)"/>
 	<entry name="LaserLanceRangedFlavor" value="<string name='Weapons/LaserLanceMeleeFlavor'/>"/>
+	<entry name="Lasblaster" value="激光爆能枪"/>
+	<entry name="LasblasterFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
 	<entry name="Lasgun" value="激光枪"/>
 	<entry name="LasgunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="LasgunArray" value="激光枪阵列"/>
@@ -457,6 +464,8 @@
 	<entry name="MandiblastersFlavor" value="激光雷管能够射出针刺碎片并引导致命的激光爆炸."/>
 	<entry name="MagnarailLance" value="磁轨长枪"/>
 	<entry name="ManipulusMechadendrites" value="机械卷须"/>
+	<entry name="MegaChoppa" value="巨型砍刀"/>
+	<entry name="MegaChoppaFlavor" value="<string name='Weapons/ChoppaFlavor'/>"/>
 	<entry name="MeltaBomb" value="热熔炸弹"/>
 	<entry name="MeltaBombDescription" value="可以对载具, 大型生物或堡垒单位使用."/>
 	<entry name="MeltaBombFlavor" value="热熔炸弹能够在几秒的时间里将敌人的装甲烧穿."/>
@@ -493,6 +502,8 @@
 	<entry name="OmnissianStaff" value="万机之神法杖"/>
 	<entry name="OnslaughtGatlingCannon" value="冲击加特林炮"/>
 	<entry name="OnslaughtGatlingCannonFlavor" value="与泰拉历史上的许多旋转火炮一样, 冲击炮也是利用大口径子弹来弥补装甲穿透力的不足. 鉴于其相对可靠的射击性能, 机械神教将其安装在许多原铸载具上, 从轻型的入侵者, 到重型救赎者无畏机甲和反重力处决者等."/>
+	<entry name="OphydianHyperphaseWeapons" value="奥菲迪安超相位武器"/>
+	<entry name="OphydianHyperphaseWeaponsFlavor" value="<string name='Weapons/HyperphaseThreshersFlavor'/>"/>
 	<entry name="OppressorCannon" value="压制者加农炮"/>
 	<entry name="OppressorCannonFlavor" value="罗格多恩坦克的标志性武器非常擅长在一次齐射中击落远处敌人的骑士, 其效果相当于整个维护者中队."/>
 	<entry name="OrbitalBombardment" value="轨道轰炸"/>
@@ -538,6 +549,8 @@
 	<entry name="PlasmaRifleFlavor" value="尽管等离子体技术极不稳定, 但依然为许多种族所使用. 钛星人最偏爱的技术形式能够在一定程度上终止能量进一步提高, 以此来保证操作者的安全."/>
 	<entry name="PowerAxe" value="能量之斧"/>
 	<entry name="PowerAxeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="PowerBlade" value="动力刃"/>
+	<entry name="PowerBladeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
 	<entry name="PowerFist" value="能量拳套"/>
 	<entry name="PowerFistFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
 	<entry name="PowerKlaw" value="能量之爪"/>
@@ -695,6 +708,10 @@
 	<entry name="SoulShellingFlavor" value="<string name='Actions/Drukhari/SoulShellingFlavor'/>"/>
 	<entry name="SpaceMarineShotgun" value="星际战士猎枪"/>
 	<entry name="SpaceMarineShotgunFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="SupaGatler" value="超级加特林炮"/>
+	<entry name="SupaGatlerFlavor" value="践踏巨机装备有一门巨型加特林炮, 能够以惊人的射速倾泻大口径炮弹, 短短数秒便可扫灭轻型载具小队和敌方步兵. 明智的敌人或许会选择就地隐蔽, 耐心等待践踏巨机那群疯狂的乘员把弹药彻底打光."/>
+	<entry name="SupaRokkit" value="超级导弹"/>
+	<entry name="SupaRokkitFlavor" value="很少有践踏巨机会在出征时不在机身上加装几枚这种巨大而极不稳定的导弹. 发射后, 它们拖着长长的火焰尾迹, 在战场上疯狂地盘旋飞掠, 随后如同愤怒的兽人之神踏下的巨足一般, 狠狠砸进敌军阵线."/>
 	<entry name="KustomShoota" value="改装喷子枪"/>
 	<entry name="KustomShootaFlavor" value="虽然突击仔比一般兽人更加鬼鬼祟祟, 但毕竟还是兽人. 他们的装备也充分体现了这一点.他们不会像专业侦察兵那样讲究精准射击, 而是更偏好多管结构的改装喷子枪, 把成片的火力倾泻出去才像是个兽人."/>
 	<entry name="SpineBanks" value="脊刺"/>
@@ -708,6 +725,7 @@
 	<entry name="SplinterRifle" value="毒晶步枪"/>
 	<entry name="SplinterRifleFlavor" value="<string name='Weapons/SplinterFlavor'/>"/>
 	<entry name="SporeMineCysts" value="孢子雷包囊"/>
+	<entry name="SporeMineCystsDescription" value="与孢子爆发共享冷却时间."/>
 	<entry name="SporeMineCystsFlavor" value="这些漂浮的恐怖生物只有基础的智力, 但真正危险的并非它们的思维. 它们脆弱的身体内部充满了毒液, 剧毒体, 病毒与腐蚀性化学物质. 当那些敏感触须察觉到敌人时, 整簇孢子雷便会同时爆炸, 将致命物质散播至大片区域."/>
 	<entry name="SporeMineLauncher" value="孢子地雷发射器"/>
 	<entry name="SporeMineLauncherFlavor" value="<string name='Weapons/SporeMineCystsFlavor'/>"/>
@@ -760,6 +778,8 @@
 	<entry name="TaserGoadFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
 	<entry name="TaserLance" value="泰瑟长枪"/>
 	<entry name="TaserLanceFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
+	<entry name="TendrilsStingerAndTalons" value="触须, 毒刺与利爪"/>
+	<entry name="TendrilsStingerAndTalonsFlavor" value="神经刀斧虫拥有种类繁多的致命武器, 从锋利的爪刃, 尖爪, 到带倒刺的摄食触须, 能够改变心智的寄生虫, 以及灵活可动的头部毒刺, 无所不包. 就连它那高度发达的大脑也是一件武器."/>
 	<entry name="Tentaclids" value="尖牙飞弹"/>
 	<entry name="TentaclidsFlavor" value="这些活体导弹能够主动寻找空中猎物, 在释放大量生物电脉冲前它们会用带刺的尖牙死死咬住目标."/>	
 	<entry name="TeslaCarbine" value="特斯拉卡宾枪"/>
@@ -780,6 +800,8 @@
 	<entry name="ThunderhawkCannonFlavor" value="雷鹰炮艇大多依赖久经验证的可靠技术, 将其搭载的阿斯塔特战士送抵登陆地点. 它的武装同样简单而可靠. 重型爆矢枪, 激光炮... 以及一门极其巨大的重型加农炮. 这些武器能够提供足以压制任何威胁的掩护火力."/>
 	<entry name="ThunderfireCannon" value="雷霆之火加农炮"/>
 	<entry name="ThunderfireCannonFlavor" value="雷霆之火加农炮是一款巨型多管火炮. 由于体积过于庞大无法为单人所携带, 在战斗中需要使用轨道进行移动并配以一名技术军士炮手."/>
+	<entry name="ThundershockSpear" value="雷霆震击长矛"/>
+	<entry name="ThundershockSpearFlavor" value="雷霆震击长矛与白疤战团摩托骑手所使用的动力骑枪十分相似, 只是尺寸经过放大足以供骑士机甲挥舞. 与战马型机甲本身一样, 这柄长矛也加装了火箭推进器, 使其在冲锋时能够贯穿最厚重的装甲."/>
 	<entry name="ThunderstrikeLasTalon" value="雷霆激光爪"/>
 	<entry name="ThunderstrikeLasTalonFlavor" value="激光爪是一种专门的反装甲武器, 主要由原铸星际战士使用, 比同类的激光加农炮要轻得多. 尽管这确实会降低其原始攻击力和射程, 但不会降低其护甲穿透力或造成的伤害. 这一特点使其成为了风暴速攻艇等轻型载具的理想选择."/>
 	<entry name="TormentGrenadeLaunchers" value="痛苦榴弹发射器"/>

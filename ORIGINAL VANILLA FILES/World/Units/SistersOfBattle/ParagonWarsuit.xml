@@ -10,9 +10,11 @@
 				scale="1.2 1.2 1.2"
 				bloodBone="Chest"
 				explosionsBone="Chest"
-				portraitFocusHeightModifier="-12"
-				portraitZoomModifier="1.25"
-				walker="1"/>
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.66"
+				walker="1">
+			<portraitIdleZoom animation="Units/SistersOfBattle/ParagonWarsuitIdle2" modifier="0.52"/>
+		</unit>
 	</model>
 	<group size="2" rowSize="2" memberDeltaX="110" memberDeltaY="110"/>
 	<weapons>

@@ -669,7 +669,7 @@
  	<entry name="Drukhari/BetrayalCultureFlavor" value="Pour les Drukhari dépravés, il semble normal qu'un enfant trahisse ses parents et les plonge dans une éternité de torture pour le moindre avantage. Il n'y a pas de confiance dans une cité drukhari, seulement du pouvoir. Plus vous êtes puissant, plus vous serez nombreux à vous ranger de votre côté."/>
     <entry name="Drukhari/BetrayalCultureUpgrade" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgrade'/>"/>
 	<entry name="Drukhari/BetrayalCultureUpgradeDescription" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
-	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
+	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeFlavor'/>"/>
 	<entry name="Drukhari/BladeArtists" value="Artistes de la lame"/>
     <entry name="Drukhari/BladeArtistsDescription" value="Augmente la pénétration de l'armure en mêlée."/>
     <entry name="Drukhari/BladeArtistsFlavor" value="Tous les habitants de Commorragh apprennent dès leur plus jeune âge la valeur des lames, et tous sont experts dans leur utilisation, qu'elles soient maniées par leurs mains cruelles ou qu'elles fassent partie de leur armure aux bords tranchants."/>
@@ -699,7 +699,7 @@
 	<entry name="Drukhari/CorsairOutpostsFlavor" value="Bien que ces ghettos ressemblent à des villes pour les races du troupeau, les Drukhari n'y resteront pas longtemps s'ils ne savent pas qu'il y a des richesses à trouver dans les environs. Mais les bases de raids les plus prospères attireront davantage de drukhari, désireux de prendre leur part de meurtres et de souffrances."/>
     <entry name="Drukhari/CorsairOutpostsUpgrade" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgrade'/>"/>
 	<entry name="Drukhari/CorsairOutpostsUpgradeDescription" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
-	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
+	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeFlavor'/>"/>
 	<entry name="Drukhari/Dodge" value="Esquiver"/>
     <entry name="Drukhari/DodgeDescription" value="Augmente la réduction des dégâts en mêlée."/>
     <entry name="Drukhari/DodgeFlavor" value="Les divers guerriers—connus sous le nom d'Hekatarii—des Cultes du Wych manient un éventail extrêmement varié d'outils exotiques pour mutiler, piéger, taillader et embrocher. Ils portent peu d'armures ; leur défense repose sur leur vitesse et leur agilité, affichant leur arrogance lorsqu'ils esquivent les coups maladroits de leurs adversaires."/>
@@ -844,7 +844,7 @@
  	<entry name="Eldar/ExpertHunterFlavor" value="L'armement des Lances étincelantes a peut-être une portée courte, mais leurs lances stellaires et lances laser sont incroyablement puissantes, alors qu'elles tournent autour de cibles plus grandes qu'elles, cherchant leurs points faibles."/>
  	<entry name="Eldar/Flickerjump" value="Flickerjump"/>
  	<entry name="Eldar/FlickerjumpDescription" value="Augmente la réduction des dégâts à distance."/>
- 	<entry name="Eldar/FlickerjumpFlavor" value="Alors que les Warp Spiders apparaissent et disparaissent à toute vitesse, passant sans cesse de la dimension infernale du Warp au monde réel, seconde après seconde… il n’est guère surprenant qu’il soit difficile de les viser avec précision. Et avant même que la cible ne s’en rende compte, ces faucheurs de vie ont déjà semé des monofilaments monomoléculaires dans toute la zone, et il est déjà trop tard pour faire autre chose qu’une dernière prière."/>
+ 	<entry name="Eldar/FlickerjumpFlavor" value="Alors que les Warp Spiders apparaissent et disparaissent en un clin d’œil, passant sans cesse de la dimension infernale du Warp au monde réel, seconde après seconde… il n’est, sans surprise, pas facile de les viser avec précision. Et avant même que la cible ne s’en rende compte, ces faucheurs de vie ont déjà répandu un monofilament monomoléculaire dans toute la zone, et il est déjà trop tard pour faire autre chose qu’une dernière prière."/>
 	<entry name="Eldar/FoodBuildingBonus" value="Cultivation exquise"/>
  	<entry name="Eldar/FoodBuildingBonusDescription" value="Augmente la production de nourriture."/>
  	<entry name="Eldar/FoodBuildingBonusFlavor" value="Les Aeldaris ressentent tout si intensément que même leurs aliments de base sont des œuvres d'arts, cultivés par des artisans ayant passé des millénaires à perfectionner leur cuisine. Avec un éventail plus large d'ingrédient et d'assaisonnements, ils peuvent créer des miracles avec ce qui semble être des aliments de base."/>
@@ -890,10 +890,7 @@
  	<entry name="Eldar/MoltenBody" value="Corps en fusion"/>
  	<entry name="Eldar/MoltenBodyDescription" value="Immunisé aux lance-flammes et fuseurs."/>
  	<entry name="Eldar/MoltenBodyFlavor" value="L'Avatar de Khaine n'est pas juste le dernier fragment d'un dieu mourant—de manière plus pratique, c'est une construction en fer surchauffé dont le centre est littéralement de la lave, animée par la puissance psychique des Aeldaris et de la colère immortelle du dieu. Le faire chauffer ne fait que le rendre plus en colère."/>
- 	<entry name="Eldar/Monofilament" value="Monofilament"/>
- 	<entry name="Eldar/MonofilamentDescription" value="Augmente la pénétration de l'armure et les dégâts infligés à l'infanterie et aux créatures monstrueuses qui ne possèdent pas le trait « Flotte »."/>
- 	<entry name="Eldar/MonofilamentFlavor" value=""/>
-	<entry name="Eldar/OreBuildingBonus" value="Extraction efficace"/>
+ 	<entry name="Eldar/OreBuildingBonus" value="Extraction efficace"/>
  	<entry name="Eldar/OreBuildingBonusDescription" value="Augmente la production de minerai."/>
  	<entry name="Eldar/OreBuildingBonusFlavor" value="Les Aeldaris ont moins besoin de métaux que les autres races, étant donné que la plupart de leurs structures et véhicules sont de l'énergie psychique rendues solides, sous la forme de moelle spectrale. Mais pour la faible quantité dont ils ont besoin, il y a toujours des améliorations qui peuvent être faites."/>
  	<entry name="Eldar/PowerField" value="Champ énergétique"/>
@@ -1379,6 +1376,9 @@
 	<entry name="Orks/CreateOrkoidFungusOnDeathFlavor" value="“Exposition 27: Une unique 'spore' de l'espèce xenos #0451 'Ork'. Acolytes, vous noterez la texture fongineuse et les structures microhomonculaires. Notre théorie est que ces 'spores' génèrent de nouveaux 'Orks' dans n'importe quel environnement suffisamment fertile. Quand un Ork atteint sa maturité (typiquement 30 minutes après son émergence) il les émet constamment—mais elles sont émises en masse au moment de la mort. Ne la faites pas tomber, s'il vous plaît.”<br/>  — Transcriptions d'une leçon, Grigomen “Fan des orks” Delr, Libre-Marchand et xénologue amateur"/>
 	<entry name="Orks/CyborkImplants" value="<string name='Actions/Orks/CyborkImplants'/>"/>
 	<entry name="Orks/CyborkImplantsDescription" value="Augmente les dégâts et la réduction de dégâts."/>
+	<entry name="Orks/EffigyTarget" value="<string name='Traits/Fearless'/>"/>
+ 	<entry name="Orks/EffigyTargetDescription" value="<string name='Traits/FearlessDescription'/>"/>
+ 	<entry name="Orks/EffigyTargetFlavor" value="<string name='Traits/FearlessFlavor'/>"/>
 	<entry name="Orks/ExtraBitz" value="<string name='Actions/Orks/ExtraBitz'/>"/>
 	<entry name="Orks/ExtraBitzDescription" value="Réduit les coûts d'entretien en nourriture, minerai et énergie."/>
 	<entry name="Orks/ExperimentalProcedure" value="<string name='Actions/Orks/ExperimentalProcedure'/>"/>
@@ -1650,7 +1650,7 @@
 	<entry name="SistersOfBattle/RighteousJudgementFlavor" value="<string name='Actions/SistersOfBattle/RighteousJudgementFlavor'/>"/>
 	<entry name="SistersOfBattle/RitualeNullificatus" value="Rituale Nullificatus"/>
  	<entry name="SistersOfBattle/RitualeNullificatusDescription" value="Augmente la réduction des dégâts infligés par le feu des sorcières."/>
- 	<entry name="SistersOfBattle/RitualeNullificatusFlavor" value="Avec les talismans spirituels et les couronnes en fer forgé incrustés dans leur armure de combat richement décorée, ainsi que leur icône « simulcram nullificatus » ornée d’un crâne de Paria, les psykers qui prendront pour cible ces Sœurs de Bataille verront leurs pouvoirs impies glisser sur leurs cibles, les laissant miraculeusement indemnes…"/>
+    <entry name="SistersOfBattle/RitualeNullificatusFlavor" value="Avec les talismans spirituels et les couronnes en fer forgé incrustés dans leur armure de combat richement décorée, ainsi que leur icône « Simulacrum Nullificatus » arborant le crâne d’un Paria, les psioniques qui prendront pour cible ces Sœurs de Bataille verront leurs pouvoirs impies glisser sur leurs cibles, qui en ressortiront miraculeusement indemnes…"/>
 	<entry name="SistersOfBattle/SacresantShield" value="Sacré-saint Bouclier"/>
 	<entry name="SistersOfBattle/SacresantShieldDescription" value="Augmente la réduction des dégâts."/>
 	<entry name="SistersOfBattle/SacresantShieldFlavor" value="Les fidèles Célestes sacro-saintes tiennent bon contre les pires horreurs de la galaxie. Des hordes de mutants et d'hérétiques s'écrasent futilement contre les murs de leur bouclier avant d'être terrassées par la fureur de la justice."/>
@@ -1675,6 +1675,9 @@
 	<entry name="SistersOfBattle/ThePassion" value="<string name='Actions/SistersOfBattle/ThePassion'/>"/>
 	<entry name="SistersOfBattle/ThePassionDescription" value="Augmente la précision en mêlée."/>
 	<entry name="SistersOfBattle/ThePassionFlavor" value="<string name='Actions/SistersOfBattle/ThePassionFlavor'/>"/>
+	<entry name="SistersOfBattle/UncannyReflexes" value="Des réflexes incroyables"/>
+ 	<entry name="SistersOfBattle/UncannyReflexesDescription" value="Augmente la réduction de dégâts invulnérable."/>
+ 	<entry name="SistersOfBattle/UncannyReflexesFlavor" value="Lorsque se cacher dans l'ombre ne suffit plus, les adeptes du Culte de la Mort doivent compter sur leur capacité surnaturelle à échapper au danger — et sur les bénédictions du Culte auquel ils adhèrent."/>
 	<entry name="SistersOfBattle/UsedActOfFaith" value="Acte de foi utilisé"/>
 	<entry name="SistersOfBattle/UsedActOfFaithDescription" value="Cette unité a utilisé sa capacité d'acte de foi ce tour-ci."/>
 	<entry name="SistersOfBattle/UsedActOfFaithFlavor" value="<string name='Traits/SistersOfBattle/UsedActOfFaithDescription'/>"/>
@@ -2073,6 +2076,9 @@
 	<entry name="Tyranids/GraspingTail" value="<string name='Actions/Tyranids/GraspingTail'/>"/>
 	<entry name="Tyranids/GraspingTailDescription" value="Réduit les attaques."/>
 	<entry name="Tyranids/GraspingTailFlavor" value="<string name='Actions/Tyranids/GraspingTailFlavor'/>"/>
+	<entry name="Tyranids/HiddenInPlainSight" value="Caché à la vue de tous"/>
+ 	<entry name="Tyranids/HiddenInPlainSightDescription" value="Il ne peut être pris pour cible que par des unités ennemies adjacentes."/>
+ 	<entry name="Tyranids/HiddenInPlainSightFlavor" value="Dérivés de la bioforme Lictor, les Neurolictors possèdent une capacité quasi surnaturelle à passer inaperçus, ce qui rend leurs actes de sabotage d’autant plus terrifiants, car leurs effets insidieux semblent souvent surgir de nulle part."/>
 	<entry name="Tyranids/HiveCommander" value="<string name='Actions/Tyranids/HiveCommander'/>"/>
 	<entry name="Tyranids/HiveCommanderDescription" value="Augment les dégâts et la réduction des dégâts."/>
 	<entry name="Tyranids/HiveCommanderFlavor" value="<string name='Actions/Tyranids/HiveCommanderFlavor'/>"/>
@@ -2109,6 +2115,9 @@
 	<entry name="Tyranids/MeleeDamage" value="Symbiose avec les bio-armes"/>
 	<entry name="Tyranids/MeleeDamageDescription" value="Augmente la pénétration d'armure."/>
 	<entry name="Tyranids/MeleeDamageFlavor" value="Quand les Tyranides furent rencontrés pour la première fois, particulièrement leurs précurseurs les Zoats, leur armement était typiquement des organismes séparés. Avec le temps, les Tyranides et leurs armes ont fusionné."/>
+	<entry name="Tyranids/NeurolictorInvulnerableSave" value="<string name='Traits/Tyranids/PsychicBarrier'/>"/>
+ 	<entry name="Tyranids/NeurolictorInvulnerableSaveDescription" value="Augmente la réduction de dégâts invulnérable."/>
+ 	<entry name="Tyranids/NeurolictorInvulnerableSaveFlavor" value="Désorienter ses proies est une seconde nature pour le Neurolictor. Fort de ses redoutables défenses psychiques, c'est un guerrier courageux qui tente de venir à bout de cet assassin neuronal."/>
 	<entry name="Tyranids/Onslaught" value="<string name='Actions/Tyranids/Onslaught'/>"/>
 	<entry name="Tyranids/OnslaughtDescription" value="Augmente le mouvement."/>
 	<entry name="Tyranids/OnslaughtFlavor" value="<string name='Actions/Tyranids/OnslaughtFlavor'/>"/>
@@ -2123,10 +2132,13 @@
 	<entry name="Tyranids/ProductionBuildingUpkeepFlavor" value="Une simple changement dans la structure des grands organises qui composent la ruche Tyranide, les canaux de naissance sont un peu comme des lines de production biologiques, permettant à de nombreuses créatures d'être produites en parallèle sans la surveillance directe de l'Esprit de la Ruche."/>
 	<entry name="Tyranids/PsychicBarrier" value="Barrière psychique"/>
  	<entry name="Tyranids/PsychicBarrierDescription" value="Augmente la réduction des dégâts d'invulnérabilité."/>
- 	<entry name="Tyranids/PsychicBarrierFlavor" value="Les horreurs tyranides de la taille du Maleceptor ne sont pas dépourvues de défenses inhérentes. Au-delà de sa masse et de son armure résistante, le Malcepteur projette également une formidable barrière psychique, capable de vaporiser ou de dévier les balles et les éclairs d'énergie qui lui sont adressés avant qu'ils ne l'atteignent."/>
+ 	<entry name="Tyranids/PsychicBarrierFlavor" value="Les horreurs tyranides de la taille du Maleceptor ne sont pas dépourvues de défenses propres. Mais au-delà de sa masse imposante et de son blindage résistant, le Maleceptor dégage également une formidable barrière psychique, capable de vaporiser ou de dévier les balles et les rayons d'énergie tirés dans sa direction avant même qu'ils ne l'atteignent."/>
  	<entry name="Tyranids/PsychicOverload" value="<string name='Actions/Tyranids/PsychicOverload'/>"/>
  	<entry name="Tyranids/PsychicOverloadDescription" value="Frappe avec une plus grande précision."/>
  	<entry name="Tyranids/PsychicOverloadFlavor" value="Les pseudopodes éthérés projetés par le tissu encéphalique d'un Maleceptor sont des manifestations de l'Ombre dans le Warp lui-même, la présence psychique annulatrice de l'Esprit de la Ruche. Si ces pseudopodes venaient à effleurer la conscience d'un adversaire affaibli, celui-ci ferait l'expérience directe de l'immensité terrifiante de cette immanence et mourrait rapidement, horriblement et de manière explosive."/>
+	<entry name="Tyranids/PsychologicalSabotageTarget" value="<string name='Actions/Tyranids/PsychologicalSabotage'/>"/>
+ 	<entry name="Tyranids/PsychologicalSabotageTargetDescription" value="Réduit la précision si l'unité est brisée. Augmente les dégâts subis face aux unités tyranides."/>
+ 	<entry name="Tyranids/PsychologicalSabotageTargetFlavor" value="<string name='Actions/Tyranids/PsychologicalSabotageFlavor'/>"/>
 	<entry name="Tyranids/RakingStrike" value="Frappe éventreuse"/>
 	<entry name="Tyranids/RakingStrikeDescription" value="Augmente les attaques au corps à corps du Virago des ruches. Augmente encore plus les attaques au corps à corps contre les volants."/>
 	<entry name="Tyranids/RakingStrikeFlavor" value="Allonger et renforcer les éperons aiguisés sous le ventre du Virago lui permet d'exécuter des attaques en survol meurtrières. De plus, les bouts des ailes aiguisés permettent au Virago de viser précisément les pilotes ennemis."/>

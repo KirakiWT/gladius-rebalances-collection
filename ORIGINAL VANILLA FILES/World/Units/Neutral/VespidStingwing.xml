@@ -3,13 +3,17 @@
 	<model>
 		<unit mesh="Units/Neutral/VespidStingwing"
 				material="Units/Neutral/VespidStingwing"
+				portraitFocusHeightModifier="-4"
+				portraitZoomModifier="1.02"
 				scale="1.0 1.0 1.0"
 				idleAnimation="Units/Neutral/VespidStingwingIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
 				bloodBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Neutral/VespidStingwingIdle1" modifier="0.66"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
 	<weapons>

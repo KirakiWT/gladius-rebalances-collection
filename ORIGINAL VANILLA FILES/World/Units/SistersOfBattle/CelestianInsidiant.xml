@@ -7,7 +7,8 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				portraitZoomModifier="1.1"
+				portraitFocusHeightModifier="-4"
+				portraitZoomModifier="1.05"
 				scale="0.8 0.8 0.8"
 				bloodBone="Chest"
 				walker="1"/>
@@ -162,7 +163,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait duration="10" name="SistersOfBattle/UsedActOfFaith"/>										
+										<addTrait duration="1" name="SistersOfBattle/UsedActOfFaith"/>										
 									</effects>
 								</modifier>
 							</modifiers>

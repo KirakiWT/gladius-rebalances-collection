@@ -6,9 +6,13 @@
 				idleAnimation="Units/AstraMilitarum/RogalDornBattleTankIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-25"
+				portraitZoomModifier="0.87"
 				scale="1.1 1.1 1.1"
 				explosionsBone="Hull_Shake"
-				uvAnimated="1"/>
+				uvAnimated="1">
+			<portraitIdleZoom animation="Units/AstraMilitarum/RogalDornBattleTankIdle2" modifier="0.7"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="OppressorCannon">

@@ -3,6 +3,8 @@
 	<model>
 		<unit mesh="Units/Tyranids/Exocrine"
 				material="Units/Tyranids/Exocrine"
+				portraitFocusHeightModifier="0"
+				portraitZoomModifier="0.81"
 				scale="1.2 1.2 1.2"
 				idleAnimation="Units/Tyranids/ExocrineIdle"
 				idleAnimationCount="3"
@@ -173,7 +175,7 @@
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Regeneration" requiredUpgrade="Tyranids/Regeneration"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Smash"/>
 		<trait name="Tyranids/SymbioticTargeting"/>
 		<trait name="Tyranids/ToxinSacs" requiredUpgrade="Tyranids/ToxinSacs"/>

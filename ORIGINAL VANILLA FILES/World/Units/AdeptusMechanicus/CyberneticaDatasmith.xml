@@ -7,9 +7,12 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitZoomModifier="0.98"
 				scale="0.9 0.9 0.9"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/AdeptusMechanicus/CyberneticaDatasmithIdle1" modifier="0.72"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="GammaPistol">

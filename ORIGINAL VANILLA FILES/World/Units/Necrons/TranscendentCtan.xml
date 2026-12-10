@@ -6,6 +6,8 @@
 				idleAnimation="Units/Necrons/TranscendentCtanIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="8"
+				portraitZoomModifier="0.89"
 				scale="1 1 1"
 				bloodBone="BloodBone"
 				transparent="1"/>
@@ -273,7 +275,7 @@
 		<trait name="Necrons/ImmuneToNaturalLaw"/>
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Smash"/>
 	</traits>
 </unit>

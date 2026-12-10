@@ -7,10 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				portraitZoomModifier="1.5"
+				portraitFocusHeightModifier="-20"
+				portraitZoomModifier="1.25"
 				scale="1 1 1"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tyranids/NornEmissaryIdle1" modifier="1.13"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="ScythingTalons">

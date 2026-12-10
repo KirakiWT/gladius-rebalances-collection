@@ -145,6 +145,8 @@
 	<entry name="ChainFlailsFlavor" value="Kettenflegel bestehen aus mit Haken und Stacheln besetzten Ketten, die durch einen Hochgravitationsmechanismus extrem dicht aufgerollt wurden. Wenn ein Talos in die Schlacht schwebt, schießen diese Ketten peitschend aus ihrem Gehäuse hervor. Sobald sich ihre Haken in das Fleisch der Gegner gegraben haben, aktivieren sich die Gravitationswinden und ziehen die Ketten blitzschnell wieder ein, was bei den Opfern Knochen brechen lässt und Gliedmaßen zerreißt."/>
 	<entry name="Chainsword" value="Kettenschwert"/>
 	<entry name="ChainswordFlavor" value="Das Kettenschwert ist eine Hochleistungskettensäge mit Heft, Knauf und Parierstange, um die Waffe besser schwingen zu können. Es gehört im gesamten Imperium zur Standardausrüstung und wird von den Feinden des Imperiums für den Schaden gegen ungepanzerte Truppen gefürchtet."/>
+	<entry name="ChastiserGatlingCannon" value="Bestrafer-Gatlingkanone"/>
+	<entry name="ChastiserGatlingCannonFlavor" value="Bei der Bestrafer-Gatlingkanone handelt es sich um eine mehrläufige Maschinenkanone. Dank ihres Rotationsmechanismus zum Nachladen lässt sich mit ihr ein Gebiet in kürzester Zeit mit Plaststahl eindecken, wobei eine einzige Salve ein Dutzend feindliche Krieger eliminieren kann. Wer überlebt, bekommt es anschließend mit dem Donnerschockspeer des Schlachtritters zu tun…"/>
 	<entry name="Choppa" value="Spalta"/>
 	<entry name="ChoppaFlavor" value="Orks setzen eine Vielzahl von Klingen- und Kettenklingenwaffen ein. Mit den größten tragbaren Spaltaz lassen sich die meisten Gegner mit einem einzigen Schlag halbieren, während jene, die an Stompas befestigt sind, gar einen Titan spalten können."/>
 	<entry name="CrucibleOfMalediction" value="<string name='Actions/Drukhari/CrucibleOfMalediction'/>"/>
@@ -201,6 +203,8 @@
 	<entry name="DeathstrikeMissileFlavor" value="Nur wenige Waffensysteme sind so zerstörerisch wie diese unberechenbaren und relativ seltenen Artefakte. Todesstoßraketen sind mit einem äußerst wirkungsvollen Sprengkopf bestückt und in der Lage, Ziele über große Entfernungen hinweg zu treffen. Nachdem eine solche Rakete abgefeuert wurde, stürzt sie sich wie das feurige Schwert des richtenden Imperators auf den Feind."/>
 	<entry name="DefensiveHeavyStubber" value="Defensives Maschinengewehr"/>
 	<entry name="DefensiveHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="DeffKannon" value="Killakanone"/>
+	<entry name="DeffKannonFlavor" value="Zum eindrucksvollen Artilleriearsenal des Stampfas gehört mindestens eine riesige Killakanone. Mit dieser imposanten Waffe kann er hochexplosive Geschosse abfeuern, die so groß sind, dass eines davon ausreicht, um ganze Infanterieformationen auszulöschen. Es ist nahezu unmöglich, mit einer Killakanone nicht zu treffen!"/>
 	<entry name="DeffstormMegaShoota" value="Killasturm-Megawumme"/>
 	<entry name="DeffstormMegaShootaFlavor" value="<string name='Weapons/ShootaFlavor'/>"/>
 	<entry name="DemolisherCannon" value="Demolisher-Geschütz"/>
@@ -255,7 +259,6 @@
 	<entry name="FerrumiteCannon" value="Ferrumitkanone"/>
 	<entry name="FerrumiteCannonFlavor" value="Bei der Ferrumitkanone handelt es sich um ein sehr altes, primitives Waffensystem. Der Servitor-Schütze ist fest mit der Waffe verdrahtet, um eine optimale Leistung gegen große Ziele erbringen zu können. Wenn die Kanone feuert, fliegen die Hartkerngeschosse im Bogen über das Schlachtfeld und verwandeln sich beim Aufprall in geschmolzene Speere, die alles versengen, was sie durchdringen."/>
 	<entry name="Flamer" value="Flammenwerfer"/>
-	<entry name="FlamerFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
 	<entry name="FlameBreath" value="Feueratem"/>
 	<entry name="FlameBreathFlavor" value="Ein Schwall psionischer Flammen tritt aus den Augen und aus dem Mund des Psionikers aus und umhüllt das Ziel."/>
 	<entry name="FlamestormGauntlets" value="Flammensturmfäuste"/>
@@ -302,8 +305,6 @@
 	<entry name="GaussFlayerArrayFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="GaussFluxArc" value="Gauss-Fluxprojektor"/>
 	<entry name="GaussFluxArcFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
-	<entry name="GaussCannon" value="Gauss-Kanone"/>
-	<entry name="GaussCannonFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="Ghostaxe" value="Geisteraxt"/>
 	<entry name="GhostaxeFlavor" value="<string name='Weapons/GhostFlavor'/>"/>
 	<entry name="Ghostglaive" value="Geistergleve"/>
@@ -314,6 +315,8 @@
 	<entry name="GraspingTongueFlavor" value="Die klauenbewehrte Zunge dieser Kreatur packt die Beute und reißt sie gewaltsam in den hungrigen Rachen der Bestie."/>
 	<entry name="GreaterCleaverOfKhorne" value="Größere Spaltaxt des Khorne"/>
 	<entry name="GreaterCleaverOfKhorneFlavor" value="Jede dieser riesigen Messingklingen wiegt so viel wie ein Kampfpanzer. Wird eine solche Axt mit der psychotischen Raserei eines Schädelherrschers geschwungen, kann sie einem Titan mit einem einzigen Hieb ein Bein abschlagen."/>
+	<entry name="GrenadePackFlyover" value="<string name='Actions/Eldar/GrenadePackFlyover'/>"/>
+	<entry name="GrenadePackFlyoverFlavor" value="<string name='Actions/Eldar/GrenadePackFlyoverFlavor'/>"/>
 	<entry name="GrenadierGauntlet" value="Granatenfaust"/>
 	<entry name="GrenadierGauntletFlavor" value="Mit diesen einfachen Handschuhen werden Fragmentgranaten mitten in feindliche Truppenansammlungen geworfen."/>
 	<entry name="HadesAutocannon" value="Hades-Maschinenkanone"/>
@@ -367,8 +370,12 @@
 	<entry name="HonourBladeFlavor" value="Bei der Himmelsklinge handelt es sich um einen langen Speer mit breiter Klinge, der zum Einsatz kommt, wenn Mitglieder der Himmelskaste in rituellen Kämpfen ohne Blutvergießen Meinungsverschiedenheiten beilegen. Beim Kampf gegen die unerleuchteten Rassen der Galaxis verwandelt sich die Himmelsklinge jedoch in eine tödliche Waffe, die in eleganten, weitläufigen Bewegungen geführt wird, bei denen die Klinge kaum noch zu sehen ist."/>
 	<entry name="HornetPulseLaser" value="Windwespe-Pulsar"/>
 	<entry name="HornetPulseLaserFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
+	<entry name="HotShotLascarbine" value="Hochenergie-Laserkarabiner"/>
+	<entry name="HotShotLascarbineFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="HotShotLasgun" value="Hochenergie-Lasergewehr"/>
 	<entry name="HotShotLasgunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="HotShotVolleyGun" value="Hochenergie-Salvengewehr"/>
+	<entry name="HotShotVolleyGunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="HunterKillerMissile" value="Suchkopfrakete"/>
 	<entry name="HunterKillerMissileFlavor" value="Suchkopfraketen findet man für gewöhnlich als Bewaffnung imperialer Fahrzeuge vor. Dank dieser für den Einmalgebrauch vorgesehenen Waffensysteme können es Fahrzeuge wie das Rhino mit gepanzerten Fahrzeugen des Feindes aufnehmen, die ihnen ansonsten überlegen wären."/>
 	<entry name="HuntingLanceFragTip" value="Sprenglanze (Fragmentspitze)"/>
@@ -392,8 +399,6 @@
 	<entry name="ImplosionMissileFlavor" value="Wenn diese Raketen detonieren, erzeugen sie ein molekulares Dissonanzfeld, das alles, was es erfasst, implodieren lässt. Jedes getroffene Ziel fällt in sich zusammen und hinterlässt nicht mehr als eine verbrannte Silhouette."/>
 	<entry name="IncendineCombustor" value="Hochdruck-Verbrenner"/>
 	<entry name="IncendineCombustorFlavor" value="Hochdruck-Verbrenner werden in der Regel auf Kastelan-Kampfroboter angebracht und stoßen starke Salven dreifach gesegneten, brennenden Promethiums aus. Sie wurden mit Magos-Salben behandelt und mit einer Flamme aus der Fabrica Perpetuam entzündet, wodurch jeder dieser heiligen Flammenwerfer einen Technohäretiker innerhalb von Sekunden in eine übelriechende Masse verwandeln kann."/>
-	<entry name="IronhailHeavyStubber" value="Eisenhagel-Maschinengewehr"/>
-	<entry name="IronhailHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
 	<entry name="IonAcceleratorOvercharged" value="Ionenbeschleuniger (Überladen)"/>
 	<entry name="IonAcceleratorOverchargedFlavor" value="<string name='Weapons/IonFlavor'/>"/>
 	<entry name="IonAcceleratorStandard" value="Ionenbeschleuniger (Standard)"/>
@@ -431,6 +436,8 @@
 	<entry name="LaserLanceMeleeFlavor" value="Diese Waffen werden von Schimmerspeer-Aspektkriegern eingesetzt und erzeugen aufgestaute Energieimpulse, die sich mit explosiver Wucht entladen, wenn sich die Lanzenträger dem Ziel nähern."/>
 	<entry name="LaserLanceRanged" value="Impulslanze (Fernkampf)"/>
 	<entry name="LaserLanceRangedFlavor" value="<string name='Weapons/LaserLanceMeleeFlavor'/>"/>
+	<entry name="Lasblaster" value="Laserblaster"/>
+	<entry name="LasblasterFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
 	<entry name="Lasgun" value="Lasergewehr"/>
 	<entry name="LasgunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="LasgunArray" value="Lasergewehr-Reihe"/>
@@ -457,6 +464,8 @@
 	<entry name="MandiblastersFlavor" value="Mandiblaster spucken Nadelscherben, die einen tödlichen Laserimpuls leiten."/>
 	<entry name="MagnarailLance" value="Magnabeschleunigerlanze"/>
 	<entry name="ManipulusMechadendrites" value="Manipulus-Mechadendriten"/>
+	<entry name="MegaChoppa" value="Mega-Spalta"/>
+	<entry name="MegaChoppaFlavor" value="<string name='Weapons/ChoppaFlavor'/>"/>
 	<entry name="MeltaBomb" value="Melterbombe"/>
 	<entry name="MeltaBombDescription" value="Geeignet für den Einsatz gegen Fahrzeuge, Monströse Kreaturen und Festungen."/>
 	<entry name="MeltaBombFlavor" value="Melterbomben sind Fusionsladungen, die sich innerhalb von Sekunden durch Panzerwannen fressen können."/>
@@ -493,6 +502,8 @@
 	<entry name="OmnissianStaff" value="Omnissiah-Stab"/>
 	<entry name="OnslaughtGatlingCannon" value="Sturmgatlingkanone"/>
 	<entry name="OnslaughtGatlingCannonFlavor" value="Wie viele rotierende Maschinengewehre in der langen Geschichte des Planeten Terra macht auch die Sturmgatlingkanone ihre Schwäche hinsichtlich des Panzerungsdurchschlags mit einem wahren Regen großkalibriger Geschosse wett. Da sich diese Waffe beim Feuern als recht zuverlässig erweist, ging das Adeptus Mechanicus dazu über, sie auf zahlreichen Primaris-Vehikeln zu montieren – von leichten Invader-Quads bis hin zu schwereren Ausführungen für Redemptor Dreadnoughts und Repulsor Executioners."/>
+	<entry name="OphydianHyperphaseWeapons" value="Ophys-Hyperphasenwaffen"/>
+	<entry name="OphydianHyperphaseWeaponsFlavor" value="<string name='Weapons/HyperphaseThreshersFlavor'/>"/>
 	<entry name="OppressorCannon" value="Oppressor-Kanone"/>
 	<entry name="OppressorCannonFlavor" value="Die charakteristische Waffe des Kampfpanzers Rogal Dorn feuert Geschosse mit der Wucht einer ganzen Schwadron von Vindicators und ist in der Lage, einen weit entfernten feindlichen Imperialen Ritter mit einer einzigen Salve auszuschalten."/>
 	<entry name="OrbitalBombardment" value="Orbitales Bombardement"/>
@@ -538,6 +549,8 @@
 	<entry name="PlasmaRifleFlavor" value="Obwohl die Plasmatechnologie nur schwer kontrollierbar ist, wird sie von vielen Rassen genutzt. Die T'au setzen bevorzugt auf eine Technologie, bei der sie Einbußen hinsichtlich der Mannstoppwirkung in Kauf nehmen, um die Sicherheit des Trägers der Waffe zu erhöhen."/>
 	<entry name="PowerAxe" value="Energieaxt"/>
 	<entry name="PowerAxeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="PowerBlade" value="Energieklinge"/>
+	<entry name="PowerBladeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
 	<entry name="PowerFist" value="Energiefaust"/>
 	<entry name="PowerFistFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
 	<entry name="PowerKlaw" value="Energiekrallä"/>
@@ -695,6 +708,10 @@
 	<entry name="SoulShellingFlavor" value="<string name='Actions/Drukhari/SoulShellingFlavor'/>"/>
 	<entry name="SpaceMarineShotgun" value="Space-Marine-Schrotflinte"/>
 	<entry name="SpaceMarineShotgunFlavor" value="<string name='Weapons/StubFlavor'/>"/>
+	<entry name="SupaGatler" value="Supa-Megablasta"/>
+	<entry name="SupaGatlerFlavor" value="Stampfa sind mit einer riesigen Gatling-Kanone ausgerüstet und können so mit erstaunlicher Feuerrate einen regelrechten Hagel großkalibriger Geschosse auf den Feind niedergehen lassen, um innerhalb weniger Sekunden Ansammlungen leichter Fahrzeuge und feindliche Infanterieformationen auszuschalten. Der Feind wäre weise beraten, in Deckung zu gehen, bis die kampfeswütige Stampfa-Besatzung ihre gesamte Munition aufgebraucht hat."/>
+	<entry name="SupaRokkit" value="Supa-Grotraketä"/>
+	<entry name="SupaRokkitFlavor" value="Es kommt selten vor, dass ein Stampfa ohne mehrere dieser riesigen und äußerst instabilen Raketen, die an seinem Rumpf befestigt werden, in die Schlacht zieht. Nachdem sie abgefeuert wurden, flattern sie eine Feuerspur hinterlassend über das Schlachtfeld und schlagen schließlich mit solch einer Wucht in den feindlichen Reihen ein, dass man meinen könnte, ein zorniger Ork-Gott hätte auf den Boden gestampft."/>
 	<entry name="KustomShoota" value="Aufgemotzte Wumme"/>
 	<entry name="KustomShootaFlavor" value="Kommandos sind fast schon zu hinterlistig für Orks, aber das bedeutet nicht, dass sie keine Orks sind. Ihre Ausrüstung spiegelt dies wider: Sie verzichten auf das präzise Feuer professionellerer Späher zugunsten von mehrläufigen Aufgemotzten Wummen für ordentlich Dakka."/>
 	<entry name="SpineBanks" value="Stachelporen"/>
@@ -708,6 +725,7 @@
 	<entry name="SplinterRifle" value="Splittergewehr"/>
 	<entry name="SplinterRifleFlavor" value="<string name='Weapons/SplinterFlavor'/>"/>
 	<entry name="SporeMineCysts" value="Sporenminenzysten"/>
+	<entry name="SporeMineCystsDescription" value="Gemeinsame Abklingzeit mit „Sporensalve“."/>
 	<entry name="SporeMineCystsFlavor" value="Diese umhertreibenden Schrecken verfügen über eine rudimentäre Intelligenz, doch die Gefahr geht nicht von ebenjener Intelligenz aus, sondern von ihrem zerbrechlichen Körper, der mit Giften, Viren und ätzenden Chemikalien gefüllt ist. Sobald ihre empfindlichen Fühler einen Gegner wahrnehmen, explodiert der gesamte Minenhaufen, wodurch der tödliche Inhalt über ein großes Gebiet verstreut wird."/>
 	<entry name="SporeMineLauncher" value="Sporenminenwerfer"/>
 	<entry name="SporeMineLauncherFlavor" value="<string name='Weapons/SporeMineCystsFlavor'/>"/>
@@ -760,6 +778,8 @@
 	<entry name="TaserGoadFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
 	<entry name="TaserLance" value="Taserlanze"/>
 	<entry name="TaserLanceFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
+	<entry name="TendrilsStingerAndTalons" value="Tentakel, Stacheln und Klauen"/>
+	<entry name="TendrilsStingerAndTalonsFlavor" value="Der Neuroliktor verfügt über eine unglaubliche Vielfalt an tödlichen Waffen – von Klauen und Krallen über stachelbesetzte Fresstentakel bis hin zu bewusstseinsverändernden Parasiten und einem greiffähigen Kopfstachel. Selbst sein überentwickeltes Gehirn ist eine Waffe."/>
 	<entry name="Tentaclids" value="Tentakliden"/>
 	<entry name="TentaclidsFlavor" value="Diese lebenden Raketen spüren Beute in der Luft auf und heften sich dann mit ihren widerhakenbewehrten Zähnen daran, bevor sie einen starken bioelektrischen Impuls ausstoßen."/>
 	<entry name="TeslaCarbine" value="Tesla-Karabiner"/>
@@ -780,6 +800,8 @@
 	<entry name="ThunderhawkCannonFlavor" value="Beim Landungsschiff Thunderhawk wird überwiegend auf bewährte Technologien gesetzt, damit es die Kämpfer des Adeptus Astartes zuverlässig in der Landezone absetzen kann. Seine Bewaffnung ist ebenso altbewährt: Schwere Bolter, Laserkanonen… und eine sehr große Schwere Kanone. Mit dieser Bewaffnung kann für Deckungsfeuer gesorgt und jedem Gegner die Stirn geboten werden."/>
 	<entry name="ThunderfireCannon" value="Thunderfire Cannon"/>
 	<entry name="ThunderfireCannonFlavor" value="Die Thunderfire Cannon ist eine imposante mehrläufige Artilleriewaffe. Aufgrund ihrer Größe kann sie nicht von einer einzelnen Person getragen werden und wird deswegen in Begleitung eines Techmarine Gunners auf Ketten in die Schlacht gefahren."/>
+	<entry name="ThundershockSpear" value="Donnerschockspeer"/>
+	<entry name="ThundershockSpearFlavor" value="Donnerschockspeere ähneln stark den Energielanzen, die man von den Bikern der White Scars kennt. Allerdings sind sie größer, damit sie von Schlachtrittern zum Einsatz gebracht werden können. Wie die Schlachtritter selbst sind auch die Speere mit Raketenantrieben ausgestattet, um beim Angreifen selbst die schwerste Panzerung durchschlagen zu können."/>
 	<entry name="ThunderstrikeLasTalon" value="Thunderstrike-Laserklaue"/>
 	<entry name="ThunderstrikeLasTalonFlavor" value="Die Laserklaue ist eine spezielle Panzerabwehrwaffe, die vorwiegend bei den Primaris Space Marines Verwendung findet und deutlich leichter als eine entsprechende Laserkanone ist. Dies geht zwar auf Kosten der Schlagkraft und Reichweite, wirkt sich jedoch nicht negativ auf den Panzerungsdurchschlag und das tatsächliche Schadenspotenzial aus, wodurch sich diese Waffe perfekt für leichtere Vehikel wie den Storm Speeder eignet."/>
 	<entry name="TormentGrenadeLaunchers" value="Terrorgas-Granatwerfer"/>

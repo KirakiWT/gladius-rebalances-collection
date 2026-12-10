@@ -7,10 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				portraitZoomModifier="1.1"
+				portraitFocusHeightModifier="-8"
+				portraitZoomModifier="0.75"
 				scale="0.7 0.7 0.7"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Drukhari/ArchonIdle2" modifier="0.65"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="BlastPistol">

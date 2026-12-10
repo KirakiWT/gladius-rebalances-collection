@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement19">
+	<model>
+		<unit mesh="Units/SistersOfBattle/DeathCultAssassin"
+				material="Units/SistersOfBattle/DeathCultAssassin"
+				idleAnimation="Units/SistersOfBattle/DeathCultAssassinIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				portraitFocusHeightModifier="-10"
+				portraitZoomModifier="0.83"
+				scale="0.75 0.75 0.75"
+				bloodBone="Chest"
+				walker="1">
+			<effects>
+				<effect blueprint="Effects/DeathCultPowerBlade"
+						bone="Blade_L" position="-24 39.42 58.5"/>
+				<effect blueprint="Effects/DeathCultPowerBlade"
+						bone="Blade_R" position="-24 -39.42 58.5"/>
+			</effects>
+			<portraitIdleZoom animation="Units/SistersOfBattle/DeathCultAssassinIdle1" modifier="0.56"/>
+		</unit>
+	</model>
+	<group size="5" rowSize="3" memberDeltaX="64" memberDeltaY="64"/>
+	<weapons>
+		<weapon name="PowerBlade" count="2">
+			<model>
+				<powerWeapon effectBlueprint="" fireInterval="10.0"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="4"/> <!-- %armor base armor=5+ -->
+				<hitpointsMax base="2.0"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
+				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->
+				<meleeAttacks base="1"/>
+				<strengthDamage base="1.5"/> <!-- %strengthDamage base strength=4 -->
+				<moraleMax base="8"/> <!-- %moraleMax base leadership=7 -->
+				<movementMax base="3"/>
+				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<requisitionsUpkeep base="2.0"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
+				<requisitionsCost base="40.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
+				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action chargeAnimation="Units/SistersOfBattle/DeathCultAssassinCharge"
+						meleeAnimation="Units/SistersOfBattle/DeathCultAssassinMelee"
+						meleeBeginSwing="0.033"
+						meleeEndSwing="0.27"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/SistersOfBattle/DeathCultAssassinDie"
+						animationCount="2"
+						sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="0.73"
+						voiceSound="Units/SistersOfBattle/InfantryDie"
+						voiceSoundCount="5"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="1.0"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/SistersOfBattle/DeathCultAssassinMove"
+						sound="Units/SistersOfBattle/InfantryMove"
+						soundCount="3"/>
+			</model>
+		</move>
+	</actions>
+	<traits>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="SistersOfBattle/ExtraInfantryArmour"/>
+		<trait name="SistersOfBattle/UncannyReflexes"/>
+	</traits>
+</unit>

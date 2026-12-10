@@ -3,13 +3,17 @@
 	<model>
 		<unit mesh="Units/Tyranids/ScythedHierodule"
 				material="Units/Tyranids/ScythedHierodule"
+				portraitFocusHeightModifier="-16"
+				portraitZoomModifier="0.84"
 				scale="1.6 1.6 1.6"
 				idleAnimation="Units/Tyranids/ScythedHieroduleIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
 				bloodBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tyranids/ScythedHieroduleIdle2" modifier="0.69"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="ScythingTalons" count="2">

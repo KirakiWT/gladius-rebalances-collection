@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-10"
+				portraitZoomModifier="0.75"
 				scale="1.2 1.2 1.2"
 				explosionsBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Necrons/LordIdle2" modifier="0.59"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="StaffOfLight">

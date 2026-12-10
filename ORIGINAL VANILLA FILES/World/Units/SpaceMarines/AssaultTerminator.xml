@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.87"
 				scale="0.95 0.95 0.95"
 				explosionsBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/SpaceMarines/AssaultTerminatorIdle1" modifier="0.65"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="80" memberDeltaY="90"/>
 	<weapons>
@@ -98,6 +102,6 @@
 		<trait name="LastStand" requiredUpgrade="SpaceMarines/LastStand"/>
 		<trait name="SpaceMarines/StormShield"/>
 		<trait name="TerminatorArmour"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 	</traits>
 </unit>

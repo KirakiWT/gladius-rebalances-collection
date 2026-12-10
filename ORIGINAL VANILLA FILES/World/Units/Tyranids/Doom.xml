@@ -7,6 +7,8 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="12"
+				portraitZoomModifier="0.8"
 				scale="1.5 1.5 1.5"
 				bloodBone="BloodBone"
 				walker="1"/>
@@ -162,6 +164,7 @@
 							<enemy/>
 							<noTrait name="Fearless"/>
 							<noTrait name="Fortification"/>
+							<noTrait name="Orks/EffigyTarget"/>
 							<noTrait name="MonstrousCreature"/>
 							<noTrait name="Tyranids/SynapseLink"/>
 							<noTrait name="Vehicle"/>

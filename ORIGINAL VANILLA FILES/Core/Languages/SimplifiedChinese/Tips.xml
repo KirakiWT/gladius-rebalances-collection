@@ -50,7 +50,7 @@
 	<entry name="Tip23" value="生产步兵"/>
 	<entry name="Tip23Description" value="现在可以开始生产单位了. 你可以尽情地增加生产队列, 但请注意资源消耗. 由于这是一种单独的建筑类型, 因此其他建筑可以同时进行生产. 如果你额外建造了一座步兵生产建筑, 步兵将会以两倍的速度完成训练."/>
 	<entry name="Tip24" value="人口"/>
-	<entry name="Tip24Description" value="除了指挥中心之外, 所有的建筑都需要一个<icon height='20' texture='Icons/Attributes/PopulationLimit'/>人口才能正常运转. 你需要研究并建造<icon height='20' texture='Icons/Buildings/AstraMilitarum/Housing'/>房屋建筑来提高人口<icon height='20' texture='Icons/Attributes/Growth'/>增长和上限. 如果你遇到了因人口或资源短缺而出现的麻烦, 你可以选择禁用一些建筑来保证其他建筑全速运转. 点击“-”每个建筑分组旁边的按钮即可."/>
+	<entry name="Tip24Description" value="除了指挥中心之外, 所有的建筑都需要一个<icon height='20' texture='Icons/Attributes/PopulationLimit'/>人口才能正常运转. 你需要研究并建造<icon height='20' texture='Icons/Buildings/AstraMilitarum/Housing'/>房屋建筑来提高人口<icon height='20' texture='Icons/Attributes/Growth'/>增长和上限. 如果你遇到了因人口或资源短缺而出现的麻烦, 你可以选择禁用一些建筑来保证其他建筑全速运转. 点击“-”每个建筑分组旁边的按钮即可. 你也可以通过[<control name='Controls/ToggleBuilding'/>]某个位置上的建筑图标来随意切换建筑的运行状态, 或使用[<control name='Controls/DismantleBuilding'/>]将建筑拆除. 建筑拆除后, 建造花费将不予退还."/>
 	<entry name="Tip25" value="忠诚度"/>
 	<entry name="Tip25Description" value="城市的<icon height='20' texture='Icons/Attributes/Loyalty'/>忠诚度已经降低至0以下. 这会对建筑的运转效率带来极大地负面影响. 你需要建造一些能够提供忠诚度的建筑来让其保持在0以上, 同时为整个城市带来效率提升."/>
 	<entry name="Tip26" value="全局资源池"/>

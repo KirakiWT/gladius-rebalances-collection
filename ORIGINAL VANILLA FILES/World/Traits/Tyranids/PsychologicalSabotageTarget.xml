@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Actions/Tyranids/PsychologicalSabotage">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<enemy/>
+					<trait name="Broken"/>
+				</unit>
+			</conditions>
+			<effects>
+				<accuracy mul="-0.17"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<onCombatSelfModifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<attacking/>
+						<faction name="Tyranids"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<damageTaken mul="0.17"/>
+			</effects>
+		</modifier>
+	</onCombatSelfModifiers>
+</trait>

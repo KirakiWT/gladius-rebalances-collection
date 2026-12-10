@@ -8,8 +8,12 @@
 				idleAnimationCount="2"
 				idleContinuously="1"
 				normalWeight="1.0"
+				portraitFocusHeightModifier="16"
+				portraitZoomModifier="0.77"
 				scale="1.2 1.2 1.2"
-				explosionsBone="Hull_Guide"/>
+				explosionsBone="Hull_Guide">
+			<portraitIdleZoom animation="Units/SistersOfBattle/AvengerStrikeFighterIdle1" modifier="0.62"/>
+		</unit>
 	</model>	
 	<weapons>
 		<weapon name="AvengerBoltCannon">

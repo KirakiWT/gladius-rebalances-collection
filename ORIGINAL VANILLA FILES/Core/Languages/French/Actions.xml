@@ -159,6 +159,9 @@
 	<entry name="AstraMilitarumGrowthEdict" value="Permis de reproduction"/>
 	<entry name="AstraMilitarumGrowthEdictDescription" value="Décret qui augmente le rythme de croissance de la ville."/>
 	<entry name="AstraMilitarumGrowthEdictFlavor" value="Décret, Departmento Munitorum : à tous les intendants officiels d'insula. Pendant la période de ce décret, les rencontres conjugales sont encouragées. De plus, à tous les superviseurs des entrepôts impériaux. Pendant la période de ce décret, les dosages anaphrodisiaques doivent être supprimés de la nourriture et de l'eau."/>
+	<entry name="AstraMilitarum/HotShotVolleyGun" value="<string name='Weapons/HotShotVolleyGun'/>"/>
+ 	<entry name="AstraMilitarum/HotShotVolleyGunDescription" value="Lance une puissante attaque à distance."/>
+ 	<entry name="AstraMilitarum/HotShotVolleyGunFlavor" value="Utilisées principalement par les troupes Tempestus pour neutraliser l'infanterie ennemie blindée, ces armes laser de grande puissance peuvent tirer près de 300 coups sans avoir besoin d'être rechargées."/>
 	<entry name="AstraMilitarumInfantryProductionEdict" value="Entraînement inspiré"/>
 	<entry name="AstraMilitarumInfantryProductionEdictDescription" value="Décret qui augmente la production des Casernes impériales dans la ville."/>
 	<entry name="AstraMilitarumInfantryProductionEdictFlavor" value="Décret, Astra Militarum : à tous les Commissaires et officiers de recrutement. Le recrutement de volontaires doit être doublé, la miséricorde de l'Empereur doit être appliquée à tous ceux refusant d'obtempérer."/>
@@ -509,7 +512,10 @@
  	<entry name="Eldar/EmboldenHorrify" value="Bravoure / Horreur"/>
  	<entry name="Eldar/EmboldenHorrifyDescription" value="Restaure le moral de l'allié ciblé ou réduit le moral de l'ennemi ciblé."/>
  	<entry name="Eldar/EmboldenHorrifyFlavor" value="Le Spirite canalise la splendeur du combat, instillant du courage à ses alliés ou décourageant ses ennemis."/>
- 	<entry name="Eldar/KhaineAwakened" value="Khaine éveillé"/>
+ 	<entry name="Eldar/GrenadePackFlyover" value="Survol du pack Grenade"/>
+ 	<entry name="Eldar/GrenadePackFlyoverDescription" value="Après s'être déplacé, il lance une puissante attaque à distance contre une unité terrestre ennemie."/>
+ 	<entry name="Eldar/GrenadePackFlyoverFlavor" value="Les « Éperviers voltigeurs » sont également équipés de gilets à grenades fixés dans le dos, contenant des grenades antipersonnel et antichar. Ils lancent ces engins explosifs hautement sophistiqués sur leurs adversaires depuis les airs avec une grande précision. Les déflagrations de plasma qui en résultent sèment la destruction, la confusion et la mort."/>
+	<entry name="Eldar/KhaineAwakened" value="Khaine éveillé"/>
  	<entry name="Eldar/KhaineAwakenedDescription" value="Augmente les attaques au corps à corps, les dégâts au corps à corps, réduit la perte de moral et accorde l'immunité à la peur et au pilonnage aux unités Aeldari alliées adjacentes."/>
  	<entry name="Eldar/KhaineAwakenedFlavor" value="Alors que la Mort Hurlante réclame du sang, et que l'Avatar s'éveille pour la guerre, les Aeldari aux alentours sont eux aussi poussés à se dépasser. Sans peur, ils se jettent au corps à corps dans une frénésie guerrière."/>
  	<entry name="Eldar/KhainesMight" value="Puissance de Khaine"/>
@@ -674,6 +680,9 @@
 	<entry name="Necrons/PhaseShiftGenerator" value="Générateur de Phase"/>
  	<entry name="Necrons/PhaseShiftGeneratorDescription" value="Augmente la réduction de dégâts Invulnérable du Pylône à fission et des unités alliées Nécrons adjacentes."/>
  	<entry name="Necrons/PhaseShiftGeneratorFlavor" value="Quand un Pylône à fission est érigé, il crée une bulle temporelle altérant l'espace temps local. Les Nécrons proches du Pylône peuvent tirer avantage de cela, changeant de phase pour éviter d'être détruit."/>
+	<entry name="Necrons/Plasmacyte" value="Plasmacyte"/>
+ 	<entry name="Necrons/PlasmacyteDescription" value="Augmente les dégâts et la pénétration de l'armure."/>
+ 	<entry name="Necrons/PlasmacyteFlavor" value="Tandis qu’un monde-tombeau sommeille, le rôle d’un Plasmacyte consiste à extraire les engrammes corrompus des Nécrons endormis. Au combat, ces minuscules créatures améliorent les capacités de traitement des autres Nécrons – ou, dans le cas du Culte du Destructeur, transforment leur pulsion aveugle en une frénésie encore plus intense."/>
 	<entry name="Necrons/QuantumShielding" value="Blindage quantique"/>
 	<entry name="Necrons/QuantumShieldingDescription" value="Augmente la réduction de dégâts invulnérable. Devient inactif au début du tour suivant si des dégâts sont subis, et doit se recharger."/>
 	<entry name="Necrons/QuantumShieldingFlavor" value="Le blindage quantique des Nécron est une merveille de la science, existant seulement au moment précis de la déflexion de l'impact—à tout autre moment il n'y a aucune indication de sa présence. Ce sont toutefois des équipements capricieux, sujets à défaillance en cas de surchauffe."/>
@@ -703,6 +712,9 @@
 	<entry name="Necrons/TheBoundCoalescent" value="Fusion restrainte"/>
 	<entry name="Necrons/TheBoundCoalescentDescription" value="Fusionne avec une Obélisque pour créer une crypte Tesseract."/>
 	<entry name="Necrons/TheBoundCoalescentFlavor" value="Les C'tan étaient incommensurablement puissants et totalement maléfiques; ces échardes, fragmentées par la conspiration désespérée des Nécrons, sont tout ce qu'il reste d'eux. En temps de crise, deux échardes peuvent être fusionnées, pour former une arme plus puissante—mais les Nécrons n'oublient jamais la puissance démente des originaux."/>
+	<entry name="Necrons/TunnelingHorrors" value="Horreurs excavatrices"/>
+ 	<entry name="Necrons/TunnelingHorrorsDescription" value="Se téléporte vers la case explorée ciblée. Ne peut pas être utilisé lorsqu'elle est adjacente à des unités ennemies."/>
+ 	<entry name="Necrons/TunnelingHorrorsFlavor" value="Creuse avec une violence effrénée le béton armé massif ou le voile de la réalité à travers des scintillements de décalage dimensionnel, les « Destroyers Ophydiens » surgissent pour tendre une embuscade, taillader et mettre en pièces leur proie."/>
 	<entry name="Necrons/VoidStrike" value="Frappe du Néant"/>
 	<entry name="Necrons/VoidStrikeDescription" value="Effectue une attaque de Lame du néant avec des attaques bonus."/>
 	<entry name="Necrons/VoidStrikeFlavor" value="“La meilleure arme est celle que vous n'avez jamais à utiliser.”<br/>  — Kanaa le Tranquille, Cryptek Nécron, créateur de la Frappe du Néant"/>
@@ -746,6 +758,9 @@
 	<entry name="Orks/DoksTools" value="Matos de Dok"/>
 	<entry name="Orks/DoksToolsDescription" value="Restaure les points de vie de l'unité d'infanterie alliée ciblée."/>
 	<entry name="Orks/DoksToolsFlavor" value="Scalpels tronçonneurs, truelles crâniennes ou gros maillets, les instruments de chirurgie orks sont frustes mais fort efficaces."/>
+	<entry name="Orks/Effigy" value="Effigie"/>
+ 	<entry name="Orks/EffigyDescription" value="Confère le trait « Intrépide » à toutes les unités Orcs alliées adjacentes."/>
+ 	<entry name="Orks/EffigyFlavor" value="Marcher aux côtés de l'effigie de leurs dieux, au ventre rebondi et lourdement armée, ne manquera pas de donner à un jeune Orc le sentiment d'être invincible — ou, du moins, de le convaincre que les ennemis vont d'abord tirer sur ce gros crétin."/>
 	<entry name="Orks/ExperimentalProcedure" value="Procédure expérimentale"/>
 	<entry name="Orks/ExperimentalProcedureDescription" value="Augmente les dégâts et la réduction des dégâts de l'unité d'infanterie ou de créature monstrueuse alliée ciblée."/>
 	<entry name="Orks/ExperimentalProcedureFlavor" value="“Présentation 12: modification Ork biomécanique. Les 'Cyborks' sont modifiés avec ce type d'équipement par les spécialistes innés de cette espèce, les 'Brikolos', pour soigner les blessures majeures ou augmenter les capacités. Celle-là ressemble à un arme énergétique impériale, hormis pour les grandes griffes et les marques de fabrication qui disent 'Grillmek été issi !'”<br/>  — Transcription de conférence, Grigomen “Aime les orks” Delr, marchand itinérant et Xénologiste amateur"/>
@@ -1111,6 +1126,9 @@
 	<entry name="Tyranids/GraspingTail" value="Queue étreignante"/>
 	<entry name="Tyranids/GraspingTailDescription" value="Le Malanthrope réduit les attaques de l'unité ennemie ciblée."/>
 	<entry name="Tyranids/GraspingTailFlavor" value="Si un Malanthrope doit se battre, il est difficile à vaincre. Son corps sinueux est difficile à toucher, sa queue peut immobiliser ses ennemis ou leurs armes, et ses tentacules sont hautement toxiques, provoquant une douleur atroce. Si un ennemi est paralysé par ses tentacules le Malanthrope commencera à l'absorber vivant, pour obtenir le meilleur matériel génétique et le plus frais."/>
+	<entry name="Tyranids/HarpySporeMine" value="<string name='Actions/Tyranids/SporeMine'/>"/>
+ 	<entry name="Tyranids/HarpySporeMineDescription" value="Créer des mines à spores. Partage le temps de recharge avec les kystes de mines à spores."/>
+ 	<entry name="Tyranids/HarpySporeMineFlavor" value="<string name='Actions/Tyranids/SporeMineFlavor'/>"/>
 	<entry name="Tyranids/HiveCommander" value="Commandant de la Ruche"/>
 	<entry name="Tyranids/HiveCommanderDescription" value="Le Tyran de la Ruche augmente les dégâts et la réduction de dégâts des tyranides alliés à portée."/>
 	<entry name="Tyranids/HiveCommanderFlavor" value="“Un nouveau Tyran entra en lice et en un clin d’œil, le caractère de l’essaim changea totalement. L’esprit fou furieux qui avait animé les Tyranides jusqu’à la crête s’en était allé comme s’il n’avait jamais existé. Il fut remplacé par quelque chose de plus rusé et infiniment plus inquiétant. Ce fut alors que je compris que la bataille était perdue.”<br/>  — Sergent Torias Telion, 10e Compagnie des Ultramarines"/>
@@ -1140,6 +1158,9 @@
  	<entry name="Tyranids/PsychicOverloadFlavor" value="Le psyker plonge des vrilles d'énergie psychique dans le cerveau de la cible, provoquant son explosion !"/>
 	<entry name="Tyranids/PsychicScream" value="<string name='Weapons/PsychicScream'/>"/>
 	<entry name="Tyranids/PsychicScreamFlavor" value="<string name='Weapons/PsychicScreamFlavor'/>"/>
+	<entry name="Tyranids/PsychologicalSabotage" value="Sabotage psychologique"/>
+ 	<entry name="Tyranids/PsychologicalSabotageDescription" value="Les unités ennemies brisées adjacentes voient leur précision réduite. Les unités ennemies adjacentes subissent davantage de dégâts infligés par les unités tyranides."/>
+ 	<entry name="Tyranids/PsychologicalSabotageFlavor" value="Le champ de perturbation neuronale émis par un Neurolictor provoque des réactions de terreur ataviques, même chez les créatures les plus endurcies. Ceux qui cèdent à leur peur deviennent des proies faciles pour les organismes de l'Esprit de la Ruche."/>
 	<entry name="Tyranids/RapaciousHunger" value="Faim vorace"/>
 	<entry name="Tyranids/RapaciousHungerDescription" value="L'Haruspex augmente ses attaques."/>
 	<entry name="Tyranids/RapaciousHungerFlavor" value="Voir un Haruspex dans une frénésie vorace signifie reconnaître que votre vie est déjà perdue-pas nécessairement dans la mâchoire surdimensionnée de la créature, mais à ce que l'Haruspex symbolise. Ces créatures ne sont normalement déployées qu'à la fin d'une invasion planétaire-les voir est donc accepter que votre planète est condamnée."/>

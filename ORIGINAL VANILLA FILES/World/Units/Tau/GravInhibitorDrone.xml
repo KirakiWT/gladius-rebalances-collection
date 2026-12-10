@@ -7,8 +7,11 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				position="0 0 16"
+				portraitZoomModifier="0.88"
 				scale="1.0 1.0 1.0"
-				explosionsBone="BloodBone"/>
+				explosionsBone="BloodBone">
+			<portraitIdleZoom animation="Units/Tau/GravInhibitorDroneIdle2" modifier="0.73"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="80" memberDeltaY="60"/>
 	<weapons>

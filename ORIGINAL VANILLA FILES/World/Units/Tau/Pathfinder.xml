@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-12"
+				portraitZoomModifier="1.08"
 				scale="1 1 1"
 				bloodBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tau/PathfinderIdle1" modifier="1.01"/>
+		</unit>
 	</model>
 	<group size="4" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
 	<weapons>

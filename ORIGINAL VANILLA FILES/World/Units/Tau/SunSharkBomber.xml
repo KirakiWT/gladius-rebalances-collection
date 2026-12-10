@@ -8,8 +8,12 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="1.0"
+				portraitFocusHeightModifier="-8"
+				portraitZoomModifier="0.78"
 				scale="1.2 1.2 1.2"
-				explosionsBone="Hull"/>
+				explosionsBone="Hull">
+			<portraitIdleZoom animation="Units/Tau/SunSharkBomberIdle1" modifier="0.55"/>
+		</unit>
 	</model>	
 	<weapons>
 		<weapon name="TwinLinkedMissilePod">

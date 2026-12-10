@@ -3,6 +3,8 @@
 	<model>
 		<unit mesh="Units/Tyranids/Haruspex"
 				material="Units/Tyranids/Haruspex"
+				portraitFocusHeightModifier="-22"
+				portraitZoomModifier="0.73"
 				scale="1.1 1.1 1.1"
 				idleAnimation="Units/Tyranids/HaruspexIdle"
 				idleAnimationCount="3"
@@ -198,7 +200,7 @@
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Regeneration" requiredUpgrade="Tyranids/Regeneration"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Smash"/>
 		<trait name="Strikedown"/>
 		<trait name="Tyranids/ToxinSacs" requiredUpgrade="Tyranids/ToxinSacs"/>

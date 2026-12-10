@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.73"
 				scale="0.9 0.9 0.9"
 				explosionsBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Necrons/DestroyerLordIdle1" modifier="0.61"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="Warscythe">

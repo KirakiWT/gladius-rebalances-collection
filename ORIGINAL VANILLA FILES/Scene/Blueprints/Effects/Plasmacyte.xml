@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<simpleParticleSystem material="Effects/Plasmacyte"
+		particleOrientation="Billboarded"
+		variationCount="1 1">
+	<updateQueues>
+		<updateQueue name="Parallel3"/>
+	</updateQueues>
+	<renderQueues>
+		<renderQueue name="GlowingSimpleParticleSystems"/>
+	</renderQueues>
+	<affectors>
+		<colorAffector>
+			<colors>
+				<color progress="0.0" value="0.2 1 0.3 0"/>
+				<color progress="0.14" value="0.2 1 0.3 0.45"/>
+				<color progress="0.48" value="0.7 1 0.6 1"/>
+				<color progress="0.76" value="0.2 1 0.3 0.45"/>
+				<color progress="1.0" value="0.1 0.8 0.2 0"/>
+			</colors>
+		</colorAffector>
+		<scaleAffector>
+			<scales>
+				<scale progress="0.0" value="0.7 0.7"/>
+				<scale progress="0.48" value="1.1 1.1"/>
+				<scale progress="1.0" value="1 1"/>
+			</scales>
+		</scaleAffector>
+	</affectors>
+</simpleParticleSystem>

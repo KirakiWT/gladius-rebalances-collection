@@ -7,9 +7,14 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-4"
+				portraitZoomModifier="1.23"
 				scale="0.9 0.9 0.9"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Neutral/PoxwalkerIdle1" modifier="0.72"/>
+			<portraitIdleZoom animation="Units/Neutral/PoxwalkerIdle2" modifier="0.83"/>
+		</unit>
 	</model>
 	<group size="10" rowSize="5" memberDeltaX="70" memberDeltaY="50"/>
 	<weapons>

@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.85"
 				scale="0.9 0.9 0.9"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/AdeptusMechanicus/SicarianInfiltratorIdle2" modifier="0.7"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="80" memberDeltaY="80"/>
 	<weapons>

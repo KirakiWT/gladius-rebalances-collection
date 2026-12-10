@@ -7,9 +7,14 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="0"
+				portraitZoomModifier="0.86"
 				scale="1.1 1.1 1.1"
 				bloodBone="Autarch_Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Eldar/AutarchIdle1" modifier="0.49"/>
+			<portraitIdleZoom animation="Units/Eldar/AutarchIdle2" modifier="0.64"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="PowerSword">
@@ -283,6 +288,7 @@
 		<trait name="Bulky"/>
 		<trait name="ExtraInfantryArmour" requiredUpgrade="Eldar/ExtraInfantryArmour"/>
 		<trait name="Eldar/Forceshield"/>
+		<trait name="Fleet"/>
 		<trait name="Hero"/>
 		<trait name="Psyker"/>
 		<trait name="Eldar/SpiritPreservation"/>

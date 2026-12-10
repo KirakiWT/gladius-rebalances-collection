@@ -6,9 +6,14 @@
 				idleAnimation="Units/Tau/RVarnaBattlesuitIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-20"
+				portraitZoomModifier="0.77"
 				scale="1.5 1.5 1.5"
 				explosionsBone="Body"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tau/RVarnaBattlesuitIdle1" modifier="0.64"/>
+			<portraitIdleZoom animation="Units/Tau/RVarnaBattlesuitIdle2" modifier="0.56"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="PulseSubmunitionsCannon" count="2">

@@ -159,6 +159,9 @@
 	<entry name="AstraMilitarumGrowthEdict" value="生育许可"/>
 	<entry name="AstraMilitarumGrowthEdictDescription" value="该法令能够提高城市的增长率."/>
 	<entry name="AstraMilitarumGrowthEdictFlavor" value="军务部法令: 致所有已注册脑岛管理员. 在法令生效期间鼓励所有婚姻行为. 另致所有帝国仓库监督者. 在法令生效期间, 所有食物和饮水供应将取消禁欲限制."/>
+	<entry name="AstraMilitarum/HotShotVolleyGun" value="<string name='Weapons/HotShotVolleyGun'/>"/>
+	<entry name="AstraMilitarum/HotShotVolleyGunDescription" value="施展一次强力的远程攻击."/>
+	<entry name="AstraMilitarum/HotShotVolleyGunFlavor" value="主要由风暴部队配备, 用于对付身着装甲的敌方步兵. 这种高功率激光武器无需重新充能便可连续发射近300发激光."/>
 	<entry name="AstraMilitarumInfantryProductionEdict" value="启迪训练"/>
 	<entry name="AstraMilitarumInfantryProductionEdictDescription" value="该法令能够提高城市帝国兵营的生产产出."/>
 	<entry name="AstraMilitarumInfantryProductionEdictFlavor" value="帝国卫队法令: 致所有政委及征兵人员. 志愿清扫将加倍, 任何反抗者将施以帝皇的怜悯."/>
@@ -509,6 +512,9 @@
 	<entry name="Eldar/EmboldenHorrify" value="胆识/恐惧"/>
 	<entry name="Eldar/EmboldenHorrifyDescription" value="恢复目标友方单位的士气或降低目标敌方单位的士气."/>
 	<entry name="Eldar/EmboldenHorrifyFlavor" value="灵魂先知展示着战斗的伟大, 为盟友带来了无畏的勇气."/>
+	<entry name="Eldar/GrenadePackFlyover" value="手雷背包空袭"/>
+	<entry name="Eldar/GrenadePackFlyoverDescription" value="移动后, 对一支敌方地面单位发动强力远程攻击."/>
+	<entry name="Eldar/GrenadePackFlyoverFlavor" value="旋鹰还配备了背负式手雷发射包, 内装杀伤人员和反装甲手雷. 他们从空中以极高的精度向敌人投掷这些精密的爆炸装置. 随之而来的等离子爆炸将带来毁灭, 混乱与死亡."/>
 	<entry name="Eldar/KhaineAwakened" value="卡恩觉醒"/>
 	<entry name="Eldar/KhaineAwakenedDescription" value="提高近战攻击和近战伤害, 降低士气损失, 免疫恐惧并稳定住临近友方艾达灵族单位."/>
 	<entry name="Eldar/KhaineAwakenedFlavor" value="厄运哀嚎为鲜血发出呼喊, 化身为战争而鼓舞, 附近的艾达灵族也被驱使着以他的名义而战. 他们无所畏惧, 陷入了疯狂的混乱."/>
@@ -674,6 +680,9 @@
 	<entry name="Necrons/PhaseShiftGenerator" value="相移生成器"/>
 	<entry name="Necrons/PhaseShiftGeneratorDescription" value="提高高斯水晶塔以及临近友方太空死灵单位的无敌伤害减免效果."/>
 	<entry name="Necrons/PhaseShiftGeneratorFlavor" value="当高斯水晶塔从地面升起, 它将产生一个时间气泡以改变局部的时空流动. 附近的太空死灵能够利用这一点进行象限移动以避免自己遭到损坏."/>
+	<entry name="Necrons/Plasmacyte" value="等离子虫"/>
+	<entry name="Necrons/PlasmacyteDescription" value="提高伤害和护甲穿透效果."/>
+	<entry name="Necrons/PlasmacyteFlavor" value="当墓穴世界沉睡时, 等离子虫的职责便是从沉睡中的太空死灵身上汲取受腐化的记忆印痕. 而在战斗中, 这些微型构造体则会提升其他死灵的处理能力 - 若是用于毁灭者修会，更能将他们那毫无理智的杀戮欲望推向更加疯狂的境地."/>
 	<entry name="Necrons/QuantumShielding" value="量子护盾"/>
 	<entry name="Necrons/QuantumShieldingDescription" value="提高无敌伤害减免效果. 若受到伤害则在下一回合开始时进入冷却时间."/>
 	<entry name="Necrons/QuantumShieldingFlavor" value="太空死灵的量子护盾是科学的奇迹, 只有在偏转伤害时才会出现—其他时候则完全没有迹象表明护盾的存在. 然而这些设备并不非常可靠, 在发生超载时容易导致故障."/>
@@ -703,6 +712,9 @@
 	<entry name="Necrons/TheBoundCoalescent" value="束缚融合"/>
 	<entry name="Necrons/TheBoundCoalescentDescription" value="与方尖碑融合形成一座超正方体墓穴."/>
 	<entry name="Necrons/TheBoundCoalescentFlavor" value="星神是强大而邪恶的; 这些被太空死灵邪恶计划所支离的碎片就是它们的遗迹. 在绝望的时刻, 两块碎片能够重新聚合在一起形成更加强大的武器—但太空死灵永远不会忘记它原本就拥有的疯狂力量."/>
+	<entry name="Necrons/TunnelingHorrors" value="隧道梦魇"/>
+	<entry name="Necrons/TunnelingHorrorsDescription" value="传送至指定的已探索位置. 周围若有敌方单位则无法使用."/>
+	<entry name="Necrons/TunnelingHorrorsFlavor" value="奥菲迪安毁灭者以狂暴之势凿穿坚固的钢铁混凝土, 或借助维度位移的闪烁穿越现实帷幕, 突然现身于敌人面前, 对猎物发动伏击并将其砍杀撕碎."/>
 	<entry name="Necrons/VoidStrike" value="虚空之击"/>
 	<entry name="Necrons/VoidStrikeDescription" value="提高虚空之刃的攻击."/>
 	<entry name="Necrons/VoidStrikeFlavor" value="“从未用过的武器才是最好的武器.”<br/>  — 静谧者卡纳, 太空亡灵地宫技师, 虚空之击创造者"/>
@@ -743,6 +755,9 @@
 	<entry name="Orks/DoksTools" value="医师的工具"/>
 	<entry name="Orks/DoksToolsDescription" value="恢复目标友方步兵或巨兽单位的生命值."/>
 	<entry name="Orks/DoksToolsFlavor" value="从链锯手术刀头颅铲刀, 再到手感良好的木槌, 欧克兽人的手术器具虽然粗糙, 但出人意料地有效."/>
+	<entry name="Orks/Effigy" value="神像"/>
+	<entry name="Orks/EffigyDescription" value="使所有相邻的友方欧克兽人单位获得无所畏惧效果."/>
+	<entry name="Orks/EffigyFlavor" value="伴随着他们那大腹便便, 全副武装的神祇雕像一同行进, 必定会让兽人小子觉得自己天下无敌 - 至少, 他们会坚信敌人肯定会先朝那个大家伙开火."/>
 	<entry name="Orks/ExperimentalProcedure" value="实验步骤"/>
 	<entry name="Orks/ExperimentalProcedureDescription" value="提高目标友方步兵或巨兽单位的伤害和伤害减免效果."/>
 	<entry name="Orks/ExperimentalProcedureFlavor" value="“图表12: 欧克兽人的生物力学改造. 该种族里那些天生的专家, 即'怪男孩', 能够使用这样的装备来进行改造, 以修复其重要损伤和/或强化其能力. 比如这一个有点类似于帝国的能量武器, 除了大爪子之外上面还留下了制作者的标记: '戈里梅克到此一游!'“<br/>  — 讲座笔录, “兽人爱好者”格里高曼德尔, 无赖商人兼业余异种学家"/>
@@ -1108,6 +1123,9 @@
 	<entry name="Tyranids/GraspingTail" value="抓握之尾"/>
 	<entry name="Tyranids/GraspingTailDescription" value="降低目标敌方单位的攻击."/>
 	<entry name="Tyranids/GraspingTailFlavor" value="如果马兰脑虫必须加入战斗, 那么它将是一个难以对付的敌人. 它盘曲的身体难以进攻, 拥有巨大握力的尾巴可以让敌人或者它们的武器失去作用. 马兰脑虫的喂食器卷须拥有剧毒, 能够让敌人陷入极度的痛苦. 而如果敌人因此陷入了瘫痪, 那么马兰脑虫就会进行活体吸收, 以获得最为新鲜的基因数据."/>
+	<entry name="Tyranids/HarpySporeMine" value="<string name='Actions/Tyranids/SporeMine'/>"/>
+	<entry name="Tyranids/HarpySporeMineDescription" value="制造孢子雷. 与孢子雷囊体共享冷却时间."/>
+	<entry name="Tyranids/HarpySporeMineFlavor" value="<string name='Actions/Tyranids/SporeMineFlavor'/>"/>
 	<entry name="Tyranids/HiveCommander" value="虫巢指挥官"/>
 	<entry name="Tyranids/HiveCommanderDescription" value="虫巢暴君提高区域内友方泰伦虫族单位的伤害和伤害减免效果."/>
 	<entry name="Tyranids/HiveCommanderFlavor" value="“一只新的泰伦虫族加入了战斗, 在眨眼之间, 整个虫群发生了变化. 让泰伦虫族变得狂暴不已的精神之力突然消失, 就彷佛从来没有出现过一样. 而在它所在的位置留下的东西更加令人感到担忧. 我知道这注定会是一场失败的战斗.“<br/>  — 极限战士第10连军士, 托利亚斯特里恩"/>
@@ -1137,6 +1155,9 @@
 	<entry name="Tyranids/PsychicOverloadFlavor" value="灵能者将灵能卷须注入目标的大脑, 最终导致其爆炸!"/>
 	<entry name="Tyranids/PsychicScream" value="<string name='Weapons/PsychicScream'/>"/>
 	<entry name="Tyranids/PsychicScreamFlavor" value="<string name='Weapons/PsychicScreamFlavor'/>"/>
+	<entry name="Tyranids/PsychologicalSabotage" value="灵能干扰"/>
+	<entry name="Tyranids/PsychologicalSabotageDescription" value="相邻的溃败敌方单位命中率降低. 相邻敌方单位受到泰伦虫族单位的伤害提高."/>
+	<entry name="Tyranids/PsychologicalSabotageFlavor" value="神经刀斧虫释放的神经干扰场甚至能令最为顽强的生物产生原始而本能的恐惧反应. 那些屈服于恐惧的猎物将沦为虫巢意志麾下各类生物轻易捕杀的目标."/>
 	<entry name="Tyranids/RapaciousHunger" value="贪婪之饥"/>
 	<entry name="Tyranids/RapaciousHungerDescription" value="巨嘴兽提高其攻击."/>
 	<entry name="Tyranids/RapaciousHungerFlavor" value="如果你看到一只彻底发狂的巨嘴兽, 那么这也意味着你的生命走向了终结—这并不意味着你会被它们吃掉, 而是一种征兆. 这类生物通常只会在行星入侵的后期被部署—因此当你看到它们的话, 就不得不接受这颗星球已经遭到诅咒的事实."/>

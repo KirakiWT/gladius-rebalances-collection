@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-22"
+				portraitZoomModifier="0.8"
 				scale="1.2 1.2 1.2"
 				explosionsBone="Bone001"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/VenomcrawlerIdle2" modifier="0.77"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="ExcruciatorCannon" count="2">

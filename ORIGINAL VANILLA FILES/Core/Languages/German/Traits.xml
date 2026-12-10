@@ -663,7 +663,7 @@
 	<entry name="Drukhari/BetrayalCultureFlavor" value="Für die verdorbenen Drukhari scheint es normal zu sein, dass ein Kind seine Eltern verrät und sie langer Folter aussetzt, nur um den kleinsten Vorteil zu erlangen. In einer Stadt der Drukhari gibt es kein Vertrauen, sondern nur ein erbittertes Streben nach Macht. Je mächtiger ein Drukhari ist, desto mehr Artgenossen werden sich auf seine Seite schlagen."/>
 	<entry name="Drukhari/BetrayalCultureUpgrade" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgrade'/>"/>
 	<entry name="Drukhari/BetrayalCultureUpgradeDescription" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
-	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
+	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeFlavor'/>"/>
 	<entry name="Drukhari/BladeArtists" value="Klingenkünstler"/>
 	<entry name="Drukhari/BladeArtistsDescription" value="Erhöht den Panzerungsdurchschlag im Nahkampf."/>
 	<entry name="Drukhari/BladeArtistsFlavor" value="Jeder Einwohner von Commorragh lernt bereits in jungen Jahren, den Wert von Klingen zu schätzen, und sie alle sind geübt im Umgang mit ihnen – ganz gleich, ob sie die Klingen in ihren grausamen Händen schwingen oder ob sie Teil ihrer Rüstungen sind."/>
@@ -693,7 +693,7 @@
 	<entry name="Drukhari/CorsairOutpostsFlavor" value="Diese Außenposten sind so groß, dass sie für die Herdenvölker wie imposante Städte anmuten, doch für die Drukhari sind sie nichts weiter als vorübergehende Aufenthaltsorte – es sei denn, sie können in der Umgebung reiche Beute machen. Je erfolgreicher Außenposten sind, desto mehr andere Drukhari, die ihren Anteil am Gemetzel und Leid der Opfer haben wollen, fühlen sich angezogen."/>
 	<entry name="Drukhari/CorsairOutpostsUpgrade" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgrade'/>"/>
 	<entry name="Drukhari/CorsairOutpostsUpgradeDescription" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
-	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
+	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeFlavor'/>"/>
 	<entry name="Drukhari/Dodge" value="Ausweichen"/>
 	<entry name="Drukhari/DodgeDescription" value="Erhöht die Nahkampf-Schadensreduktion."/>
 	<entry name="Drukhari/DodgeFlavor" value="Die verschiedenen Krieger in den Reihen der Hekatarii-Kulte verfügen über eine Vielzahl exotischer Werkzeuge zum Verstümmeln, Einfangen, Aufschlitzen und Aufspießen. Allerdings tragen sie nur wenig Rüstung, da sie bei der Verteidigung auf ihre Flinkheit und Gewandtheit setzen, indem sie den ungeschickten Schlägen ihrer Gegner gleichermaßen gekonnt wie arrogant ausweichen."/>
@@ -887,9 +887,6 @@
 	<entry name="Eldar/MoltenBody" value="Glühender Körper"/>
 	<entry name="Eldar/MoltenBodyDescription" value="Immun gegenüber Flammen- und Melterwaffen."/>
 	<entry name="Eldar/MoltenBodyFlavor" value="Der Avatar des Khaine ist nicht nur das letzte Fragment eines sterbenden Gottes, sondern für sich gesehen auch ein Konstrukt aus äußerst heißem Eisen mit einem Lavakern, am Leben gehalten mit der psionischen Kraft der Aeldari und dem ewigen Zorn der Gottheit. Wird das Eisen weiter erhitzt, schwillt auch der Zorn weiter an…"/>
-	<entry name="Eldar/Monofilament" value="Monofilament"/>
-	<entry name="Eldar/MonofilamentDescription" value="Erhöht den Panzerungsdurchschlag und den Schaden gegen Infanterie sowie gegen Monströse Kreaturen ohne die Eigenschaft „Flink“."/>
-	<entry name="Eldar/MonofilamentFlavor" value=""/>
 	<entry name="Eldar/OreBuildingBonus" value="Fördereffizienz"/>
 	<entry name="Eldar/OreBuildingBonusDescription" value="Erhöht die Erzgewinnung."/>
 	<entry name="Eldar/OreBuildingBonusFlavor" value="Die Aeldari benötigen weniger Metall als andere Rassen, da nahezu alle ihre Bauwerke und Fahrzeuge aus Phantomkristall – materialisierter psionischer Energie – bestehen. Für die geringen Mengen, die sie dennoch benötigen, werden die Fördertechniken stets verbessert."/>
@@ -1375,6 +1372,9 @@
 	<entry name="Orks/CreateOrkoidFungusOnDeathFlavor" value="„Exponat 27: eine einzelne 'Spore' der Xenos-Spezies #0451 'Ork'. Akolythen, beachtet das fungoide Gewebe und die mikrohomunkularen Strukturen. Wir vermuten, dass diese 'Sporen' neue 'Orks' hervorbringen, wenn die Umgebung fruchtbar genug ist. Sobald ein Ork ausgewachsen ist (für gewöhnlich 30 Minuten nach seiner Entstehung), sondert er permanent diese 'Sporen' ab. Stirbt ein Ork, werden sie im Augenblick seines Todes massenhaft freigesetzt. Bitte nicht fallen lassen.“<br/> – Lehrvortragsabschrift, Grigomen „Ork-Liebhaber“ Delr, Freihändler und Hobbyxenologist"/>
 	<entry name="Orks/CyborkImplants" value="<string name='Actions/Orks/CyborkImplants'/>"/>
 	<entry name="Orks/CyborkImplantsDescription" value="Erhöht den Schaden und die Schadensreduktion."/>
+	<entry name="Orks/EffigyTarget" value="<string name='Traits/Fearless'/>"/>
+	<entry name="Orks/EffigyTargetDescription" value="<string name='Traits/FearlessDescription'/>"/>
+	<entry name="Orks/EffigyTargetFlavor" value="<string name='Traits/FearlessFlavor'/>"/>
 	<entry name="Orks/ExtraBitz" value="<string name='Actions/Orks/ExtraBitz'/>"/>
 	<entry name="Orks/ExtraBitzDescription" value="Verringert die laufenden Nahrungs-, Erz- und Energiekosten."/>
 	<entry name="Orks/ExperimentalProcedure" value="<string name='Actions/Orks/ExperimentalProcedure'/>"/>
@@ -1646,7 +1646,7 @@
 	<entry name="SistersOfBattle/RighteousJudgementFlavor" value="<string name='Actions/SistersOfBattle/RighteousJudgementFlavor'/>"/>
 	<entry name="SistersOfBattle/RitualeNullificatus" value="Nullificatus-Riten"/>
 	<entry name="SistersOfBattle/RitualeNullificatusDescription" value="Erhöht die Hexenfeuer-Schadensreduktion."/>
-	<entry name="SistersOfBattle/RitualeNullificatusFlavor" value="Da in die kunstvoll dekorierten Servorüstungen dieser Sororitas spirituelle Talismane und schmiedeeiserne Kronen eingearbeitet sind und ihre „Simulcram Nullificatus“-Ikone ein Paria-Schädel ziert, können ihnen die unheiligen Kräfte eines Psionikers auf wundersame Weise nichts anhaben."/>
+	<entry name="SistersOfBattle/RitualeNullificatusFlavor" value="Da in die kunstvoll dekorierten Servorüstungen dieser Sororitas spirituelle Talismane und schmiedeeiserne Kronen eingearbeitet sind und ihre „Simulacrum Nullificatus“-Ikone ein Paria-Schädel ziert, können ihnen die unheiligen Kräfte eines Psionikers auf wundersame Weise nichts anhaben."/>
 	<entry name="SistersOfBattle/SacresantShield" value="Sacresantis-Schild"/>
 	<entry name="SistersOfBattle/SacresantShieldDescription" value="Erhöht die Schadensreduktion."/>
 	<entry name="SistersOfBattle/SacresantShieldFlavor" value="Die streng gläubigen Celestia Sacresantis halten selbst den schlimmsten Schrecken der Galaxis stand. Horden von Mutanten und Häretikern prallen vergeblich gegen ihre Schildwälle, bevor sie mit dem Zorn der Rechtschaffenheit niedergemetzelt werden."/>
@@ -1680,6 +1680,9 @@
 	<entry name="SistersOfBattle/ThePassion" value="<string name='Actions/SistersOfBattle/ThePassion'/>"/>
 	<entry name="SistersOfBattle/ThePassionDescription" value="Erhöht die Nahkampfgenauigkeit."/>
 	<entry name="SistersOfBattle/ThePassionFlavor" value="<string name='Actions/SistersOfBattle/ThePassionFlavor'/>"/>
+	<entry name="SistersOfBattle/UncannyReflexes" value="Übermenschliche Reflexe"/>
+	<entry name="SistersOfBattle/UncannyReflexesDescription" value="Erhöht die Unverwundbar-Schadensreduktion."/>
+	<entry name="SistersOfBattle/UncannyReflexesFlavor" value="Wenn Todeskultisten keine Möglichkeit haben, in den Schatten verborgen zu bleiben, müssen sie sich auf ihre übernatürliche Fähigkeit verlassen, Gefahren zu meiden – und auf den Segen des Kults, dem sie folgen."/>
 	<entry name="SistersOfBattle/UsedActOfFaith" value="Glaubensakt eingesetzt"/>
 	<entry name="SistersOfBattle/UsedActOfFaithDescription" value="Diese Einheit hat ihre Fähigkeit „Glaubensakt“ in dieser Runde bereits eingesetzt."/>
 	<entry name="SistersOfBattle/UsedActOfFaithFlavor" value="<string name='Traits/SistersOfBattle/UsedActOfFaithDescription'/>"/>
@@ -2096,6 +2099,9 @@
 	<entry name="Tyranids/LivingBatteringRam" value="<string name='Actions/Tyranids/LivingBatteringRam'/>"/>
 	<entry name="Tyranids/LivingBatteringRamDescription" value="Erhöht den Schaden."/>
 	<entry name="Tyranids/LivingBatteringRamFlavor" value="<string name='Actions/Tyranids/LivingBatteringRamFlavor'/>"/>
+	<entry name="Tyranids/HiddenInPlainSight" value="Vor aller Augen verborgen"/>
+	<entry name="Tyranids/HiddenInPlainSightDescription" value="Die Einheit kann nur von angrenzenden feindlichen Einheiten angegriffen werden."/>
+	<entry name="Tyranids/HiddenInPlainSightFlavor" value="Als Abkömmlinge der Liktor-Bioform besitzen Neuroliktoren eine beinahe übernatürliche Fähigkeit, unbemerkt zu bleiben, was ihre Sabotage umso furchterregender macht, da die hinterhältigen Auswirkungen ihres Handelns oftmals scheinbar aus dem Nichts kommen."/>
 	<entry name="Tyranids/LongRangedDamage" value="Okulare Ausdehnung"/>
 	<entry name="Tyranids/LongRangedDamageDescription" value="Erhöht den Panzerungsdurchschlag."/>
 	<entry name="Tyranids/LongRangedDamageFlavor" value="Mit gewöhnlicher binokularer Wahrnehmung kann es mitunter schwierig sein, Gegner aus größeren Entfernungen ins Visier zu nehmen. Dagegen kann Abhilfe geschaffen werden, indem der Organismus mit mehr und vielfältigeren Okularsensoren angepasst wird."/>
@@ -2105,6 +2111,9 @@
 	<entry name="Tyranids/MeleeDamage" value="Biowaffen-Symbiose"/>
 	<entry name="Tyranids/MeleeDamageDescription" value="Erhöht den Panzerungsdurchschlag."/>
 	<entry name="Tyranids/MeleeDamageFlavor" value="Als man das erste Mal auf die Tyraniden stieß – insbesondere auf die Zoats, die als deren Sklavenrasse gelten –, stellten sie und ihre Waffen unterschiedliche Organismen dar. Mit der Zeit verschmolzen die Tyraniden und ihre Waffen jedoch mehr und mehr zu einer Einheit."/>
+	<entry name="Tyranids/NeurolictorInvulnerableSave" value="<string name='Traits/Tyranids/PsychicBarrier'/>"/>
+	<entry name="Tyranids/NeurolictorInvulnerableSaveDescription" value="Erhöht die Unverwundbar-Schadensreduktion."/>
+	<entry name="Tyranids/NeurolictorInvulnerableSaveFlavor" value="Es liegt in der Natur von Neuroliktoren, die Wahrnehmung ihrer Beute zu beeinflussen. Nur wer über beeindruckende psionische Abwehrkräfte verfügt und außerordentlich tapfer ist, hat eine Chance, diese neuronalen Attentäter zu bezwingen."/>
 	<entry name="Tyranids/Onslaught" value="<string name='Actions/Tyranids/Onslaught'/>"/>
 	<entry name="Tyranids/OnslaughtDescription" value="Erhöht die Bewegung."/>
 	<entry name="Tyranids/OnslaughtFlavor" value="<string name='Actions/Tyranids/OnslaughtFlavor'/>"/>
@@ -2123,6 +2132,9 @@
 	<entry name="Tyranids/PsychicOverload" value="<string name='Actions/Tyranids/PsychicOverload'/>"/>
 	<entry name="Tyranids/PsychicOverloadDescription" value="Trifft mit erhöhter Genauigkeit."/>
 	<entry name="Tyranids/PsychicOverloadFlavor" value="Die ätherischen Pseudopodien, die vom Hirngewebe eines Maleceptoren projiziert werden, sind Manifestationen des Schattens im Warp selbst – der vernichtenden psionischen Präsenz des Schwarmbewusstseins. Sollten sie das Bewusstsein eines geschwächten Gegners auch nur ansatzweise erreichen, erfährt dieser unmittelbar die erschreckende Unermesslichkeit dieser Immanenz – und stirbt schnell, grausam und explosionsartig."/>
+	<entry name="Tyranids/PsychologicalSabotageTarget" value="<string name='Actions/Tyranids/PsychologicalSabotage'/>"/>
+	<entry name="Tyranids/PsychologicalSabotageTargetDescription" value="Verringert die Genauigkeit, wenn die Moral der Einheit gebrochen ist. Erhöht den erlittenen Schaden durch Einheiten der Tyraniden."/>
+	<entry name="Tyranids/PsychologicalSabotageTargetFlavor" value="<string name='Actions/Tyranids/PsychologicalSabotageFlavor'/>"/>
 	<entry name="Tyranids/RakingStrike" value="Schlitzender Schlag"/>
 	<entry name="Tyranids/RakingStrikeDescription" value="Erhöht die Anzahl der Nahkampfangriffe der Schwarmdrude und erhöht zusätzlich dazu die Anzahl der Nahkampfangriffe gegen Flieger."/>
 	<entry name="Tyranids/RakingStrikeFlavor" value="Durch Verlängern und Stärken der Klingensporne auf der Unterseite einer Schwarmdrude kann sie tödliche Angriffe im Vorbeifliegen durchführen. Zudem sorgen geschärfte Flügelspitzen dafür, dass sie feindliche Piloten direkt angreifen kann."/>

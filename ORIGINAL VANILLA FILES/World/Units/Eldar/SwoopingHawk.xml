@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement19">
+	<model>
+		<unit mesh="Units/Eldar/SwoopingHawk"
+				material="Units/Eldar/SwoopingHawk"
+				idleAnimation="Units/Eldar/SwoopingHawkIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				portraitFocusHeightModifier="0"
+				portraitZoomModifier="0.94"
+				scale="1 1 1"
+				bloodBone="Chest"
+				walker="1"/>
+	</model>
+	<group size="6" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
+	<weapons>
+		<weapon name="Lasblaster">
+			<model>
+				<beamWeapon muzzleBone="Muzzle" fireInterval="0.2"/>
+			</model>
+		</weapon>
+		<weapon name="PlasmaGrenade" slotName="PlasmaGrenade" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_L"/>
+			</model>
+		</weapon>
+		<weapon name="HaywireGrenade" slotName="HaywireGrenade" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_L"/>
+			</model>
+		</weapon>
+		<weapon name="GrenadePackFlyover" slotName="GrenadePackFlyover" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_L"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="6"/> <!-- %armor base armor=4+ -->
+				<foodUpkeep base="2.0"/> <!-- %foodUpkeep base tier=6 factor=1 -->
+				<foodCost base="20.0"/> <!-- %foodCost base tier=6 factor=0.5 -->
+				<hitpointsMax base="2.0"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
+				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
+				<meleeAttacks base="1"/>
+				<!-- <meleeInitiative base="5"/> -->
+				<oreCost base="20.0"/> <!-- %oreCost base tier=6 factor=0.5 -->
+				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
+				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
+				<movementMax base="3"/>
+				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/Eldar/SwoopingHawkAttack"
+						beginFire="0.73"
+						endFire="1.73"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Eldar/SwoopingHawkDie"
+						animationCount="2"
+						sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="0.75"
+						voiceSound="Units/Eldar/MaleInfantryDie"
+						voiceSoundCount="10"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Eldar/SwoopingHawkMove"
+						sound="Units/AstraMilitarum/InfantryMove"
+						soundCount="4"/>
+			</model>
+		</move>
+		<webwayTravel name="Eldar/WebwayTravel">
+			<model>
+				<action sound="Actions/WebwayTravel"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="20"/>
+					</effects>
+				</modifier>
+				<modifier requiredUpgrade="Eldar/WebwayGateBonus2">
+					<effects>
+						<consumedActionPoints max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</webwayTravel>
+		<throwGrenade weaponSlotName="PlasmaGrenade" cooldown="10"
+				requiredUpgrade="Eldar/PlasmaGrenade">
+			<model>
+				<action animation="Units/Eldar/SwoopingHawkGrenade"
+						beginFire="1.53" endFire="1.73"/>
+			</model>
+		</throwGrenade>
+		<throwGrenade weaponSlotName="HaywireGrenade" cooldown="10">
+			<model>
+				<action animation="Units/Eldar/SwoopingHawkGrenade"
+						beginFire="1.53" endFire="1.73"/>
+			</model>
+		</throwGrenade>
+		<jumpPack cooldown="3">
+			<model>
+				<action animation="Units/Eldar/SwoopingHawkJumpMove"
+						sound="Actions/AutarchJumpPack"/>
+			</model>
+			<modifiers>
+				<modifier>
+					<effects>
+						<movement add="1"/>
+						<movementMax add="1"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier requiredUpgrade="Eldar/HammerOfWrath">
+									<effects>
+										<addTrait duration="1" name="HammerOfWrath"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</jumpPack>
+		<throwGrenade cooldown="3"
+				consumedActionPoints="0"
+				weaponSlotName="GrenadePackFlyover">
+			<model>
+				<action animation="Units/Eldar/SwoopingHawkGrenade"
+						beginFire="1.53" endFire="1.73"/>
+			</model>
+			<conditions>
+				<unit>
+					<movedThisTurn/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<target rangeMax="1" lineOfSight="1">
+					<conditions>
+						<unit>
+							<enemy/>
+							<noTrait name="Flyer"/>
+						</unit>
+					</conditions>
+				</target>
+			</beginTargets>
+		</throwGrenade>
+	</actions>
+	<traits>
+		<trait name="Eldar/AncientDoom"/>
+		<trait name="Eldar/BattleFocus"/>
+		<trait name="Bulky"/>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="Eldar/ExtraInfantryArmour"/>
+		<trait name="Fleet"/>
+		<trait name="Eldar/SpiritPreservation"/>
+	</traits>
+</unit>

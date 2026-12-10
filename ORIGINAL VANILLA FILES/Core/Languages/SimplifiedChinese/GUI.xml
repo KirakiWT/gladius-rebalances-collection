@@ -9,6 +9,7 @@
 	<entry name="AddPlayerHint" value="添加一名玩家."/>
 	<entry name="AdditionalContentAvailable" value="额外内容可用"/>
 	<entry name="Advanced" value="高级"/>
+	<entry name="AdvancedParametersHint" value="高级参数 [<control name='Controls/LobbyAdvancedParameters'/>]"/>
 	<entry name="AdeptusMechanicusPlayerPowers" value="机械之神的荣耀"/>
 	<entry name="Agree" value="同意"/>
 	<entry name="AgreeTermsAndConditionsHint" value="我已经阅读并同意所有条款和条件."/>
@@ -19,16 +20,19 @@
 	<entry name="AvailableNow" value="现在可用"/>
 	<entry name="Back" value="返回"/>
 	<entry name="Basic" value="基础"/>
+	<entry name="BasicParametersHint" value="基础参数 [<control name='Controls/LobbyBasicParameters'/>]"/>
 	<entry name="Battle" value="战斗"/>
 	<entry name="BindingHint" value="[鼠标左键]以调整热键.<br/><style color='GUI/Yellow'/>[鼠标中键]以添加新的热键.<br/><style color='GUI/Red'/>[鼠标右键]取消绑定."/>
 	<entry name="Buildings" value="建筑"/>
 	<entry name="BuildingsConstructed" value="建造完毕"/>
+	<entry name="BuildingSlotHint" value="[<control name='Controls/ToggleBuilding'/>]以切换动力.<br/>[<control name='Controls/DismantleBuilding'/>]以拆除."/>
 	<entry name="CannotDisembarkThisTurn" value="该回合无法卸载."/>
 	<entry name="Cancel" value="取消"/>
 	<entry name="Cargo" value="货物"/>
 	<entry name="Charges" value="使用次数"/>
 	<entry name="Charging" value="正在充能"/>
 	<entry name="Chat" value="聊天"/>
+	<entry name="ChatHint" value="聊天 [<control name='Controls/LobbyChat'/>]"/>
 	<entry name="ChooseResearch" value="选择研究"/>
 	<entry name="ChooseResearchHint" value="选择你的研究重点[<control name='Controls/NextTask'/>]."/>
 	<entry name="CityResources" value="城市资源"/>
@@ -36,8 +40,9 @@
 	<entry name="ClearNotifications" value="清除通知"/>
 	<entry name="ClearNotificationsHint" value="清除所有通知[<control name='Controls/NextTask'/>]."/>
 	<entry name="Community" value="社区"/>
-	<entry name="Compendium" value="格雷迪厄斯纲要"/>
+	<entry name="Compendium" value="纲要"/>
 	<entry name="CompendiumFlavor" value="纲要中记录着各种有用的游戏信息. 你这里在这里了解到有关阵营, 建筑, 单位, 游戏提示等各种内容."/>
+	<entry name="CompendiumHint" value="<style name='Heading'/><string name='GUI/Compendium'/> [<control name='Controls/OpenCompendiumScreen'/>]<br/><style name='Default'/>浏览有关阵营, 单位, 建筑及其他内容的信息."/>
 	<entry name="Connect" value="连接"/>
 	<entry name="ConnectEpicAccount" value="连接Epic账户"/>
 	<entry name="ConsumesAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>消耗动作<style color='Default'/>"/>
@@ -51,7 +56,8 @@
 	<entry name="Create" value="创建"/>
 	<entry name="Credits" value="致谢"/>
 	<entry name="DLC" value="DLC"/>
-	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>该游戏未启用%1%. 请在启动一个新的游戏前在高级设置中进行启用."/>
+	<entry name="DLCHint" value="DLC [<control name='Controls/LobbyDLC'/>]"/>
+	<entry name="DLCNotEnabled" value="<style color='GUI/Red'/>该游戏未启用%1%. 请在启动一个新的游戏前在游戏大厅DLC标签页中进行启用."/>
 	<entry name="DLCNotInstalled" value="<style color='GUI/Red'/>%1% DLC尚未安装."/>
 	<entry name="DamageDealt" value="造成伤害"/>
 	<entry name="DamageTaken" value="承受伤害"/>
@@ -59,14 +65,17 @@
 	<entry name="Default" value="默认"/>
 	<entry name="Defeated" value="战败"/>
 	<entry name="Delete" value="删除"/>
+	<entry name="Density" value="密度"/>
+	<entry name="DensityParametersHint" value="密度参数 [<control name='Controls/LobbyDensityParameters'/>]"/>
 	<entry name="Details" value="详细"/>
 	<entry name="DirectConnect" value="直接连接"/>
-	<entry name="DisableBuildingHint" value="禁用该类型的一座建筑, 并释放其已分配的人口至其他建筑中."/>
+	<entry name="DisableBuildingHint" value="禁用此类建筑中产出最低的那一座, 将其所分配的人口释放出来供其他建筑使用.<br/><br/>若要禁用特定建筑, 请在地图上与建筑栏位进行交互."/>
 	<entry name="DisableSimultaneousTurns" value="禁用同步回合"/>
 	<entry name="DisableTips" value="禁用提示"/>
 	<entry name="DisableTipsHint" value="停止弹出提示. 你可以在设置面板中重新启用."/>
 	<entry name="DisconnectEpicAccount" value="断开Epic账户"/>
 	<entry name="Disconnected" value="已断开连接"/>
+	<entry name="DismantleBuildingHint" value="拆除此类建筑中产出最低的那一座.<br/><br/>若要拆除特定建筑, 请与地图上的建筑栏位进行交互."/>
 	<entry name="DismissReports" value="解散全部 (%1%)"/>
 	<entry name="DragToChangeLoadOrder" value="拖放以调整装载顺序."/>
 	<entry name="DrukhariPlayerPowers" value="黑暗戒律"/>
@@ -75,7 +84,7 @@
 	<entry name="EldarCityPowers" value="阿苏焉之道"/>
 	<entry name="EldarPlayerPowers" value="网道控制"/>
 	<entry name="Elite" value="精英"/>
-	<entry name="EnableBuildingHint" value="启用该类型的一座建筑, 并为其分配人口."/>
+	<entry name="EnableBuildingHint" value="启用此类建筑中产出最高的那一座, 并为其分配人口.<br/><br/>若要启用特定建筑, 请与地图上的建筑栏位进行交互."/>
 	<entry name="EnableMod" value="允许使用mod."/>
 	<entry name="EnableSimultaneousTurns" value="启用同步回合"/>
 	<entry name="EndTurn" value="结束回合"/>
@@ -149,6 +158,19 @@
 	<entry name="NoChargesRemaining" value="无可用使用次数."/>
 	<entry name="NoFreeItemSlots" value="无可用物品栏位."/>
 	<entry name="NoResearchSelected" value="未选择研究"/>
+	<entry name="Notifications" value="通知"/>
+	<entry name="NotificationsAll" value="全部"/>
+	<entry name="NotificationsCategory" value="类别"/>
+	<entry name="NotificationsCities" value="城市"/>
+	<entry name="NotificationsCombat" value="战斗"/>
+	<entry name="NotificationsDiplomacy" value="外交"/>
+	<entry name="NotificationsEmpty" value="没有匹配的通知."/>
+	<entry name="NotificationsExploration" value="探索"/>
+	<entry name="NotificationsGoTo" value="前往某个位置."/>
+	<entry name="NotificationsHint" value="<style name='Heading'/><string name='GUI/Notifications'/> [<control name='Controls/OpenNotificationsScreen'/>]<br/><style name='Default'/>浏览过往通知."/>
+	<entry name="NotificationsResearch" value="研究"/>
+	<entry name="NotificationsStory" value="任务"/>
+	<entry name="NotificationsTurn" value="回合 %1%"/>
 	<entry name="NoValidTargets" value="无有效目标."/>
 	<entry name="NotEnoughResources" value="资源不足."/>
 	<entry name="NotReady" value="尚未准备就绪"/>
@@ -157,6 +179,7 @@
 	<entry name="Objectives" value="目标"/>
 	<entry name="ObjectivesCompleted" value="目标已完成"/>
 
+	<entry name="Off" value="关闭"/>
 	<entry name="OnCooldown" value="冷却中."/>
 	<entry name="OpenStore" value="点击以打开商店."/>
 	<entry name="Operations" value="操作"/>
@@ -183,6 +206,7 @@
 	<entry name="PleaseWait" value="请稍后…"/>
 	<entry name="PleaseWaitHint" value="请等待其他玩家."/>
 	<entry name="Quests" value="任务"/>
+	<entry name="QuestsHint" value="<style name='Heading'/><string name='GUI/Quests'/> [<control name='Controls/OpenQuestsScreen'/>]<br/><style name='Default'/>查阅正在进行中或已完成的任务."/>
 	<entry name="QuickSelectFactionHint" value="快速选择阵营."/>
 	<entry name="Quit" value="退出"/>
 	<entry name="RadiusTile" value="<icon height='20' texture='Icons/Attributes/Radius'/> 半径: %1%格"/>
@@ -202,6 +226,7 @@
 	<entry name="RequiresAction" value="<icon height='20' texture='Icons/Attributes/Actions'/> <style color='GUI/Yellow'/>需要动作<style color='Default'/>"/>
 	<entry name="RequiresMovement" value="<icon height='20' texture='Icons/Attributes/Movement'/> <style color='GUI/Yellow'/>需要移动<style color='Default'/>"/>
 	<entry name="Research" value="研究"/>
+	<entry name="ResearchHint" value="<style name='Heading'/><string name='GUI/Research'/> [<control name='Controls/OpenResearchScreen'/>]<br/><style name='Default'/>浏览各项科技以及选择要研究的内容."/>
 	<entry name="Resource" value="<icon texture='GUI/Bullet'/>%1%"/>
 	<entry name="ResourceAccumulated" value="<icon texture='GUI/Bullet'/>%1% 已积累"/>
 	<entry name="ResourceFromAdjacentBuildings" value="    <icon texture='GUI/Bullet'/>%1%来自临近建筑"/>
@@ -232,6 +257,7 @@
 	<entry name="SaveGame" value="保存游戏"/>
 	<entry name="Scenarios" value="场景"/>
 	<entry name="Scores" value="得分"/>
+	<entry name="Search" value="搜索"/>
 	<entry name="SelectCityHint" value="选择城市."/>
 	<entry name="SelectColorHint" value="选择颜色."/>
 	<entry name="SelectDifficultyHint" value="选择难度."/>

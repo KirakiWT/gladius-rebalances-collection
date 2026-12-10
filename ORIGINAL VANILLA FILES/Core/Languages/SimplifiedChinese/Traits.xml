@@ -403,7 +403,7 @@
 	<entry name="BosspoleFlavor" value="兽人老大会经常炫耀一个奖杯似的杆子, 以证明它们不会把事情搞砸. 携带着兽人旗帜的老大常常发现在激烈的战斗中恢复一些秩序是很有帮助的."/>
 	<entry name="BringItDown" value="“拿下来!”"/>
 	<entry name="BringItDownDescription" value="提高护甲穿透效果."/>
-	<entry name="Broken" value="破碎"/>
+	<entry name="Broken" value="溃败"/>
 	<entry name="BrokenDescription" value="降低准确度并提高受到的伤害."/>
 	<entry name="BruteShield" value="残暴之盾"/>
 	<entry name="BruteShieldDescription" value="提高伤害减免效果."/>
@@ -663,7 +663,7 @@
 	<entry name="Drukhari/BetrayalCultureFlavor" value="对于堕落的黑暗灵族来说, 一个孩子仅仅为了一丁点利益而背叛父母并陷入永恒的折磨似乎是很正常的. 而对于黑暗灵族城市来说, 这里没有信任, 只有权力. 你越强大, 就会有越多的人涌向你身边."/>
 	<entry name="Drukhari/BetrayalCultureUpgrade" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgrade'/>"/>
 	<entry name="Drukhari/BetrayalCultureUpgradeDescription" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
-	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
+	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeFlavor'/>"/>
 	<entry name="Drukhari/BladeArtists" value="刀锋艺术家"/>
 	<entry name="Drukhari/BladeArtistsDescription" value="提高近战的护甲穿透效果."/>
 	<entry name="Drukhari/BladeArtistsFlavor" value="每个科摩罗居民从小就知道尖刀的价值, 并且所有人都擅长使用它们, 无论是用双手挥舞着的巨刃还是盔甲上的锋利刀片."/>
@@ -693,7 +693,7 @@
 	<entry name="Drukhari/CorsairOutpostsFlavor" value="虽然这些城镇对于畜群来说就像是城市, 但黑暗灵族并不会在其中停留太久, 毕竟他们知道周围有着可以掠夺的财富. 但更成功的突袭基地会吸引更多的黑暗灵族, 因为他们渴望着屠杀和痛苦."/>
 	<entry name="Drukhari/CorsairOutpostsUpgrade" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgrade'/>"/>
 	<entry name="Drukhari/CorsairOutpostsUpgradeDescription" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
-	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
+	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeFlavor'/>"/>
 	<entry name="Drukhari/Dodge" value="躲闪"/>
 	<entry name="Drukhari/DodgeDescription" value="提高近战伤害减免效果."/>
 	<entry name="Drukhari/DodgeFlavor" value="巫灵教派中有一些与众不同的战士—他们被称为赫卡蒂—擅长使用各种各样的奇异工具来致残, 诱捕, 砍杀和刺伤敌人. 他们很少穿着盔甲; 速度和敏捷就是他们最有效的防御. 他们往往在躲避敌人笨拙的攻击时表现得无比傲慢."/>
@@ -887,9 +887,6 @@
 	<entry name="Eldar/MoltenBody" value="熔化躯体"/>
 	<entry name="Eldar/MoltenBodyDescription" value="免疫烈焰和热熔武器."/>
 	<entry name="Eldar/MoltenBodyFlavor" value="卡恩的化身不仅仅只是垂死之神的一个碎片—更确切的是, 它是一种极为炽热的钢铁结构, 其核心实际上是熔岩, 并且被艾达灵族的精神力量和来自神祇的不朽愤怒所包裹. 继续加热只会让它更为狂怒…"/>
-	<entry name="Eldar/Monofilament" value="单分子丝"/>
-	<entry name="Eldar/MonofilamentDescription" value="提高护甲穿透效果并提高对没有舰队特质的步兵与巨兽生物造成的伤害."/>
-	<entry name="Eldar/MonofilamentFlavor" value=""/>
 	<entry name="Eldar/OreBuildingBonus" value="高效提取"/>
 	<entry name="Eldar/OreBuildingBonusDescription" value="提高矿石产出."/>
 	<entry name="Eldar/OreBuildingBonusFlavor" value="艾达灵族所需的金属比其他种族少, 因为他们几乎所有的构造体和车辆都是以灵骨的灵能力量所具化的. 但他们依然需要一定数量的金属, 并且需要持续进行精炼."/>
@@ -1375,6 +1372,9 @@
 	<entry name="Orks/CreateOrkoidFungusOnDeathFlavor" value="“图表27: 由'孢子'所构成的异种, 编号#0451, 名为'欧克兽人'. 伙计, 你应该注意这些真菌的质地和微观结构. 我们推测, 这些'孢子'能够在肥沃的环境下产生新的'欧克兽人'. 当欧克兽人成熟(通常只需要30分钟)后, 它将会被立即排出—但在死亡时, 这些孢子将会大量释放出来. 请不要丢弃它.”<br/>  — 讲座笔录, “兽人爱好者”格里高曼德尔, 无赖商人兼业余异种学家"/>
 	<entry name="Orks/CyborkImplants" value="<string name='Actions/Orks/CyborkImplants'/>"/>
 	<entry name="Orks/CyborkImplantsDescription" value="提高伤害和伤害减免效果."/>
+	<entry name="Orks/EffigyTarget" value="<string name='Traits/Fearless'/>"/>
+	<entry name="Orks/EffigyTargetDescription" value="<string name='Traits/FearlessDescription'/>"/>
+	<entry name="Orks/EffigyTargetFlavor" value="<string name='Traits/FearlessFlavor'/>"/>
 	<entry name="Orks/ExtraBitz" value="<string name='Actions/Orks/ExtraBitz'/>"/>
 	<entry name="Orks/ExtraBitzDescription" value="降低食物, 矿石以及能量维护费."/>
 	<entry name="Orks/ExperimentalProcedure" value="<string name='Actions/Orks/ExperimentalProcedure'/>"/>
@@ -1680,6 +1680,9 @@
 	<entry name="SistersOfBattle/ThePassion" value="<string name='Actions/SistersOfBattle/ThePassion'/>"/>
 	<entry name="SistersOfBattle/ThePassionDescription" value="提高战斗准确度."/>
 	<entry name="SistersOfBattle/ThePassionFlavor" value="<string name='Actions/SistersOfBattle/ThePassionFlavor'/>"/>
+	<entry name="SistersOfBattle/UncannyReflexes" value="超凡反射"/>
+	<entry name="SistersOfBattle/UncannyReflexesDescription" value="提高无敌伤害减免效果."/>
+	<entry name="SistersOfBattle/UncannyReflexesFlavor" value="当潜伏于阴影中的伎俩失效时, 死亡教派信徒便只能依靠自己超乎常理的避险能力, 以及他们所追随的教派赐福来化解危机."/>
 	<entry name="SistersOfBattle/UsedActOfFaith" value="信仰法令失效"/>
 	<entry name="SistersOfBattle/UsedActOfFaithDescription" value="该单位已经在本回合使用了信仰法令技能."/>
 	<entry name="SistersOfBattle/UsedActOfFaithFlavor" value="<string name='Traits/SistersOfBattle/UsedActOfFaithDescription'/>"/>
@@ -2096,6 +2099,9 @@
 	<entry name="Tyranids/LivingBatteringRam" value="<string name='Actions/Tyranids/LivingBatteringRam'/>"/>
 	<entry name="Tyranids/LivingBatteringRamDescription" value="提高伤害."/>
 	<entry name="Tyranids/LivingBatteringRamFlavor" value="<string name='Actions/Tyranids/LivingBatteringRamFlavor'/>"/>
+	<entry name="Tyranids/HiddenInPlainSight" value="突然消失"/>
+	<entry name="Tyranids/HiddenInPlainSightDescription" value="只有位于相邻位置的敌方单位才能将其选为攻击目标."/>
+	<entry name="Tyranids/HiddenInPlainSightFlavor" value="作为刀斧虫生物形态的一个分支, 神经刀斧虫拥有近乎超自然的隐匿能力, 几乎不会引起任何注意. 这使得它们的破坏行动更加令人胆寒, 因为那些阴险的干扰效果往往仿佛凭空出现, 令人防不胜防."/>
 	<entry name="Tyranids/LongRangedDamage" value="视觉扩展"/>
 	<entry name="Tyranids/LongRangedDamageDescription" value="提高护甲穿透效果."/>
 	<entry name="Tyranids/LongRangedDamageFlavor" value="想要通过简单的双目视觉发现远处的敌人是非常困难的. 一种明智的同化选择是, 增加有机体的眼部传感器种类和数量, 以提高发现所有种类敌人的能力."/>
@@ -2105,6 +2111,9 @@
 	<entry name="Tyranids/MeleeDamage" value="生物武器共生"/>
 	<entry name="Tyranids/MeleeDamageDescription" value="提高护甲穿透效果."/>
 	<entry name="Tyranids/MeleeDamageFlavor" value="当泰伦虫族第一次被发现时, 特别是它们的先驱半龙人, 它们的武器通常是一系列独立的有机体. 随着时间流逝, 泰伦虫族和它们的武器几乎已经融为一体."/>
+	<entry name="Tyranids/NeurolictorInvulnerableSave" value="<string name='Traits/Tyranids/PsychicBarrier'/>"/>
+	<entry name="Tyranids/NeurolictorInvulnerableSaveDescription" value="提高无敌伤害减免效果."/>
+	<entry name="Tyranids/NeurolictorInvulnerableSaveFlavor" value="扰乱猎物的感知是神经刀斧虫与生俱来的本能. 再加上其强大的灵能防御, 任何胆敢挑战这名神经刺客的人都称得上勇气可嘉."/>
 	<entry name="Tyranids/Onslaught" value="<string name='Actions/Tyranids/Onslaught'/>"/>
 	<entry name="Tyranids/OnslaughtDescription" value="提高移动."/>
 	<entry name="Tyranids/OnslaughtFlavor" value="<string name='Actions/Tyranids/OnslaughtFlavor'/>"/>
@@ -2123,6 +2132,9 @@
 	<entry name="Tyranids/PsychicOverload" value="<string name='Actions/Tyranids/PsychicOverload'/>"/>
 	<entry name="Tyranids/PsychicOverloadDescription" value="以更高的准确度命中目标."/>
 	<entry name="Tyranids/PsychicOverloadFlavor" value="恶馈虫的脑组织投射出的乙太伪足是亚空间阴影的体现, 是虫巢意志能够压制灵能的证明. 如果这些哪怕是触及了一个被削弱的对手的意识, 他们将直接体验到那种内在的无尽恐惧—并迅速在爆炸中带着恐惧死亡."/>
+	<entry name="Tyranids/PsychologicalSabotageTarget" value="<string name='Actions/Tyranids/PsychologicalSabotage'/>"/>
+	<entry name="Tyranids/PsychologicalSabotageTargetDescription" value="溃败时命中率降低. 受到泰伦虫族单位的伤害提高."/>
+	<entry name="Tyranids/PsychologicalSabotageTargetFlavor" value="<string name='Actions/Tyranids/PsychologicalSabotageFlavor'/>"/>
 	<entry name="Tyranids/RakingStrike" value="斜掠"/>
 	<entry name="Tyranids/RakingStrikeDescription" value="提高天巫的近战攻击. 在攻击飞行单位时近战攻击还将额外提高."/>
 	<entry name="Tyranids/RakingStrikeFlavor" value="在天巫的底部加长并加固刃刺能够让其向敌人发起致命的飞行袭击. 除此之外, 锋利的翼尖还能够使天巫准确地瞄准敌方飞行员."/>

@@ -3,13 +3,17 @@
 	<model>
 		<unit mesh="Units/Neutral/Ambull"
 				material="Units/Neutral/Ambull"
+				portraitFocusHeightModifier="-4"
+				portraitZoomModifier="0.81"
 				scale="1.3 1.3 1.3"
 				idleAnimation="Units/Neutral/AmbullIdle"
 				idleAnimationCount="4"
 				idleContinuously="1"
 				normalWeight="0.1"
 				bloodBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Neutral/AmbullIdle1" modifier="0.69"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="120" memberDeltaY="80"/>
 	<weapons>

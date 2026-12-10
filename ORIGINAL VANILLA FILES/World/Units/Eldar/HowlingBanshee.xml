@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.71"
 				scale="0.9 0.9 0.9"
 				bloodBone="Banshee_Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Eldar/HowlingBansheeIdle2" modifier="0.58"/>
+		</unit>
 	</model>
 	<group size="6" rowSize="3" memberDeltaX="70" memberDeltaY="60"/>
 	<weapons>

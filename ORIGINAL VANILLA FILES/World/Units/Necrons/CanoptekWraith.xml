@@ -6,8 +6,12 @@
 				idleAnimation="Units/Necrons/CanoptekWraithIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-50"
+				portraitZoomModifier="1.13"
 				scale="1 1 1"
-				explosionsBone="SpineCore"/>
+				explosionsBone="SpineCore">
+			<portraitIdleZoom animation="Units/Necrons/CanoptekWraithIdle2" modifier="0.81"/>
+		</unit>
 	</model>
 	<group size="2" rowSize="2" memberDeltaX="70" memberDeltaY="80"/>
 	<weapons>

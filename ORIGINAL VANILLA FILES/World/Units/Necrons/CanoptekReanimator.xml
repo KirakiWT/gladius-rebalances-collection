@@ -6,6 +6,8 @@
 				idleAnimation="Units/Necrons/CanoptekReanimatorIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-4"
+				portraitZoomModifier="0.89"
 				scale="1 1 1"
 				explosionsBone="Body"
 				walker="1"/>
@@ -183,7 +185,7 @@
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Necrons/LivingMetal"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Smash"/>
 	</traits>
 </unit>

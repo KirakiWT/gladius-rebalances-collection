@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-10"
+				portraitZoomModifier="1.11"
 				scale="0.6 0.6 0.6"
 				explosionsBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/SistersOfBattle/ArcoFlagellantIdle2" modifier="0.73"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="64" memberDeltaY="64"/>
 	<weapons>

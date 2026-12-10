@@ -8,8 +8,13 @@
 				idleContinuously="1"
 				normalWeight="1.0"
 				position="0 0 64"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.87"
 				scale="1.2 1.2 1.2"
-				explosionsBone="BloodBone"/>
+				explosionsBone="BloodBone">
+			<portraitIdleZoom animation="Units/Eldar/HemlockWraithfighterIdle1" modifier="0.59"/>
+			<portraitIdleZoom animation="Units/Eldar/HemlockWraithfighterIdle2" modifier="0.73"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="HeavyDScythe" count="2">

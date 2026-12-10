@@ -6,9 +6,14 @@
 				idleAnimation="Units/Tau/GhostkeelBattlesuitIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="28"
+				portraitZoomModifier="0.99"
 				scale="1.7 1.7 1.7"
 				explosionsBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tau/GhostkeelBattlesuitIdle1" modifier="0.82"/>
+			<portraitIdleZoom animation="Units/Tau/GhostkeelBattlesuitIdle2" modifier="0.63"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="CyclicIonRakerStandard"

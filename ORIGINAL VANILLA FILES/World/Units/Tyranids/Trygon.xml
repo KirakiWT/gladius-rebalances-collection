@@ -7,9 +7,14 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-12"
+				portraitZoomModifier="0.9"
 				scale="1.2 1.2 1.2"
 				bloodBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tyranids/TrygonIdle1" modifier="0.59"/>
+			<portraitIdleZoom animation="Units/Tyranids/TrygonIdle2" modifier="0.69"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="BioElectricPulse">
@@ -219,7 +224,7 @@
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Regeneration" requiredUpgrade="Tyranids/Regeneration"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Smash"/>
 		<trait name="Tyranids/ToxinSacs" requiredUpgrade="Tyranids/ToxinSacs"/>
 		<trait name="Tyranids/VehiclesUpkeep" requiredUpgrade="Tyranids/VehiclesUpkeep"/>

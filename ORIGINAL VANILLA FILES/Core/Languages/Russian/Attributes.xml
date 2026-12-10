@@ -29,11 +29,11 @@
 	<entry name="AttacksTakenIcon" value="&lt;icon height='20' texture='Icons/Attributes/Attacks'/&gt;"/>
 	<entry name="Biomass" value="Биомасса"/>
 	<entry name="BiomassIcon" value="&lt;icon height='20' texture='Icons/Attributes/Biomass'/&gt;"/>
-	<entry name="BiomassCost" value="Траты биомассы"/>
+	<entry name="BiomassCost" value="Трата биомассы"/>
 	<entry name="BiomassCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/Biomass'/&gt;"/>
 	<entry name="BiomassOnConsume" value="Биомасса"/>
 	<entry name="BiomassOnConsumeIcon" value="&lt;icon height='20' texture='Icons/Attributes/Biomass'/&gt;"/>
-	<entry name="BiomassUpkeep" value="Содержание биомассы"/>
+	<entry name="BiomassUpkeep" value="Содержание (биомасса)"/>
 	<entry name="BiomassUpkeepIcon" value="&lt;icon height='20' texture='Icons/Attributes/Biomass'/&gt;"/>
 	<entry name="BoonOfChaosChance" value="Шанс на Благословение Хаоса"/>
 	<entry name="BoonOfChaosChanceIcon" value="&lt;icon height='20' texture='Icons/Traits/ChaosSpaceMarines/ChampionOfChaos'/&gt;"/>
@@ -49,7 +49,7 @@
 	<entry name="CityDamageReductionIcon" value="&lt;icon height='20' texture='Icons/Attributes/DamageReduction'/&gt;"/>
 	<entry name="CityRadius" value="Радиус города"/>
 	<entry name="CityRadiusIcon" value="&lt;icon height='20' texture='Icons/Attributes/Radius'/&gt;"/>
-	<entry name="ConstructionCost" value="Траты строительства"/>
+	<entry name="ConstructionCost" value="Трата строительства"/>
 	<entry name="ConstructionCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/ConstructionCost'/&gt;"/>
 	<entry name="ConsumedActionPoints" value="Потребляемые очки Действия"/>
 	<entry name="ConsumedActionPointsIcon" value="&lt;icon height='20' texture='Icons/Attributes/Actions'/&gt;"/>
@@ -77,16 +77,16 @@
 	<entry name="DeathExperienceIcon" value="&lt;icon height='20' texture='Icons/Attributes/Level'/&gt;"/>
 	<entry name="DeathMorale" value="Мораль за смерть"/>
 	<entry name="DeathMoraleIcon" value="&lt;icon height='20' texture='Icons/Attributes/Morale'/&gt;"/>
-	<entry name="DuplicateTypeCost" value="Траты дубликата типа"/>
+	<entry name="DuplicateTypeCost" value="Стоимость дубликата типа"/>
 	<entry name="Energy" value="Энергия"/>
 	<entry name="EnergyIcon" value="&lt;icon height='20' texture='Icons/Attributes/Energy'/&gt;"/>
-	<entry name="EnergyCost" value="Траты энергии"/>
+	<entry name="EnergyCost" value="Трата энергии"/>
 	<entry name="EnergyCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/Energy'/&gt;"/>
 	<entry name="EnergyFromAdjacentBuildings" value="Энергия за соседнее здание"/>
 	<entry name="EnergyFromAdjacentBuildingsIcon" value="&lt;icon height='20' texture='Icons/Attributes/Energy'/&gt;"/>
 	<entry name="EnergyFromExperienceValueFactor" value="Энергия от опыта"/>
 	<entry name="EnergyFromExperienceValueFactorIcon" value="&lt;icon height='20' texture='Icons/Attributes/Energy'/&gt;"/>
-	<entry name="EnergyUpkeep" value="Содержание энергии"/>
+	<entry name="EnergyUpkeep" value="Содержание (энергия)"/>
 	<entry name="EnergyUpkeepIcon" value="&lt;icon height='20' texture='Icons/Attributes/Energy'/&gt;"/>
 	<entry name="ExperienceGainRate" value="Получение опыта"/>
 	<entry name="ExperienceGainRateIcon" value="&lt;icon height='20' texture='Icons/Attributes/Level'/&gt;"/>
@@ -98,11 +98,11 @@
 	<entry name="FlatResourcesFromFeaturesIcon" value="&lt;icon height='20' texture='Icons/Features/Grassland'/&gt;"/>
 	<entry name="Food" value="Еда"/>
 	<entry name="FoodIcon" value="&lt;icon height='20' texture='Icons/Attributes/Food'/&gt;"/>
-	<entry name="FoodCost" value="Траты еды"/>
+	<entry name="FoodCost" value="Трата еды"/>
 	<entry name="FoodCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/Food'/&gt;"/>
 	<entry name="FoodFromAdjacentBuildings" value="Еда за соседнее здание"/>
 	<entry name="FoodFromAdjacentBuildingsIcon" value="&lt;icon height='20' texture='Icons/Attributes/Food'/&gt;"/>
-	<entry name="FoodUpkeep" value="Содержание еды"/>
+	<entry name="FoodUpkeep" value="Содержание (еда)"/>
 	<entry name="FoodUpkeepIcon" value="&lt;icon height='20' texture='Icons/Attributes/Food'/&gt;"/>
 	<entry name="GroupSize" value="Размер группы"/>
 	<entry name="GroupSizeIcon" value="&lt;icon height='20' texture='Icons/Attributes/PopulationLimit'/&gt;"/>
@@ -130,13 +130,13 @@
 	<entry name="HitpointsPerMoraleLossIcon" value="&lt;icon height='20' texture='Icons/Attributes/Hitpoints'/&gt;"/>
 	<entry name="Influence" value="Влияние"/>
 	<entry name="InfluenceIcon" value="&lt;icon height='20' texture='Icons/Attributes/Influence'/&gt;"/>
-	<entry name="InfluenceCost" value="Траты влияния"/>
+	<entry name="InfluenceCost" value="Трата влияния"/>
 	<entry name="InfluenceCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/Influence'/&gt;"/>
 	<entry name="InfluenceFromAdjacentBuildings" value="Влияние за соседнее здание"/>
 	<entry name="InfluenceFromAdjacentBuildingsIcon" value="&lt;icon height='20' texture='Icons/Attributes/Influence'/&gt;"/>
 	<entry name="InfluencePerCombat" value="Влияние за бой"/>
 	<entry name="InfluencePerCombatIcon" value="&lt;icon height='20' texture='Icons/Attributes/Influence'/&gt;"/>
-	<entry name="InfluencePerCombatFromUpkeepFactor" value="Влияние за бой от стоимости содержания"/>
+	<entry name="InfluencePerCombatFromUpkeepFactor" value="Влияние за бой от расходов на содержание"/>
 	<entry name="InfluencePerCombatFromUpkeepFactorIcon" value="&lt;icon height='20' texture='Icons/Attributes/Influence'/&gt;"/>
 	<entry name="InfluencePerDamage" value="Влияние за урон"/>
 	<entry name="InfluencePerDamageIcon" value="&lt;icon height='20' texture='Icons/Attributes/Influence'/&gt;"/>
@@ -144,7 +144,7 @@
 	<entry name="InfluencePerExperienceIcon" value="&lt;icon height='20' texture='Icons/Attributes/Influence'/&gt;"/>
 	<entry name="InfluencePerKillValue" value="Влияние за убийство"/>
 	<entry name="InfluencePerKillValueIcon" value="&lt;icon height='20' texture='Icons/Attributes/Influence'/&gt;"/>
-	<entry name="InfluenceUpkeep" value="Содержание влияния"/>
+	<entry name="InfluenceUpkeep" value="Содержание (влияние)"/>
 	<entry name="InfluenceUpkeepIcon" value="&lt;icon height='20' texture='Icons/Attributes/Influence'/&gt;"/>
 	<entry name="InvulnerableDamageReduction" value="Неснижаемое сокращение урона"/>
 	<entry name="InvulnerableDamageReductionIcon" value="&lt;icon height='20' texture='Icons/Attributes/DamageReduction'/&gt;"/>
@@ -173,7 +173,7 @@
 	<entry name="LoyaltyFromUtopiaTypeIcon" value="&lt;icon height='20' texture='Icons/Attributes/Loyalty'/&gt;"/>
 	<entry name="LoyaltyPerCity" value="Лояльность за город"/>
 	<entry name="LoyaltyPerCityIcon" value="&lt;icon height='20' texture='Icons/Attributes/Loyalty'/&gt;"/>
-	<entry name="LoyaltyUpkeep" value="Содержание лояльности"/>
+	<entry name="LoyaltyUpkeep" value="Содержание (лояльность)"/>
 	<entry name="LoyaltyUpkeepIcon" value="&lt;icon height='20' texture='Icons/Attributes/Loyalty'/&gt;"/>
 	<entry name="MeleeAccuracy" value="Ближняя точность"/>
 	<entry name="MeleeAccuracyIcon" value="&lt;icon height='20' texture='Icons/Attributes/Accuracy'/&gt;"/>
@@ -205,7 +205,7 @@
 	<entry name="Movement" value="Движение"/>
 	<entry name="MovementIcon" value="&lt;icon height='20' texture='Icons/Attributes/Movement'/&gt;"/>
 	<entry name="MovementDescription" value="Количество плиток, которое подразделение может преодолеть за один ход. Пересеченная местность требует более одного очка движения. Переход в плитку рядом с врагом заканчивает движение."/>
-	<entry name="MovementCost" value="Расход движения"/>
+	<entry name="MovementCost" value="Стоимость движения"/>
 	<entry name="MovementCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/Movement'/&gt;"/>
 	<entry name="MovementMax" value="Макс. движение"/>
 	<entry name="MovementMaxIcon" value="&lt;icon height='20' texture='Icons/Attributes/Movement'/&gt;"/>
@@ -217,17 +217,17 @@
 	<entry name="OpponentRangedAccuracyIcon" value="&lt;icon height='20' texture='Icons/Attributes/Accuracy'/&gt;"/>
 	<entry name="Ore" value="Руда"/>
 	<entry name="OreIcon" value="&lt;icon height='20' texture='Icons/Attributes/Ore'/&gt;"/>
-	<entry name="OreCost" value="Траты руды"/>
+	<entry name="OreCost" value="Трата руды"/>
 	<entry name="OreCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/Ore'/&gt;"/>
 	<entry name="OreCostHint" value="&lt;style name='Title'/&gt;Траты руды&lt;br/&gt;&lt;style name='Default'/&gt;"/>
 	<entry name="OreFromAdjacentBuildings" value="Руда за соседнее здание"/>
 	<entry name="OreFromAdjacentBuildingsIcon" value="&lt;icon height='20' texture='Icons/Attributes/Ore'/&gt;"/>
 	<entry name="OrePerKillValue" value="Руда за убийство"/>
 	<entry name="OrePerKillValueIcon" value="&lt;icon height='20' texture='Icons/Attributes/Ore'/&gt;"/>
-	<entry name="OreUpkeep" value="Содержание руды"/>
+	<entry name="OreUpkeep" value="Содержание (руда)"/>
 	<entry name="OreUpkeepIcon" value="&lt;icon height='20' texture='Icons/Attributes/Ore'/&gt;"/>
 	<entry name="Population" value="Население"/>
-	<entry name="PopulationCost" value="Траты населения"/>
+	<entry name="PopulationCost" value="Трата населения"/>
 	<entry name="PopulationCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/PopulationLimit'/&gt;"/>
 	<entry name="PopulationIcon" value="&lt;icon height='20' texture='Icons/Attributes/PopulationLimit'/&gt;"/>
 	<entry name="PopulationHint" value="&lt;style name='Title'/&gt;Население&lt;br/&gt;&lt;style name='Default'/&gt;Используется для эксплуатации зданий в городе. Для каждого здания требуется одна единица населения. Если требуемая зданиями численность превышает текущее население, эффективность работы зданий падает."/>
@@ -237,7 +237,7 @@
 	<entry name="Production" value="Производство"/>
 	<entry name="ProductionIcon" value="&lt;icon height='20' texture='Icons/Attributes/Production'/&gt;"/>
 	<entry name="ProductionHint" value="&lt;style name='Title'/&gt;Производство&lt;br/&gt;&lt;style name='Default'/&gt;Показывает, как быстро здание создаёт продукцию."/>
-	<entry name="ProductionCost" value="Траты производства"/>
+	<entry name="ProductionCost" value="Трата производства"/>
 	<entry name="ProductionCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/ProductionCost'/&gt;"/>
 	<entry name="ProductionFromAdjacentBuildings" value="Производство за соседние здание"/>
 	<entry name="ProductionFromAdjacentBuildingsIcon" value="&lt;icon height='20' texture='Icons/Attributes/Production'/&gt;"/>
@@ -272,14 +272,14 @@
 	<entry name="RequiredMovementIcon" value="&lt;icon height='20' texture='Icons/Attributes/Movement'/&gt;"/>
 	<entry name="Requisitions" value="Снабжение"/>
 	<entry name="RequisitionsIcon" value="&lt;icon height='20' texture='Icons/Attributes/Requisitions'/&gt;"/>
-	<entry name="RequisitionsCost" value="Траты снабжения"/>
+	<entry name="RequisitionsCost" value="Трата снабжения"/>
 	<entry name="RequisitionsCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/Requisitions'/&gt;"/>
-	<entry name="RequisitionsUpkeep" value="Содержание снабжения"/>
+	<entry name="RequisitionsUpkeep" value="Содержание (снабжение)"/>
 	<entry name="RequisitionsUpkeepIcon" value="&lt;icon height='20' texture='Icons/Attributes/Requisitions'/&gt;"/>
 	<entry name="Research" value="Исследования"/>
 	<entry name="ResearchHint" value="&lt;style name='Title'/&gt;Исследования&lt;br/&gt;&lt;style name='Default'/&gt;Позволяют изучать новые технологии."/>
 	<entry name="ResearchIcon" value="&lt;icon height='20' texture='Icons/Attributes/Research'/&gt;"/>
-	<entry name="ResearchCost" value="Траты исследования"/>
+	<entry name="ResearchCost" value="Трата исследования"/>
 	<entry name="ResearchCostIcon" value="&lt;icon height='20' texture='Icons/Attributes/Research'/&gt;"/>
 	<entry name="ResearchFromAdjacentBuildings" value="Исследования за соседнее здание"/>
 	<entry name="ResearchFromAdjacentBuildingsIcon" value="&lt;icon height='20' texture='Icons/Attributes/Research'/&gt;"/>
@@ -287,7 +287,7 @@
 	<entry name="ResearchPerExperienceIcon" value="&lt;icon height='20' texture='Icons/Attributes/Research'/&gt;"/>
 	<entry name="ResearchPerKillValue" value="Исследования за убийство"/>
 	<entry name="ResearchPerKillValueIcon" value="&lt;icon height='20' texture='Icons/Attributes/Research'/&gt;"/>
-	<entry name="ResearchUpkeep" value="Содержание исследований"/>
+	<entry name="ResearchUpkeep" value="Содержание (исследования)"/>
 	<entry name="ResearchUpkeepIcon" value="&lt;icon height='20' texture='Icons/Attributes/Research'/&gt;"/>
 	<entry name="ResourcesFromFeatures" value="Ресурсы от особенностей"/>
 	<entry name="ResourcesFromFeaturesIcon" value="&lt;icon height='20' texture='Icons/Features/Grassland'/&gt;"/>

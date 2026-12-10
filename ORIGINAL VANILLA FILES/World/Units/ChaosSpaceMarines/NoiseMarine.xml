@@ -7,7 +7,7 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				portraitZoomModifier="1.1"
+				portraitZoomModifier="0.91"
 				scale="0.9 0.9 0.9"
 				bloodBone="Chest"
 				walker="1"/>
@@ -29,6 +29,11 @@
 				<grenadeWeapon muzzleBone="Hand_L"/>
 			</model>		
 		</weapon>
+		<weapon name="MeltaBomb" slotName="MeltaBomb" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_L"/>
+			</model>		
+		</weapon>
 	</weapons>
 	<modifiers>
 		<modifier visible="0">
@@ -39,7 +44,7 @@
 				<meleeAttacks base="1"/>
 				<strengthDamage base="1.5"/> <!-- %strengthDamage base strength=4 -->
 				<!-- <meleeInitiative base="5"/> -->
-				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
+				<moraleMax base="8"/> <!-- %moraleMax base leadership=7 -->
 				<movementMax base="3"/>
 				<productionCost base="42.0"/> <!-- %productionCost base tier=7 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
@@ -96,6 +101,13 @@
 		</throwGrenade>
 		<throwGrenade weaponSlotName="KrakGrenade" cooldown="10"
 				requiredUpgrade="ChaosSpaceMarines/KrakGrenade">
+			<model>
+				<action animation="Units/ChaosSpaceMarines/NoiseMarineGrenade"
+						beginFire="1.6"/>
+			</model>
+		</throwGrenade>
+		<throwGrenade weaponSlotName="MeltaBomb" cooldown="10"
+				requiredUpgrade="ChaosSpaceMarines/MeltaBomb">
 			<model>
 				<action animation="Units/ChaosSpaceMarines/NoiseMarineGrenade"
 						beginFire="1.6"/>

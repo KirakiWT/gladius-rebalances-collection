@@ -7,10 +7,15 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-20"
+				portraitZoomModifier="0.71"
 				scale="0.9 0.9 0.9"
 				syncMovementSounds="1"
 				explosionsBone="Bone001"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/HelbruteIdle1" modifier="0.57"/>
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/HelbruteIdle2" modifier="0.6"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="PowerScourge">

@@ -194,8 +194,7 @@
  	<entry name="AdeptusMechanicus/MeleeWeaponBonusFlavor" value="A pesar de la especialización del planeta en plasma y escudos, las invasiones Orkas son tan comunes en el Mundo Forja de Ryza que los defensores son conocidos por su gusto, muy Orko, por el combate cuerpo a cuerpo."/>
  	<entry name="AdeptusMechanicus/MonolithicBuildings" value="Edificios Monolíticos"/>
  	<entry name="AdeptusMechanicus/MonolithicBuildingsDescription" value="Aumenta la producción de recursos de edificios del mismo tipo situados en una casilla. Reduce la producción de edificios de diferente tipo que no sean cuarteles generales situados en una casilla."/>
- 	<entry name="AdeptusMechanicus/MonolithicBuildingsFlavor" value=""/>
- 	<entry name="AdeptusMechanicus/MonolithicBuildingsFlavor" value="En la uniformidad, especialización. En la especialización, eficiencia. En la eficiencia, éxtasis..”<br/>  — Kelphor Zhuko-Dim, Archi Flagelador"/>
+ 	<entry name="AdeptusMechanicus/MonolithicBuildingsFlavor" value="“En la uniformidad, especialización. En la especialización, eficiencia. En la eficiencia, éxtasis.”<br/>  — Kelphor Zhuko-Dim, Archi Flagelador"/>
 	<entry name="AdeptusMechanicus/NeurostaticInterface" value="Interfaz Neuroestática"/>
  	<entry name="AdeptusMechanicus/NeurostaticInterfaceDescription" value="Aumenta la reducción de daño cuando el ataque provenga de unidades enemigas adyacentes."/>
  	<entry name="AdeptusMechanicus/NeurostaticInterfaceFlavor" value="Entre la cacofonía audio-visual provocada por el ataque de un Infiltrador Sicariano, se puede encontrar una interferencia electromagnética de banda ancha, diseñada para incapacitar al enemigo e inutilizar sus nervios."/>
@@ -662,7 +661,7 @@
 	<entry name="Drukhari/BetrayalCultureFlavor" value="Para los depravados Drukhari, es normal que un niño traicione a sus padres por una eternidad de tortura simplemente por obtener una pizca de ventaja. No ha confianza en una ciudad Drukhari, sólo poder. Cuanto más poderoso seas, más gente querrá unirse a ti."/>
 	<entry name="Drukhari/BetrayalCultureUpgrade" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgrade'/>"/>
 	<entry name="Drukhari/BetrayalCultureUpgradeDescription" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
-	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeDescription'/>"/>
+	<entry name="Drukhari/BetrayalCultureUpgradeFlavor" value="<string name='Upgrades/Drukhari/BetrayalCultureUpgradeFlavor'/>"/>
 	<entry name="Drukhari/BladeArtists" value="Artistas del Filo"/>
 	<entry name="Drukhari/BladeArtistsDescription" value="Aumenta la penetración de armadura en combate cuerpo a cuerpo."/>
 	<entry name="Drukhari/BladeArtistsFlavor" value="Todo ciudadano de Commorragh aprende desde bien joven el valor de un buen filo, y todos son hábiles en su uso, tanto los esgrimidos por sus crueles manos como los que adornan sus armaduras."/>
@@ -692,7 +691,7 @@
 	<entry name="Drukhari/CorsairOutpostsFlavor" value="Aunque estos pueblos se parecen a las ciudades de las razas rebaño, los Drukhari no permanecerán mucho tiempo en ellos a menos que sepan que hay riquezas cerca. Pero las bases incursoras más exitosas atraerán más Drukhari, ansiosos de tener su parte de asesinatos y dolor."/>
 	<entry name="Drukhari/CorsairOutpostsUpgrade" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgrade'/>"/>
 	<entry name="Drukhari/CorsairOutpostsUpgradeDescription" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
-	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeDescription'/>"/>
+	<entry name="Drukhari/CorsairOutpostsUpgradeFlavor" value="<string name='Upgrades/Drukhari/CorsairOutpostsUpgradeFlavor'/>"/>
 	<entry name="Drukhari/Dodge" value="Esquiva"/>
 	<entry name="Drukhari/DodgeDescription" value="Aumenta la reducción de daño en combate cuerpo a cuerpo."/>
 	<entry name="Drukhari/DodgeFlavor" value="Los diversos guerreros – conocidos como los Hekatarii – de los Cultos de Brujas disponen de un diverso abanico de herramientas con las que mutilar, atrapar, cortar y empalar. Llevan poca armadura; su defensa es la velocidad y la agilidad, mostrando su arrogancia al esquivar los torpes golpes del enemigo."/>
@@ -889,9 +888,6 @@
 	<entry name="Eldar/MoltenBody" value="Cuerpo ardiente"/>
 	<entry name="Eldar/MoltenBodyDescription" value="Inmune a las llamas y a las armas de fusión."/>
 	<entry name="Eldar/MoltenBodyFlavor" value="El Avatar de Khaine no es simplemente el último fragmento de un dios moribundo—más específicamente, es una construcción de hierro sobrecalentado con un núcleo que es literalmente lava, animado por el poder psíquico de los Aeldari y la ira eterna del dios. Calentarlo solo lo hace más furioso…"/>
-	<entry name="Eldar/Monofilament" value="Monofilamento"/>
-	<entry name="Eldar/MonofilamentDescription" value="Aumenta la penetración de armadura y aumenta el daño contra infantería y criaturas monstruosas sin el rasgo Veloz."/>
-	<entry name="Eldar/MonofilamentFlavor" value=""/>
 	<entry name="Eldar/OreBuildingBonus" value="Extracción eficiente"/>
 	<entry name="Eldar/OreBuildingBonusDescription" value="Aumenta la generación de mineral."/>
 	<entry name="Eldar/OreBuildingBonusFlavor" value="Los Aeldari necesitan menos metales que otras razas, dado que casi todas sus estructuras y vehículos son energía psíquica hecha tangible, en forma de hueso espectral. Pero para la pequeña cantidad que necesitan, siempre hay mejoras que hacer."/>
@@ -1381,6 +1377,9 @@
 	<entry name="Orks/CreateOrkoidFungusOnDeathFlavor" value="“Figura 27: una sola 'espora' de la especie xenos #0451 'Orko'. Acólito, debes tener en cuenta la textura fungoide y las estructuras microhomunculares. Creemos que estas 'esporas' generan nuevos 'Orkos' en cualquier entorno suficientemente fértil. Cuando un Orko alcanza la madurez (normalmente 30 minutos después de la emergencia) emite estos constantemente—pero se liberan en masa en el momento de la muerte. No lo dejes caer.”<br/>  — Transcripciones de la conferencia, Grigomen “AmantedeOrkos” Delr, Comerciante poco honesto y Xenólogo amateur"/>
 	<entry name="Orks/CyborkImplants" value="<string name='Actions/Orks/CyborkImplants'/>"/>
 	<entry name="Orks/CyborkImplantsDescription" value="Aumenta el daño y la reducción del daño."/>
+	<entry name="Orks/EffigyTarget" value="<string name='Traits/Fearless'/>"/>
+	<entry name="Orks/EffigyTargetDescription" value="<string name='Traits/FearlessDescription'/>"/>
+	<entry name="Orks/EffigyTargetFlavor" value="<string name='Traits/FearlessFlavor'/>"/>
 	<entry name="Orks/ExtraBitz" value="<string name='Actions/Orks/ExtraBitz'/>"/>
 	<entry name="Orks/ExtraBitzDescription" value="Reduce la manutención de comida, mineral y energía."/>
 	<entry name="Orks/ExperimentalProcedure" value="<string name='Actions/Orks/ExperimentalProcedure'/>"/>
@@ -1652,7 +1651,7 @@
 	<entry name="SistersOfBattle/RighteousJudgementFlavor" value="<string name='Actions/SistersOfBattle/RighteousJudgementFlavor'/>"/>
 	<entry name="SistersOfBattle/RitualeNullificatus" value="Rituale Nullificatus"/>
 	<entry name="SistersOfBattle/RitualeNullificatusDescription" value="Aumenta la reducción de daño de fuego brujo."/>
-	<entry name="SistersOfBattle/RitualeNullificatusFlavor" value="Con los talismanes espirituales y las coronas de hierro forjado incrustadas en sus ornamentadas servoarmaduras y su icono de simulacrum nullificatus con el cráneo de un Paria, los psíquicos que ataquen a estas Hermanas de Batalla verán cómo los poderes impíos se deslizan a un lado de sus objetivos, dejándolas milagrosamente ilesas…"/>
+	<entry name="SistersOfBattle/RitualeNullificatusFlavor" value="Con los talismanes espirituales y las coronas de hierro forjado incrustadas en sus ornamentadas servoarmaduras y su icono de Simulacrum Nullificatus con el cráneo de un Paria, los psíquicos que ataquen a estas Hermanas de Batalla verán cómo los poderes impíos se deslizan a un lado de sus objetivos, dejándolas milagrosamente ilesas…"/>
 	<entry name="SistersOfBattle/SacresantShield" value="Escudo Sacrosanto"/>
 	<entry name="SistersOfBattle/SacresantShieldDescription" value="Aumenta la reducción de daño."/>
 	<entry name="SistersOfBattle/SacresantShieldFlavor" value="Las fieles Celestes Sacrosantas permanecen firmes ante los peores horrores de la galaxia. Hordas de mutantes y herejes rompen fútilmente contra sus muros de escudos plantados con justa ira."/>
@@ -1686,6 +1685,9 @@
 	<entry name="SistersOfBattle/ThePassion" value="<string name='Actions/SistersOfBattle/ThePassion'/>"/>
 	<entry name="SistersOfBattle/ThePassionDescription" value="Aumenta la precisión en combate cuerpo a cuerpo."/>
 	<entry name="SistersOfBattle/ThePassionFlavor" value="<string name='Actions/SistersOfBattle/ThePassionFlavor'/>"/>
+	<entry name="SistersOfBattle/UncannyReflexes" value="Reflejos Inquietantes"/>
+	<entry name="SistersOfBattle/UncannyReflexesDescription" value="Aumenta la reducción de daño invulnerable."/>
+	<entry name="SistersOfBattle/UncannyReflexesFlavor" value="Cuando esconderse en las sombras falla, los Cultistas de la Muerte tienen que confiar en su capacidad sobrenatural para evitar el peligro, y en las bendiciones del Culto al que siguen."/>
 	<entry name="SistersOfBattle/UsedActOfFaith" value="Acto de Fe empleado"/>
 	<entry name="SistersOfBattle/UsedActOfFaithDescription" value="Esta unidad ya ha empleado su acto de fe durante este turno."/>
 	<entry name="SistersOfBattle/UsedActOfFaithFlavor" value="<string name='Traits/SistersOfBattle/UsedActOfFaithDescription'/>"/>
@@ -2033,7 +2035,7 @@
 	<entry name="Tyranids/BiomorphDescription" value="Clasificación."/>
 	<entry name="Tyranids/BiomorphDamage" value="Adaptación biomórfica"/>
 	<entry name="Tyranids/BiomorphDamageDescription" value="Aumenta la penetración de armadura."/>
-	<entry name="Tyranids/BiomorphDamageFlavor" value=""/>
+	<entry name="Tyranids/BiomorphDamageFlavor" value="Lejos de nacer perfectamente preparados para cualquier situación, los Tiránidos poseen en su ADN un grado variable de adaptabilidad inherente. Potenciar esta capacidad es costoso en recursos, pero les permite cambiar su comportamiento y sus capacidades físicas sobre el terreno."/>
 	<entry name="Tyranids/BoundingLeap" value="Salto delimitador"/>
 	<entry name="Tyranids/BoundingLeapDescription" value="Niega las penalizaciones de movimiento por ríos."/>
 	<entry name="Tyranids/BroodProgenitor" value="<string name='Actions/Tyranids/BroodProgenitor'/>"/>
@@ -2073,6 +2075,9 @@
 	<entry name="Tyranids/GraspingTail" value="<string name='Actions/Tyranids/GraspingTail'/>"/>
 	<entry name="Tyranids/GraspingTailDescription" value="Reduce los ataques."/>
 	<entry name="Tyranids/GraspingTailFlavor" value="<string name='Actions/Tyranids/GraspingTailFlavor'/>"/>
+	<entry name="Tyranids/HiddenInPlainSight" value="Oculto a la Vista"/>
+	<entry name="Tyranids/HiddenInPlainSightDescription" value="Solo puede ser seleccionado como objetivo por unidades enemigas adyacentes."/>
+	<entry name="Tyranids/HiddenInPlainSightFlavor" value="Como una variante de la bioforma Lictor, los Neurolictors poseen una capacidad casi sobrenatural para eludir la atención, lo que hace que su sabotaje sea aún más aterrador, ya que estos efectos insidiosos a menudo parecen surgir de la nada."/>
 	<entry name="Tyranids/HiveCommander" value="<string name='Actions/Tyranids/HiveCommander'/>"/>
 	<entry name="Tyranids/HiveCommanderDescription" value="Aumenta el daño y la reducción de daño."/>
 	<entry name="Tyranids/HiveCommanderFlavor" value="<string name='Actions/Tyranids/HiveCommanderFlavor'/>"/>
@@ -2086,10 +2091,10 @@
 	<entry name="Tyranids/InstinctiveBehaviourDescription" value="<string name='Traits/Tyranids/InstinctiveBehaviourLurkDescription'/>"/>
 	<entry name="Tyranids/InstinctiveBehaviourFlavor" value="<string name='Traits/Tyranids/InstinctiveBehaviourLurkFlavor'/>"/>
 	<entry name="Tyranids/InstinctiveBehaviourFeed" value="Comportamiento instintivo (Alimentarse)"/>
-	<entry name="Tyranids/InstinctiveBehaviourFeedDescription" value="A menos que esté controlado o coordinado por la voluntad dominante de la Mente Enjambre, muchos organismos tiránidos volverán a sus instintos más básicos."/>
+	<entry name="Tyranids/InstinctiveBehaviourFeedDescription" value="La unidad pierde puntos de vida cada turno mientras no esté al alcance de una criatura sináptica."/>
 	<entry name="Tyranids/InstinctiveBehaviourFeedFlavor" value="Si no están coordinadas o controladas por la voluntad de la mente enjambre, muchas criaturas tiránidas se reducen a sus instintos base."/>
 	<entry name="Tyranids/InstinctiveBehaviourHunt" value="Comportamiento instintivo (Caza)"/>
-	<entry name="Tyranids/InstinctiveBehaviourHuntDescription" value=""/>
+	<entry name="Tyranids/InstinctiveBehaviourHuntDescription" value="La unidad pierde movimiento cada turno mientras no esté al alcance de una criatura sináptica."/>
 	<entry name="Tyranids/InstinctiveBehaviourHuntFlavor" value="<string name='Traits/Tyranids/InstinctiveBehaviourFeedFlavor'/>"/>
 	<entry name="Tyranids/InstinctiveBehaviourLurk" value="Comportamiento instintivo (Acechar)"/>
 	<entry name="Tyranids/InstinctiveBehaviourLurkDescription" value="La unidad pierde la moral cada turno mientras no esté al alcance de una criatura sináptica."/>
@@ -2112,6 +2117,9 @@
 	<entry name="Tyranids/MeleeDamage" value="Simbiosis de las bioarmas"/>
 	<entry name="Tyranids/MeleeDamageDescription" value="Aumenta la penetración de armadura."/>
 	<entry name="Tyranids/MeleeDamageFlavor" value="Cuando los tiránidos fueron encontrados por primera vez, particularmente sus precursores, los Zoats, su armamento era típicamente un rango de organismos separados. Con el paso del tiempo, los tiránidos y sus armas se han acercado."/>
+	<entry name="Tyranids/NeurolictorInvulnerableSave" value="<string name='Traits/Tyranids/PsychicBarrier'/>"/>
+	<entry name="Tyranids/NeurolictorInvulnerableSaveDescription" value="Aumenta la reducción de daño invulnerable."/>
+	<entry name="Tyranids/NeurolictorInvulnerableSaveFlavor" value="Confundir las percepciones de sus presas es algo natural para el Neurolictor. Combinado con sus formidables defensas psíquicas, es un guerrero valiente el que intenta acabar con este asesino neural."/>
 	<entry name="Tyranids/Onslaught" value="<string name='Actions/Tyranids/Onslaught'/>"/>
 	<entry name="Tyranids/OnslaughtDescription" value="Aumenta el movimiento."/>
 	<entry name="Tyranids/OnslaughtFlavor" value="<string name='Actions/Tyranids/OnslaughtFlavor'/>"/>
@@ -2126,10 +2134,13 @@
 	<entry name="Tyranids/ProductionBuildingUpkeepFlavor" value="Un simple cambio en la estructura de los grandes organismos que conforman el enjambre tiránida, los canales de nacimiento son algo así como líneas de producción biológica, permitiendo que muchas criaturas se produzcan en paralelo sin la supervisión directa de la Mente Enjambre."/>
 	<entry name="Tyranids/PsychicBarrier" value="Barrera Psíquica"/>
 	<entry name="Tyranids/PsychicBarrierDescription" value="Aumenta la reducción de daño invulnerable."/>
-	<entry name="Tyranids/PsychicBarrierFlavor" value="Los horrores tiránidos del tamaño del Maleceptor no carecen de defensas inherentes. Pero más allá de su gran volumen y su resistente armadura, el tejido encefálico del Malceptor también proyecta una formidable barrera psíquica, capaz de vaporizar o desviar las balas y los rayos de energía que le disparan antes de que lo golpeen."/>
+	<entry name="Tyranids/PsychicBarrierFlavor" value="Los horrores tiránidos del tamaño del Maleceptor no carecen de defensas inherentes. Pero más allá de su enorme volumen y su resistente armadura, el Maleceptor proyecta también una formidable barrera psíquica, capaz de vaporizar o desviar las balas y los proyectiles de energía que se le disparan antes de que lo impacten."/>
 	<entry name="Tyranids/PsychicOverload" value="<string name='Actions/Tyranids/PsychicOverload'/>"/>
 	<entry name="Tyranids/PsychicOverloadDescription" value="Golpes con mayor precisión."/>
 	<entry name="Tyranids/PsychicOverloadFlavor" value="Los pseudópodos etéreos proyectados por el tejido encefálico de un Maleceptor son manifestaciones de la Sombra en la Disformidad misma, la presencia psíquica anuladora de la Mente Colmena. Si estos rozaran siquiera la conciencia de un oponente debilitado, Experimentarás directamente la horrorosa inmensidad de esa inmanencia y morirás rápida, horrible y explosivamente."/>
+	<entry name="Tyranids/PsychologicalSabotageTarget" value="<string name='Actions/Tyranids/PsychologicalSabotage'/>"/>
+	<entry name="Tyranids/PsychologicalSabotageTargetDescription" value="Reduce la precisión si está desmoralizado. Aumenta el daño recibido de las unidades Tiránidas."/>
+	<entry name="Tyranids/PsychologicalSabotageTargetFlavor" value="<string name='Actions/Tyranids/PsychologicalSabotageFlavor'/>"/>
 	<entry name="Tyranids/RakingStrike" value="Ataque en rastrillo"/>
 	<entry name="Tyranids/RakingStrikeDescription" value="Aumenta los ataques cuerpo a cuerpo de los Aeróvoros del enjambre. Aumentan los ataques contra voladores también."/>
 	<entry name="Tyranids/RakingStrikeFlavor" value="El alargamiento y el endurecimiento de las espuelas afiladas en la parte inferior de un Aerovoro del Enjambre le permiten realizar ataques letales de sobrevuelo contra los enemigos. Además, las puntas de las alas afiladas permiten al Aerovoro atacar con precisión a los pilotos enemigos."/>

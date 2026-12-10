@@ -8,8 +8,13 @@
 				idleContinuously="1"
 				normalWeight="1.0"
 				position="0 0 64"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.83"
 				scale="1.2 1.2 1.2"
-				explosionsBone="BloodBone"/>
+				explosionsBone="BloodBone">
+			<portraitIdleZoom animation="Units/Eldar/CrimsonHunterIdle1" modifier="0.56"/>
+			<portraitIdleZoom animation="Units/Eldar/CrimsonHunterIdle2" modifier="0.71"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="BrightLance" count="2">

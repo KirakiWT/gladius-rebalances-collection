@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement19">
+	<model>
+		<unit mesh="Units/Orks/Stompa"
+				material="Units/Orks/Stompa"
+				idleAnimation="Units/Orks/StompaIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				portraitFocusHeightModifier="-20"
+				portraitZoomModifier="0.71"
+				scale="1.4 1.4 1.4"
+				explosionsBone="Body"
+				walker="1"/>
+	</model>
+	<weapons>
+		<weapon name="SupaGatler">
+			<model>
+				<projectileWeapon muzzleBone="SupaGatlerMuzzle"/>
+			</model>
+		</weapon>
+		
+		<weapon name="DeffKannon">
+			<model>
+				<projectileWeapon muzzleBone="DeffKannonMuzzle" fireInterval="0.37"/>
+			</model>
+		</weapon>
+		<weapon name="TwinLinkedBigShoota">
+			<model>
+				<projectileWeapon muzzleBone="TwinLinkedBigShootaMuzzle" muzzleCount="1"/>
+			</model>
+		</weapon>
+		<weapon name="BigShoota" count="3">
+			<model>
+				<projectileWeapon muzzleBone="BigShootaMuzzle"/>
+			</model>
+		</weapon>
+		<weapon name="Skorcha">
+			<model>
+				<flamerWeapon muzzleBone="SkorchaMuzzle"
+						fireInterval="0.35"/>			
+			</model>
+		</weapon>
+		<weapon name="MegaChoppa">
+			<model>
+			</model>
+		</weapon>
+		<weapon name="None" enabled="0" requiredUpgrade="Orks/GrotRiggers">
+			<model>
+				<weapon mesh="Weapons/Orks/StompaGoblins"
+						material="Weapons/Orks/StompaGoblins"
+						animationSuffix="Goblins"/>
+			</model>
+		</weapon>
+		<weapon name="SupaRokkit" slotName="SupaRokkit" enabled="0">
+			<model>
+				<missileWeapon muzzleBone="Missile1"/>
+			</model>
+		</weapon>
+		<weapon name="Stomp" slotName="Stomp" enabled="0"/>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="9"/> <!-- %armor base armor=13/13/12 -->
+				<cargoSlots base="6"/> <!-- %cargoSlots base capacity=20 -->
+				<hitpointsMax base="192.0"/> <!-- %hitpointsMax base armor=13/13/12 wounds=12 -->
+				<influenceUpkeep base="24.0"/> <!-- %influenceUpkeep base tier=13 factor=1 -->
+				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
+				<meleeAttacks base="2"/>
+				<strengthDamage base="12"/> <!-- %strengthDamage base strength=10 -->
+				<!-- <meleeInitiative base="1"/> -->
+				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
+				<movementMax base="3"/>
+				<oreUpkeep base="24.0"/> <!-- %oreUpkeep base tier=13 factor=1 -->
+				<oreCost base="480.0"/> <!-- %oreCost base tier=13 factor=1 -->
+				<productionCost base="78.0"/> <!-- %productionCost base tier=13 factor=1 -->
+				<rangedAccuracy base="4"/> <!-- %rangedAccuracy base ballisticSkill=2 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/Orks/StompaAttack"
+						beginFire="1.0"
+						endFire="2.1"
+						chargeAnimation="Units/Orks/StompaCharge"
+						chargeBeginFire="0.17"
+						chargeEndFire="1.27"
+						meleeAnimation="Units/Orks/StompaMelee"
+						meleeBeginSwing="0.1"
+						meleeEndSwing="0.4"/>
+			</model>		
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Orks/StompaDie0"
+						sound="Units/LargeVehicleDie"
+						soundCount="3"
+						soundDelay="0.45"
+						voiceSound="Units/HugeArmoredDie"
+						voiceSoundCount="1"
+						voiceSoundDelay="1.6"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="1.0"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Orks/StompaMove"
+						sound="Units/Orks/GorkanautMove"
+						soundCount="2"/>
+			</model>
+		</move>
+		<genericUnitAbility passive="1"
+		name="Orks/Effigy">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" excludeRadius="0" radius="1">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Orks/EffigyTarget"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<auraOfFear passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" excludeRadius="0" radius="1">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Fear"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</auraOfFear>
+		<hammerOfWrath consumedActionPoints="0" 
+				consumedMovement="0"
+				cooldown="3"
+				requiredUpgrade="Orks/HammerOfWrath">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="HammerOfWrath" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</hammerOfWrath>
+		<useWeapon cooldown="3"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				weaponSlotName="SupaRokkit">	
+			<model>
+				<action animation="Units/Orks/StompaAbility"
+						beginFire="1.17" endFire="1.3"/>
+			</model>				
+		</useWeapon>
+		<stomp consumedActionPoints="0"
+				cooldown="1"
+				requiredActionPoints="0"
+				weaponSlotName="Stomp"/>
+	</actions>
+	<traits>
+		<trait name="Orks/CreateOrkoidFungusOnDeath"/>
+		<trait name="ExtraVehicleArmour" requiredUpgrade="Orks/ExtraVehicleArmour"/>
+		<trait name="Orks/GreenTideHealing"/>
+		<trait name="GrotRiggers" requiredUpgrade="Orks/GrotRiggers"/>
+		<trait name="Orks/MightMakesRight"/>
+		<trait name="MoveThroughCover"/>
+		<trait name="OrkoidFungusBonusHealingRate" requiredUpgrade="Orks/OrkoidFungusBonusHealingRate"/>
+		<!-- <trait name="Relentless"/> -->
+		<trait name="Orks/Scavenger"/>
+		<trait name="Smash"/>
+		<trait name="Strikedown"/>
+		<trait name="SuperHeavy"/>
+		<trait name="Transport"/>
+		<trait name="Vehicle"/>
+		<trait name="Walker"/>
+	</traits>
+</unit>

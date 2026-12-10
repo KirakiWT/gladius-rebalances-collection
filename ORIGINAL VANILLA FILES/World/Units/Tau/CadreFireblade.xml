@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-20"
+				portraitZoomModifier="0.92"
 				scale="0.8 0.8 0.8"
 				bloodBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tau/CadreFirebladeIdle1" modifier="0.76"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="PulseRifle" slotName="PulseRifle">

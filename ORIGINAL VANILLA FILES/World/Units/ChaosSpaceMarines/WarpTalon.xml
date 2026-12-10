@@ -7,9 +7,12 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitZoomModifier="0.86"
 				scale="0.9 0.9 0.9"
 				bloodBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/WarpTalonIdle1" modifier="0.75"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="80" memberDeltaY="70"/>
 	<weapons>

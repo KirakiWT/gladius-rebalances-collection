@@ -7,9 +7,14 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.91"
 				scale="1 1 1"
 				bloodBone="Torso"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Orks/MekIdle1" modifier="0.74"/>
+			<portraitIdleZoom animation="Units/Orks/MekIdle2" modifier="0.67"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="64" memberDeltaY="64"/>
 	<weapons>

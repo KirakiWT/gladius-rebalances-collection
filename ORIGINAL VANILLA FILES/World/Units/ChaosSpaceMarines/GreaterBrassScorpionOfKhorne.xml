@@ -6,9 +6,13 @@
 				idleAnimation="Units/ChaosSpaceMarines/GreaterBrassScorpionIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-28"
+				portraitZoomModifier="1.02"
 				scale="1.7 1.7 1.7"
 				explosionsBone="Spine2"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/GreaterBrassScorpionIdle1" modifier="0.83"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="ScorpionCannon">

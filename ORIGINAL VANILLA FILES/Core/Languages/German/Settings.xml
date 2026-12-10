@@ -15,6 +15,8 @@
 	<entry name="Audio/MasterVolumeHint" value="Legt die Gesamtlautstärke fest."/>
 	<entry name="Audio/MusicVolume" value="Lautstärke der Musik"/>
 	<entry name="Audio/MusicVolumeHint" value="Legt die Lautstärke der Musik fest."/>
+	<entry name="Audio/MuteInBackground" value="Im Hintergrund stummschalten"/>
+	<entry name="Audio/MuteInBackgroundHint" value="Den Ton vollständig stummschalten, wenn das Spielfenster nicht im Vordergrund ist oder minimiert wurde."/>
 	<entry name="Audio/OutputDevice" value="Ausgabegerät"/>
 	<entry name="Audio/OutputDeviceHint" value=""/>
 	<entry name="Audio/VoiceVolume" value="Lautstärke der Sprachausgabe"/>
@@ -32,12 +34,19 @@
 	<entry name="Controls/Cargo8" value="Transportfeld 9"/>
 	<entry name="Controls/Cargo9" value="Transportfeld 10"/>
 	<entry name="Controls/Chat" value="Chat"/>
+	<entry name="Controls/DismantleBuilding" value="Gebäude abreißen"/>
 	<entry name="Controls/ForceEndTurn" value="Ende des Zuges erzwingen"/>
+	<entry name="Controls/LobbyAdvancedParameters" value="Erweiterte Parameter der Spiel-Lobby anzeigen"/>
+	<entry name="Controls/LobbyBasicParameters" value="Allgemeine Parameter der Spiel-Lobby anzeigen"/>
+	<entry name="Controls/LobbyChat" value="Chat der Spiel-Lobby anzeigen"/>
+	<entry name="Controls/LobbyDensityParameters" value="Dichte-Parameter der Spiel-Lobby anzeigen"/>
+	<entry name="Controls/LobbyDLC" value="DLC der Spiel-Lobby anzeigen"/>
 	<entry name="Controls/MarkTile" value="Feld markieren"/>
 	<entry name="Controls/NextMusicTrack" value="Nächstes Lied"/>
 	<entry name="Controls/NextTask" value="Nächste Aufgabe"/>
 	<entry name="Controls/OK" value="OK"/>
 	<entry name="Controls/OpenCompendiumScreen" value="Kompendium-Bildschirm öffnen"/>
+	<entry name="Controls/OpenNotificationsScreen" value="Benachrichtigungsbildschirm öffnen"/>
 	<entry name="Controls/OpenQuestsScreen" value="Quest-Bildschirm öffnen"/>
 	<entry name="Controls/OpenResearchScreen" value="Forschungsbildschirm öffnen"/>
 	<entry name="Controls/PlayerAction0" value="Spieleraktion 1"/>
@@ -63,6 +72,7 @@
 	<entry name="Controls/ScrollUp" value="Nach oben scrollen"/>
 	<entry name="Controls/SelectNext" value="Nächste Einheit/Stadt"/>
 	<entry name="Controls/SelectPrevious" value="Vorherige Einheit/Stadt"/>
+	<entry name="Controls/ToggleBuilding" value="Gebäude aktivieren/deaktivieren"/>
 	<entry name="Controls/ToggleDebugPanel" value="Debug-Feld ein-/ausblenden"/>
 	<entry name="Controls/ToggleDisplayMode" value="Anzeigemodus ein-/ausblenden"/>
 	<entry name="Controls/ToggleFPSDisplay" value="FPS-Anzeige ein-/ausblenden"/>
@@ -104,6 +114,11 @@
 	<entry name="General/AnimationSpeedHint" value=""/>
 	<entry name="General/AutoCycleUnits" value="Einheiten automatisch durchschalten"/>
 	<entry name="General/AutoCycleUnitsHint" value="Automatisch zur nächsten inaktiven Einheit wechseln."/>
+	<entry name="General/AutoSave" value="Automatisches Speichern"/>
+	<entry name="General/AutoSave0" value="Deaktiviert"/>
+	<entry name="General/AutoSave1" value="Jede Runde"/>
+	<entry name="General/AutoSaveHint" value="Legt fest, wie oft das Spiel automatisch gespeichert wird."/>
+	<entry name="General/AutoSaveTurns" value="Alle %1% Runden"/>
 	<entry name="General/AutoSendReports" value="Nutzungsstatistiken und Absturzberichte senden"/>
 	<entry name="General/AutoSendReportsHint" value="Automatisch Nutzungsstatistiken und Absturzberichte an Proxy Studios senden, um dazu beizutragen, dass die Funktionen, die Stabilität und die Performance des Spiels verbessert werden können.<br/><br/><style color='GUI/Yellow'/>Der Datenschutz ist uns wichtig. Wir speichern nur diejenigen Daten, die wir zur Verbesserung des Spiels benötigen. Dazu gehören anonymisierte Interaktionen mit dem Spiel (beispielsweise wie oft versucht wurde, eine Mehrspielerverbindung herzustellen, welche Spielmodi gestartet wurden, welche Funktionen genutzt wurden, auf welche Buttons geklickt wurde und wie lange gespielt wurde) sowie anonymisierte technische Informationen (darunter die Spielversion und Spielsprache, das Betriebssystem und die genutzte Hardware sowie allgemeine Informationen über Abstürze und Fehlermeldungen). Diese Daten werden ausschließlich zu dem Zweck verarbeitet, ein qualitativ hochwertiges und zuverlässig funktionierendes Produkt bereitzustellen. Sie werden maximal für die Dauer eines Jahres gespeichert und nicht an Dritte weitergegeben."/>
 	<entry name="General/Language" value="Sprache"/>
@@ -136,6 +151,8 @@
 	<entry name="Video" value="Grafik"/>
 	<entry name="Video/AnisotropicFiltering" value="Anisotropische Filterung"/>
 	<entry name="Video/AnisotropicFilteringHint" value=""/>
+	<entry name="Video/AntiAliasing" value="Antialiasing"/>
+	<entry name="Video/AntiAliasingHint" value="Glättet mithilfe der FXAA- oder hochwertigeren SMAA-Technologie gezackte Kanten. Hochwertigeres Antialiasing kann die Performance verringern."/>
 	<entry name="Video/Brightness" value="Helligkeit"/>
 	<entry name="Video/BrightnessHint" value=""/>
 	<entry name="Video/CloudShadows" value="Wolkenschatten"/>
@@ -150,15 +167,14 @@
 	<entry name="Video/DeviceHint" value=""/>
 	<entry name="Video/DisplayMode" value="Anzeigemodus"/>
 	<entry name="Video/DisplayMode0" value="Vollbild"/>
-	<entry name="Video/DisplayMode1" value="Fenster"/>
-	<entry name="Video/DisplayMode2" value="Fenster ohne Leiste"/>
+	<entry name="Video/DisplayMode1" value="Vollbild ohne Rand"/>
+	<entry name="Video/DisplayMode2" value="Fenster"/>
+	<entry name="Video/DisplayMode3" value="Fenster ohne Rand"/>
 	<entry name="Video/DisplayModeHint" value="Legt fest, wie das Spiel auf Ihrem Monitor dargestellt wird. Der Fenstermodus kann sich negativ auf die Performance auswirken.<br/><br/><style color='GUI/Yellow'/>Der Fenstermodus eignet sich am besten dafür, in der nativen Auflösung Ihres Monitors aufzunehmen."/>
 	<entry name="Video/FixedTimeOfDay" value="Feste Tageszeit"/>
 	<entry name="Video/FixedTimeOfDayHint" value=""/>
 	<entry name="Video/FixedTimeOfDayAt" value="Feste Tageszeit bei"/>
 	<entry name="Video/FixedTimeOfDayAtHint" value=""/>
-	<entry name="Video/FXAA" value="Antialiasing"/>
-	<entry name="Video/FXAAHint" value="Verringert den Treppeneffekt durch Kantenglättung mit FXAA, kann sich aber negativ auf die Performance auswirken und ist nur für leistungsstarke Grafikkarten zu empfehlen."/>
 	<entry name="Video/Gamma" value="Gamma"/>
 	<entry name="Video/GammaHint" value=""/>
 	<entry name="Video/GUIScale" value="GUI-Größe"/>

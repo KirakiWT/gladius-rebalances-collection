@@ -8,7 +8,10 @@
 				idleContinuously="1"
 				scale="1.1 1.1 1.1"
 				position="0 0 16"
-				explosionsBone="BloodBone"/>
+				explosionsBone="BloodBone">
+			<portraitIdleZoom animation="Units/Eldar/FarseerSkyrunnerIdle1" modifier="0.52"/>
+			<portraitIdleZoom animation="Units/Eldar/FarseerSkyrunnerIdle2" modifier="0.64"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="Witchblade">
@@ -297,7 +300,7 @@
 		<trait name="Hero"/>
 		<trait name="Jetbike"/>
 		<trait name="Psyker"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Eldar/RuneArmour"/>
 		<trait name="Eldar/SpiritPreservation"/>
 		<trait name="VeryBulky"/>

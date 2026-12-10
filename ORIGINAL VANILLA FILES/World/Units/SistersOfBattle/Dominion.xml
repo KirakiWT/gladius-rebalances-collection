@@ -7,9 +7,12 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitZoomModifier="0.98"
 				scale="0.7 0.7 0.7"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/SistersOfBattle/DominionIdle2" modifier="0.64"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="80" memberDeltaY="64"/>
 	<weapons>

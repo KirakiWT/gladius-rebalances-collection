@@ -6,9 +6,13 @@
 				idleAnimation="Units/Eldar/WarWalkerIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.92"
 				scale="1.4 1.4 1.4"
 				explosionsBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Eldar/WarWalkerIdle1" modifier="0.71"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="90" memberDeltaY="90"/>
 	<weapons>

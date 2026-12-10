@@ -7,6 +7,8 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-8"
+				portraitZoomModifier="0.66"
 				scale="1.1 1.1 1.1"
 				bloodBone="BloodBone"
 				walker="1"/>
@@ -315,7 +317,7 @@
 		<trait name="MonstrousCreature"/>
 		<trait name="Psyker"/>
 		<trait name="Regeneration" requiredUpgrade="Tyranids/Regeneration"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Smash"/>
 		<trait name="Tyranids/SynapticBacklash"/>
 		<trait name="Tyranids/ToxinSacs" requiredUpgrade="Tyranids/ToxinSacs"/>

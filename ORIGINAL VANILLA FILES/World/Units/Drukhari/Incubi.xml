@@ -8,9 +8,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				portraitZoomModifier="1.25"
+				portraitFocusHeightModifier="-14"
+				portraitZoomModifier="0.93"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Drukhari/IncubiIdle1" modifier="0.58"/>
+			<portraitIdleZoom animation="Units/Drukhari/IncubiIdle2" modifier="0.64"/>
+		</unit>
 	</model>
 	<group size="6" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
 	<weapons>

@@ -797,7 +797,6 @@
 	<entry name="AstraMilitarum/TechpriestEnginseer:VictoryCount" value="1"/>
 	<entry name="AstraMilitarum/TechpriestEnginseer:WireWeed#0" value="生化杂草真有意思. 我们必须进行复制."/>
 	<entry name="AstraMilitarum/TechpriestEnginseer:WireWeedCount" value="1"/>
-	<entry name="AstraMilitarum/TempestusScion" value="AstraMilitarum/Guardsman"/>
 	<entry name="AstraMilitarum/Thunderbolt:AlliedFaction:SpaceMarines#0" value="下面有什么亮晶晶的东西!"/>
 	<entry name="AstraMilitarum/Thunderbolt:AlliedFaction:SpaceMarinesCount" value="1"/>
 	<entry name="AstraMilitarum/Thunderbolt:AlliedUnit:AstraMilitarum/MarauderBomber#0" value="我们必须齐心协力!"/>
@@ -1120,8 +1119,8 @@
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/EnslaverCount" value="1"/>
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KastelanRobot#0" value="人类会嘲弄我们吗? 如此令人失望的复制品."/>
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KastelanRobotCount" value="1"/>
-	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkulls#0" value="1"/>
-	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkullsCount" value="传感器失效! 未知, 未知, 未知."/>
+	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkulls#0" value="传感器失效! 未知, 未知, 未知."/>
+	<entry name="Necrons/Warrior:EnemyUnit:Neutral/KhorneLordOfSkullsCount" value="1"/>
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/Psychneuein#0" value="有机体种族的威胁."/>
 	<entry name="Necrons/Warrior:EnemyUnit:Neutral/PsychneueinCount" value="1"/>
 	<entry name="Necrons/Warrior:Hurt#0" value="伤害超出预期… 召回协议?"/>
@@ -2586,8 +2585,8 @@
 	<entry name="Tau/TidewallGunrig:ShakenCount" value="1"/>
 	<entry name="Tau/TidewallGunrig:Victory#0" value="目标…化为灰烬."/>
 	<entry name="Tau/TidewallGunrig:VictoryCount" value="1"/>
-	<entry name="Tyranids/ScythedHierodule" value="泰伦虫族/刽子手"/>
-	<entry name="SpaceMarines/Razorback" value="星际战士/猎手"/>
+	<entry name="Tyranids/ScythedHierodule" value="Tyranids/Carnifex"/>
+	<entry name="SpaceMarines/Razorback" value="SpaceMarines/Hunter"/>
 	<entry name="Neutral/Umbra:Attack#0" value="…徘…"/>
 	<entry name="Neutral/Umbra:Attack#1" value="(徘徊)"/>
 	<entry name="Neutral/Umbra:Attack#2" value="徘徊…"/>
@@ -2802,10 +2801,10 @@
 	<entry name="Eldar/CrimsonHunter:ShakenCount" value="1"/>
 	<entry name="Eldar/CrimsonHunter:Victory#0" value="他们超越了自己."/>
 	<entry name="Eldar/CrimsonHunter:VictoryCount" value="1"/>
-	<entry name="Eldar/HemlockWraithfighter" value="艾达灵族/绯红猎手"/>
-	<entry name="Eldar/Scorpion" value="艾达灵族/炎晶坦克"/>
-	<entry name="Eldar/WarWalker" value="艾达灵族/守护者"/>
-	<entry name="Eldar/Wraithknight" value="艾达灵族/冥灵剑士"/>
+	<entry name="Eldar/HemlockWraithfighter" value="Eldar/CrimsonHunter"/>
+	<entry name="Eldar/Scorpion" value="Eldar/FirePrism"/>
+	<entry name="Eldar/WarWalker" value="Eldar/Guardian"/>
+	<entry name="Eldar/Wraithknight" value="Eldar/Wraithblade"/>
 	<entry name="Eldar/Autarch:Attack#0" value="面对一切吧!"/>
 	<entry name="Eldar/Autarch:Attack#1" value="我认识卡恩!"/>
 	<entry name="Eldar/Autarch:Attack#2" value="死在我的手中!"/>
@@ -3705,7 +3704,7 @@
 	<entry name="Drukhari/Succubus:Idle#0" value="更多的粉丝邮件. 哈欠."/>
 	<entry name="Drukhari/Succubus:Idle#1" value="科摩罗是暴徒的集中地. 但我控制着他们."/>
 	<entry name="Drukhari/Succubus:Idle#2" value="告诉执政官我需要更多甜食."/>
-	<entry name="Drukhari/Succubus:Idle#3" value="呃, 我渴望回到文明, 回到真正的痛苦."/>Shadows and dust. Fear and wonder.
+	<entry name="Drukhari/Succubus:Idle#3" value="呃, 我渴望回到文明, 回到真正的痛苦."/>
 	<entry name="Drukhari/Succubus:Idle#4" value="阴影和尘泥. 恐惧和惊奇."/>
 	<entry name="Drukhari/Succubus:IdleCount" value="5"/>
 	<entry name="Drukhari/Succubus:Shaken#0" value="我们死亡新娘还没有见到我们的配偶!"/>
@@ -4030,26 +4029,26 @@
 	<entry name="AdeptusMechanicus/ArmigerHelverin:ShakenCount" value="1"/>
 	<entry name="AdeptusMechanicus/ArmigerHelverin:Victory#0" value="不愧是骑士."/>
 	<entry name="AdeptusMechanicus/ArmigerHelverin:VictoryCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Attack#0" value="为了纳垢!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Attack#1" value="瘟疫扩散…"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Attack#2" value="恶疫降临于你!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Attack#3" value="我们带来了恩典…"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:AttackCount" value="4"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Broken#0" value="废物! 你们也敢?"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:BrokenCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Hurt#0" value="我们的形体, 麻木不仁."/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:HurtCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Idle#0" value="渗出致命的悦腐甘露."/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Idle#1" value="泰夫斯赐予了我们祝福."/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Idle#2" value="我记得… 艾森斯坦…"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Idle#3" value="脓液与荣耀!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:IdleCount" value="4"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Shaken#0" value="噢, 脓疮又爆开了!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:ShakenCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:Victory#0" value="祖父, 请收下这颗灵魂, 作为我们的献礼!"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:VictoryCount" value="1"/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:EnemyFaction:SpaceMarines#0" value=""/>
-	<entry name="ChaosSpaceMarines/PlagueMarines:EnemyFaction:SpaceMarinesCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Attack#0" value="为了纳垢!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Attack#1" value="瘟疫扩散…"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Attack#2" value="恶疫降临于你!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Attack#3" value="我们带来了恩典…"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:AttackCount" value="4"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Broken#0" value="废物! 你们也敢?"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:BrokenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Hurt#0" value="我们的形体, 麻木不仁."/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:HurtCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Idle#0" value="渗出致命的悦腐甘露."/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Idle#1" value="泰夫斯赐予了我们祝福."/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Idle#2" value="我记得… 艾森斯坦…"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Idle#3" value="脓液与荣耀!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:IdleCount" value="4"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Shaken#0" value="噢, 脓疮又爆开了!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:ShakenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:Victory#0" value="祖父, 请收下这颗灵魂, 作为我们的献礼!"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:VictoryCount" value="1"/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:EnemyFaction:SpaceMarines#0" value=""/>
+	<entry name="ChaosSpaceMarines/PlagueMarine:EnemyFaction:SpaceMarinesCount" value="1"/>
 	<entry name="SistersOfBattle/Seraphim" value="SistersOfBattle/Zephyrim"/>
 	<entry name="Tau/KrootoxRider" value="Neutral/KrootoxRampager"/>
 	<entry name="Tau/KrootoxRampager:Attack#0" value="吃! 把他们都吃了!"/>
@@ -4166,7 +4165,87 @@
 	<entry name="SistersOfBattle/CelestianInsidiant:ShakenCount" value="1"/>
 	<entry name="SistersOfBattle/CelestianInsidiant:Victory#0" value="炼狱才是你的归宿, 异端."/>
 	<entry name="SistersOfBattle/CelestianInsidiant:VictoryCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#0" value="尽管逃跑吧!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#1" value="挖出你们的心脏!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#2" value="逃吧，弱者们，尽管逃吧!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Attack#3" value="我们要将这颗世界化为灰烬!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:AttackCount" value="4"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Broken#0" value="遭受重创! 粉身碎骨!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:BrokenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Hurt#0" value="我生, 我死."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:HurtCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#0" value="引擎保持全速运转!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#1" value="希望本身就是个错误."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#2" value="该死的星球."/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Idle#3" value="我要让他们血债血偿!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:IdleCount" value="4"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Shaken#0" value="继续前进! 再快点!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:ShakenCount" value="1"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:Victory#0" value="看着吧, 你们这些嘲笑众生的神祇!"/>
+	<entry name="ChaosSpaceMarines/ChaosBiker:VictoryCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Attack#0" value="你的罪孽已将你暴露无遗."/>
+	<entry name="Eldar/SwoopingHawk:Attack#1" value="我们就是审判!"/>
+	<entry name="Eldar/SwoopingHawk:Attack#2" value="响应巴哈罗特的召唤!"/>
+	<entry name="Eldar/SwoopingHawk:Attack#3" value="正在交战-"/>
+	<entry name="Eldar/SwoopingHawk:AttackCount" value="4"/>
+	<entry name="Eldar/SwoopingHawk:Broken#0" value="云层将庇护我们的身影!"/>
+	<entry name="Eldar/SwoopingHawk:BrokenCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Hurt#0" value="我们为她哀悼."/>
+	<entry name="Eldar/SwoopingHawk:HurtCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Idle#0" value="追忆昔日的流星..."/>
+	<entry name="Eldar/SwoopingHawk:Idle#1" value="...猛禽之座."/>
+	<entry name="Eldar/SwoopingHawk:Idle#2" value="我们静候俯冲之时."/>
+	<entry name="Eldar/SwoopingHawk:Idle#3" value="收拢双翼，静候时机."/>
+	<entry name="Eldar/SwoopingHawk:IdleCount" value="4"/>
+	<entry name="Eldar/SwoopingHawk:Shaken#0" value="属于我们的时刻到了吗?"/>
+	<entry name="Eldar/SwoopingHawk:ShakenCount" value="1"/>
+	<entry name="Eldar/SwoopingHawk:Victory#0" value="如今只剩一具腐尸."/>
+	<entry name="Eldar/SwoopingHawk:VictoryCount" value="1"/>
+	<entry name="Orks/Stompa:Attack#0" value="WAAAGH!"/>
+	<entry name="Orks/Stompa:Attack#1" value="命中"/>
+	<entry name="Orks/Stompa:Attack#2" value="哒哒哒"/>
+	<entry name="Orks/Stompa:Attack#3" value="戈尔克要收拾你"/>
+	<entry name="Orks/Stompa:AttackCount" value="4"/>
+	<entry name="Orks/Stompa:Broken#0" value="俺们现在动不了啦!"/>
+	<entry name="Orks/Stompa:BrokenCount" value="1"/>
+	<entry name="Orks/Stompa:EnemyUnit:AdeptusMechanicus/KnightDestrier#0" value="大铁皮小子! 俺们有场像样的大战要打啦, 弟兄们!"/>
+	<entry name="Orks/Stompa:EnemyUnit:AdeptusMechanicus/KnightDestrierCount" value="1"/>
+	<entry name="Orks/Stompa:EnemyUnit:SistersOfBattle/CerastusKnightLancer#0" value="大铁皮小子! 俺们有场像样的大战要打啦, 弟兄们!"/>
+	<entry name="Orks/Stompa:EnemyUnit:SistersOfBattle/CerastusKnightLancerCount" value="1"/>
+	<entry name="Orks/Stompa:Hurt#0" value="那个洞本来就该在那儿吗?"/>
+	<entry name="Orks/Stompa:HurtCount" value="1"/>
+	<entry name="Orks/Stompa:Idle#0" value="让它动起来"/>
+	<entry name="Orks/Stompa:Idle#1" value="为了莫克的荣耀!"/>
+	<entry name="Orks/Stompa:Idle#2" value="嗯. 还需要更多枪炮!"/>
+	<entry name="Orks/Stompa:Idle#3" value="没东西可以碾碎? 无聊死啦!"/>
+	<entry name="Orks/Stompa:IdleCount" value="4"/>
+	<entry name="Orks/Stompa:Shaken#0" value="放马过来!"/>
+	<entry name="Orks/Stompa:ShakenCount" value="1"/>
+	<entry name="Orks/Stompa:Victory#0" value="WAAAAAAGH!"/>
+	<entry name="Orks/Stompa:VictoryCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#0" value="为帝皇献上祭品!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#1" value="鲜血... 献给帝皇."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#2" value="接受信仰的考验吧!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Attack#3" value="圣油祝圣之刃!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:AttackCount" value="4"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Broken#0" value="我们完了!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:BrokenCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Hurt#0" value="很好. 为吾主献上更多鲜血."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:HurtCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#0" value="让我以身殉道!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#1" value="我必须接受训练."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#2" value="在审判庭的祝福之下."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Idle#3" value="恳请赐福此刃, 使其成为圣器."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:IdleCount" value="4"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Shaken#0" value="祂就是神! 祂确实是!"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:ShakenCount" value="1"/>
+	<entry name="SistersOfBattle/DeathCultAssassin:Victory#0" value="吾主, 这条性命愿为您献上."/>
+	<entry name="SistersOfBattle/DeathCultAssassin:VictoryCount" value="1"/>
+	<entry name="AdeptusMechanicus/KnightDestrier" value="SistersOfBattle/CerastusKnightLancer"/>
 	<entry name="AstraMilitarum/ArmoredSentinel" value="AstraMilitarum/ScoutSentinel"/>
+	<entry name="AstraMilitarum/TempestusAquilon" value="AstraMilitarum/TempestusScion"/>
+	<entry name="Necrons/OphydianDestroyer" value="Necrons/HeavyDestroyer"/>
 	<entry name="Necrons/SeraptekHeavyConstruct" value="Necrons/CanoptekScarab"/>
 	<entry name="Tyranids/Harpy" value="Tyranids/Carnifex"/>
+	<entry name="Tyranids/Neurolictor" value="Tyranids/Carnifex"/>
 </language>

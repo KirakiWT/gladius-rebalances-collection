@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-8"
+				portraitZoomModifier="0.91"
 				scale="0.8 0.8 0.8"
 				explosionsBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Necrons/FlayedOneIdle2" modifier="0.78"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="64" memberDeltaY="64"/>
 	<weapons>

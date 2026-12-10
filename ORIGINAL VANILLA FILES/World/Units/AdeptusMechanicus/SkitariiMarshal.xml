@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-7"
+				portraitZoomModifier="0.92"
 				scale="1 1 1"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/AdeptusMechanicus/SkitariiMarshalIdle1" modifier="0.77"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="RadiumSerpenta">

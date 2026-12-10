@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="4"
+				portraitZoomModifier="1.04"
 				scale="0.8 0.8 0.8"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Eldar/WarlockIdle2" modifier="0.74"/>
+		</unit>
 	</model>
 	<group size="4" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
 	<weapons>

@@ -7,9 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="18"
+				portraitZoomModifier="0.76"
 				scale="1 1 1"
 				explosionsBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tau/CrisisBattlesuitIdle1" modifier="0.48"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="80" memberDeltaY="80"/>
 	<weapons>
@@ -251,7 +255,7 @@
 		<trait name="JetPack"/>
 		<trait name="Tau/SupportSystems" rank="0"/>
 		<trait name="Tau/SupportingFire"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="ExtraInfantryArmour" requiredUpgrade="Tau/ExtraInfantryArmour"/>
 		<trait name="VeryBulky"/>
 	</traits>

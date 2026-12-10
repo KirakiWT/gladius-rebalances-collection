@@ -516,13 +516,13 @@
 					</effects>
 				</modifier>
 			</modifiers>
-			<unitModifiers>
+			<playerModifiers>
 				<modifier>
 					<effects>
 						<addTrait duration="10" name="Drukhari/WealthPlunder"/>
 					</effects>
 				</modifier>
-			</unitModifiers>
+			</playerModifiers>
 		</soulHunger>
 		<soulHunger icon="Traits/Drukhari/FeastOfTorment"
 				cooldown="10"
@@ -542,13 +542,13 @@
 					</effects>
 				</modifier>
 			</modifiers>
-			<unitModifiers>
+			<playerModifiers>
 				<modifier>
 					<effects>
 						<addTrait duration="10" name="Drukhari/FeastOfTorment"/>
 					</effects>
 				</modifier>
-			</unitModifiers>
+			</playerModifiers>
 		</soulHunger>
 		<soulHunger icon="Traits/Drukhari/SacrificeToKhaine"
 				cooldown="10"
@@ -568,13 +568,13 @@
 					</effects>
 				</modifier>
 			</modifiers>
-			<unitModifiers>
+			<playerModifiers>
 				<modifier>
 					<effects>
 						<addTrait duration="10" name="Drukhari/SacrificeToKhaine"/>
 					</effects>
 				</modifier>
-			</unitModifiers>
+			</playerModifiers>
 		</soulHunger>
 		<soulHunger cooldown="10"
 			durationInSeconds="0.1"

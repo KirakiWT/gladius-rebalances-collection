@@ -8,10 +8,13 @@
 				idleContinuously="1"
 				normalWeight="0.1"
 				portraitFocusHeightModifier="24"
-				portraitZoomModifier="1.25"
+				portraitZoomModifier="0.69"
 				scale="0.9 0.9 0.9"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Drukhari/HellionIdle1" modifier="0.49"/>
+			<portraitIdleZoom animation="Units/Drukhari/HellionIdle2" modifier="0.45"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="80" memberDeltaY="64"/>
 	<weapons>

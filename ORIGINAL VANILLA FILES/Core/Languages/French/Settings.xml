@@ -15,6 +15,8 @@
 	<entry name="Audio/MasterVolumeHint" value="Règle le volume principal."/>
 	<entry name="Audio/MusicVolume" value="Volume de la musique"/>
 	<entry name="Audio/MusicVolumeHint" value="Règle le volume de la musique."/>
+	<entry name="Audio/MuteInBackground" value="Mettre en sourdine en arrière-plan"/>
+ 	<entry name="Audio/MuteInBackgroundHint" value="Couper l'audio lorsque la fenêtre du jeu n'est plus active ou est réduite."/>
 	<entry name="Audio/OutputDevice" value="Périphérique de sortie"/>
 	<entry name="Audio/OutputDeviceHint" value=""/>
 	<entry name="Audio/VoiceVolume" value="Volume des voix"/>
@@ -32,12 +34,19 @@
 	<entry name="Controls/Cargo8" value="Cargo 9"/>
 	<entry name="Controls/Cargo9" value="Cargo 10"/>
 	<entry name="Controls/Chat" value="Chat"/>
+	<entry name="Controls/DismantleBuilding" value="Démantèlement d'un bâtiment"/>
 	<entry name="Controls/ForceEndTurn" value="Forcer la fin du tour"/>
+	<entry name="Controls/LobbyAdvancedParameters" value="Afficher les paramètres avancés du salon de jeu"/>
+ 	<entry name="Controls/LobbyBasicParameters" value="Afficher les paramètres de base du salon de jeu"/>
+ 	<entry name="Controls/LobbyChat" value="Afficher le chat du salon de jeu"/>
+ 	<entry name="Controls/LobbyDensityParameters" value="Afficher les paramètres de densité du salon de jeu"/>
+ 	<entry name="Controls/LobbyDLC" value="Afficher les DLC du salon de jeu"/>
 	<entry name="Controls/MarkTile" value="Marquer une case"/>
 	<entry name="Controls/NextMusicTrack" value="Piste de musique suivante"/>
 	<entry name="Controls/NextTask" value="Tâche suivante"/>
 	<entry name="Controls/OK" value="OK"/>
 	<entry name="Controls/OpenCompendiumScreen" value="Ouvrir le Compendium"/>
+	<entry name="Controls/OpenNotificationsScreen" value="Ouvrir l'écran des notifications"/>
 	<entry name="Controls/OpenQuestsScreen" value="Ouvrir les quêtes"/>
 	<entry name="Controls/OpenResearchScreen" value="Ouvrir les recherches"/>
 	<entry name="Controls/PlayerAction0" value="Action 1 du joueur"/>
@@ -64,6 +73,7 @@
 	<entry name="Controls/SelectNext" value="Choisir suivant"/>
 	<entry name="Controls/SelectPrevious" value="Choisir précédent"/>
 	<entry name="Controls/ToggleDebugPanel" value="Activer/Désactiver le panneau de Debug"/>
+	<entry name="Controls/ToggleBuilding" value="Activer/désactiver l'alimentation du bâtiment"/>
 	<entry name="Controls/ToggleDisplayMode" value="Activer/Désactiver le mode d'affichage"/>
 	<entry name="Controls/ToggleFPSDisplay" value="Activer/Désactiver l'affichage des FPS"/>
 	<entry name="Controls/ToggleHUD" value="Activer/Désactiver l'HUD"/>
@@ -104,6 +114,11 @@
 	<entry name="General/AnimationSpeedHint" value=""/>
 	<entry name="General/AutoCycleUnits" value="Cycle automatique des unités"/>
 	<entry name="General/AutoCycleUnitsHint" value="Passe automatiquement à l'unité inactive suivante"/>
+	<entry name="General/AutoSave" value="Sauv. automatique"/>
+ 	<entry name="General/AutoSave0" value="Aucune"/>
+ 	<entry name="General/AutoSave1" value="À chaque tour"/>
+ 	<entry name="General/AutoSaveHint" value="Détermine la fréquence à laquelle la partie est sauvegardée automatiquement."/>
+  	<entry name="General/AutoSaveTurns" value="À chaque %1% tours"/>
 	<entry name="General/AutoSendReports" value="Envoyer les statistiques d'utilisation et les rapports de crash"/>
 	<entry name="General/AutoSendReportsHint" value="Envoie automatiquement les statistiques d'utilisation et les rapports de crash à Proxy Studios pour aider à améliorer les fonctionnalités du jeu, sa stabilité et les performances.<br/><br/><style color='GUI/Yellow'/>Laisser votre vie privée est important pour nous. Nous nous efforçons de ne collecter que ce dont nous avons besoin pour améliorer le jeu pour tout le monde. Les données collectées incluent des interactions anonymisées avec le jeu (par exemple le nombre de tentatives et d'échecs de connexion au multi-joueur, le type de parties lancées, les fonctionnalités utilisées, les boutons cliqués et le temps de jeu) ainsi que des informations techniques anonymisées (telles que la version du jeu, la langue, le système d'exploitation, la configuration du hardware et des informations basiques à propos des crashs et erreurs). Ces données sont traitées dans l'intérêt légitime de fournir un produit fiable et de haute qualité; elles sont stockées jusqu'à un an et ne sont jamais partagées avec des parties tierces."/>
 	<entry name="General/Language" value="Langue"/>
@@ -136,6 +151,8 @@
 	<entry name="Video" value="Vidéo"/>
 	<entry name="Video/AnisotropicFiltering" value="Filtrage Anisotrope"/>
 	<entry name="Video/AnisotropicFilteringHint" value=""/>
+	<entry name="Video/AntiAliasing" value="Anti-Aliasing"/>
+ 	<entry name="Video/AntiAliasingHint" value="Réduit les effets d'escalier grâce à la technologie FXAA ou à la technologie SMAA, qui offre une meilleure qualité. Un anti-aliasing de meilleure qualité peut entraîner une baisse des performances."/>
 	<entry name="Video/Brightness" value="Luminosité"/>
 	<entry name="Video/BrightnessHint" value=""/>
 	<entry name="Video/CloudShadows" value="Ombres des nuages"/>
@@ -150,15 +167,14 @@
 	<entry name="Video/DeviceHint" value=""/>
 	<entry name="Video/DisplayMode" value="Mode d'affichage"/>
 	<entry name="Video/DisplayMode0" value="Plein écran"/>
-	<entry name="Video/DisplayMode1" value="Fenêtré"/>
-	<entry name="Video/DisplayMode2" value="Fenêtré non-décoré"/>
+	<entry name="Video/DisplayMode1" value="Plein écran sans bordures"/>
+ 	<entry name="Video/DisplayMode2" value="Mode fenêtré"/>
+ 	<entry name="Video/DisplayMode3" value="Avec fenêtre, sans décor"/>
 	<entry name="Video/DisplayModeHint" value="Vous permet de changer le mode d'affichage du jeu. Les modes fenêtrés peuvent cause une perte de performance.<br/><br/><style color='GUI/Yellow'/>Le mode fenêtré peut mieux marcher pour enregistrer en résolution native."/>
 	<entry name="Video/FixedTimeOfDay" value="Heure fixée"/>
 	<entry name="Video/FixedTimeOfDayHint" value=""/>
 	<entry name="Video/FixedTimeOfDayAt" value="Heure fixée à"/>
 	<entry name="Video/FixedTimeOfDayAtHint" value=""/>
-	<entry name="Video/FXAA" value="Anti-Crénelage"/>
-	<entry name="Video/FXAAHint" value="Réduit le crénelage en arrondissant les angles avec FXAA, mais peut réduire les performances. Se repose sur la puissance de votre carte graphique."/>
 	<entry name="Video/Gamma" value="Gamma"/>
 	<entry name="Video/GammaHint" value=""/>
 	<entry name="Video/GUIScale" value="Échelle de l'interface"/>

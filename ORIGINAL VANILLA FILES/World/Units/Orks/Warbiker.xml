@@ -6,8 +6,13 @@
 				idleAnimation="Units/Orks/WarbikerIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="-22"
+				portraitZoomModifier="0.86"
 				scale="1 1 1"
-				explosionsBone="BloodBone"/>
+				explosionsBone="BloodBone">
+			<portraitIdleZoom animation="Units/Orks/WarbikerIdle1" modifier="0.35"/>
+			<portraitIdleZoom animation="Units/Orks/WarbikerIdle2" modifier="0.62"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="80" memberDeltaY="80"/>
 	<weapons>

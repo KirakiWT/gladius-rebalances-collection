@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <language>
 	<entry name="ConfirmDelete" value="Möchten Sie „%1%“ wirklich löschen?"/>
-	<entry name="ConfirmDisband" value="Möchten Sie „%1%“ wirklich auflösen?"/>
+	<entry name="ConfirmDisband" value="Möchten Sie „%1%“ wirklich auflösen? Die Produktionskosten werden nicht erstattet."/>
+	<entry name="ConfirmDismantle" value="Möchten Sie „%1%“ wirklich abreißen? Die Baukosten werden nicht erstattet."/>
+	<entry name="ConfirmDismantleWithQueuedProduction" value="Möchten Sie „%1%“ wirklich abreißen? Die Baukosten werden nicht erstattet und die eingereihte Produktion geht verloren."/>
 	<entry name="ConfirmOverwrite" value="Möchten Sie „%1%“ wirklich überschreiben?"/>
 	<entry name="ConfirmRemoveItem" value="Möchten Sie „%1%“ wirklich zerstören?"/>
 	<entry name="ConfirmRestoreDefaults" value="Möchten Sie die Standardeinstellungen der Kategorie „%1%“ wirklich wiederherstellen?"/>
@@ -15,6 +17,8 @@
 	<entry name="GraphicsDriverOutdated" value="Ihr Grafikkartentreiber ist veraltet.<br/><br/>Bitte aktualisieren Sie ihn, indem Sie die Support-Webseite Ihres Grafikkartenherstellers besuchen, um die Stabilität und Performance zu verbessern."/>
 	<entry name="IncompatibleVersion" value="Inkompatible Spielversion."/>
 	<entry name="Info" value="Info"/>
+	<entry name="IntelCPUPossiblyDegraded" value="Ihr System nutzt bereits den von Intel empfohlenen Microcode, allerdings kann es mit bereits beschädigten Desktop-Prozessoren der 13. und 14. Generation weiterhin zu Abstürzen oder einem Einfrieren des Systems kommen.<br/><br/>Falls bei Ihnen unerklärliche Abstürze auftreten, versuchen Sie, den Multiplikator der Performance-Kerne zu verringern. Sollten dann keine Abstürze mehr auftreten, wenden Sie sich an Intel, Ihren Computerhersteller oder den Händler, um einen Austausch im Rahmen der Garantiebestimmungen zu beantragen."/>
+	<entry name="IntelCPUStability" value="Bei einigen Desktop-Prozessoren von Intel der 13. und 14. Generation kann es zu unerklärlichen Abstürzen oder einem Einfrieren des Systems kommen.<br/><br/>Sollte dieses Problem bei Ihnen auftreten, aktualisieren Sie das BIOS Ihres Mainboards auf die neueste Version, laden Sie die Intel-Standardeinstellungen, sofern verfügbar, und heben Sie etwaige CPU-Übertaktungen oder das gezielte Absenken der CPU-Versorgungsspannung auf. Intel hat die Garantie für berechtigte Prozessoren verlängert."/>
 	<entry name="JoinDiscord" value="Hallo!<br/><br/>Wie wäre es, Teil unserer Discord-Community zu werden? Viele Spieler wie Sie nutzen Discord als virtuellen Treffpunkt, um über Gladius, Warhammer und andere Themen zu diskutieren.<br/><br/>– Rok"/>
 	<entry name="Kicked" value="Sie wurden vom Server entfernt."/>
 	<entry name="MasterServerUnreachable" value="Verbindung zum Hauptserver konnte nicht hergestellt werden."/>
@@ -26,6 +30,9 @@
 	<entry name="NoGames" value="Derzeit sind keine öffentlichen Partien vorhanden.<br/>Erstellen Sie doch Ihre eigene Partie."/>
 	<entry name="NoMods" value="Keine Mods installiert."/>
 	<entry name="NoValidTargets" value="<style color='GUI/Red'/>Keine gültigen Ziele"/>
+	<entry name="OutOfMemory" value="%1% hat nicht mehr genügend Arbeitsspeicher. Belegter Speicher (RAM und Auslagerungsdatei): %1% %2% GB, andere Programme %3% GB, Limit %4% GB."/>
+	<entry name="OutOfMemoryOtherPrograms" value="Andere Programme belegen den Großteil des Speichers. Bitte schließen Sie diese oder starten Sie Ihren Computer neu und versuchen Sie es dann erneut."/>
+	<entry name="OutOfMemoryPagingFile" value="Bitte schließen Sie andere Programme oder vergrößern Sie die Windows-Auslagerungsdatei und versuchen Sie es dann erneut."/>
 	<entry name="PlayerJoined" value="%1% ist beigetreten."/>
 	<entry name="PlayerLeft" value="%1% ist ausgetreten."/>
 	<entry name="PleaseEnterYourName" value="Bitte geben Sie Ihren Namen ein."/>
@@ -38,6 +45,7 @@
 	<entry name="SetBinding" value="Drücken Sie eine neue Tastenkombination, die Aktion „%1%“ zugewiesen werden soll."/>
 	<entry name="ServerUnreachable" value="Verbindung zum Server konnte nicht hergestellt werden.<br/><br/>Deaktivieren Sie Ihre Firewalls und aktivieren Sie UPnP auf Ihrem Router oder leiten Sie den TCP-Port %1% an Ihr Gerät weiter, um die Verbindung zu verbessern."/>
 	<entry name="SelectTarget" value="Ziel auswählen"/>
+	<entry name="Terminated" value="%1% hat ein Problem festgestellt und muss beendet werden. Bitte wenden Sie sich mit den Logdateien und Spielständen (%2%) an den Support."/>
 	<entry name="TerminatedWithDisableMods" value="Aufgrund eines Absturzes wurden Mods deaktiviert. Rufen Sie den Mods-Bildschirm auf, um sie wieder zu aktivieren."/>
 	<entry name="TermsAndConditions" value="Nutzungsbedingungen"/>
 	<entry name="TurnTimerPaused" value="%1% hat den Timer pausiert."/>

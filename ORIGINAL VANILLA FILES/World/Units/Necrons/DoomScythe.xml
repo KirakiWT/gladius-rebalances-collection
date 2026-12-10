@@ -8,8 +8,12 @@
 				idleContinuously="1"
 				normalWeight="1.0"
 				position="0 0 64"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.81"
 				scale="1 1 1"
-				explosionsBone="Hull"/>
+				explosionsBone="Hull">
+			<portraitIdleZoom animation="Units/Necrons/ScytheIdle1" modifier="0.69"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="DeathRay">

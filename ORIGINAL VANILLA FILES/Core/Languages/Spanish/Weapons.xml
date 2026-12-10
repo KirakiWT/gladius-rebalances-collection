@@ -146,6 +146,8 @@
 	<entry name="ChainFlailsFlavor" value="Los Flagelos Encadenados consisten en cadenas con púas enrolladas apretadas bajo presión gravitacional. Cuando un Talos se desliza hacia la batalla, estas cadenas se sueltan y salen disparadas de sus alojamientos para azotar salvajemente. Mientras sus púas encuentran apoyo en la carne, los cabrestantes gravitacionales de las cadenas se vuelven a acoplar, girándose a la velocidad del rayo para romper huesos y desgarrar cuerpos."/>
 	<entry name="Chainsword" value="Espada mecánica"/>
 	<entry name="ChainswordFlavor" value="Una espada mecánica es una motosierra de gran potencia equipada con una empuñadora y una guarda para hacerla más manejable. Es un arma común por todo el imperio, con una mala reputación debido al daño que puede infligir en la carne sin protección.."/>
+	<entry name="ChastiserGatlingCannon" value="Cañón Gatling Castigador"/>
+	<entry name="ChastiserGatlingCannonFlavor" value="Un cañón automático rotatorio de múltiples cañones, el Castigador puede saturar una zona con plastiacero en momentos, matando fácilmente a una docena de guerreros en una sola ráfaga. Aquellos que sobrevivan tendrán que enfrentarse después a la Lanza de Choque de Trueno del Destrier..."/>
 	<entry name="Choppa" value="Choppa"/>
 	<entry name="ChoppaFlavor" value="Los orkos usan una gran variedad de armas de cuchillas y sierras. Las grandes choppas pueden diseccionar a la mayor parte de enemigos con un solo golpe, mientras que las que van montadas en los Stompas pueden hacer lo mismo con un Titán pero en dos."/>
 	<entry name="CombiBolter" value="Combi-Bólter"/>
@@ -206,6 +208,8 @@
 	<entry name="DeathspitterFlavor" value="Este simbionte de múltiples criaturas dispara organismos similares a los crustáceos con entrañas corrosivas. Un grupo de colmillos como mandíbulas de araña arrastra a los crustáceos a la cámara incubadora del arma y lo desprende de su caparazón, tras lo cual el Escupemuerte reacciona a la carne corrosiva con un espasmo, disparando el crustáceo para que explote en una lluvia de mucosidad corrosiva contra su objetivo."/>
 	<entry name="DeathstrikeMissile" value="Misil Deathstrike"/>
 	<entry name="DeathstrikeMissileFlavor" value="Aunque estos artefactos letales son impredecibles y relativamente raros, pocas armas pueden desatar la misma devastación que un misil Deathstrike. Equipados con una ojiva excepcionalmente letal y capaces de alcanzar objetivos a grandes distancias, se abalanzan sobre el enemigo como la espada llameante de la justicia del Emperador."/>
+	<entry name="DeffKannon" value="Deffkannon"/>
+	<entry name="DeffKannonFlavor" value="Entre su artillería masiva, un Stompa monta al menos un Deffkannon enorme. Esta asombrosa arma dispara proyectiles de alto explosivo tan grandes que son capaces de destruir formaciones enteras de infantería de un solo disparo. ¡Es difícil fallar con un Deffkannon!"/>
 	<entry name="DeffstormMegaShoota" value="Megaakribillador"/>
 	<entry name="DeffstormMegaShootaFlavor" value="<string name='Weapons/ShootaFlavor'/>"/>
 	<entry name="DemolisherCannon" value="Cañón demoledor"/>
@@ -260,7 +264,7 @@
 	<entry name="ExorcistMissileLauncher" value="Lanzamisiles Exorcista"/>
 	<entry name="ExorcistMissileLauncherFlavor" value="Los misiles Exorcista lanzados por estos reverenciados vehículos con capaces de abrir un tanque de batalla como si fuera un melón, o de destruir escuadras enteras de infantería pesada con una tremenda andanada, sujeto, por supuesto, a que el temperamental espíritu-máquina del Exorcista funcione correctamente."/>
  	<entry name="FerrumiteCannon" value="Cañón Ferrumita"/> 
-	<entry name="FerrumiteCannonFlavor" value="Un sistema de armas primitivo y antiguo, el artillero Servitor del Cañón Ferrumita ha sido integrado en el arma para un rendimiento óptimo contra objetivos grandes. Cuando su cañón dispara, los proyectiles de núcleo sólido cruzan el campo de batalla, convirtiéndose en lanzas fundidas al contacto y calentando instantáneamente todo lo que tocan."/>
+	<entry name="FerrumiteCannonFlavor" value="Un sistema de armas primitivo y antiguo, el servidor artillero del Cañón de Ferrumita ha sido conectado directamente al arma para un rendimiento óptimo contra objetivos grandes. Cuando su cañón dispara, los proyectiles de núcleo sólido se arquean por el campo de batalla, convirtiéndose en lanzas fundidas al contacto y calentando al instante todo lo que empalan."/>
 	<entry name="FlameBreath" value="Aliento de llamas"/>
 	<entry name="FlameBreathFlavor" value="Un torrente de llamas psíquicas brota de los ojos y la boca del psíquico, envolviendo al objetivo."/>
 	<entry name="FlamestormGauntlets" value="Guanteletes de tormenta de llamas"/>
@@ -268,7 +272,6 @@
 	<entry name="FlayerClaws" value="Garras desolladoras"/>
 	<entry name="FlayerClawsFlavor" value="Los Desollados reemplazan sus manos con una serie de cuchillas, garras y armas mecánicas letalmente afiladas. tijeras para desgarrar y triturar mejor a sus presas en tiras de carne ensangrentada."/>
 	<entry name="Flamer" value="Lanzallamas"/>
-	<entry name="FlamerFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
 	<entry name="FlechetteBlaster" value="Blaster Flechete"/>
  	<entry name="FlechetteBlasterFlavor" value="El bláster flechete es ligero pero letal, una herramienta preferida de los Infiltradores Sicarianos. Dispara cientos de pequeños dardos, cada uno de los cuales lleva una célula cerebral durmiente, despertada en la cámara del arma. Cuando un dardo alcanza su objetivo, emite un impulso bioeléctrico que atrae a otros, lo que resulta en una serie de impactos que van agujereando hasta el hueso."/>
 	<entry name="FlechetteDischarger" value="<string name='Traits/Tau/FlechetteDischarger'/>"/>
@@ -309,8 +312,6 @@
 	<entry name="GaussFlayerArrayFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="GaussFluxArc" value="Arco de flujo gauss"/>
 	<entry name="GaussFluxArcFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
-	<entry name="GaussCannon" value="Cañón gauss"/>
-	<entry name="GaussCannonFlavor" value="<string name='Weapons/GaussFlavor'/>"/>
 	<entry name="Ghostaxe" value="Hacha espectral"/>
 	<entry name="GhostaxeFlavor" value="<string name='Weapons/GhostFlavor'/>"/>
 	<entry name="GorestormCannon" value="Cañón Gorestorm"/>
@@ -321,6 +322,8 @@
 	<entry name="GraspingTongueFlavor" value="La lengua con garras de esta criatura agarra a su presa elegida antes de atraerla a sus fauces."/>
 	<entry name="GreaterCleaverOfKhorne" value="Gran cuchillo de carnicero de Khorne"/>
 	<entry name="GreaterCleaverOfKhorneFlavor" value="Estas enormes cuchillas pesan tanto como un tanque de batalla. Blandidas con furia por un Señor de los Cráneos, un gran cuchillo puede sajar la pierna de un Titán de un solo golpe."/>
+	<entry name="GrenadePackFlyover" value="<string name='Actions/Eldar/GrenadePackFlyover'/>"/>
+	<entry name="GrenadePackFlyoverFlavor" value="<string name='Actions/Eldar/GrenadePackFlyoverFlavor'/>"/>
 	<entry name="GrenadierGauntlet" value="Guantelete granadero"/>
 	<entry name="GrenadierGauntletFlavor" value="Estos sencillos guanteletes arrojan granadas de fragmentación en medio de los enemigos."/>
 	<entry name="HadesAutocannon" value="Cañón Automático Hades"/>
@@ -364,8 +367,12 @@
 	<entry name="HonourBladeFlavor" value="Una Lanza de los Desafíos es una lanza larga y de hoja ancha que se utiliza para resolver disputas entre miembros de la Casta Etérea en estilizados duelos sin sangre. Contra las razas no iluminadas de la galaxia, es una arma mortal utilizada en elegantes movimientos de barrido donde la cuchilla se vuelve prácticamente invisible."/>
 	<entry name="HornetPulseLaser" value="Láser de Pulso Hornet"/>
 	<entry name="HornetPulseLaserFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
+	<entry name="HotShotLascarbine" value="Carabina Láser de Alta Potencia"/>
+	<entry name="HotShotLascarbineFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="HotShotLasgun" value="Rifle láser sobrecargado"/>
 	<entry name="HotShotLasgunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
+	<entry name="HotShotVolleyGun" value="Cañón de Ráfaga Láser de Alta Potencia"/>
+	<entry name="HotShotVolleyGunFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="HunterKillerMissile" value="Misil cazador asesino"/>
 	<entry name="HunterKillerMissileFlavor" value="El Misil cazador asesino está con frecuencia montado en los vehículos imperiales. Este sistema de armas de un solo uso permite a los vehículos como los Rhino enfrentarse a vehículos blindados que de otro modo sería imposible."/>
 	<entry name="HaywireBlaster" value="Bláster de Disrupción"/>
@@ -432,6 +439,8 @@
 	<entry name="KustomMegaSluggaFlavor" value="El cañón favorito de un mek a veces se convierte en su mascota. En un buen día, incluso el más manejable de estos cañones puede hacer un agujero a un marine espacial a veinte pasos. La potencia de la Megapiztola ezpecial, sin embargo, tiene un precio, ya que un arma sobrecargada podría explotar. El daño tan espectacular que estas armas pueden provocar compensa los riesgos."/>
 	<entry name="KustomShoota" value="Kustom Shoota"/>
 	<entry name="KustomShootaFlavor" value="Aunque los Kommandos son sigilosos para ser Orkos, eso no significa que no sean Orkos. Su equipamiento lo refleja, prescindiendo del fuego de precisión de los exploradores más profesionales en favor de los Kustom Shoota de varios cañones que escupen una dakka a diestro y siniestro."/>
+	<entry name="Lasblaster" value="Bláster Láser"/>
+	<entry name="LasblasterFlavor" value="<string name='Weapons/LaserFlavor'/>"/>
 	<entry name="Lascannon" value="Cañón láser"/>
 	<entry name="LascannonFlavor" value="<string name='Weapons/LasFlavor'/>"/>
 	<entry name="LaserLanceMelee" value="Lanza láser (cuerpo a cuerpo)"/>
@@ -464,6 +473,8 @@
 	<entry name="MandiblastersFlavor" value="Los mandiláseres escupen fragmentos de agujas que canalizan una mortal explosión de láser."/>
  	<entry name="MagnarailLance" value="Lanza Magnarail"/>
  	<entry name="ManipulusMechadendrites" value="Mecadendritas Manipulus"/>
+	<entry name="MegaChoppa" value="Megarebanadora"/>
+	<entry name="MegaChoppaFlavor" value="<string name='Weapons/ChoppaFlavor'/>"/>
 	<entry name="MeltaBomb" value="Bomba de fusión"/>
 	<entry name="MeltaBombDescription" value="Se puede usar contra vehículos, criaturas monstruosas o fortificaciones."/>
 	<entry name="MeltaBombFlavor" value="Las bombas de fusión son cargas diseñadas para quemar a través de un casco blindado en cuestión de segundos."/>
@@ -500,6 +511,8 @@
 	<entry name="OmnissianStaff" value="Báculo del Omnissiah"/>
 	<entry name="OnslaughtGatlingCannon" value="Cañón Gatling Onslaught"/>
 	<entry name="OnslaughtGatlingCannonFlavor" value="Como muchas ametralladoras rotatorias a lo largo de la historia de Terra, la Onslaught compensa su falta de penetración de blindaje con una lluvia absoluta de balas de alto calibre. Dada su relativa fiabilidad de fuego, el Adeptus Mechanicus la ha montado en muchos vehículos Primaris, desde el ligero Invader hasta versiones más pesadas en los Redemptor Dreadnoughts y los Repulsor Executioners."/>
+	<entry name="OphydianHyperphaseWeapons" value="Armas de Hiperfase Ofidias"/>
+	<entry name="OphydianHyperphaseWeaponsFlavor" value="<string name='Weapons/HyperphaseThreshersFlavor'/>"/>
 	<entry name="OppressorCannon" value="Cañón Opresor"/>
 	<entry name="OppressorCannonFlavor" value="El arma insignia del tanque Rogal Dorn es completamente capaz de tumbar a un Caballero enemigo con una sola andanada, con el impacto de un escuadrón completo de Vindicators."/>
 	<entry name="OrbitalBombardment" value="Bombardeo orbital"/>
@@ -545,6 +558,8 @@
 	<entry name="PlasmaRifleFlavor" value="La tecnología de plasma es utilizada por muchas razas, a pesar de su naturaleza altamente inestable. Los T'au aprueban una forma de la tecnología que renuncia a un cierto poder de frenado para obtener un mayor nivel de seguridad para el operador."/>
 	<entry name="PowerAxe" value="Hacha de energía"/>
 	<entry name="PowerAxeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
+	<entry name="PowerBlade" value="Cuchilla de energía"/>
+	<entry name="PowerBladeFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
 	<entry name="PowerFist" value="Puño de energía"/>
 	<entry name="PowerFistFlavor" value="<string name='Weapons/PowerFlavor'/>"/>
 	<entry name="PowerKlaw" value="Garra de energía"/>
@@ -713,6 +728,7 @@
 	<entry name="SplinterRifle" value="Rifle Cristalino"/>
 	<entry name="SplinterRifleFlavor" value="<string name='Weapons/SplinterFlavor'/>"/>
 	<entry name="SporeMineCysts" value="Quistes de Minas Espora"/>
+	<entry name="SporeMineCystsDescription" value="Comparte tiempo de reutilización con Ráfaga de Esporas."/>
 	<entry name="SporeMineCystsFlavor" value="Estos horrores a la deriva poseen una inteligencia rudimentaria, pero su intelecto no es su mayor amenaza. En cambio, sus formas frágiles están repletas de venenos, toxinas, virus y productos químicos corrosivos. Cuando sus delicados tentáculos detectan a un enemigo, todo el grupo de minas explotará, dispersando su contenido letal por un área amplia."/>
 	<entry name="SporeMineLauncher" value="Lanzaminas de Esporas"/>
 	<entry name="SporeMineLauncherFlavor" value="<string name='Weapons/SporeMineCystsFlavor'/>"/>
@@ -747,6 +763,10 @@
  	<entry name="SulphurBreathFlavor" value="<string name='Weapons/FlamerFlavor'/>"/>
 	<entry name="Suncannon" value="cañón solar"/>
 	<entry name="SuncannonFlavor" value="<string name='Weapons/StarcannonFlavor'/>"/>
+	<entry name="SupaGatler" value="Súper-Gatling"/>
+	<entry name="SupaGatlerFlavor" value="Los Stompas montan un enorme cañón Gatling que dispara un torrente de proyectiles de gran calibre a una velocidad asombrosa, segando escuadrones de vehículos ligeros y escuadras de infantería enemiga en segundos. Un enemigo sabio podría considerar ponerse a cubierto hasta que la demente tripulación del Stompa agote inevitablemente toda su munición."/>
+	<entry name="SupaRokkit" value="Súper-Kohete"/>
+	<entry name="SupaRokkitFlavor" value="En verdad es un Stompa raro el que marcha a la guerra sin varios de estos misiles gigantescos y altamente inestables atornillados a su casco. Cuando se disparan, giran en espiral de forma salvaje por el campo de batalla sobre una estela de fuego antes de estrellarse contra las líneas enemigas como el pie pisoteador de un dios Orko furioso."/>
 	<entry name="SupaLobba" value="Súper Lanzador"/>
 	<entry name="SupaLobbaFlavor" value="Casi todos los lanzadores son ruidosos morteros montados en vagones de batalla."/>
 	<entry name="SuperHeavyExplosion" value="Explosión súper pesada"/>
@@ -765,6 +785,8 @@
  	<entry name="TaserGoadFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
 	<entry name="TaserLance" value="Lanza taser"/>
 	<entry name="TaserLanceFlavor" value="<string name='Weapons/TaserFlavor'/>"/>
+	<entry name="TendrilsStingerAndTalons" value="Zarcillos, Aguijón y Garras"/>
+	<entry name="TendrilsStingerAndTalonsFlavor" value="El Neurolictor luce una variedad increíble de herramientas letales, desde garras y garfios hasta zarcillos alimentadores con púas, parásitos que alteran la mente y un aguijón craneal prensil. Incluso su cerebro hiperdesarrollado es un arma."/>
 	<entry name="Tentaclids" value="Tentaclids"/>
 	<entry name="TentaclidsFlavor" value="Estos misiles vivientes buscan presas aéreas y se aferran a sus objetivos con colmillos de púas antes de emitir un enorme pulso bioeléctrico."/>
 	<entry name="TeslaCarbine" value="Carabina Tesla Carbine"/>
@@ -785,6 +807,8 @@
 	<entry name="ThunderhawkCannonFlavor" value="La Thunderhawk confía principalmente en tecnología probada para llevar su cargamento de Adeptus Astartes a su punto de aterrizaje. Su armamento es igualmente robusto. Bólters Pesados, Cañones Láser… y un Cañón Pesado muy grande. Estos proporcionan fuego de cobertura capaz de lidiar con cualquier amenaza."/>
 	<entry name="ThunderfireCannon" value="Cañón Thunderfire"/>
 	<entry name="ThunderfireCannonFlavor" value="El cañón thunderfire es un arma colosal de artillería con varias ánimas. Es de lejos demasiado grande para que pueda llevarla un solo individuo, así que es transportada hasta el campo de batalla sobre cadenas y acompañada por un cañonero Tecnomarine."/>
+	<entry name="ThundershockSpear" value="Lanza de Choque de Trueno"/>
+	<entry name="ThundershockSpearFlavor" value="Una Lanza de Choque de Trueno es muy parecida a las lanzas de energía que llevan los motoristas de los Cicatrices Blancas, pero a una escala mayor para ser llevada por un Caballero. Al igual que el propio Destrier, la Lanza está aumentada con cohetes propulsores para atravesar el blindaje más pesado durante la carga."/>
 	<entry name="ThunderstrikeLasTalon" value="Thunderstrike Las Talon"/>
 	<entry name="ThunderstrikeLasTalonFlavor" value="El Las Talon, un tipo especializado de arma antiblindaje utilizado principalmente por los Marines Espaciales Primaris, es mucho más ligero que un cañón láser equivalente. Esto reduce su potencia bruta y su alcance, pero no su penetración de blindaje ni el daño infligido, lo que lo hace perfecto para vehículos más ligeros como el Storm Speeder."/>
 	<entry name="TormentGrenadeLaunchers" value="Lanzagranadas Tormento"/>
@@ -821,7 +845,7 @@
 	<entry name="TwinIcarusRocketPod" value="Cápsula cohete Icarus gemela acoplada"/>
 	<entry name="TwinIcarusRocketPodFlavor" value="<string name='Weapons/IcarusRocketPodFlavor'/>"/>
 	<entry name="TwinIcarusIronhailHeavyStubber" value="Ametralladora pesada Icarus Ironhail gemela acoplada"/>
-	<entry name="TwinIcarusIronhailHeavyStubberFlavor" value="<string name='Armas/StubFlavor'/>"/>
+	<entry name="TwinIcarusIronhailHeavyStubberFlavor" value="<string name='Weapons/StubFlavor'/>"/>
 	<entry name="TwinLinkedBurstCannon" value="Cañón giratorio acoplado"/>
 	<entry name="TwinLinkedBurstCannonFlavor" value="<string name='Weapons/BurstFlavor'/>"/>
  	<entry name="TwinLinkedCognisAutocannon" value="Cañón Automático Gemelo Cognis"/>

@@ -7,8 +7,12 @@
 				idleAnimation="Units/Orks/DeffkoptaIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
+				portraitFocusHeightModifier="8"
+				portraitZoomModifier="0.76"
 				scale="0.75 0.75 0.75"
-				explosionsBone="Hull"/>
+				explosionsBone="Hull">
+			<portraitIdleZoom animation="Units/Orks/DeffkoptaIdle2" modifier="0.49"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="80" memberDeltaY="80"/>
 	<weapons>
@@ -226,7 +230,7 @@
 		<trait name="Jetbike"/>
 		<trait name="Orks/MightMakesRight"/>
 		<trait name="MobRule"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Orks/GreenTideHealing"/>
 		<trait name="OrkoidFungusBonusHealingRate" requiredUpgrade="Orks/OrkoidFungusBonusHealingRate"/>
 		<trait name="Orks/Scavenger"/>

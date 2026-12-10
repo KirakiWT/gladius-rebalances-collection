@@ -7,11 +7,13 @@
 				idleAnimation="Units/Drukhari/ScourgeIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
-				portraitFocusHeightModifier="-8"
-				portraitZoomModifier="1.5"
+				portraitFocusHeightModifier="-16"
+				portraitZoomModifier="1.19"
 				normalWeight="0.1"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Drukhari/ScourgeIdle1" modifier="0.84"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
 	<weapons>

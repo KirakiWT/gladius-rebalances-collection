@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?> 
 <language>
 	<entry name="ConfirmDelete" value="¿Seguro que quieres borrar “%1%”?"/>
-	<entry name="ConfirmDisband" value="¿Seguro que quieres disolver “%1%”?"/>
+	<entry name="ConfirmDisband" value="¿Estás seguro de que quieres disolver “%1%”? No se reembolsará su coste de producción."/>
+	<entry name="ConfirmDismantle" value="¿Estás seguro de que quieres desmantelar “%1%”? No se reembolsará su coste de construcción."/>
+	<entry name="ConfirmDismantleWithQueuedProduction" value="¿Estás seguro de que quieres desmantelar “%1%”? No se reembolsará su coste de construcción y se perderá su producción en cola."/>
 	<entry name="ConfirmOverwrite" value="¿Seguro que quieres sobrescribir “%1%”?"/>
 	<entry name="ConfirmRemoveItem" value="¿Seguro que quieres destruir “%1%”?"/><entry name="ConnectingToServer" value="Conectado al servidor …"/>
 	<entry name="ConfirmRestoreDefaults" value="¿Estás seguro de que quieres restablecer los valores por defecto de %1%?"/>
@@ -14,6 +16,8 @@
 	<entry name="GraphicsDriverOutdated" value="Tu controlador gráfico está obsoleto.<br/><br/>Para mejorar la estabilidad y el rendimiento, actualiza por favor los controladores gráficos visitando la página web de soporte del fabricante de tu tarjeta gráfica."/>
 	<entry name="IncompatibleVersion" value="Versión del juego incompatible."/>
 	<entry name="Info" value="Info"/>
+	<entry name="IntelCPUPossiblyDegraded" value="Tu sistema ya está usando el microcódigo recomendado por Intel, pero los procesadores de sobremesa de 13ª y 14ª generación que ya se hayan dañado aún pueden experimentar bloqueos o congelaciones.<br/><br/>Si experimentas bloqueos inexplicables, intenta reducir el multiplicador de núcleos P. Si eso detiene los bloqueos, ponte en contacto con Intel, con el fabricante de tu ordenador o con el distribuidor para un reemplazo en garantía."/>
+	<entry name="IntelCPUStability" value="Algunos procesadores de sobremesa Intel de 13ª y 14ª generación pueden causar bloqueos o congelaciones inexplicables.<br/><br/>Si experimentas esto, actualiza la BIOS de tu placa base a la versión más reciente, carga la Configuración Predeterminada de Intel si está disponible y elimina cualquier overclocking o undervolting de la CPU. Intel ha ampliado la cobertura de garantía para los procesadores elegibles."/>
 	<entry name="JoinDiscord" value="¡Hola!<br/><br/>Considera unirte a nuestra comunidad de Discord. Tenemos muchos jugadores como tú que pasan el rato, hablan sobre Gladius, Warhammer y otras cosas.<br/><br/>  — Rok"/>
 	<entry name="Kicked" value="Has sido expulsado del servidor."/>
 	<entry name="MasterServerUnreachable" value="No se pudo conectar al servidor maestro."/>
@@ -26,6 +30,9 @@
 	<entry name="NoGames" value="No hay partidas públicas abiertas ahora mismo.<br/>¿Por qué no creas una?"/>
 	<entry name="NoMods" value="No hay mods instalados."/>
 	<entry name="NoValidTargets" value="<style color='GUI/Red'/>No hay objetivo válido"/>
+	<entry name="OutOfMemory" value="%1% se ha quedado sin memoria. Memoria en uso (RAM y archivo de paginación): %1% %2% GB, otros programas %3% GB, límite %4% GB."/>
+	<entry name="OutOfMemoryOtherPrograms" value="Otros programas están usando la mayor parte de la memoria. Ciérralos o reinicia el ordenador y vuelve a intentarlo."/>
+	<entry name="OutOfMemoryPagingFile" value="Cierra otros programas o aumenta el tamaño del archivo de paginación de Windows y vuelve a intentarlo."/>
 	<entry name="PlayerJoined" value="%1% se ha unido."/>
 	<entry name="PlayerLeft" value="%1% ha abandonado."/>
 	<entry name="PleaseEnterYourName" value="Por favor introduce tu nombre."/>
@@ -39,6 +46,7 @@
 	<entry name="ServerUnreachable" value="No pudo conectarse al servidor.<br/><br/>Para mejorar la conectividad, comprueba que has permitido los UPnP en tu router o que has abierto los puertos %1%."/>
 	<entry name="SelectTarget" value="Seleccionar objetivo"/>
 	<entry name="SetBinding" value="Pulsa una nueva combinación de teclas para asociar a %1%."/>
+	<entry name="Terminated" value="%1% ha encontrado un problema y debe cerrarse. Ponte en contacto con el servicio de asistencia y adjunta los archivos de registro y las partidas guardadas (%2%)."/>
 	<entry name="TerminatedWithDisableMods" value="Los mods se han deshabilitado por causa de un error. Visita la página de mods para rehabilitarlos."/>
 	<entry name="TurnTimerPaused" value="%1% temporizador pausado."/>
 	<entry name="TurnTimerUnpaused" value="%1% temporizador reanudado."/>

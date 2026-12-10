@@ -7,12 +7,14 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				portraitFocusHeightModifier="-8"
-				portraitZoomModifier="1.25"
+				portraitFocusHeightModifier="-16"
+				portraitZoomModifier="0.88"
 				scale="0.8 0.8 0.8"
 				bloodBone="Chest"
 				position="0 0 0"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Drukhari/SuccubusIdle1" modifier="0.47"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="ArchiteGlaive">

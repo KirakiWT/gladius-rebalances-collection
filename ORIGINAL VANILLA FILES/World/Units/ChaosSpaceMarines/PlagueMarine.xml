@@ -7,9 +7,14 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-10"
+				portraitZoomModifier="0.88"
 				scale="1 1 1"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/PlagueMarineIdle1" modifier="0.69"/>
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/PlagueMarineIdle2" modifier="0.67"/>
+		</unit>
 	</model>
 	<group size="2" rowSize="2" memberDeltaX="80" memberDeltaY="90"/>
 	<weapons>

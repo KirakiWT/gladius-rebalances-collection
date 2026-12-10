@@ -3,6 +3,8 @@
 	<model>
 		<unit mesh="Units/Tyranids/HiveCrone"
 				material="Units/Tyranids/HiveCrone"
+				portraitFocusHeightModifier="-46"
+				portraitZoomModifier="0.46"
 				scale="0.9 0.9 0.9"
 				idleAnimation="Units/Tyranids/HiveCroneIdle"
 				idleAnimationCount="3"
@@ -215,7 +217,7 @@
 		<!-- <trait name="MoveThroughCover"/> -->
 		<trait name="Tyranids/RakingStrike"/>
 		<trait name="Regeneration" requiredUpgrade="Tyranids/Regeneration"/>
-		<trait name="Relentless"/>
+		<!-- <trait name="Relentless"/> -->
 		<trait name="Smash"/>
 		<trait name="Tyranids/ToxinSacs" requiredUpgrade="Tyranids/ToxinSacs"/>
 		<trait name="Tyranids/VehiclesUpkeep" requiredUpgrade="Tyranids/VehiclesUpkeep"/>

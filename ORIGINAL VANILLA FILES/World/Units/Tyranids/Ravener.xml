@@ -7,10 +7,15 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-6"
+				portraitZoomModifier="0.79"
 				scale="0.8 0.8 0.8"
 				position="0 0 -2"
 				bloodBone="BloodBone"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/Tyranids/RavenerIdle1" modifier="0.57"/>
+			<portraitIdleZoom animation="Units/Tyranids/RavenerIdle2" modifier="0.67"/>
+		</unit>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
 	<weapons>

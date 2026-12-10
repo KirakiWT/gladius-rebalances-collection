@@ -15,6 +15,8 @@
 	<entry name="Audio/MasterVolumeHint" value="Regula el volumen maestro."/>
 	<entry name="Audio/MusicVolume" value="Volumen música"/>
 	<entry name="Audio/MusicVolumeHint" value="Regula el volumen de la música."/>
+	<entry name="Audio/MuteInBackground" value="Silenciar en segundo plano"/>
+	<entry name="Audio/MuteInBackgroundHint" value="Silencia todo el audio cuando la ventana del juego no esté enfocada o esté minimizada."/>
 	<entry name="Audio/OutputDevice" value="Dispositivo de salida"/>
 	<entry name="Audio/OutputDeviceHint" value=""/>
 	<entry name="Audio/VoiceVolume" value="Volumen de Voz"/>
@@ -32,12 +34,19 @@
 	<entry name="Controls/Cargo8" value="Carga 9"/>
 	<entry name="Controls/Cargo9" value="Carga 10"/>
 	<entry name="Controls/Chat" value="Chat"/>
+	<entry name="Controls/DismantleBuilding" value="Desmantelar Edificio"/>
 	<entry name="Controls/ForceEndTurn" value="Forzar Fin de Turno"/>
+	<entry name="Controls/LobbyAdvancedParameters" value="Mostrar Parámetros Avanzados de la Sala"/>
+	<entry name="Controls/LobbyBasicParameters" value="Mostrar Parámetros Básicos de la Sala"/>
+	<entry name="Controls/LobbyChat" value="Mostrar Chat de la Sala"/>
+	<entry name="Controls/LobbyDensityParameters" value="Mostrar Parámetros de Densidad de la Sala"/>
+	<entry name="Controls/LobbyDLC" value="Mostrar DLC de la Sala"/>
 	<entry name="Controls/MarkTile" value="Marcar casilla"/>
 	<entry name="Controls/NextMusicTrack" value="Siguiente Pista"/>
 	<entry name="Controls/NextTask" value="Nueva Tarea"/>
 	<entry name="Controls/OK" value="OK"/>
 	<entry name="Controls/OpenCompendiumScreen" value="Abrir Pantalla de Compendium"/>
+	<entry name="Controls/OpenNotificationsScreen" value="Abrir Pantalla de Notificaciones"/>
 	<entry name="Controls/OpenQuestsScreen" value="Abrir Pantalla de Misiones Quests"/>
 	<entry name="Controls/OpenResearchScreen" value="Abrir Pantalla de Investigación"/>
 	<entry name="Controls/PlayerAction0" value="Acción de Jugador 1"/>
@@ -63,6 +72,7 @@
 	<entry name="Controls/ScrollUp" value="MOver Arriba"/>
 	<entry name="Controls/SelectNext" value="Seleccionar Siguiente"/>
 	<entry name="Controls/SelectPrevious" value="Seleccionar Anterior"/>
+	<entry name="Controls/ToggleBuilding" value="Alternar Energía del Edificio"/>
 	<entry name="Controls/ToggleDebugPanel" value="Alternar Panel de Depuración"/>
 	<entry name="Controls/ToggleDisplayMode" value="Alternar Modo de Visualización"/>
 	<entry name="Controls/ToggleFPSDisplay" value="Alternar Mostrar FPS"/>
@@ -104,6 +114,11 @@
 	<entry name="General/AnimationSpeedHint" value=""/>
 	<entry name="General/AutoCycleUnits" value="Auto-ciclar unidades"/>
 	<entry name="General/AutoCycleUnitsHint" value="Automáticamente va pasando entre las unidades sin órdenes."/>
+	<entry name="General/AutoSave" value="Guardado Automático"/>
+	<entry name="General/AutoSave0" value="Ninguno"/>
+	<entry name="General/AutoSave1" value="Cada Turno"/>
+	<entry name="General/AutoSaveHint" value="Determina con qué frecuencia se guarda el juego automáticamente."/>
+	<entry name="General/AutoSaveTurns" value="Cada %1% Turnos"/>
 	<entry name="General/AutoSendReports" value="Enviar Estadísticas de Uso e Informes de Errores"/>
 	<entry name="General/AutoSendReportsHint" value="Enviar automáticamente estadísticas de uso e informes de errores a Proxy Studios para ayudar a mejorar las características del juego, su estabilidad y su rendimiento.<br/><br/><style color='GUI/Yellow'/>La privacidad es importante para nosotros. Tratamos de recolectar sola lo que necesitamos para mejorar el juego para todo el mundo. Los datos recabados incluyen interacciones anónimas con el juego (tales como el número de conexiones al multijugador intentadas y falladas, tipos de juego iniciados, características utilizadas, botones pulsados y tiempo de juego); así como información técnica anónima (Versión y lenguaje del juego, sistema operativo, configuración de hardware, e información básica sobre caídas y errores). Estos datos son procesados en concordancia con el interés legítimo de proporcionar un producto de gran calidad y fiabilidad; se almacena hasta 1 año y nunca se comparte con terceros."/>
 	<entry name="General/Language" value="Idioma"/>
@@ -136,6 +151,8 @@
 	<entry name="Video" value="Vídeo"/>
 	<entry name="Video/AnisotropicFiltering" value="Filtrado Anisotrópico"/>
 	<entry name="Video/AnisotropicFilteringHint" value=""/>
+	<entry name="Video/AntiAliasing" value="Antialiasing"/>
+	<entry name="Video/AntiAliasingHint" value="Reduce los bordes dentados usando FXAA o SMAA de mayor calidad. El antialiasing de mayor calidad puede reducir el rendimiento."/>
 	<entry name="Video/Brightness" value="Brillo"/>
 	<entry name="Video/BrightnessHint" value=""/>
 	<entry name="Video/CloudShadows" value="Sombras de nube"/>
@@ -150,15 +167,14 @@
 	<entry name="Video/DeviceHint" value=""/>
 	<entry name="Video/DisplayMode" value="Modo de muestra"/>
 	<entry name="Video/DisplayMode0" value="Pantalla Completa"/>
-	<entry name="Video/DisplayMode1" value="Modo ventana"/>
-	<entry name="Video/DisplayMode2" value="Modo ventana sin borde"/>
+	<entry name="Video/DisplayMode1" value="Pantalla Completa sin bordes"/>
+	<entry name="Video/DisplayMode2" value="En Ventana"/>
+	<entry name="Video/DisplayMode3" value="En Ventana sin marco"/>
 	<entry name="Video/DisplayModeHint" value="Permite cambiar cómo se muestra el juego. El modo ventana puede causar una caída del rendimiento.<br/><br/><style color='GUI/Yellow'/>El modo ventana puede ser mejor para grabar en la resolución nativa."/>
 	<entry name="Video/FixedTimeOfDay" value="Fijar hora del día"/>
 	<entry name="Video/FixedTimeOfDayHint" value=""/>
 	<entry name="Video/FixedTimeOfDayAt" value="Fijada hora del día en"/>
 	<entry name="Video/FixedTimeOfDayAtHint" value=""/>
-	<entry name="Video/FXAA" value="Anti-Aliasing"/>
-	<entry name="Video/FXAAHint" value="Reduce el aliasing al alisar los bordes con FXAA, pero puede reducir el rendimiento. Depende de la tarjeta gráfica."/>
 	<entry name="Video/Gamma" value="Gamma"/>
 	<entry name="Video/GammaHint" value=""/>
 	<entry name="Video/GUIScale" value="GUI Scale"/>

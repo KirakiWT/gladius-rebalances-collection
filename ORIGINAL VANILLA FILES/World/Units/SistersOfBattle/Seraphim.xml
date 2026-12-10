@@ -7,10 +7,13 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				portraitZoomModifier="1.1"
+				portraitFocusHeightModifier="0"
+				portraitZoomModifier="0.81"
 				scale="0.75 0.75 0.75"
 				bloodBone="Chest"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/SistersOfBattle/SeraphimIdle1" modifier="0.73"/>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
 	<weapons>
@@ -45,7 +48,7 @@
 				<meleeAttacks base="1"/>
 				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
 				<!-- <meleeInitiative base="3"/> -->
-				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
+				<moraleMax base="8"/> <!-- %moraleMax base leadership=7 -->
 				<movementMax base="3"/>
 				<productionCost base="42.0"/> <!-- %productionCost base tier=7 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->

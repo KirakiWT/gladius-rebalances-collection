@@ -7,11 +7,14 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="1.0"
-				portraitFocusHeightModifier="64"
-				portraitZoomModifier="1.1"
+				portraitFocusHeightModifier="60"
+				portraitZoomModifier="0.78"
 				position="0 0 16"
 				scale="1.0 1.0 1.0"
-				explosionsBone="Hull"/>
+				explosionsBone="Hull">
+			<portraitIdleZoom animation="Units/Drukhari/RazorwingJetfighterIdle1" modifier="0.67"/>
+			<portraitIdleZoom animation="Units/Drukhari/RazorwingJetfighterIdle2" modifier="0.59"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="DisintegratorCannon" count="2">

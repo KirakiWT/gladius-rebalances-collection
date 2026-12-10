@@ -7,9 +7,14 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
+				portraitFocusHeightModifier="-10"
+				portraitZoomModifier="1.01"
 				scale="0.9 0.9 0.9"
 				explosionsBone="Spine2"
-				walker="1"/>
+				walker="1">
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/ForgefiendIdle1" modifier="0.78"/>
+			<portraitIdleZoom animation="Units/ChaosSpaceMarines/ForgefiendIdle2" modifier="0.69"/>
+		</unit>
 	</model>
 	<weapons>
 		<weapon name="HadesAutocannon" count="2">
