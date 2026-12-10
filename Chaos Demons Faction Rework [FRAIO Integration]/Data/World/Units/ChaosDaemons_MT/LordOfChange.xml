@@ -224,7 +224,7 @@
 						sound="Actions/PsychicBuff"/>
 			</model>
 		</psychicMaelstrom>
-		<boonOfMutation cooldownMin="4"
+		<genericUnitAbility cooldownMin="4"
 				cooldownMax="2"
 				requiredActionPoints="1" consumedActionPoints="1"
 				consumedMovement="10"
@@ -251,11 +251,9 @@
 							<modifiers>
 								<modifier visible="0">
 									<randomEffects count="1">
-										<addTrait name="ChaosSpaceMarines/ArcaneOcculum"/>
-										<addTrait name="ChaosSpaceMarines/CrystallineBody"/>
-										<addTrait name="ChaosSpaceMarines/Mechanoid"/>
-										<addTrait name="ChaosSpaceMarines/TemporalDistortion"/>
-										<addTrait name="ChaosSpaceMarines/WarpFrenzy"/>
+										<addTrait name="ChaosDaemons_MT/BoonOfChange/Movement"/>
+										<addTrait name="ChaosDaemons_MT/BoonOfChange/Armor"/>
+										<addTrait name="ChaosDaemons_MT/BoonOfChange/Attacks"/>
 									</randomEffects>
 								</modifier>
 							</modifiers>
@@ -263,7 +261,7 @@
 					</areas>
 				</target>
 			</beginTargets>
-		</boonOfMutation>
+		</genericUnitAbility>
 		<electroShocked cooldownMax="1"
 				cooldownMin="3"
 				consumedActionPoints="0"
