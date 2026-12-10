@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<genericUnitAbility charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Units/Neutral/Market+"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Construct"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile match="Any">
+							<noFeatureCategory name="WireWeed"/>
+							<land/>
+							<noEnemyCity/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="Neutral/Market+"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<daJump charges="1"
+				radius="3">
+			<model>
+				<action sound="Actions/Teleport"/>
+			</model>
+		</daJump>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

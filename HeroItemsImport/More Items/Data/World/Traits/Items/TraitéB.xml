@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Traité">
+	<modifiers>
+		<modifier>
+			<effects>
+				<energy add="20"/>
+				<food add="20"/>
+				<ore add="20"/>
+				<influence add="20"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

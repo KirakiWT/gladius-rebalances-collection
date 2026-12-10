@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Canon">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon>
+					<noTrait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<rangedArmorPenetration add="2"/>
+				<rangedDamage mul="0.25"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

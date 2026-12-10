@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feature ambientSound="Ambient/RuinOfVaul"
+		ambientSoundLayer="1"
+		ambientSoundPriority="0"
+		audioEffectSystem="City"
+		category="ImperialRuins" 
+		explorable="1">
+	<model>
+		<necronTomb blueprint="Features/NecronTombGlow"
+				effectBlueprint="Effects/HolySiteGlow"/>
+	</model>
+	<rewards>
+		<unitTrait name="Items/Empereur-dieu" duration="10"/>
+		<unitTrait name="Items/Greateye" duration="10"/>
+		<unitTrait name="Items/EyeofHorus" duration="10"/>
+		<unitTrait name="Items/HighPriest" duration="10"/>
+		<unitTrait name="Items/Démon" duration="10"/>
+		<unitTrait name="Items/Inquisitor" duration="10"/>
+		<unitTrait name="Items/Assassin" duration="10"/>
+		<unitTrait name="Items/Supplicant" duration="10"/>
+		<unitTrait name="Items/SpaceMarine" duration="10"/>
+		<unitTrait name="Items/Ragged" duration="10"/>
+		<unitTrait name="Items/Galaxy" duration="10"/>
+		<unitTrait name="Items/Warped" duration="10"/>
+		<unitTrait name="Items/Star" duration="10"/>
+		<unitTrait name="Items/Shattered" duration="10"/>
+		<unitTrait name="Items/Knight" duration="10"/>
+		<unitTrait name="Items/Despoiler" duration="10"/>
+		<unitTrait name="Items/Sword" duration="10"/>
+		<unitTrait name="Items/Squat" duration="10"/>
+		<unitTrait name="Items/Throne" duration="10"/>
+		<unitTrait name="Items/Crone" duration="10"/>
+		<unitTrait name="Items/Magus" duration="10"/>
+		<unitTrait name="Items/Monster" duration="10"/>
+		<unitTrait name="Items/Pilgrim" duration="10"/>
+		<unitTrait name="Items/Jackal" duration="10"/>
+		<unitTrait name="Items/Fortress" duration="10"/>
+		<unitTrait name="Items/Hoste" duration="10"/>
+		<unitTrait name="Items/LordofSword" duration="10"/>
+		<unitTrait name="Items/Executioner" duration="10"/>
+		<unitTrait name="Items/Silver" duration="10"/>
+		<unitTrait name="Items/Labyrinth" duration="10"/>
+		<unitTrait name="Items/Lentilles" duration="10"/>
+		<unitTrait name="Items/Blindseer" duration="10"/>
+		<unitTrait name="Items/Guilliman" duration="10"/>
+		<unitTrait name="Items/Dark" duration="10"/>
+		<unitTrait name="Items/Lords" duration="10"/>
+		<unitTrait name="Items/Harlequin" duration="10"/>
+		<unitTrait name="Items/Tower" duration="10"/>
+		<unitTrait name="Items/Hulk" duration="10"/>
+		<unitTrait name="Items/Warrior" duration="10"/>
+		<unitTrait name="Items/Child" duration="10"/>
+		<unitTrait name="Items/Moon" duration="10"/>
+		<unitTrait name="Items/Nova" duration="10"/>
+		<unitTrait name="Items/Martyr" duration="10"/>
+		<unitTrait name="Items/Dishonored" duration="10"/>
+	</rewards>
+</feature>

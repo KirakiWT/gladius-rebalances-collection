@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<genericUnitAbility charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/OD"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ChaosEliteDebuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="3">
+					<areas>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<tile>
+											<land/>
+											<noFeature name="GravityWaves"/>
+											<noFeature name="WireWeed"/>
+											<noFeature name="AdeptusMechanicusCity"/>
+											<noFeature name="AstraMilitarumCity"/>
+											<noFeature name="ChaosSpaceMarinesCity"/>
+											<noFeature name="EldarCity"/>
+											<noFeature name="FermentationPool"/>
+											<noFeature name="GroxPasture"/>
+											<noFeature name="JokaeroTraderEncampment"/>
+											<noFeature name="NecronsCity"/>
+											<noFeature name="NecronTomb"/>
+											<noFeature name="OreField"/>
+											<noFeature name="OrksCity"/>
+											<noFeature name="Outpost"/>
+											<noFeature name="PromethiumRelayPipes"/>
+											<noFeature name="RecafLeaf"/>
+											<noFeature name="Ruin"/>
+											<noFeature name="Shard"/>
+											<noFeature name="SistersOfBattleCity"/>
+											<noFeature name="SkullAltar"/>
+											<noFeature name="SpaceMarinesCity"/>
+											<noFeature name="TauCity"/>
+											<noFeature name="TyranidsCity"/>
+										</tile>
+									</conditions>
+									<effects>
+										<addFeature name="WireWeed" duration="5"/>
+										<removeFeature name="OrkoidFungus"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

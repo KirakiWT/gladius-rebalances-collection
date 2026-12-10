@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Items/Main">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon>
+					<trait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<lifeStealFactor add="0.3"/>
+				<meleeAttacks mul="0.3"/>
+				<moraleMax mul="-0.4"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

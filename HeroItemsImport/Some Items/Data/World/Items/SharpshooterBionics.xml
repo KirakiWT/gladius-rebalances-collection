@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<genericUnitAbility
+			consumedActionPoints="0"
+			consumedMovement="99"
+			requiredMovement="1"
+			cooldown="1">
+			<model>
+				<action sound="Actions/PreciseShot"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Items/SharpshooterBionics"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

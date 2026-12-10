@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Munitionexplosive">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon match="Any">
+					<noTrait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<additionalMembersHit add="1"/>
+				<rangedDamage mul="-0.15"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Debuff" icon="Items/Cigare">
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks mul="-0.2"/>
+				<damage mul="-0.2"/>
+				<moraleLossFactor add="-0.9"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

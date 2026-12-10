@@ -249,18 +249,34 @@
 					<areas>
 						<area affects="Unit">
 							<modifiers>
-								<modifier>
-									<randomEffects count="1">
-										<addTrait name="ChaosDaemons_MT/BoonOfChange/Movement"/>
-										<addTrait name="ChaosDaemons_MT/BoonOfChange/Armor"/>
-										<addTrait name="ChaosDaemons_MT/BoonOfChange/Attacks"/>
-									</randomEffects>
+								<modifier visible="0">
+									<effects>
+										<addTrait name="ChaosDaemons_MT/BoonOfChange/Target" duration="2"/>
+									</effects>
 								</modifier>
 							</modifiers>
 						</area>
 					</areas>
 				</target>
 			</beginTargets>
+			<endTargets>
+				<target>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier visible="0">
+									<!-- randomEffects on a Unit never reaches AddTraitEffect::affect(Traitable&); mark the target, add a random tile feature, and let its marker trait add the buff only to the marked unit. -->
+									<randomEffects count="1">
+										<addFeature name="ChaosDaemons_MT/BoonOfChange/MovementFeature" duration="1"/>
+										<addFeature name="ChaosDaemons_MT/BoonOfChange/ArmorFeature" duration="1"/>
+										<addFeature name="ChaosDaemons_MT/BoonOfChange/AttacksFeature" duration="1"/>
+									</randomEffects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</endTargets>
 		</genericUnitAbility>
 		<electroShocked cooldownMax="1"
 				cooldownMin="3"

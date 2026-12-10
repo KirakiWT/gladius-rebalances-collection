@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Café">
+	<actions>
+		<mediPack charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/MysticBuff"/>
+			</model>
+			<conditions>
+				<unit>
+					<damaged/>
+					<trait name="Vehicle"/>
+					<trait name="Fortification"/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<morale add="3"/>
+										<addTrait name="Items/Café" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</mediPack>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

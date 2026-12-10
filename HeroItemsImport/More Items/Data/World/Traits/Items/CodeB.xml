@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Items/Code">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<effects>
+				<hitpointsFactorFromMax add="-0.15"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+	<modifiers>
+		<modifier>
+			<effects>
+				<accuracy add="-3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

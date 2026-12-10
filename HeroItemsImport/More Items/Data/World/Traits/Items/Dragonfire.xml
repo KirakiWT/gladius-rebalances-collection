@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Items/Dragonfire">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<noTrait name="Vehicle"/>
+						<noTrait name="SuperHeavyVehicle"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<rangedDamage mul="0.5"/>
+				<rangedArmorPenetration add="1"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
+	

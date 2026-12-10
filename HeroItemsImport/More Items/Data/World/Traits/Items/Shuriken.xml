@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Shuriken">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon>
+					<noTrait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<rangedAttacks mul="0.6"/>
+				<rangedDamage mul="-0.3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

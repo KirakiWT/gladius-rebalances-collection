@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/Casquette">
+	<modifiers>
+		<modifier>
+			<effects>
+				<rangedDamageReduction add="0.5"/>
+				<moraleLossFactor add="0.25"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

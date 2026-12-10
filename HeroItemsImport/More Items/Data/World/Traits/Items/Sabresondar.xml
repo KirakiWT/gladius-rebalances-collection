@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Sabresondar">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon>
+					<trait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<meleeArmorPenetration add="3"/>
+				<moraleMax mul="0.3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

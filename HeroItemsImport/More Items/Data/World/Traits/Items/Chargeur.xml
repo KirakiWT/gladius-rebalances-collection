@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/Chargeur">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon match="Any">
+					<noTrait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<rangedAttacks mul="0.6"/>
+				<rangedAccuracy mul="-0.3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

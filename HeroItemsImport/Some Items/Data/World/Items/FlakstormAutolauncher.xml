@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<genericUnitAbility
+				consumedActionPoints="1"
+				cooldown="5"
+				icon="Items/FlakstormAutolauncher">
+			<model>
+				<action sound="Actions/FlakstormAutolauncher"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" excludeRadius="0" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+										</unit>
+									</conditions>
+									<effects>
+										<weaponDamage weapon="FlakstormAutolauncher"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

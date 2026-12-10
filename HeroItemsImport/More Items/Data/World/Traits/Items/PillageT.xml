@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visible="0"
+		category="Buff"
+		icon="Items/Pillage"
+		rankMax="0">
+	<onEnemyKilledSelf>
+		<area affects="Unit">
+			<modifiers>
+				<modifier>
+					<effects>
+						<addTrait duration="1" name="Items/PillageB"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</area>
+	</onEnemyKilledSelf>
+</trait>

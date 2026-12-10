@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" icon="Items/Peurhorus">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<noAttacking/>
+						<trait name="Psyker"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<meleeDamage mul="0.5"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<onCombatOpponentModifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<noAttacking/>
+						<trait name="Psyker"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<addTrait name="Stunned" duration="2"/>
+			</effects>
+		</modifier>
+	</onCombatOpponentModifiers>	
+</trait>

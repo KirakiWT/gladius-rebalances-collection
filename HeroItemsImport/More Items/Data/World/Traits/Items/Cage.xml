@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Debuff" icon="Items/Cage">
+	<modifiers>
+		<modifier>
+			<effects>
+				<accuracy mul="-0.67"/>
+				<damageTaken mul="0.25"/>
+				<movementMax add="-2"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<perTurnModifiers endure="0">
+		<modifier>
+			<effects>
+				<hitpointsFactorFromMax add="-0.10"/>
+				<morale mul="-0.33"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>

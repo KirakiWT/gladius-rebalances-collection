@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Items/Sismique">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>	
+						<trait name="Fortification"/>
+					</opponent>	
+				</encounter>
+			</conditions>
+			<effects>
+				<damage mul="0.25"/>
+				<armorPenetration add="3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

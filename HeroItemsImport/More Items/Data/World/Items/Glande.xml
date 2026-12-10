@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Glande">
+	<actions>
+		<mediPack charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Interface/Edict"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<player>
+											<faction name="SpaceMarines"/>
+										</player>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="Items/GlandeAstartes"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<player>
+											<faction name="ChaosSpaceMarines"/>
+										</player>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="Items/GlandeChaos"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</mediPack>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="200"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+		<trait name="Vente"/>
+	</traits>
+</item>

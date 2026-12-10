@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Terminator">
+	<modifiers>
+		<modifier>
+			<effects>
+				<moraleLossFactor add="-0.5"/>							
+				<meleeDamage mul="0.5"/>
+				<armor add="4"/>
+				<invulnerableDamageReduction add="0.5"/>								
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

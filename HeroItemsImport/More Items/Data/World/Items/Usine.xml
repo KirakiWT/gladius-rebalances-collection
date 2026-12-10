@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<genericUnitAbility charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Features/ExcavationSM"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Construct"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile match="Any">
+							<feature name="FermentationPool"/>
+							<feature name="GroxPasture"/>
+							<feature name="JokaeroTraderEncampment"/>
+							<feature name="OreField"/>
+							<feature name="PromethiumRelayPipes"/>
+							<feature name="RecafLeaf"/>
+							<feature name="Ruin"/>
+							<feature name="Shard"/>
+							<feature name="SkullAltar"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<removeFeature name="FermentationPool"/>
+										<removeFeature name="GroxPasture"/>
+										<removeFeature name="JokaeroTraderEncampment"/>
+										<removeFeature name="OreField"/>
+										<removeFeature name="PromethiumRelayPipes"/>
+										<removeFeature name="RecafLeaf"/>
+										<removeFeature name="Ruin"/>
+										<removeFeature name="Shard"/>
+										<removeFeature name="SkullAltar"/>
+										<addFeature name="ExcavationSM"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

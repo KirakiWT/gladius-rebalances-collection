@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/Honourifica">
+	<onUnitDisappearedModifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="SpaceMarines/Razorback"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="SpaceMarines/Predator" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="AdeptusMechanicus/SkorpiusDunerider"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="AdeptusMechanicus/SkorpiusDisintegrator" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="AstraMilitarum/Chimera"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="AstraMilitarum/LemanRussBattleTank" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="ChaosSpaceMarines/ChaosRhino"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="ChaosSpaceMarines/Forgefiend" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Eldar/WaveSerpent"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Eldar/FirePrism" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Necrons/GhostArk"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Necrons/DoomsdayArk" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Orks/Battlewagon"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Orks/KillBursta" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="SistersOfBattle/Immolator"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="SistersOfBattle/Castigator" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Tau/Devilfish"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Tau/HammerheadGunship" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Tyranids/Tyrannocyte"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Tyranids/HiveCrone" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Drukhari/Raider"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Drukhari/Ravager" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+	</onUnitDisappearedModifiers>
+</trait>

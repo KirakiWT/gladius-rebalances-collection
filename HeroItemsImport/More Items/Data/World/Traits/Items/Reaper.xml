@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Reaper">
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeDamage mul="1"/>
+				<meleeAttacks mul="-0.5"/>
+				<meleeArmorPenetration add="3"/>							
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Fumigène">
+	<actions>
+		<returnToTheShadows charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Fumigène"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ChaosEliteBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="3">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<trait name="Vehicle"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Items/Voile"/>
+									</effects>
+								</modifier>
+								<modifier visible="0">
+									<conditions>
+										<unit>
+											<allied/>
+											<trait name="SuperHeavyVehicle"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Items/Voile"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</returnToTheShadows>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

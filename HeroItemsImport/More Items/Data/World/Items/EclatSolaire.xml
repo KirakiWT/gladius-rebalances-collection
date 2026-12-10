@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/EclatSolaire">
+	<actions>
+		<jumpPack cooldown="5">
+			<model>
+				<action sound="Actions/GateOfInfinity"/>
+			</model>
+			<modifiers>
+				<modifier>
+					<conditions>
+						<unit>
+							<noTrait name="Vehicle"/>
+							<noTrait name="SuperHeavyVehicle"/>
+						</unit>
+					</conditions>
+					<effects>
+						<movement add="5"/>
+						<movementMax add="5"/>
+					</effects>
+				</modifier>
+				<modifier visible="0">
+					<conditions>
+						<unit match="Any">
+							<trait name="Vehicle"/>
+							<trait name="SuperHeavyVehicle"/>
+						</unit>
+					</conditions>
+					<effects>
+						<movement add="-20"/>
+						<movementMax add="-20"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<endTargets>
+				<target>
+					<areas>
+						<area affects="Unit" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Blind"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</endTargets>
+		</jumpPack>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

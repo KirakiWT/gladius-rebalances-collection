@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<ereWeGo cooldown="3"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Pot"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/GalvanicField"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit match="Any">
+							<trait name="SuperHeavyVehicle"/>
+							<trait name="Vehicle"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>		
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Items/Pot"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<player>
+											<faction name="Orks"/>
+										</player>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Items/PotORK"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</ereWeGo>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

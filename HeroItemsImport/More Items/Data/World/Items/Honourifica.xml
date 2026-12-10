@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<genericUnitAbility charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Honourifica"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/AstraMilitarumBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMin="1" rangeMax="1">
+					<conditions>
+						<unit match="Any">
+							<type name="SpaceMarines/TacticalSpaceMarine"/>
+							<type name="AdeptusMechanicus/SkitariiVanguard"/>
+							<type name="AstraMilitarum/Guardsman"/>
+							<type name="ChaosSpaceMarines/ChaosSpaceMarine"/>
+							<type name="Eldar/Guardian"/>
+							<type name="Necrons/Warrior"/>
+							<type name="Orks/Boy"/>
+							<type name="SistersOfBattle/BattleSister"/>
+							<type name="Tau/FireWarrior"/>
+							<type name="Tyranids/Termagant"/>
+							<type name="Drukhari/KabaliteWarrior"/>
+						</unit>
+						<unit>
+							<allied/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+										</unit>
+									</conditions>
+									<effects>
+										<groupSize add="-100"/>
+										<addTrait name="Items/HonourificaB"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

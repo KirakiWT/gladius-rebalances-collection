@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Items/Obscura">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="Items/Klay"/>
+				</unit>
+			</conditions>
+			<effects>
+				<morale mul="-0.33"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="Items/Klay"/>
+				</unit>
+			</conditions>
+			<effects>
+				<damageTaken mul="0.25"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

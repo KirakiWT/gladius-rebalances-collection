@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/HarnoisCAC">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon match="Any">
+					<trait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<meleeDamage mul="0.5"/>
+				<meleeAttacks mul="-0.20"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

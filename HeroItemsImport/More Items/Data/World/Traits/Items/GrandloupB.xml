@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Items/Grandloup">
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeDamage mul="1"/>
+				<meleeAttacks mul="0.5"/>
+				<meleeAccuracy mul="0.5"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

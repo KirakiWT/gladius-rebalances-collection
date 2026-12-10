@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<ichorBlood cooldown="5"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Fouet"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ChaosEliteDebuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="3">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+											<noTrait name="Eldar/KhaineAwakened"/>
+											<noTrait name="Tyranids/SynapseLink"/>
+											<noTrait name="Zealot"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Items/Fouet"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ichorBlood>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

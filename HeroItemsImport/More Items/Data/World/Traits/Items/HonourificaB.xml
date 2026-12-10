@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/Honourifica">
+	<onUnitDisappearedModifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="SpaceMarines/TacticalSpaceMarine"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="SpaceMarines/Terminator" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="AdeptusMechanicus/SkitariiVanguard"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="AdeptusMechanicus/SicarianInfiltrator" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="AstraMilitarum/Guardsman"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="AstraMilitarum/TempestusScion" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="ChaosSpaceMarines/ChaosSpaceMarine"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="ChaosSpaceMarines/WarpTalon" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Eldar/Guardian"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Eldar/Wraithblade" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Necrons/Warrior"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Necrons/TriarchPraetorian" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Orks/Boy"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Orks/Meganob" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="SistersOfBattle/BattleSister"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="SistersOfBattle/CelestianSacresant" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Tau/FireWarrior"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Tau/CrisisBattlesuit" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Tyranids/Termagant"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Tyranids/Ravener" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="Drukhari/KabaliteWarrior"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Drukhari/KabaliteTrueborn" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+	</onUnitDisappearedModifiers>
+</trait>

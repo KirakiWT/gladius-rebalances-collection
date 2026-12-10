@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Traits/EverburningBronzesLimitA">
+	<modifiers>
+		<modifier>
+			<effects>
+				<damage mul="-0.16"/>
+				<accuracy mul="-0.16"/>
+				<attacks mul="-0.16"/>
+				<armorPenetration max="8"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<onEnemyKilledSelf>
+		<area affects="Unit">
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<removeTrait name="Items/EverburningBronzesLimitA"/>
+						<addTrait duration="1" name="Items/EverburningBronzesLimitB"/>
+						<actionPoints add="1"/>
+						<movement add="1"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</area>
+	</onEnemyKilledSelf>
+</trait>

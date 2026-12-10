@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Tarot">
+	<actions>
+		<genericUnitAbility cooldown="4"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Tarot"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ExploreHolySite"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<unit>
+							<trait name="Psyker"/>
+						</unit>
+					</conditions>
+					<effects>
+						<cooldown add="-2"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<land/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addFeature name="Tarot" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<noTrait name="Psyker"/>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="-0.33"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<unit>
+											<trait name="Psyker"/>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="-0.10"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

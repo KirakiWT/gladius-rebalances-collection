@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/Litanies">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<hitpointsFraction less="0.75"/>
+				</unit>
+			</conditions>
+			<effects>
+				<invulnerableDamageReduction add="0.2"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<hitpointsFraction less="0.5"/>
+				</unit>
+			</conditions>
+			<effects>
+				<invulnerableDamageReduction add="0.2"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<hitpointsFraction less="0.25"/>
+				</unit>
+			</conditions>
+			<effects>
+				<invulnerableDamageReduction add="0.2"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

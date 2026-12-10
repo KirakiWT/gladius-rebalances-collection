@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Mamorph">
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeArmorPenetration add="1"/>
+				<meleeDamage mul="0.4"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

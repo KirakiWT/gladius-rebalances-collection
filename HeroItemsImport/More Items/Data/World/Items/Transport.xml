@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<powerOfTheMachineSpirit charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Transport"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/MechanicalBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMin="1" rangeMax="1">
+					<conditions>
+						<unit>
+							<allied/>
+							<noTrait name="Vehicle"/>
+							<noTrait name="Fortification"/>
+							<noTrait name="SuperHeavyVehicle"/>
+							<noTrait name="Hero"/>
+							<noTrait name="Summon"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<groupSize add="-100"/>
+										<addTrait name="Items/TransportB"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</powerOfTheMachineSpirit>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

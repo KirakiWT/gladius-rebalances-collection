@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<ichorBlood charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Grimoire"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Dominate"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" excludeRadius="0" radius="3">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<noTrait name="Daemon"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="Items/Rubric"/>
+										<addTrait name="Fearless"/>
+										<morale add="100"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ichorBlood>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="300"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+		<trait name="Relic"/>
+	</traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Traits/SmokeScreen">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<effects>
+				<weaponDamage weapon="GazeC"/>
+				<addTrait name="Blind" duration="1"/>				
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>

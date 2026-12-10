@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/Transport">
+	<onUnitDisappearedModifiers>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="SpaceMarines"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="SpaceMarines/Razorback" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="ChaosSpaceMarines"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="ChaosSpaceMarines/ChaosRhino" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="AdeptusMechanicus"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="AdeptusMechanicus/SkorpiusDunerider" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="AstraMilitarum"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="AstraMilitarum/Chimera" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="Eldar"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="Eldar/WaveSerpent" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="Necrons"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="Necrons/GhostArk" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="Orks"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="Orks/Battlewagon" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="SistersOfBattle"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="SistersOfBattle/Immolator" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="Tau"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="Tau/Devilfish" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="Tyranids"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="Tyranids/Tyrannocyte" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="Drukhari"/>
+				</player>
+			</conditions>
+			<effects>
+				<addUnit name="Drukhari/Raider" consumedAction="0" consumedMovement="0"/>
+			</effects>
+		</modifier>
+	</onUnitDisappearedModifiers>
+</trait>

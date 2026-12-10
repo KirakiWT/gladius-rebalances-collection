@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Lucius">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon>
+					<trait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<meleeAttacks mul="0.6"/>
+				<meleeDamage mul="-0.3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

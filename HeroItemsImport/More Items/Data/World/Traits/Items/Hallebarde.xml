@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/Hallebarde">
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeAccuracy add="4"/>			
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<trait name="Daemon"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<meleeDamage mul="0.5"/>
+				<meleeArmorPenetration add="1"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

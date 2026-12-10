@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Weapons/Saignement" attributesModifiedByUnit="0">
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="4"/>
+				<meleeAccuracy max="12" min="12"/>
+				<meleeArmorPenetration add="3"/>
+				<meleeDamage add="3"/>
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Shred"/>
+		<trait name="FuriousCharge"/>
+		<trait name="Melee"/>
+		<trait name="Fleshbane"/>
+	</traits>
+</weapon>

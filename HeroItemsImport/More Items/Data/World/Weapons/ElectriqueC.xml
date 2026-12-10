@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Weapons/Electrique" attributesModifiedByUnit="0">
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="4"/>
+				<rangedAccuracy max="12" min="12"/>
+				<rangedArmorPenetration add="3"/>
+				<rangedDamage add="3"/>
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Haywire"/>
+		<trait name="NoEscape"/>
+	</traits>
+</weapon>

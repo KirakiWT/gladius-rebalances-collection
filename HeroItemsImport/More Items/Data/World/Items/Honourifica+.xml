@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<powerOfTheMachineSpirit charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Honourifica+"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/MechanicalBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit match="Any">
+							<type name="SpaceMarines/Razorback"/>
+							<type name="AdeptusMechanicus/SkorpiusDunerider"/>
+							<type name="AstraMilitarum/Chimera"/>
+							<type name="ChaosSpaceMarines/ChaosRhino"/>
+							<type name="Eldar/WaveSerpent"/>
+							<type name="Necrons/GhostArk"/>
+							<type name="Orks/Battlewagon"/>
+							<type name="SistersOfBattle/Immolator"/>
+							<type name="Tau/Devilfish"/>
+							<type name="Tyranids/Tyrannocyte"/>
+							<type name="Drukhari/Raider"/>
+						</unit>
+						<unit>
+							<allied/>
+							<cargoSlotsTaken equal="0"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<groupSize add="-100"/>
+										<addTrait name="Items/Honourifica+"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</powerOfTheMachineSpirit>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

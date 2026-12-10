@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<ichorBlood cooldown="5"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Abysse"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Dominate"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="3">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+											<noTrait name="AndTheyShallKnowNoFear"/>
+											<noTrait name="Fearless"/>
+											<noTrait name="Eldar/KhaineAwakened"/>
+											<noTrait name="Tyranids/SynapseLink"/>
+											<noTrait name="Zealot"/>
+										</unit>
+									</conditions>
+									<effects>
+										<morale add="-6"/>
+										<addTrait name="Items/Abysse" duration="3"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ichorBlood>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="400"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+		<trait name="Relic"/>
+	</traits>
+</item>

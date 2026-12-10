@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Items/CombatDrugSuite">
+	<modifiers>
+		<modifier>
+			<effects>
+				<movementMax add="-1"/>
+				<attacks mul="-0.5"/>
+				<damageTaken mul="0.25"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

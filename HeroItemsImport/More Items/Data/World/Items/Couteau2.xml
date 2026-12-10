@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Couteau">
+	<actions>
+		<genericUnitAbility charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Couteau"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/HealingTears"/>
+			</model>
+			<conditions>
+				<player match="Any">
+					<faction name="Tau"/>
+					<faction name="SistersOfBattle"/>
+				</player>
+				<unit>
+					<noTrait name="Items/CouteauT"/>
+					<noTrait name="Items/CouteauSOB"/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<player>
+											<faction name="Tau"/>
+										</player>
+									</conditions>
+									<effects>
+										<addTrait name="Items/CouteauT"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<player>
+											<faction name="SistersOfBattle"/>
+										</player>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="Items/CouteauSOB"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="200"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+		<trait name="Vente"/>
+	</traits>
+</item>

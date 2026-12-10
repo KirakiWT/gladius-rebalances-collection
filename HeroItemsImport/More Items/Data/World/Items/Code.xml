@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<ereWeGo cooldown="5"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Code"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/CatechismOfRepugnance"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="3">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+											<trait name="Vehicle"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="3" name="Items/CodeA"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+											<trait name="SuperHeavyVehicle"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="3" name="Items/CodeB"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+											<faction name="AdeptusMechanicus"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="3" name="Items/CodeC"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ereWeGo>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

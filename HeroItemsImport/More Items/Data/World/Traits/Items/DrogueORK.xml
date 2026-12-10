@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/DrogueORK">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon>
+					<trait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<meleeDamage mul="3"/>
+				<meleeArmorPenetration add="3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Norne">
+	<actions>
+		<ichorBlood cooldown="5"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Norne"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/HiveMindBuff"/>
+			</model>
+			<conditions>
+				<player>
+					<faction name="Tyranids"/>
+				</player>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="6">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<faction name="Tyranids"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Tyranids/SynapseLink"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ichorBlood>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+		<trait name="Vente"/>
+	</traits>
+</item>

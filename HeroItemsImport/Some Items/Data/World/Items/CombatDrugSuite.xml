@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<genericUnitAbility
+			consumedActionPoints="0"
+			consumedMovement="0"
+			requiredActionPoints="0"
+			cooldown="5">
+			<model>
+				<action sound="Actions/Injection"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="MoveThroughCover" duration="2"/>
+										<addTrait name="HitAndRun" duration="2"/>					
+										<addTrait name="Items/CombatDrugSuiteBuff" duration="2"/>
+										<addTrait name="Items/CombatDrugSuiteDebuff" duration="4"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

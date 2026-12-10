@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<powerOfTheMachineSpirit cooldown="2"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Surchauffe"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/DataBlessedAutosermon"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<enemy/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit match="Any">
+											<trait name="Vehicle"/>
+											<trait name="SuperHeavyVehicle"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="5" name="Items/Surchauffe"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</powerOfTheMachineSpirit>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

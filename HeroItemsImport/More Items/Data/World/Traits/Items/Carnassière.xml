@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Carnassière">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon>
+					<trait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<meleeArmorPenetration add="6"/>
+				<meleeDamage mul="0.25"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

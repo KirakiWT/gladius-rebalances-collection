@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff"
+		icon="Weapons/Radiation"
+		stacking="1">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<conditions>
+				<unit>
+					<enemy/>
+					<noTrait name="Fortification"/>
+					<noTrait name="Vehicle"/>
+					<noTrait name="Combi"/>
+				</unit>
+			</conditions>
+			<effects>
+				<weaponDamage weapon="RadiationC"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>

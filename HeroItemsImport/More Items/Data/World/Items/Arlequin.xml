@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Arlequin">
+	<actions>
+		<genericUnitAbility passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Items/Arlequin"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<player>
+											<noFaction name="Eldar"/>
+										</player>
+									</conditions>
+									<effects>
+										<addTrait name="Items/ArlequinB"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="400"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+		<trait name="Relic"/>
+	</traits>
+</item>

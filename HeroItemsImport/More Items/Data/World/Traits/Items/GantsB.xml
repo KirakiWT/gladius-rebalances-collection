@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/Gants">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<effects>
+				<moraleLossFactor add="-0.67"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>

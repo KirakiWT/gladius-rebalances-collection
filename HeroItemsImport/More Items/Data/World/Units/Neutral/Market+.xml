@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit>
+	<model>
+		<structureUnit mesh="Units/Neutral/Market+"
+				material="Units/Neutral/Market+"
+				groundMaterial="Units/SpaceMarines/FortressOfRedemptionGround"
+				idleAnimation=""
+				idleAnimationCount="0"
+				heatImpactSound="Impacts/HeatConcrete"
+				heatImpactSoundCount="4"
+				kineticImpactSound="Impacts/KineticConcrete"
+				kineticImpactSoundCount="5"
+				scale="1.0 1.0 1.0"
+				explosionsBone="Fortress"
+				uvAnimated="0"/>
+	</model>
+	<weapons>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="12"/> <!-- %armor base armor=14/14/14 -->
+				<hitpointsMax base="32.0"/> <!-- %hitpointsMax base armor=14/14/14 wounds=2 -->
+				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
+				<movementMax max="0"/>
+				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 --> 
+				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<actions>
+		<attack>
+			<model>
+				<action beginFire="0.15" endFire="2.6"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action sound="Units/HeavyBuildingDie"
+						soundCount="3"/>
+			</model>
+		</die>
+		<ichorBlood cooldown="1"
+				name="Ore+"
+				icon="Attributes/Ore">
+			<model>
+				<action animation=""
+						sound="Interface/TradeGoods"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<player>
+							<notAIControlled/>
+						</player>
+					</conditions>
+					<effects>
+						<oreCost base="100"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+						<unit match="Any">
+							<type name="AdeptusMechanicus/Headquarters"/>
+							<type name="AstraMilitarum/Headquarters"/>
+							<type name="ChaosSpaceMarines/Headquarters"/>
+							<type name="Drukhari/Headquarters"/>
+							<type name="Eldar/Headquarters"/>
+							<type name="Necrons/Headquarters"/>
+							<type name="Orks/Headquarters"/>
+							<type name="Tau/Headquarters"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Neutral/Ore+" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</ichorBlood>
+		<ichorBlood cooldown="1"
+				name="Food+"
+				icon="Attributes/Food">
+			<model>
+				<action animation=""
+						sound="Interface/TradeGoods"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<player>
+							<notAIControlled/>
+						</player>
+					</conditions>
+					<effects>
+						<foodCost base="100"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+						<unit match="Any">
+							<type name="AdeptusMechanicus/Headquarters"/>
+							<type name="AstraMilitarum/Headquarters"/>
+							<type name="ChaosSpaceMarines/Headquarters"/>
+							<type name="Drukhari/Headquarters"/>
+							<type name="Eldar/Headquarters"/>
+							<type name="Orks/Headquarters"/>
+							<type name="Tau/Headquarters"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Neutral/Food+" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</ichorBlood>
+		<ichorBlood cooldown="1"
+				name="Energy+"
+				icon="Attributes/Energy">
+			<model>
+				<action animation=""
+						sound="Interface/TradeGoods"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<player>
+							<notAIControlled/>
+						</player>
+					</conditions>
+					<effects>
+						<energyCost base="100"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+						<unit match="Any">
+							<type name="AdeptusMechanicus/Headquarters"/>
+							<type name="AstraMilitarum/Headquarters"/>
+							<type name="ChaosSpaceMarines/Headquarters"/>
+							<type name="Drukhari/Headquarters"/>
+							<type name="Eldar/Headquarters"/>
+							<type name="Necrons/Headquarters"/>
+							<type name="Orks/Headquarters"/>
+							<type name="Tau/Headquarters"/>
+							<type name="SistersOfBattle/Headquarters"/>
+							<type name="SistersOfBattle/Enclave"/>
+							<type name="SpaceMarines/Headquarters"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Neutral/Energy+" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</ichorBlood>
+		<ichorBlood cooldown="1"
+				name="Influence+"
+				icon="Attributes/Influence">
+			<model>
+				<action animation=""
+						sound="Interface/TradeGoods"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<player>
+							<notAIControlled/>
+						</player>
+					</conditions>
+					<effects>
+						<influenceCost base="100"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+						<unit match="Any">
+							<type name="AdeptusMechanicus/Headquarters"/>
+							<type name="AstraMilitarum/Headquarters"/>
+							<type name="ChaosSpaceMarines/Headquarters"/>
+							<type name="Drukhari/Headquarters"/>
+							<type name="Eldar/Headquarters"/>
+							<type name="Necrons/Headquarters"/>
+							<type name="Orks/Headquarters"/>
+							<type name="Tau/Headquarters"/>
+							<type name="SistersOfBattle/Headquarters"/>
+							<type name="SistersOfBattle/Enclave"/>
+							<type name="SpaceMarines/Headquarters"/>
+							<type name="Tyranids/Headquarters"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Neutral/Influence+" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</ichorBlood>
+		<ichorBlood cooldown="1"
+				name="Requisitions+"
+				icon="Attributes/Requisitions">
+			<model>
+				<action animation=""
+						sound="Interface/TradeGoods"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<player>
+							<notAIControlled/>
+						</player>
+					</conditions>
+					<effects>
+						<requisitionsCost base="100"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+						<unit match="Any">
+							<type name="SistersOfBattle/Headquarters"/>
+							<type name="SistersOfBattle/Enclave"/>
+							<type name="SpaceMarines/Headquarters"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Neutral/Requisitions+" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</ichorBlood>
+		<ichorBlood cooldown="1"
+				name="Biomass+"
+				icon="Attributes/Biomass">
+			<model>
+				<action animation=""
+						sound="Interface/TradeGoods"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<player>
+							<notAIControlled/>
+						</player>
+					</conditions>
+					<effects>
+						<biomassCost base="100"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1">
+					<conditions>
+						<unit>
+							<allied/>
+							<type name="Tyranids/Headquarters"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Neutral/Biomass+" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</ichorBlood>
+	</actions>
+	<traits>
+		<trait name="Fortification"/>
+	</traits>
+</unit>

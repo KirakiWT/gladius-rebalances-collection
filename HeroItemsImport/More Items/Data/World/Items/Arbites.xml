@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Arbites">
+	<actions>
+		<defensiveProtocols cooldown="3"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Arbites"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ArmourUp"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="Items/Arbites"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</defensiveProtocols>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

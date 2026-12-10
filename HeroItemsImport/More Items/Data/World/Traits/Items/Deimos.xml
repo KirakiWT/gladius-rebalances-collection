@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Deimos">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon match="Any">
+					<noTrait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<rangeMax add="1"/>
+				<rangedAccuracy mul="0.25"/>
+				<rangedDamage mul="0.25"/>
+				<rangedAttacks mul="0.5"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

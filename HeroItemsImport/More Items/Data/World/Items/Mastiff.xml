@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<ereWeGo cooldown="3"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Mastiff"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Montka"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<enemy/>
+							<noTrait name="Vehicle"/>
+							<noTrait name="SuperHeavyVehicle"/>
+							<noTrait name="Fortification"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<hitpointsFactorFromMax add="-0.10"/>	
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<unit>
+											<trait name="Shaken"/>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="-0.20"/>	
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<unit>
+											<trait name="Broken"/>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="-0.40"/>	
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</ereWeGo>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

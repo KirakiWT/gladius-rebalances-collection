@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Uldanorethi">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon match="Any">
+					<noTrait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<rangeMax add="2"/>
+				<rangedAccuracy mul="0.33"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

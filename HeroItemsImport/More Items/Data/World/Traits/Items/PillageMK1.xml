@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Items/Pillage">
+	<onEnemyKilledOpponentTileModifiers>
+		<modifier>
+			<effects>
+				<addFeature name="PillageMK1" duration="1"/>
+			</effects>
+		</modifier>
+	</onEnemyKilledOpponentTileModifiers>
+</trait>

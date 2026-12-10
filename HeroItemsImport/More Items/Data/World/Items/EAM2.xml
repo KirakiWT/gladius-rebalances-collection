@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/EAM">
+	<actions>
+		<genericUnitAbility charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/EAM"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/AstraMilitarumBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit>
+							<allied/>
+							<faction name="AstraMilitarum"/>
+							<noTrait name="Items/EAM"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Items/EAM"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="200"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+		<trait name="Vente"/>
+	</traits>
+</item>

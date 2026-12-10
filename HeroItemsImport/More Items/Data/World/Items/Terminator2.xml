@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Terminator">
+	<actions>
+		<gateOfInfinity cooldown="10"
+				consumedActionPoints="0">
+			<model>
+				<action sound="Actions/GateOfInfinity"/>
+			</model>
+			<endTargets>
+				<target>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="Items/Terminator"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</endTargets>
+		</gateOfInfinity>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="400"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+		<trait name="Relic"/>
+	</traits>
+</item>

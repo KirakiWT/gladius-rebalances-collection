@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<powerOfTheMachineSpirit cooldown="3"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Arkhan"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/DivineGuidance"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit match="Any">
+							<trait name="SuperHeavyVehicle"/>
+							<trait name="Vehicle"/>
+							<trait name="AdeptusMechanicus/CanticlesOfTheOmnissiah"/>
+							<trait name="AdeptusMechanicus/DoctrinaImperatives"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="10" name="Items/Arkhan"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</powerOfTheMachineSpirit>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

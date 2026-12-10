@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<defensiveProtocols cooldown="3"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Bouclier"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ArmourUp"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<noTrait name="Vehicule"/>
+											<noTrait name="Fortification"/>
+											<noTrait name="Flyer"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Items/Bouclier"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</defensiveProtocols>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

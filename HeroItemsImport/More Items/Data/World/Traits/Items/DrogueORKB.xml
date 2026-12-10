@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Debuff" icon="Items/DrogueORK">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<effects>
+				<hitpointsFactorFromMax add="-0.33"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>

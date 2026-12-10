@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<mediPack charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Plante"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ZephyrsGrace"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<land/>
+							<noFeature name="GravityWaves"/>
+							<noFeature name="WireWeed"/>
+							<noFeature name="AdeptusMechanicusCity"/>
+							<noFeature name="AstraMilitarumCity"/>
+							<noFeature name="ChaosSpaceMarinesCity"/>
+							<noFeature name="EldarCity"/>
+							<noFeature name="FermentationPool"/>
+							<noFeature name="ImperialRuin"/>
+							<noFeature name="GroxPasture"/>
+							<noFeature name="JokaeroTraderEncampment"/>
+							<noFeature name="NecronsCity"/>
+							<noFeature name="NecronTomb"/>
+							<noFeature name="OreField"/>
+							<noFeature name="OrksCity"/>
+							<noFeature name="Outpost"/>
+							<noFeature name="PromethiumRelayPipes"/>
+							<noFeature name="RecafLeaf"/>
+							<noFeature name="Ruin"/>
+							<noFeature name="Shard"/>
+							<noFeature name="SistersOfBattleCity"/>
+							<noFeature name="SkullAltar"/>
+							<noFeature name="SpaceMarinesCity"/>
+							<noFeature name="TauCity"/>
+							<noFeature name="TyranidsCity"/>
+							<noFeature name="Nal"/>
+							<noFeature name="Plante"/>
+							<noFeature name="DrugLeaf"/>
+							<noFeature name="FirePool"/>
+							<noFeature name="FoodFungus"/>
+							<noFeature name="Exodite"/>
+							<noFeature name="RedOreField"/>
+							<noFeature name="DrukhariCity"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addFeature name="Plante"/>
+										<addFeature name="Outpost"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</mediPack>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

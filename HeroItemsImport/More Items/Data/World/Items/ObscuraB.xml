@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Obscura">
+	<actions>
+		<ereWeGo charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Injection"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<morale add="6"/>
+										<addTrait name="Items/Obscura" duration="3"/>
+										<addTrait name="Items/AddictionO"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ereWeGo>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+		<trait name="Addiction"/>
+	</traits>
+</item>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" icon="Items/MEN">
+	<onCombatOpponentModifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<noAttacking/>
+						<noTrait name="AndTheyShallKnowNoFear"/>
+						<noTrait name="Fearless"/>
+						<noTrait name="Eldar/KhaineAwakened"/>
+						<noTrait name="Tyranids/SynapseLink"/>
+						<noTrait name="Zealot"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<morale add="-4"/>
+			</effects>
+		</modifier>
+	</onCombatOpponentModifiers>	
+</trait>

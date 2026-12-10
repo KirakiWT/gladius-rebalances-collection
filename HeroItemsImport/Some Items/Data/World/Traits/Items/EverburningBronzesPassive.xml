@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff"
+		icon="Items/EverburningBronzes">
+	<onEnemyKilledSelf>
+		<area affects="Unit">
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<unit>
+							<noTrait name="Items/EverburningBronzesLimitA"/>
+							<noTrait name="Items/EverburningBronzesLimitB"/>
+							<noTrait name="Items/EverburningBronzesLimitC"/>
+							<noTrait name="Items/EverburningBronzesLimitD"/>
+							<noTrait name="Items/EverburningBronzesLimitE"/>
+						</unit>
+					</conditions>
+					<effects>
+						<addTrait duration="1" name="Items/EverburningBronzesLimitA"/>
+						<actionPoints add="1"/>
+						<movement add="1"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</area>
+	</onEnemyKilledSelf>
+</trait>

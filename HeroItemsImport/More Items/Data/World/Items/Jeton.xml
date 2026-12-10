@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<ichorBlood cooldown="5"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Huile"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ChaosEliteDebuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Items/Jeton"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</ichorBlood>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

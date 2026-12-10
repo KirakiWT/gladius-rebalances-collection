@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Rouge">
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeDamage mul="2"/>
+				<meleeAttacks mul="-0.5"/>
+				<rangedDamageReduction add="-0.5"/>				
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

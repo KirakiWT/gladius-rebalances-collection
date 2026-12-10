@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/GWB">
+	<onEnemyKilledSelf>
+		<area affects="Unit">
+			<modifiers>
+				<modifier>
+					<effects>
+						<addTrait name="Items/GWBB"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</area>
+	</onEnemyKilledSelf>
+</trait>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait>
+	<onEnemyKilledSelf>
+		<area affects="Unit">
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<addTrait name="SoifB"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</area>
+	</onEnemyKilledSelf>
+</trait>
+

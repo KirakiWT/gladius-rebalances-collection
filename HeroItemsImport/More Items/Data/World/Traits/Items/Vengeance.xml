@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Items/Vengeance">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent match="Any">
+						<faction name="ChaosSpaceMarines"/>
+						<faction name="SpaceMarines"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<rangedDamage mul="0.5"/>
+				<rangedArmorPenetration add="1"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
+	

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Items/Abysse">
+	<modifiers>
+		<modifier>
+			<effects>
+				<accuracy mul="-0.33"/>
+				<moraleLossFactor add="0.33"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

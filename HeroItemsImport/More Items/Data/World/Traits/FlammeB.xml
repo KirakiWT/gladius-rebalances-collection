@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Weapons/Feu"
+		stacking="1">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<conditions>
+				<unit>
+					<enemy/>
+					<noTrait name="Items/Capesalamandre"/>
+					<noTrait name="Items/MoltenBody"/>
+				</unit>
+			</conditions>
+			<effects>
+				<weaponDamage weapon="FlammeC"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>

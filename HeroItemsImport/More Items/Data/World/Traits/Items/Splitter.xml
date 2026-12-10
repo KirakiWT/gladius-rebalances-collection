@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Items/Splitter">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent match="Any">
+						<type name="AdeptusMechanicus/KnightCrusader"/>
+						<type name="AstraMilitarum/Baneblade"/>
+						<type name="ChaosSpaceMarines/DaemonPrince"/>
+						<type name="ChaosSpaceMarines/ChaosLandRaider"/>
+						<type name="ChaosSpaceMarines/GreaterBrassScorpionOfKhorne"/>
+						<type name="Eldar/AvatarOfKhaine"/>
+						<type name="Eldar/Scorpion"/>
+						<type name="Necrons/Monolith"/>
+						<type name="Necrons/Obelisk"/>
+						<type name="Neutral/LordOfSkulls"/>
+						<type name="Orks/GargantuanSquiggoth"/>
+						<type name="Orks/Gorkanaut"/>
+						<type name="SistersOfBattle/CerastusKnightLancer"/>
+						<type name="SistersOfBattle/SaintCelestine"/>
+						<type name="SpaceMarines/LandRaider"/>
+						<type name="Tau/Stormsurge"/>
+						<type name="Tyranids/Tyrannofex"/>
+						<type name="Tyranids/ScythedHierodule"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<meleeDamage mul="1.5"/>
+				<meleeArmorPenetration add="6"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
+	

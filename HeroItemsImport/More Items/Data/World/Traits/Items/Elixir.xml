@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/Elixir">
+	<modifiers>
+		<modifier>
+			<effects>
+				<damageTaken mul="0.25"/>
+				<moraleMax mul="0.25"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<perTurnModifiers endure="0">
+		<modifier>
+			<effects>
+				<hitpointsFactorFromMax add="0.25"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>

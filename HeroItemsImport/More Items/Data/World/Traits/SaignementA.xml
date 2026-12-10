@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" icon="Items/Bayonette">
+	<onCombatOpponentModifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<noAttacking/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<addTrait name="SaignementB" duration="1"/>
+			</effects>
+		</modifier>
+	</onCombatOpponentModifiers>	
+</trait>

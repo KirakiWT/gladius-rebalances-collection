@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<powerOfTheMachineSpirit cooldown="5"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Huile"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ZephyrsGrace"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit match="Any">
+											<trait name="SuperHeavyVehicle"/>
+											<trait name="Vehicle"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Items/Huile"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>	
+		</powerOfTheMachineSpirit>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<ereWeGo cooldown="10"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Tutélaire"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ChaosBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<conditions>
+						<player>
+							<noFaction name="Necrons"/>
+						</player>
+					</conditions>
+					<conditions>
+						<unit>
+							<noTrait name="Fortification"/>
+							<noTrait name="Vehicle"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="Items/TutélaireB"/>
+										<addTrait name="Psyker"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ereWeGo>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="200"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

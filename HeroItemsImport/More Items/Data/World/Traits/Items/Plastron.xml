@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Plastron">
+	<modifiers>
+		<modifier>
+			<effects>
+				<armor add="3"/>
+				<hitpointsMax mul="0.25"/>
+				<attacks mul="0.25"/>	
+				<movementMax add="1"/>							
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

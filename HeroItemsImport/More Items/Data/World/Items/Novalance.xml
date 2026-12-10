@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<hammerOfWrath cooldown="5"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Novalance"
+				requiredActionPoints="0">
+			<model>
+				sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Items/Novalance"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</hammerOfWrath>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

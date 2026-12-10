@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<ereWeGo cooldown="3"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Bottes"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/CaptureOutpost"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<noTrait name="Vehicule"/>
+											<noTrait name="Fortification"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="Items/Bottes"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ereWeGo>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

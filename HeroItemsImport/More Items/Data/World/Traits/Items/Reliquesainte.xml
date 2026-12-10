@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Reliquesainte">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<effects>
+				<hitpointsFactorFromMax add="0.20"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>
