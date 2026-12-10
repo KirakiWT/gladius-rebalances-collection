@@ -242,7 +242,8 @@
 						<unit>
 							<allied/>
 							<faction name="ChaosDaemons_MT"/>
-							<noTrait name="ChaosDaemons_MT/GreaterDaemon"/>
+							<trait name="ChaosDaemons_MT/Tzeentch"/>
+							<noTrait name="Hero"/>
 						</unit>
 					</conditions>
 					<areas>
