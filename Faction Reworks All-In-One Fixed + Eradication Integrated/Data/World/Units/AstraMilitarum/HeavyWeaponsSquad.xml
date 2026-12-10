@@ -13,13 +13,13 @@
 	</model>
 	<group size="4" rowSize="2" memberDeltaX="90" memberDeltaY="100"/>
 	<weapons>
-		<weapon name="FragMissileLauncher" slotName="FragMissileLauncher" enabled="0">
+		<weapon name="AstraMilitarum/FragMissileLauncherHeavyWeaponsSquad" slotName="FragMissileLauncher" enabled="0">
 			<model>
 				<missileWeapon muzzleBone="Muzzle0"
 						fireInterval="0.83"/>
 			</model>	
 		</weapon>
-		<weapon name="KrakMissileLauncher" slotName="KrakMissileLauncher">
+		<weapon name="AstraMilitarum/KrakMissileLauncherHeavyWeaponsSquad" slotName="KrakMissileLauncher">
 			<model>
 				<missileWeapon muzzleBone="Muzzle0"
 						fireInterval="0.83"/>

@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<upgrade position="2" icon="Weapons/ClusterMines">
+<upgrade position="1" icon="Weapons/ClusterMines">
 	<requiredUpgrades>
 		<upgrade name="SpaceMarines/Vehicles"/>
 		<upgrade name="SpaceMarines/Scout"/>
-		<upgrade name="SpaceMarines/ThunderfireCannon"/>
 	</requiredUpgrades>
 	<strategyModifiers>
 		<modifier>

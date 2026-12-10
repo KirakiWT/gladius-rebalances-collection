@@ -44,11 +44,8 @@
 
 		<produceUnit unit="AstraMilitarum/LemanRussBattleTank"/>
 
-		<produceUnit unit="AstraMilitarum/Deathstrike" requiredUpgrade="AstraMilitarum/Deathstrike"/>
 
-		<produceUnit unit="AstraMilitarum/Thunderbolt" requiredUpgrade="AstraMilitarum/Thunderbolt"/>
 
-		<produceUnit unit="AstraMilitarum/MarauderBomber" requiredUpgrade="AstraMilitarum/MarauderBomber"/>
 
 		<produceUnit unit="AstraMilitarum/Baneblade" requiredUpgrade="AstraMilitarum/Baneblade"/>
 
@@ -60,5 +57,6 @@
 
 
 		
+		<produceUnit unit="AstraMilitarum/RogalDornBattleTank" requiredUpgrade="AstraMilitarum/RogalDornBattleTank"/>
 	</actions>
 </building>

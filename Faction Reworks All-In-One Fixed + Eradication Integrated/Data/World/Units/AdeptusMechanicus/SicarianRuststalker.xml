@@ -28,16 +28,16 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=4+ -->
-				<foodUpkeep base="4"/> <!-- %foodUpkeep base tier=8 factor=1 -->
-				<foodCost base="40.0"/> <!-- %foodCost base tier=8 factor=0.5 -->
+				<foodUpkeep base="5"/>
+				<foodCost base="50"/>
 				<hitpointsMax base="7.5"/> <!-- %hitpointsMax base toughness=3 wounds=2 -->
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="1.5"/>
-				<oreCost base="40.0"/> <!-- %oreCost base tier=8 factor=0.5 -->
+				<oreCost base="50"/>
 				<strengthDamage base="1.5"/> <!-- %strengthDamage base strength=4 -->
 				<moraleMax base="6"/> <!-- %moraleMax base leadership=6 -->
 				<movementMax base="3"/>
-				<productionCost base="48.0"/> <!-- %productionCost base tier=8 factor=1 -->
+				<productionCost base="54"/>
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
 			</effects>
 		</modifier>
@@ -125,5 +125,7 @@
 	
 		<trait name="FeelNoPain"/>
 		<trait name="FuriousCharge"/>
+		<trait name="MoveThroughCover" requiredUpgrade="AdeptusMechanicus/SicarianRuststalkerPrecision"/>
+		<trait name="AdeptusMechanicus/SicarianRuststalkerPrecision" requiredUpgrade="AdeptusMechanicus/SicarianRuststalkerPrecision"/>
 	</traits>
 </unit>

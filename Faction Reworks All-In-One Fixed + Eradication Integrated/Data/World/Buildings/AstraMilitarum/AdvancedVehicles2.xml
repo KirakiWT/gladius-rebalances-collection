@@ -12,17 +12,11 @@
 		</modifier>
 		<modifier>
 			<effects>
-
-				<food add="2"/>
-
-				<ore add="2"/>
-
-				<energy add="2"/>
-
-				<influence add="2"/>
-
 				<production add="12"/>
-
+				<food add="2"/>
+				<loyalty add="2"/>
+				<ore add="2"/>
+				<influence add="2"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -42,18 +36,17 @@
 	</strategyModifiers>
 	<actions>
 
-		<produceUnit unit="AstraMilitarum/TankCommander"/>
 
 		<produceUnit unit="AstraMilitarum/Basilisk"/>
 
-		<produceUnit unit="AstraMilitarum/Bullgryn" requiredUpgrade="AstraMilitarum/Bullgryn"/>
 
 		<produceUnit unit="AstraMilitarum/Valkyrie" requiredUpgrade="AstraMilitarum/Valkyrie"/>
 
-		<produceUnit unit="AstraMilitarum/RogalDornBattleTank" requiredUpgrade="AstraMilitarum/RogalDornBattleTank"/>
-
-		<produceUnit unit="AstraMilitarum/Baneblade" requiredUpgrade="AstraMilitarum/Baneblade"/>
 
 
+
+		<produceUnit unit="AstraMilitarum/Deathstrike" requiredUpgrade="AstraMilitarum/Deathstrike"/>
+		<produceUnit unit="AstraMilitarum/Thunderbolt" requiredUpgrade="AstraMilitarum/Thunderbolt"/>
+		<produceUnit unit="AstraMilitarum/MarauderBomber" requiredUpgrade="AstraMilitarum/MarauderBomber"/>
 	</actions>
 </building>

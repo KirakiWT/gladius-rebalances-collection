@@ -12,7 +12,7 @@
 				walker="1"/>
 	</model>
 	<weapons>
-		<weapon name="PowerSword" slotName="PowerSword">
+		<weapon name="SpaceMarines/PowerSwordCaptain" slotName="PowerSword">
 			<model>
 				<powerWeapon effectBoundingVolume="Blade"
 						mesh="Weapons/SpaceMarines/RelicBlade"
@@ -38,7 +38,7 @@
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=2+ -->
 				<hitpointsMax base="18.0"/> <!-- %hitpointsMax base toughness=4 wounds=3 -->
-				<influenceCost base="80.0"/> <!-- %influenceCost base tier=6 factor=2 -->
+				<influenceCost base="120"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="12"/> <!-- %meleeAccuracy base weaponSkill=6 -->
@@ -47,12 +47,12 @@
 				<!-- <meleeInitiative base="5"/> -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
 				<movementMax base="3"/>
-				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<productionCost base="42"/>
 				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
-				<energyUpkeep base="1.0"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
-				<energyCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
-				<requisitionsUpkeep base="1.0"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
-				<requisitionsCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
+				<energyUpkeep base="1.5"/>
+				<energyCost base="30"/>
+				<requisitionsUpkeep base="1.5"/>
+				<requisitionsCost base="30"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -164,7 +164,7 @@
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit" radius="1">
+						<area affects="Tile" radius="3">
 							<modifiers>
 								<modifier>
 
@@ -185,6 +185,9 @@
 
 
 		<orbitalStrike cooldown="5"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
 				elite="1"
 				levelUpPriority="1"
 				rank="-1"

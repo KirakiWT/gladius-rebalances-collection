@@ -338,7 +338,7 @@
 	<entry name="ChaosSpaceMarines/RiteOfPestilenceFlavor" value="A Rite of Pestilence doesn’t explicitly sacrifice to Nurgle—it merely invites his blessing upon your people. Given the virulence of Nurgle’s diseases—the Rot, the Chortling Murrain, the Oozing Pox—many will die of these blessings, in his name. Many others will live with them and burgeon with plague-ridden fecundity."/>
 
 	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasure" value="Rite of Unholy Pleasure"/>
-	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasureDescription" value="Sacrifices population to Slaanesh to increase Influence output by 33% and City Growth by 33%."/>
+	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasureDescription" value="Sacrifices population to Slaanesh to increase Influence output and loyalty."/>
 	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasureFlavor" value="Stop your ears with wax, bind your mouth, stitch up your eyes, and tie yourself down. Only then invoke Slaanesh, so that you may not succumb utterly to the Pleasure God’s irresistible desires."/>
 
 	<entry name="ChaosSpaceMarines/RiteOfChange" value="Rite of Change"/>
@@ -804,7 +804,7 @@
 
 
 	<entry name="SpaceMarines/LastStandDoctrine" value="Advanced Doctrine: Last Stand"/>
-	<entry name="SpaceMarines/LastStandDoctrineDescription" value="Advanced Doctrine: Whenever a Space Marine unit is destroyed, all nearby Space Marine units gain +1 Ranged Accuracy, +10% Melee Attacks, and 5% Damage Reduction"/>
+	<entry name="SpaceMarines/LastStandDoctrineDescription" value="When a Space Marine unit falls, nearby Space Marines gain +1 melee and ranged accuracy, +1 armour, and +10% damage."/>
 	<entry name="SpaceMarines/LastStandDoctrineFlavor" value="Even in death, we serve. Let the blood of our fallen brothers fuel the fires of vengeance, and may their sacrifice echo through the warp itself. For every battle-brother that falls, ten heretics shall follow. This we swear by the Emperor's holy name."/>
 
 	<entry name="SpaceMarines/FortressOfWill" value="Fortress of Will"/>
@@ -890,4 +890,5 @@
 	<entry name="ChaosSpaceMarines/BindHorrorDescription" value="Takes control of a neutral Pink or Blue Horror."/>
 	<entry name="ChaosSpaceMarines/BindHorrorFlavor" value="The Master of Possession binds the warp-spawn to his will."/>
 	<entry name="ChaosSpaceMarines/MalevolentLocusDescription" value="Damages all enemy units within range each turn."/>
+	<entry name="ObjurationMechanicumDescription" value="Curses an enemy unit so its ranged attacks also damage itself."/>
 </language>

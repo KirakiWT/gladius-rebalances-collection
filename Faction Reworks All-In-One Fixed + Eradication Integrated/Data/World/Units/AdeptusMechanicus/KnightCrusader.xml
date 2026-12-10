@@ -12,12 +12,12 @@
 				walker="1"/>
 	</model>
 	<weapons>
-		<weapon name="AvengerGatlingCannon">
+		<weapon name="AdeptusMechanicus/AvengerGatlingCannonKnightCrusader">
 			<model>
 				<projectileWeapon muzzleBone="GatlingMuzzle"/>
 			</model>
 		</weapon>
-		<weapon name="RapidFireBattleCannon">
+		<weapon name="AdeptusMechanicus/RapidFireBattleCannonKnightCrusader">
 			<model>
 				<projectileWeapon muzzleBone="CannonMuzzle" fireInterval="0.73"/>
 			</model>
@@ -43,7 +43,7 @@
 						effectFaceWeight="0"/>
 			</model>
 		</weapon>
-		<weapon name="Stomp" slotName="Stomp" enabled="0"/>
+		<weapon name="AdeptusMechanicus/StompKnightCrusader" slotName="Stomp" enabled="0"/>
 	</weapons>
 	<modifiers>
 		<modifier visible="0">
@@ -199,7 +199,6 @@
 
 		<trait name="AdeptusMechanicus/IonShield"/>
 		<trait name="MoveThroughCover"/>
-		<trait name="Smash"/>
 		<trait name="Strikedown"/>
 		<trait name="SuperHeavy"/>
 		<trait name="Vehicle"/>

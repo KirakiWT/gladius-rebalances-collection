@@ -3,24 +3,18 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<productionCost base="48"/>
-				<oreCost base="80"/>
+				<productionCost base="36"/>
+				<oreCost base="50"/>
 				<populationRequired base="2"/>
 				<slotsRequired base="2"/>
-				<energyUpkeep add="4"/>
+				<energyUpkeep add="2"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
-
-				<food add="4"/>
-
-				<ore add="2"/>
-
-				<influence add="2"/>
-
 				<production add="12"/>
-				
+				<food add="4"/>
+				<influence add="4"/>
 			</effects>
 		</modifier>
 	</modifiers>

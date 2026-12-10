@@ -16,14 +16,9 @@
 				<influence mul="0.33"/>
 			</effects>
 		</modifier>
-			<modifier>
-			<conditions>
-				<building match="Any">
-					<type name="ChaosSpaceMarines/Headquarters"/>
-				</building>
-			</conditions>
+		<modifier>
 			<effects>
-				<growth mul="0.33"/>
+				<loyalty mul="0.33"/>
 			</effects>
 		</modifier>
 	</modifiers>

@@ -37,7 +37,6 @@
 			<effects>				
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<energyUpkeep base="1.5"/> <!-- %energyUpkeep base tier=6 factor=1 -->
-				<energyUpkeep base="1.5"/> <!-- %energyUpkeep base tier=6 factor=1 -->
 				<energyCost base="30.0"/> <!-- %energyCost base tier=6 factor=0.5 -->
 				<hitpointsMax base="18.0"/> <!-- %hitpointsMax base toughness=4 wounds=3 -->
 				<influenceCost base="120.0"/> <!-- %influenceCost base tier=6 factor=2 -->
@@ -52,6 +51,7 @@
 				<productionCost base="42.0"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
 				<requisitionsCost base="30.0"/> <!-- %requisitionsCost base tier=6 factor=0.5 -->
+				<requisitionsUpkeep base="1.5"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -121,7 +121,7 @@
 				</selfTarget>
 			</beginTargets>
 		</armoriumCherub> -->
-		<objurationMechanicum cooldown="2"
+		<objurationMechanicum cooldown="3"
 				levelUpPriority="0.1"
 				rank="-1"
 				rankMax="2">
@@ -140,23 +140,8 @@
 						<area affects="Unit">
 							<modifiers>
 								<modifier>
-									<conditions>
-										<unit match="Any">
-											<trait name="Fortification"/>
-											<trait name="Vehicle"/>
-										</unit>
-									</conditions>
 									<effects>
-										<hitpoints add="-6" addMax="-18"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait duration="3" name="GetsHot"/>
+										<addTrait duration="3" name="SpaceMarines/ObjurationMechanicum"/>
 									</effects>
 								</modifier>
 							</modifiers>

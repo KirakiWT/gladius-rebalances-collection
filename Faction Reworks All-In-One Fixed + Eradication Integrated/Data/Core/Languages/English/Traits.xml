@@ -1353,11 +1353,11 @@
 	<entry name="SpaceMarines/FortressOfWillFlavor" value="Let the heretic's blade break upon the aegis of our faith! Let the xenos' claws find no purchase in our resolve! We are the Emperor's chosen, and His will is our armor!"/>
 
 	<entry name="SpaceMarines/LastStand" value="Advanced Doctrine: Last Stand Active!"/>
-	<entry name="SpaceMarines/LastStandDescription" value="When a Space Marine unit is destroyed, nearby Space Marines attack more effectively and take less damage."/>
+	<entry name="SpaceMarines/LastStandDescription" value="When a Space Marine unit falls, nearby Space Marines gain +1 melee and ranged accuracy, +1 armour, and +10% damage."/>
 	<entry name="SpaceMarines/LastStandFlavor" value="Even in death, we serve. Let the blood of our fallen brothers fuel the fires of vengeance, and may their sacrifice echo through the warp itself. For every battle-brother that falls, ten heretics shall follow. This we swear by the Emperor's holy name."/>
 
 	<entry name="SpaceMarines/LastStandDoctrine" value="Advanced Doctrine: Last Stand"/>
-	<entry name="SpaceMarines/LastStandDoctrineDescription" value="Advanced Doctrine: Whenever a Space Marine unit is destroyed, all nearby Space Marine units gain +1 Ranged Accuracy, +10% Melee Attacks, and 5% Damage Reduction"/>
+	<entry name="SpaceMarines/LastStandDoctrineDescription" value="When a Space Marine unit falls, nearby Space Marines gain +1 melee and ranged accuracy, +1 armour, and +10% damage."/>
 	<entry name="SpaceMarines/LastStandDoctrineFlavor" value="Even in death, we serve. Let the blood of our fallen brothers fuel the fires of vengeance, and may their sacrifice echo through the warp itself. For every battle-brother that falls, ten heretics shall follow. This we swear by the Emperor's holy name."/>
 
 	<entry name="SpaceMarines/SuppressiveBombardment" value="Suppressive Bombardment"/>
@@ -1498,4 +1498,14 @@
 	<entry name="Neutral/ContemptForSorcery" value="Contempt for Sorcery"/>
 	<entry name="Neutral/ContemptForSorceryDescription" value="Reduces witchfire damage."/>
 	<entry name="Neutral/ContemptForSorceryFlavor" value="Khorne scorns sorcery."/>
+	<entry name="AstraMilitarum/PowerfulPowerPacks" value="High-Power Cells"/>
+	<entry name="AstraMilitarum/PowerfulPowerPacksDescription" value="Increases the armour penetration of the supported las weapons by 1."/>
+	<entry name="AstraMilitarum/PowerfulPowerPacksFlavor" value="High-capacity cells deliver a more intense beam."/>
+	<entry name="SpaceMarines/ObjurationMechanicumDescription" value="Curses an enemy unit so its ranged attacks also damage itself."/>
+	<entry name="SpaceMarines/ObjurationMechanicum" value="Objuration Mechanicum"/>
+	<entry name="SpaceMarines/ObjurationMechanicumFlavor" value="The Librarian turns the enemy’s weapons against their bearer."/>
+	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecision" value="Transonic Precision"/>
+	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionDescription" value="Grants Sicarian Ruststalkers Move Through Cover and +1 melee armour penetration."/>
+	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionFlavor" value="Sicarian assassins tune their transonic blades to cut through reinforced armour."/>
+	<entry name="LastStandDescription" value="Increases melee and ranged accuracy, armour, and damage."/>
 </language>

@@ -48,9 +48,9 @@
 				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
 				<energyCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=0.5 -->
-				<energyUpkeep base="1.0"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
+				<energyUpkeep base="0.75"/>
 				<requisitionsCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=0.5 -->
-				<requisitionsUpkeep base="1.0"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
+				<requisitionsUpkeep base="0.75"/>
 			</effects>
 		</modifier>
 	</modifiers>

@@ -35,7 +35,7 @@
 	</strategyModifiers>
 	<actions>
 	
-		<produceUnit unit="SpaceMarines/Predator"/>
+		<produceUnit unit="SpaceMarines/Predator" requiredUpgrade="SpaceMarines/Predator"/>
 
 		<produceUnit unit="SpaceMarines/RedemptorDreadnought" requiredUpgrade="SpaceMarines/RedemptorDreadnought"/>
 
@@ -45,5 +45,6 @@
 
 
 
+		<produceUnit unit="SpaceMarines/Vindicator"/>
 	</actions>
 </building>

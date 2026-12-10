@@ -16,7 +16,11 @@
 
 		<modifier>
 			<conditions>
-			<weapon>
+				<unit>
+					<allied/>
+					<faction name="SpaceMarines"/>
+				</unit>
+				<weapon>
 					<trait name="Melee"/>
 				</weapon>
 			</conditions>

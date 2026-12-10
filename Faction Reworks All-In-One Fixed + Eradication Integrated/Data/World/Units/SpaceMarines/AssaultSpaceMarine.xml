@@ -49,12 +49,12 @@
 				<!-- <meleeInitiative base="4"/> -->
 				<moraleMax base="8"/> <!-- %moraleMax base leadership=7 -->
 				<movementMax base="3"/>
-				<productionCost base="39.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<productionCost base="36"/>
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
-				<requisitionsUpkeep base="1.25"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
-				<requisitionsCost base="25.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
-				<energyUpkeep base="1.25"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
-				<energyCost base="25.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
+				<requisitionsUpkeep base="1.5"/>
+				<requisitionsCost base="30"/>
+				<energyUpkeep base="1.5"/>
+				<energyCost base="30"/>
 			</effects>
 		</modifier>
 	</modifiers>

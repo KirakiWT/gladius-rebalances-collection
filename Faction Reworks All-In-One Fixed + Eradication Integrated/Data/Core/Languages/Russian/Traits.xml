@@ -840,10 +840,10 @@
 	<entry name="SpaceMarines/FortressOfWillDescription" value="На 2 хода повышает броню всех союзных подразделений в радиусе 2 клеток."/>
 	<entry name="SpaceMarines/FortressOfWillFlavor" value="Пусть клинок еретика сломается о щит нашей веры! Пусть когти ксеноса не найдут опоры в нашей решимости! Мы — избранные Императора, и Его воля — наша броня!"/>
 	<entry name="SpaceMarines/LastStand" value="Продвинутая доктрина: последний рубеж активен!"/>
-	<entry name="SpaceMarines/LastStandDescription" value="Когда отряд космодесантников уничтожен, ближайшие отряды Космодесанта усиливают атаки и лучше держат удар."/>
+	<entry name="SpaceMarines/LastStandDescription" value="При гибели отряда Космодесанта ближайшие космодесантники получают +1 к ближней и дальней точности, +1 к броне и +10% к урону."/>
 	<entry name="SpaceMarines/LastStandFlavor" value="Даже в смерти мы служим. Пусть кровь павших братьев питает огонь возмездия, а их жертва эхом прокатится по самому Варпу. За каждого павшего боевого брата последуют десять еретиков. Клянёмся в этом святым именем Императора."/>
 	<entry name="SpaceMarines/LastStandDoctrine" value="Продвинутая доктрина: последний рубеж"/>
-	<entry name="SpaceMarines/LastStandDoctrineDescription" value="Продвинутая доктрина: когда подразделение Космодесанта уничтожено, все ближайшие подразделения Космодесанта получают +1 к дистанционной точности, +10% к числу атак в ближнем бою и 5% снижения урона."/>
+	<entry name="SpaceMarines/LastStandDoctrineDescription" value="При гибели отряда Космодесанта ближайшие космодесантники получают +1 к ближней и дальней точности, +1 к броне и +10% к урону."/>
 	<entry name="SpaceMarines/LastStandDoctrineFlavor" value="Даже в смерти мы служим. Пусть кровь павших братьев питает огонь возмездия, а их жертва эхом прокатится по самому Варпу. За каждого павшего боевого брата последуют десять еретиков. Клянёмся в этом святым именем Императора."/>
 	<entry name="SpaceMarines/SuppressiveBombardment" value="Подавляющая бомбардировка"/>
 	<entry name="SpaceMarines/SuppressiveBombardmentDescription" value="Если рядом находится другой Whirlwind, повышает урон и дальность Whirlwind. Атаки также подавляют вражескую пехоту, когда рядом есть другой Whirlwind."/>
@@ -943,4 +943,14 @@
 	<entry name="Neutral/ContemptForSorcery" value="Презрение к колдовству"/>
 	<entry name="Neutral/ContemptForSorceryDescription" value="Снижает урон от колдовства."/>
 	<entry name="Neutral/ContemptForSorceryFlavor" value="Кхорн презирает колдовство."/>
+	<entry name="AstraMilitarum/PowerfulPowerPacks" value="Мощные энергоячейки"/>
+	<entry name="AstraMilitarum/PowerfulPowerPacksDescription" value="Повышает на 1 бронебойность лаз-оружия указанных подразделений."/>
+	<entry name="AstraMilitarum/PowerfulPowerPacksFlavor" value="Энергоячейки повышенной ёмкости усиливают лазерный луч."/>
+	<entry name="SpaceMarines/ObjurationMechanicumDescription" value="Проклинает вражеский отряд: его дистанционные атаки наносят урон и ему самому."/>
+	<entry name="SpaceMarines/ObjurationMechanicum" value="Проклятие Механикум"/>
+	<entry name="SpaceMarines/ObjurationMechanicumFlavor" value="Библиарий обращает вражеское оружие против его владельца."/>
+	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecision" value="Трансзвуковая точность"/>
+	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionDescription" value="Даёт сикарийским ловцам проход сквозь укрытия и +1 к бронебойности в ближнем бою."/>
+	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionFlavor" value="Сикарийские убийцы настраивают трансзвуковые клинки на пробитие усиленной брони."/>
+	<entry name="LastStandDescription" value="Повышает ближнюю и дальнюю точность, броню и урон."/>
 </language>

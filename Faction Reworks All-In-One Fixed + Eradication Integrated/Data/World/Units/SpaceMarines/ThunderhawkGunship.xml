@@ -20,32 +20,32 @@
 				<projectileWeapon muzzleBone="CannonMuzzle" fireDelay="1.1" fireInterval="10"/>
 			</model>					
 		</weapon>
-		<weapon name="TwinLinkedHeavyBolter">
+		<weapon name="SpaceMarines/TwinLinkedHeavyBolterThunderhawk">
 			<model>
 				<projectileWeapon muzzleBone="Bolter_Front_L_Muzzle" muzzleCount="2"/>
 			</model>		
 		</weapon>
-		<weapon name="TwinLinkedHeavyBolter">
+		<weapon name="SpaceMarines/TwinLinkedHeavyBolterThunderhawk">
 			<model>
 				<projectileWeapon muzzleBone="Bolter_Front_R_Muzzle" muzzleCount="2"/>
 			</model>		
 		</weapon>
-		<weapon name="TwinLinkedHeavyBolter">
+		<weapon name="SpaceMarines/TwinLinkedHeavyBolterThunderhawk">
 			<model>
 				<projectileWeapon muzzleBone="Bolter_Wing_L_Muzzle" muzzleCount="2"/>
 			</model>		
 		</weapon>
-		<weapon name="TwinLinkedHeavyBolter">
+		<weapon name="SpaceMarines/TwinLinkedHeavyBolterThunderhawk">
 			<model>
 				<projectileWeapon muzzleBone="Bolter_Wing_R_Muzzle" muzzleCount="2"/>
 			</model>		
 		</weapon>
-		<weapon name="Lascannon" count="2">
+		<weapon name="SpaceMarines/LascannonThunderhawk" count="2">
 			<model>
 				<beamWeapon muzzleBone="LasMuzzle" muzzleCount="2" fireDelay="0.7" cycleMuzzles="0"/>
 			</model>
 		</weapon>
-		<weapon name="HellstrikeMissile" count="6" slotName="HellstrikeMissile" enabled="0">
+		<weapon name="SpaceMarines/HellstrikeMissileThunderhawk" count="6" slotName="HellstrikeMissile" enabled="0">
 			<model>
 				<missileWeapon muzzleBone="MissileMuzzle" muzzleCount="6" fireInterval="1.33"/> 
 			</model>
@@ -56,15 +56,15 @@
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=12/12/10 -->
 				<cargoSlots base="9"/> <!-- %cargoSlots base capacity=30 -->
-				<energyUpkeep base="12.0"/> <!-- %energyUpkeep base tier=13 factor=1 -->
-				<requisitionsUpkeep base="12.0"/> <!-- %energyUpkeep base tier=13 factor=1 -->
-				<energyCost base="240.0"/> <!-- %energyCost base tier=13 factor=0.5 -->
-				<hitpointsMax base="80.0"/> <!-- %hitpointsMax base armor=12/12/10 wounds=9 -->
+				<energyUpkeep base="8"/>
+				<requisitionsUpkeep base="8"/>
+				<energyCost base="160"/>
+				<hitpointsMax base="40.0"/>
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
 				<movementMax base="6"/>
-				<productionCost base="78.0"/> <!-- %productionCost base tier=13 factor=1 -->
+				<productionCost base="84"/>
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
-				<requisitionsCost base="240.0"/> <!-- %requisitionsCost base tier=13 factor=0.5 -->
+				<requisitionsCost base="160"/>
 			</effects>
 		</modifier>
 	</modifiers>

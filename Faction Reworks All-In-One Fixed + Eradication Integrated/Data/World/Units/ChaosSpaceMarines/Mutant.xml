@@ -30,13 +30,13 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="8"/>
-				<hitpointsMax base="9.0"/>
+				<armor base="9"/>
+				<hitpointsMax base="10"/>
 				<meleeAccuracy set="10"/>
 				<meleeArmorPenetration set="7.0"/>
 				<meleeAttacks set="1"/>
 				<meleeDamage set="5"/>
-				<moraleMax set="8"/>
+				<moraleMax base="10"/>
 				<movementMax set="3"/>
 				<productionCost base="54"/>
 				<foodCost base="40"/>
@@ -120,5 +120,42 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
+		<boonOfMutation cooldown="4"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				name="ChaosSpaceMarines/BoonOfMutation">
+
+
+			<model>
+				<action sound="Actions/ChaosBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit>
+							<allied/>
+							<trait name="ChaosSpaceMarines/ChampionOfChaos"/>
+							<missingBoonOfChaos/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addRandomBoonOfChaos/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</boonOfMutation>
 	</actions>
+	<traits>
+		<trait name="ChaosSpaceMarines/ChampionOfChaos"/>
+		<trait name="ChaosSpaceMarines/GiftOfMutation" requiredUpgrade="ChaosSpaceMarines/GiftOfMutation"/>
+	</traits>
 </unit>

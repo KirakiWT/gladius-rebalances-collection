@@ -12,15 +12,9 @@
 		</modifier>
 		<modifier>
 			<effects>
-
+				<production add="6"/>
 				<food add="2"/>
-
-				<ore add="2"/>
-
-				<influence add="2"/>
-
-				<production add="8"/>
-
+				<loyalty add="2"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -57,5 +51,6 @@
 		
 
 
+		<produceUnit unit="AstraMilitarum/Bullgryn" requiredUpgrade="AstraMilitarum/Bullgryn"/>
 	</actions>
 </building>

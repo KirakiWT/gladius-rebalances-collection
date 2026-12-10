@@ -432,7 +432,7 @@
 	<entry name="ChaosSpaceMarines/RiteOfPestilenceDescription" value="Приносит население в жертву Нурглу: производство пищи повышается на 33%, а скорость производства в Культе и Генолабораториях абоминаторов (пехота) — на 33%."/>
 	<entry name="ChaosSpaceMarines/RiteOfPestilenceFlavor" value="Обряд Мора не приносит явных жертв Нурглу—он просто притягивает его благословение на ваш народ. Принимая во внимание вирулентность болезней Нургла—Гниль, Хихикающая чума, Сочащаяся оспа—многие умрут от этих благословений, во имя него. Многие другие будут жить с ними и расти с чумной плодовитостью."/>
 	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasure" value="Обряд Нечестивого Удовольствия"/>
-	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasureDescription" value="Приносит население в жертву Слаанешу: производство влияния и рост города повышаются на 33%."/>
+	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasureDescription" value="Приносит население в жертву Слаанешу, повышая выработку влияния и лояльность."/>
 	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasureFlavor" value="Залей уши воском, зашей рот, зажмурь глаза и свяжи своё тело. Только тогда призывай Слаанеша, чтобы ты не смог полностью поддаться неотразимым желаниям Бога Удовольствий."/>
 	<entry name="ChaosSpaceMarines/RiteOfChange" value="Обряд перемен"/>
 	<entry name="ChaosSpaceMarines/RiteOfChangeDescription" value="Пожертвуйте население Тзинчу, чтобы увеличить производство продукции Варп-кузни и исследований Архива Путей в городе."/>
@@ -1014,7 +1014,7 @@
 	<entry name="SpaceMarines/OrbitalRelay2Description" value="Дополнительно снижает стоимость орбитального развёртывания ещё на 25%."/>
 	<entry name="SpaceMarines/OrbitalRelay2Flavor" value="Уточнённые траектории десантных капсул и оптимизированные циклы запуска снижают расход топлива и время подготовки. Когда каждый болт и каждый энергоблок лазгана приходится доставлять с орбиты, эффективность становится спасением."/>
 	<entry name="SpaceMarines/LastStandDoctrine" value="Продвинутая доктрина: последний рубеж"/>
-	<entry name="SpaceMarines/LastStandDoctrineDescription" value="Продвинутая доктрина: когда подразделение Космодесанта уничтожено, все ближайшие подразделения Космодесанта получают +1 к дистанционной точности, +10% к числу атак в ближнем бою и 5% снижения урона."/>
+	<entry name="SpaceMarines/LastStandDoctrineDescription" value="При гибели отряда Космодесанта ближайшие космодесантники получают +1 к ближней и дальней точности, +1 к броне и +10% к урону."/>
 	<entry name="SpaceMarines/LastStandDoctrineFlavor" value="Даже в смерти мы служим. Пусть кровь павших братьев питает огонь возмездия, а их жертва эхом прокатится по самому Варпу. За каждого павшего боевого брата последуют десять еретиков. Клянёмся в этом святым именем Императора."/>
 	<entry name="SpaceMarines/DozerBlade" value="&lt;string name='Traits/DozerBlade'/&gt;"/>
 	<entry name="SpaceMarines/DozerBladeDescription" value="Снижает штраф к передвижению «Охотников», «Хищников», «Секачей» и «Вихрей» в лесах и имперских руинах. Также даёт «Воздаятелям» осадные щиты."/>
@@ -1056,4 +1056,10 @@
 	<entry name="ChaosSpaceMarines/MutantDescription" value="Открывает производство мутантов в Культе Хаоса."/>
 	<entry name="ChaosSpaceMarines/MutantFlavor" value="Прикосновение Хаоса меняет и плоть, и веру."/>
 	<entry name="SistersOfBattle/RetributorDescription" value="Открывает производство обычных Воздаятельниц и Воздаятельниц с тяжёлыми болтерами в Боевой часовне."/>
+	<entry name="AstraMilitarum/PowerfulPowerPacks" value="Мощные энергоячейки"/>
+	<entry name="AstraMilitarum/PowerfulPowerPacksDescription" value="Даёт +1 к бронебойности лазружий гвардейцев и отпрысков Темпестус, лазпистолетов псайкеров, батарей лазружий и мультилазеров Химер, мультилазеров Валькирий и Часовых, сдвоенных лазпушек авиации и лазпушек танков Леман Русс."/>
+	<entry name="AstraMilitarum/PowerfulPowerPacksFlavor" value="Энергоячейки повышенной ёмкости усиливают лазерный луч."/>
+	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecision" value="Трансзвуковая точность"/>
+	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionDescription" value="Даёт сикарийским ловцам проход сквозь укрытия и +1 к бронебойности в ближнем бою."/>
+	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionFlavor" value="Сикарийские убийцы настраивают трансзвуковые клинки на пробитие усиленной брони."/>
 </language>

@@ -3,7 +3,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<productionCost base="54"/>
+				<productionCost base="60"/>
 				<oreCost base="90"/>
 				<populationRequired base="3"/>
 				<slotsRequired base="3"/>
@@ -12,11 +12,8 @@
 		</modifier>
 		<modifier>
 			<effects>
-
-				<energy add="18"/>
-
 				<production add="12"/>
-
+				<energy add="14"/>
 			</effects>
 		</modifier>
 	</modifiers>

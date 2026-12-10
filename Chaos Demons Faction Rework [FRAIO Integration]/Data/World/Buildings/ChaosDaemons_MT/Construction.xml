@@ -58,7 +58,7 @@
 		<constructBuilding building="ChaosDaemons_MT/Energy"/>
 		<constructBuilding building="ChaosDaemons_MT/Research"/>
 		<constructBuilding building="ChaosDaemons_MT/Influence"/>
-		<constructBuilding building="ChaosDaemons_MT/Loyalty"/>
+		<constructBuilding building="ChaosDaemons_MT/Loyalty" requiredUpgrade="ChaosDaemons_MT/Loyalty"/>
 		<constructBuilding building="ChaosDaemons_MT/Housing"/>
 		<constructBuilding building="ChaosDaemons_MT/Cult"/>
 		<constructBuilding building="ChaosDaemons_MT/Khorne" requiredUpgrade="ChaosDaemons_MT/Khorne"/>

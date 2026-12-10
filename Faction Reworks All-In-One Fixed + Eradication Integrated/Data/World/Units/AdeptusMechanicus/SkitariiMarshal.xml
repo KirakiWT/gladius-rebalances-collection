@@ -101,6 +101,7 @@
 			</model>				
 		</throwGrenade>
 		<genericUnitAbility name="AdeptusMechanicus/GiftOfTheOmnissiah"
+				icon="Actions/AdeptusMechanicus/BenedictionOfOmniscience1"
 				passive="1" rank="-1" rankMax="2" levelUpPriority="0.1">
 			<beginTargets>
 				<selfTarget>
@@ -159,6 +160,7 @@
 		</cyborkImplants>
 
 		<genericUnitAbility name="AdeptusMechanicus/ServoSkullUplink"
+				icon="Actions/AdeptusMechanicus/GalvanicAegis"
 				passive="1" 
 				rank="-1" 
 				rankMax="2">
