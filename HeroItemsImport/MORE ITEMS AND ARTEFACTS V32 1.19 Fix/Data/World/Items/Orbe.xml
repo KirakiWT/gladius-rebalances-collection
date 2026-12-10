@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<necrodermisRepair charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Orbe"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<damaged/>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="0.15"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<player>
+											<faction name="Necrons"/>
+										</player>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="0.15"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>	
+		</necrodermisRepair>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>
