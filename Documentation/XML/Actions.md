@@ -2,7 +2,7 @@
 
 Tags select registered action implementations. Actions can be standalone blueprints or children of `actions`. Common Action/UnitAction fields are omitted. See the [guide](../ENGINE.md) for action wiring.
 
-Each group lists tags with the same fields. `—` = no extra fields. `*` = developer reference lists no shipped example. Documented tags can be used without a shipped example. For details, see the official reference. Types: `bool`, `str`, `int`, `num`, `xml` (structured child).
+Grouped by context and extra fields. `—` = none. `*` = official reference lists no shipped example; this does not limit documented use. Types: `bool`, `str`, `int`, `num`, `xml` (structured child). Full details: official reference.
 
 `beginOnDisappear:bool`
 
