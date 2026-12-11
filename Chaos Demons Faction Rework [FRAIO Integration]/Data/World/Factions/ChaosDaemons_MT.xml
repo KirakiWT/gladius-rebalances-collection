@@ -56,11 +56,14 @@
 						<unit>
 							<affiliate/>
 							<noType name="ChaosDaemons_MT/Belakor"/>
-							<faction name="ChaosDaemons_MT"/>
 							<noTrait name="ChaosDaemons_MT/GreaterDaemon"/>
 							<noTrait name="ChaosDaemons_MT/Nurgle"/>
 							<noTrait name="Fortification"/>
 							<trait name="ChaosDaemons_MT/Undivided"/>
+						</unit>
+						<unit match="Any">
+							<faction name="ChaosDaemons_MT"/>
+							<type name="ChaosSpaceMarines/ChaosCultist"/>
 						</unit>
 					</conditions>
 					<areas>
@@ -89,11 +92,14 @@
 						<unit>
 							<affiliate/>
 							<noType name="ChaosDaemons_MT/Belakor"/>
-							<faction name="ChaosDaemons_MT"/>
 							<noTrait name="ChaosDaemons_MT/GreaterDaemon"/>
 							<noTrait name="ChaosDaemons_MT/Khorne"/>
 							<noTrait name="Fortification"/>
 							<trait name="ChaosDaemons_MT/Undivided"/>
+						</unit>
+						<unit match="Any">
+							<faction name="ChaosDaemons_MT"/>
+							<type name="ChaosSpaceMarines/ChaosCultist"/>
 						</unit>
 					</conditions>
 					<areas>
@@ -121,11 +127,14 @@
 						<unit>
 							<affiliate/>
 							<noType name="ChaosDaemons_MT/Belakor"/>
-							<faction name="ChaosDaemons_MT"/>
 							<noTrait name="ChaosDaemons_MT/GreaterDaemon"/>
 							<noTrait name="ChaosDaemons_MT/Slaanesh"/>
 							<noTrait name="Fortification"/>
 							<trait name="ChaosDaemons_MT/Undivided"/>
+						</unit>
+						<unit match="Any">
+							<faction name="ChaosDaemons_MT"/>
+							<type name="ChaosSpaceMarines/ChaosCultist"/>
 						</unit>
 					</conditions>
 					<areas>
@@ -154,11 +163,14 @@
 						<unit>
 							<affiliate/>
 							<noType name="ChaosDaemons_MT/Belakor"/>
-							<faction name="ChaosDaemons_MT"/>
 							<noTrait name="ChaosDaemons_MT/GreaterDaemon"/>
 							<noTrait name="ChaosDaemons_MT/Tzeentch"/>
 							<noTrait name="Fortification"/>
 							<trait name="ChaosDaemons_MT/Undivided"/>
+						</unit>
+						<unit match="Any">
+							<faction name="ChaosDaemons_MT"/>
+							<type name="ChaosSpaceMarines/ChaosCultist"/>
 						</unit>
 					</conditions>
 					<areas>
@@ -630,6 +642,16 @@
 					<areas>
 						<area affects="Unit">
 							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<type name="ChaosSpaceMarines/ChaosCultist"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="ChaosDaemons_MT/Undivided"/>
+									</effects>
+								</modifier>
 								<modifier>
 									<effects>
 										<changePlayer/>
