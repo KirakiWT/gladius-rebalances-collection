@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<jumpPack cooldown="3">
+			<model>
+				<action sound="Actions/Levitate"/>
+			</model>
+			<modifiers>
+				<modifier>
+					<effects>
+						<movement add="1"/>
+						<movementMax add="1"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</jumpPack>
+		<genericUnitAbility passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Skimmer"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

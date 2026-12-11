@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" icon="Items/LunettedeLarkin">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<weapon match="Any">
+					<noTrait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<rangeMax add="1"/>
+				<rangedAttacks mul="-0.20"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

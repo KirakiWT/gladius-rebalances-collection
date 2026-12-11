@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<genericUnitAbility
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				cooldown="5">
+			<model>
+				<action sound="Actions/PsyberHawk"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="9" sighted="0">
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addFeature duration="3" name="PsyberHawk"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier>
+									<effects>
+										<reveal/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="2">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="Items/PsyberHawkInner"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="3">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="Items/PsyberHawkOuter"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<!--
+		<genericUnitAbility
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				cooldown="3">
+			<model>
+				<action sound="Actions/PsyberHawk"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="9" sighted="0">
+					<areas>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier>
+									<effects>
+										<reveal/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="3">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit match="Any">
+											<trait name="Flyer"/>
+											<trait name="Fortification"/>
+											<trait name="Gargantuan"/>
+											<trait name="SuperHeavy"/>
+										</unit>
+									</conditions>
+									<effects>
+										<reveal/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+	-->
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

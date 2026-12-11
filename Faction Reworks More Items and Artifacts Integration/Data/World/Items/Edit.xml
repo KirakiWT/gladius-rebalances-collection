@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+	<actions>
+		<laurelsOfCommand charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Edit"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/AstraMilitarumBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="3">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="3" name="Items/EditB"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</laurelsOfCommand>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="80"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Uncommon"/>
+	</traits>
+</item>

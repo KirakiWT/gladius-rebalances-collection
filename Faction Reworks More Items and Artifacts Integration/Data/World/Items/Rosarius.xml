@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Rosarius">
+	<actions>
+		<senseOfStone cooldown="5"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Rosarius"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/DeathBeforeDisgrace"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="Items/Rosarius"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</senseOfStone>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>
