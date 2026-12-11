@@ -621,6 +621,46 @@
 				</target>
 			</beginTargets>
 		</iconOfFlame>
+		<convertWildlife cooldown="5" name="ChaosSpaceMarines/ClaimCultists" icon="Actions/ChaosSpaceMarines/CultistSacrifice">
+			<model>
+				<action sound="Actions/ConvertWildlife"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost mul="-0.75"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1">
+					<conditions>
+						<player>
+							<faction name="Neutral"/>
+						</player>
+						<unit>
+							<enemy/>
+							<noTrait name="Enslaved"/>
+						</unit>
+						<unit match="Any">
+							<type name="ChaosSpaceMarines/ChaosCultist"/>
+							<type name="Neutral/Poxwalker"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<changePlayer/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</convertWildlife>
 	</actions>
 	<startingUnits>
 		<unit type="ChaosSpaceMarines/ChaosSpaceMarine" count="1"/>
