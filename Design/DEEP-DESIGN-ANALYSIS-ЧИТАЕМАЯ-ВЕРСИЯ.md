@@ -1,6 +1,6 @@
 # Gladius 1.19 — как играть за 12 фракций и что проверять в балансе
 
-Статический разбор на 12 декабря 2026 года. [Срез исходных данных ab16de8](https://github.com/KirakiWT/gladius-rebalances-collection/tree/ab16de8f62ef5a6e2a63a51bc6f60de1139ca3cf). Включены **Faction Reworks All-In-One Fixed + Eradication Integrated** (AIO) и **Chaos Demons Faction Rework [FRAIO Integration]** (мод Chaos Demons, выше AIO). Основа — **ORIGINAL VANILLA FILES**. Остальные пакеты исключены. Игровые партии для этого обзора не проводились.
+Статический разбор на 12 декабря 2026 года. [Срез исходных данных ab16de8](https://github.com/KirakiWT/gladius-rebalances-collection/tree/ab16de8f62ef5a6e2a63a51bc6f60de1139ca3cf). Включены **Faction Reworks All-In-One Fixed + Eradication Integrated** (AIO) и **Chaos Demons Faction Rework [FRAIO Integration]** (мод Chaos Demons, выше AIO). Основа — **исходные файлы игры**. Остальные пакеты исключены. Игровые партии для этого обзора не проводились.
 
 ## 1. Карта решений
 
@@ -75,19 +75,19 @@
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**План.** На старте два Tactical. Поставьте Infantry за 50R и проверьте, как быстро восстановятся 40R для следующего отряда. После постройки из начальных 75R останется 25R, если других расходов нет. AndTheyShallKnowNoFear снижает коэффициент потерь морали на 0,33. На открытой карте разведка скаут повышает ценность Thunderfire и «Вихрь». На тесной карте раньше окупается Apothecary, если фронт возвращает повреждённые группы живыми.
+**План.** На старте два Тактическое подразделение. Поставьте Апотекарион за 50R и проверьте, как быстро восстановятся 40R для следующего отряда. После постройки из начальных 75R останется 25R, если других расходов нет. And They Shall Know No Fear снижает коэффициент потерь морали на 0,33. На открытой карте разведка скаут повышает ценность Thunderfire и «Вихрь». На тесной карте раньше окупается Апотекарий, если фронт возвращает повреждённые группы живыми.
 
-**Одна столица.** У deployCity один заряд. Расширяйте хозяйство через соседство Fortress of Redemption с ресурсами. Действие deployFortress требует свободную сушу и прямо исключает категорию Resource, WireWeed, GravityWaves и вражеский город. База 20I, перезарядка 10 с поправкой на темп. AquilaMacroCannon — отдельное развёртывание T10 за базовые 240I. Сравните с шестью базовыми ценами orbitalBombardment по 40I, учитывая разницу в перезарядках.
+**Одна столица.** У deployCity один заряд. Расширяйте хозяйство через соседство Fortress of Redemption с ресурсами. Действие deployFortress требует свободную сушу и прямо исключает категорию Resource, Wire Weed, Gravity Waves и вражеский город. База 20I, перезарядка 10 с поправкой на темп. Макропушка «Аквила» — отдельное развёртывание T10 за базовые 240I. Сравните с шестью базовыми ценами orbitalBombardment по 40I, учитывая разницу в перезарядках.
 
 **Доктрины.** У двух групп раздельные списки общей перезарядки. Эффекты на пять ходов, базовая перезарядка пять, включено масштабирование I. Сначала проверяйте маркер на получателе.
 
-- Tactical за 6I даёт +10% атак и +0,10 обхода дистанционной защиты. Подходит терминатор и Hellblaster. Assault за 6I даёт +0,10 защиты от стрельбы и +1 точности вблизи. Devastator за 8I даёт +15% точности стрельбы.
-- BolterDrill уровень 6 за 6I даёт +1 движения отрядам из списка черты. MachineEmpathy уровень 7 за 8I распределяет лечение по 3 HP для техника и укрепление и по 1 остальным. TheFleshIsWeak уровень 8 за 8I даёт 0,17 Feel No Pain носителям маркеров доктрин.
-- LastStandDoctrine использует событие onUnitDisappeared и радиус 999. Для союзных Space Marines записаны +1 точности стрельбы, +0,05 неуязвимости и +10% атак ближнего боя. Тестировать отдельно доступ к доктрине, исчезновение при гибели и при иных способах удаления, повторное применение.
+- Тактическое подразделение за 6I даёт +10% атак и +0,10 обхода дистанционной защиты. Подходит терминатор и Hellblaster. Штурмовое подразделение за 6I даёт +0,10 защиты от стрельбы и +1 точности вблизи. Подразделение Опустошителей за 8I даёт +15% точности стрельбы.
+- Продвинутая доктрина: стремительный удар уровень 6 за 6I даёт +1 движения отрядам из списка черты. Продвинутая доктрина: бронированный кулак уровень 7 за 8I распределяет лечение по 3 HP для техника и укрепление и по 1 остальным. Продвинутая доктрина: доктрина стойкой обороны уровень 8 за 8I даёт 0,17 Feel No Pain носителям маркеров доктрин.
+- Продвинутая доктрина: последний рубеж использует событие onUnitDisappeared и радиус 999. Для союзных Space Marines записаны +1 точности стрельбы, +0,05 неуязвимости и +10% атак ближнего боя. Тестировать отдельно доступ к доктрине, исчезновение при гибели и при иных способах удаления, повторное применение.
 
-**Пик и ответ.** На уровень 5 Hellblaster стреляет с пробитием 8 из первой очереди. На уровень 7 AdvancedInfantry открывает сразу терминатор и Stormtalon. Само здание и первый терминатор требуют P48 строительства, P48 обучения, 120R и 40E суммарно до содержания. Десант Tactical стоит базовые 40I, терминатор 80I, Land Raider 160I. Сравнивайте занятие точки под Tactical с обычным подходом под BolterDrill. Готовность атаковать после высадки проверяйте отдельно с TeleportHomer и без него.
+**Пик и ответ.** На уровень 5 Hellblaster стреляет с пробитием 8 из первой очереди. На уровень 7 Реликварий открывает сразу терминатор и Stormtalon. Само здание и первый терминатор требуют P48 строительства, P48 обучения, 120R и 40E суммарно до содержания. Десант Тактическое подразделение стоит базовые 40I, терминатор 80I, Land Рейдер 160I. Сравнивайте занятие точки под Тактическое подразделение с обычным подходом под Продвинутая доктрина: стремительный удар. Готовность атаковать после высадки проверяйте отдельно с Teleport Homer и без него.
 
-FortressOfRedemption имеет 32 HP и KrakstormMissileSilo дальности 4. У AquilaMacroCannon 96 HP и основное орудие дальности 5 с пробитием 8. Ставьте так, чтобы противник вынужден был пройти через сектор огня. Для сравнения маяков добавьте ScoutBiker с LocatorBeacon.
+Крепость Искупления имеет 32 HP и Krakstorm Missile Silo дальности 4. У Макропушка «Аквила» 96 HP и основное орудие дальности 5 с пробитием 8. Ставьте так, чтобы противник вынужден был пройти через сектор огня. Для сравнения маяков добавьте Скауты-мотоциклисты с Locator Beacon.
 
 ### Город и производство
 
@@ -100,37 +100,37 @@ FortressOfRedemption имеет 32 HP и KrakstormMissileSilo дальности
 | исследование | 0 | P24 30R | 1E | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30R | 1E | 1 / 1 | 6I |
 | лояльность | 0 | P30 40R | 2E | 1 / 1 | 6 лояльн. |
-| Housing | 0 | P30 40R | 2E | 0 / 1 | 6 лимита |
-| Infantry | 0 | P36 50R | 2E | 1 / 1 | P6 1R 1I 1 лимита |
-| Heroes | 1 | P36 50R | 2E | 1 / 1 | P6 2I 2 исслед. |
-| Vehicles | 1 | P36 50R | 2E | 1 / 1 | P6 1R 1I 1 лимита |
-| Aircraft | 2 | P36 50R | 2R | 1 / 1 | P6 1E 1I 1 лимита |
+| Загоны для пленных | 0 | P30 40R | 2E | 0 / 1 | 6 лимита |
+| Апотекарион | 0 | P36 50R | 2E | 1 / 1 | P6 1R 1I 1 лимита |
+| Реклюзиам | 1 | P36 50R | 2E | 1 / 1 | P6 2I 2 исслед. |
+| Арсенал | 1 | P36 50R | 2E | 1 / 1 | P6 1R 1I 1 лимита |
+| Штурмовые площадки | 2 | P36 50R | 2R | 1 / 1 | P6 1E 1I 1 лимита |
 | строительство | 4 | P48 80R | 3E | 1 / 1 | P6 3R 3I |
-| AdvancedVehicles | 5 | P48 80R | 4E | 2 / 2 | P12 4R 4I |
-| AdvancedInfantry | 7 | P48 80R | 4R | 2 / 2 | P12 4E 4I |
+| Святилище кузни | 5 | P48 80R | 4E | 2 / 2 | P12 4R 4I |
+| Реликварий | 7 | P48 80R | 4R | 2 / 2 | P12 4E 4I |
 
-Без обычной позиции исследования в этой цепочке — GeneseedBunker.
+Без обычной позиции исследования в этой цепочке — Geneseed Bunker.
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 2 | Infantry → тактическое отделение (6), скаут (6)<br>Heroes → Apothecary (6) | P72 100R · 2/2 | P108 100R 20E / 4.75R 0.75E | +7.25R -1.75E +12I | 12 |
-| уровень 7 | Infantry → PrimarisIntercessor (7), PrimarisHellblaster (8)<br>AdvancedInfantry → терминатор (4) | P84 130R · 3/3 | P138 180R 40E / 9R 2E | -1R +3E +14I | 15 |
+| уровень 2 | Апотекарион → тактическое отделение (6), скаут (6)<br>Реклюзиам → Апотекарий (6) | P72 100R · 2/2 | P108 100R 20E / 4.75R 0.75E | +7.25R -1.75E +12I | 12 |
+| уровень 7 | Апотекарион → Примарисы-заступники (7), Примарисы-изничтожители (8)<br>Реликварий → терминатор (4) | P84 130R · 3/3 | P138 180R 40E / 9R 2E | -1R +3E +14I | 15 |
 
-**Порядок вложений.** На короткой карте начните с Infantry, при затишье поставьте энергия до Heroes. У первого состава после энергия останется +6,25R и +4,25E. Во втором добавьте реквизиции, иначе каждый ход ожидания отдаляет замену. При готовой Infantry ещё один Tactical требует 6 тактов. Если AdvancedInfantry приходится возводить с нуля, терминатор требует 8 + 4. При прорыве через пять тактов обе очереди опоздают.
+**Порядок вложений.** На короткой карте начните с Апотекарион, при затишье поставьте энергия до Реклюзиам. У первого состава после энергия останется +6,25R и +4,25E. Во втором добавьте реквизиции, иначе каждый ход ожидания отдаляет замену. При готовой Апотекарион ещё один Тактическое подразделение требует 6 тактов. Если Реликварий приходится возводить с нуля, терминатор требует 8 + 4. При прорыве через пять тактов обе очереди опоздают.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
 | тактическое отделение · 2 | 9,2 | 5,8 | 4,2 | 2,5 | 5,8 | 2,5 | 2,6 | 4,9 |
-| AssaultSpaceMarine · Б | 8,0 | 5,3 | 4,0 | 2,7 | 5,3 | 2,7 | 2,8 | 4,7 |
-| PrimarisIntercessor · 2 | 15,0 | 10,0 | 7,5 | 5,0 | 10,0 | 5,0 | 5,2 | 7,5 |
-| PrimarisHellblaster · 2 | 8,0 | 12,0 | 16,0 | 13,3 | 16,0 | 13,3 | 13,9 | 14,0 |
+| Штурмовики Космодесанта · Б | 8,0 | 5,3 | 4,0 | 2,7 | 5,3 | 2,7 | 2,8 | 4,7 |
+| Примарисы-заступники · 2 | 15,0 | 10,0 | 7,5 | 5,0 | 10,0 | 5,0 | 5,2 | 7,5 |
+| Примарисы-изничтожители · 2 | 8,0 | 12,0 | 16,0 | 13,3 | 16,0 | 13,3 | 13,9 | 14,0 |
 | терминатор · 2 | 9,2 | 5,8 | 4,2 | 2,5 | 5,8 | 2,5 | 2,6 | 3,6 |
 
-**Конкуренция и баланс.** На уровень 4 Intercessor даёт 28 HP против 15 у Tactical, прибавляя один такт и 20R. Два Tactical за 80R предпочтительнее на двух разнесённых точках. На одном проходе против П8 их суммарные 8,3 уступают 16 у Hellblaster той же цены. У терминатор стрелковый профиль равен Tactical. За него платят ради удержания и PowerFist. Первый кандидат на проверку — вытеснение Tactical после уровень 4. Сравните число удержанных точек до первой замены при дефиците R.
+**Конкуренция и баланс.** На уровень 4 Intercessor даёт 28 HP против 15 у Тактическое подразделение, прибавляя один такт и 20R. Два Тактическое подразделение за 80R предпочтительнее на двух разнесённых точках. На одном проходе против П8 их суммарные 8,3 уступают 16 у Hellblaster той же цены. У терминатор стрелковый профиль равен Тактическое подразделение. За него платят ради удержания и Power Fist. Первый кандидат на проверку — вытеснение Тактическое подразделение после уровень 4. Сравните число удержанных точек до первой замены при дефиците R.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -141,38 +141,38 @@ FortressOfRedemption имеет 32 HP и KrakstormMissileSilo дальности
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Тактическое отделение | `тактическое отделение` | Infantry | P36 40R / 2R | 6 · 50R |
-| 1 | Капитан | `Captain` | Heroes | P42 30R 30E 120I / 1.5R 1.5E | 7 · 37.5R 37.5E 120I |
-| 1 | Скауты | `скаут` | Infantry → скаут | P36 40R / 2R | 6 · 50R |
-| 1 | Скауты-мотоциклисты | `ScoutBiker` | Vehicles | P36 40R / 2R | 6 · 50R |
-| 2 | Апотекарий | `Apothecary` | Heroes → Apothecary | P36 20R 20E / 0.75R 0.75E | 6 · 23.75R 23.75E |
-| 2 | Капеллан | `Chaplain` | Heroes → Chaplain | P42 30R 30E 120I / 1.5R 1.5E | 7 · 37.5R 37.5E 120I |
-| 2 | Лэндспидеры | `LandSpeeder` | Aircraft | P36 20R 20E / 1R 1E | 6 · 25R 25E |
-| 2 | Секач | `Razorback` | Vehicles → Razorback | P36 40R / 2R | 6 · 50R |
-| 3 | Штурмовики Космодесанта | `AssaultSpaceMarine` | Aircraft → AssaultSpaceMarine | P36 30R 30E / 1.5R 1.5E | 6 · 37.5R 37.5E |
-| 3 | Опустошители Космодесанта | `DevastatorSpaceMarine` | Infantry → DevastatorSpaceMarine | P42 60R / 3R | 7 · 75R |
-| 3 | Охотник | `Hunter` | Vehicles → Hunter | P42 60R / 3R | 7 · 75R |
-| 3 | Библиарий | `Librarian` | Heroes → Librarian | P42 30R 30E 120I / 1.5R 1.5E | 7 · 37.5R 37.5E 120I |
-| 3 | МВХ «Захватчик» примарисов | `PrimarisInvaderATV` | Vehicles → PrimarisInvaderATV | P42 60R / 3R | 7 · 75R |
-| 3 | Пушка Громобой | `ThunderfireCannon` | Heroes → ThunderfireCannon | P42 30R 30E / 1.5R 1.5E | 7 · 37.5R 37.5E |
-| 4 | Дредноут | `Dreadnought` | Aircraft → Dreadnought | P42 30R 30E / 1.5R 1.5E | 7 · 37.5R 37.5E |
-| 4 | Примарисы-агрессоры | `PrimarisAggressor` | Infantry → PrimarisAggressor | P42 60R / 3R | 7 · 75R |
-| 4 | Примарисы-заступники | `PrimarisIntercessor` | Infantry → PrimarisIntercessor | P42 60R / 3R | 7 · 75R |
-| 4 | Вихрь | `«Вихрь»` | Vehicles → «Вихрь» | P42 60R / 3R | 7 · 75R |
-| 5 | Примарисы-изничтожители | `PrimarisHellblaster` | Infantry → PrimarisHellblaster | P48 80R / 4R | 8 · 100R |
-| 5 | Шторм-челнок «Громобой» | `StormSpeederThunderstrike` | Aircraft → StormSpeederThunderstrike | P42 30R 30E / 1.5R 1.5E | 7 · 37.5R 37.5E |
-| 5 | Поборник | `Vindicator` | AdvancedVehicles | P42 60R / 3R | 4 · 75R |
-| 6 | Хищник | `Predator` | AdvancedVehicles → Predator, Vehicles → Predator | P48 80R / 4R | 4/8 · 100R |
-| 6 | Примарисы-ударники | `PrimarisInceptor` | Aircraft → PrimarisInceptor | P48 40R 40E / 2R 2E | 8 · 50R 50E |
-| 7 | Дредноут «Редемптор» примарисов | `RedemptorDreadnought` | AdvancedVehicles → RedemptorDreadnought | P54 120R / 6R | 5 · 150R |
-| 7 | Канонерка «Грозовой коготь» | `StormtalonGunship` | AdvancedInfantry | P42 30R 30E / 1.5R 1.5E | 4 · 37.5R 37.5E |
-| 7 | Терминаторы | `терминатор` | AdvancedInfantry | P48 40R 40E / 2R 2E | 4 · 50R 50E |
-| 8 | Центурионы Опустошители | `DevastatorCenturion` | AdvancedInfantry → DevastatorCenturion | P54 60R 60E / 3R 3E | 5 · 75R 75E |
-| 8 | Лэндрейдер | `«Лэндрейдер»` | AdvancedVehicles → «Лэндрейдер» | P60 160R / 8R | 5 · 200R |
-| 9 | Штурмовые терминаторы | `AssaultTerminator` | AdvancedInfantry → AssaultTerminator | P54 60R 60E / 3R 3E | 5 · 75R 75E |
-| 9 | «Репульсор Палач» примарисов | `PrimarisRepulsorExecutioner` | AdvancedVehicles → PrimarisRepulsorExecutioner | P60 160R / 8R | 5 · 200R |
-| 9 | Канонерка «Грозовой ворон» | `StormravenGunship` | AdvancedInfantry → StormravenGunship | P54 60R 60E / 3R 3E | 5 · 75R 75E |
-| 10 | Канонерка «Громовой ястреб» | `ThunderhawkGunship` | AdvancedInfantry → ThunderhawkGunship | P84 160R 160E / 8R 8E | 7 · 200R 200E |
+| 0 | Тактическое отделение | `тактическое отделение` | Апотекарион | P36 40R / 2R | 6 · 50R |
+| 1 | Капитан | `Капитан` | Реклюзиам | P42 30R 30E 120I / 1.5R 1.5E | 7 · 37.5R 37.5E 120I |
+| 1 | Скауты | `скаут` | Апотекарион → скаут | P36 40R / 2R | 6 · 50R |
+| 1 | Скауты-мотоциклисты | `Скауты-мотоциклисты` | Арсенал | P36 40R / 2R | 6 · 50R |
+| 2 | Апотекарий | `Апотекарий` | Реклюзиам → Апотекарий | P36 20R 20E / 0.75R 0.75E | 6 · 23.75R 23.75E |
+| 2 | Капеллан | `Капеллан` | Реклюзиам → Капеллан | P42 30R 30E 120I / 1.5R 1.5E | 7 · 37.5R 37.5E 120I |
+| 2 | Лэндспидеры | `Лэндспидеры` | Штурмовые площадки | P36 20R 20E / 1R 1E | 6 · 25R 25E |
+| 2 | Секач | `Секач` | Арсенал → Секач | P36 40R / 2R | 6 · 50R |
+| 3 | Штурмовики Космодесанта | `Штурмовики Космодесанта` | Штурмовые площадки → Штурмовики Космодесанта | P36 30R 30E / 1.5R 1.5E | 6 · 37.5R 37.5E |
+| 3 | Опустошители Космодесанта | `Опустошители Космодесанта` | Апотекарион → Опустошители Космодесанта | P42 60R / 3R | 7 · 75R |
+| 3 | Охотник | `Охотник` | Арсенал → Охотник | P42 60R / 3R | 7 · 75R |
+| 3 | Библиарий | `Библиарий` | Реклюзиам → Библиарий | P42 30R 30E 120I / 1.5R 1.5E | 7 · 37.5R 37.5E 120I |
+| 3 | МВХ «Захватчик» примарисов | `МВХ «Захватчик» примарисов` | Арсенал → МВХ «Захватчик» примарисов | P42 60R / 3R | 7 · 75R |
+| 3 | Пушка Громобой | `Пушка Громобой` | Реклюзиам → Пушка Громобой | P42 30R 30E / 1.5R 1.5E | 7 · 37.5R 37.5E |
+| 4 | Дредноут | `Дредноут` | Штурмовые площадки → Дредноут | P42 30R 30E / 1.5R 1.5E | 7 · 37.5R 37.5E |
+| 4 | Примарисы-агрессоры | `Примарисы-агрессоры` | Апотекарион → Примарисы-агрессоры | P42 60R / 3R | 7 · 75R |
+| 4 | Примарисы-заступники | `Примарисы-заступники` | Апотекарион → Примарисы-заступники | P42 60R / 3R | 7 · 75R |
+| 4 | Вихрь | `«Вихрь»` | Арсенал → «Вихрь» | P42 60R / 3R | 7 · 75R |
+| 5 | Примарисы-изничтожители | `Примарисы-изничтожители` | Апотекарион → Примарисы-изничтожители | P48 80R / 4R | 8 · 100R |
+| 5 | Шторм-челнок «Громобой» | `Шторм-челнок «Громобой»` | Штурмовые площадки → Шторм-челнок «Громобой» | P42 30R 30E / 1.5R 1.5E | 7 · 37.5R 37.5E |
+| 5 | Поборник | `Поборник` | Святилище кузни | P42 60R / 3R | 4 · 75R |
+| 6 | Хищник | `Хищник` | Святилище кузни → Хищник, Арсенал → Хищник | P48 80R / 4R | 4/8 · 100R |
+| 6 | Примарисы-ударники | `Примарисы-ударники` | Штурмовые площадки → Примарисы-ударники | P48 40R 40E / 2R 2E | 8 · 50R 50E |
+| 7 | Дредноут «Редемптор» примарисов | `Дредноут «Редемптор» примарисов` | Святилище кузни → Дредноут «Редемптор» примарисов | P54 120R / 6R | 5 · 150R |
+| 7 | Канонерка «Грозовой коготь» | `Канонерка «Грозовой коготь»` | Реликварий | P42 30R 30E / 1.5R 1.5E | 4 · 37.5R 37.5E |
+| 7 | Терминаторы | `терминатор` | Реликварий | P48 40R 40E / 2R 2E | 4 · 50R 50E |
+| 8 | Центурионы Опустошители | `Центурионы Опустошители` | Реликварий → Центурионы Опустошители | P54 60R 60E / 3R 3E | 5 · 75R 75E |
+| 8 | Лэндрейдер | `«Лэндрейдер»` | Святилище кузни → «Лэндрейдер» | P60 160R / 8R | 5 · 200R |
+| 9 | Штурмовые терминаторы | `Штурмовые терминаторы` | Реликварий → Штурмовые терминаторы | P54 60R 60E / 3R 3E | 5 · 75R 75E |
+| 9 | «Репульсор Палач» примарисов | `«Репульсор Палач» примарисов` | Святилище кузни → «Репульсор Палач» примарисов | P60 160R / 8R | 5 · 200R |
+| 9 | Канонерка «Грозовой ворон» | `Канонерка «Грозовой ворон»` | Реликварий → Канонерка «Грозовой ворон» | P54 60R 60E / 3R 3E | 5 · 75R 75E |
+| 10 | Канонерка «Громовой ястреб» | `Канонерка «Громовой ястреб»` | Реликварий → Канонерка «Громовой ястреб» | P84 160R 160E / 8R 8E | 7 · 200R 200E |
 
 </details>
 
@@ -181,38 +181,38 @@ FortressOfRedemption имеет 32 HP и KrakstormMissileSilo дальности
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| тактическое отделение | 5×3 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Boltgun·2 (2×1.5/1) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, orbitalDeployment |
-| Captain | 1×18 · 8 · 12 · 3 | 12/10 · 5 · 1.5 | PowerSwordCaptain, BoltPistol·1 (1×1.5/1) | powerStrike/3, healingSurge/3, HumanitysFinest, orbitalStrike/5, orbitalDeployment |
-| скаут | 5×2.6 · 6 · 8 · 3 | 8/8 · 1.5 · 1.5 | SniperRifle·3 (2×1/0) | scout/3, FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, clusterMines·уровень 1/5, orbitalDeployment |
-| ScoutBiker | 3×5 · 4 · 8 · 4 | 8/8 · 2.5 · – | SpaceMarineShotgun·1 (2×1.5/0), TwinLinkedBoltgun·1 (2×1.5/1) | turboBoost/3, jink/3, scout/3, FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, clusterMines·уровень 1/5, orbitalDeployment |
-| Apothecary | 3×3 · 8 · 10 · 3 | 8/8 · 2 · 1.5 | BoltPistol·1 (1×1.5/1) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, narthecium/1, orbitalDeployment |
-| Chaplain | 1×22 · 10 · 12 · 3 | 10/8 · 4 · 1 | Flamer·1 (1×1.5/1), CroziusArcanum | ritesOfWar, canticlesOfWrath/3, FortressOfWill/5–3, orationOfRestoration/5, orbitalDeployment |
-| LandSpeeder | 1×16 · 6 · 8 · 4 | 6/7 · 0 · – | HeavyBolter·2 (3×2/2), AssaultCannon·3 (3×3/2) | jink/3, orbitalDeployment |
-| Razorback | 1×24 · 7 · 10 · 4 | 6/8 · 0 · – | TwinLinkedHeavyBolter·2 (3×2/2), StormBolter·2 (2×1.5/1) | createSmokeScreen·уровень 8/10, HunterKillerMissile?/10, orbitalDeployment |
-| AssaultSpaceMarine | 4×5 · 8 · 8 · 3 | 8/8 · 2 · 1.5 | BoltPistol·1 (1×1.5/1), Chainsword | jumpPack/3, MeltaBomb·уровень 3/10, orbitalDeployment |
-| DevastatorSpaceMarine | 3×4 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Lascannon·3 (1×8/6) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, signum/5, orbitalDeployment |
-| Hunter | 1×24 · 8 · 10 · 4 | 6/12 · 0 · – | SkyspearMissileLauncher·2 (1×10/4) | createSmokeScreen·уровень 8/10, HunterKillerMissile?/10, orbitalDeployment |
-| Librarian | 1×18 · 8 · 12 · 3 | 10/8 · 2 · 1.5 | BoltPistol·1 (1×1.5/1), ForceStave·1 (1×1.5/1) | objurationMechanicum/3, shockwave/2, levitate/3–1, telekineDome/5, orbitalDeployment |
-| PrimarisInvaderATV | 2×12 · 8 · 8 · 4 | 8/8 · 1 · – | OnslaughtGatlingCannon·2 (6×2/0), TwinBoltRifle·2 (1×1.5/2) | turboBoost/3, jink/3, orbitalDeployment |
-| ThunderfireCannon | 1×12 · 8 · 10 · 3 | 8/8 · 2 · 1.5 | ThunderfireCannon·3 (6×3/1) | clusterMines·уровень 1/5, ClearTile/1, blessingsOfTheOmnissiah/1, bolsterDefences/5, orbitalDeployment |
-| Dreadnought | 1×30 · 8 · 10 · 3 | 8/8 · 3 · 3 | MultiMelta·2 (1×6/8), PowerFist, StormBolter·2 (2×1.5/1) | createSmokeScreen·уровень 8/10, orbitalDeployment |
-| PrimarisAggressor | 2×8 · 8 · 8 · 3 | 8/8 · 2 · 1.5 | FlamestormGauntlets·1 (1×1.5/0), FragstormGrenadeLauncher·1 (1×1.5/0), TwinPowerFists | orbitalDeployment |
-| PrimarisIntercessor | 4×7 · 8 · 8 · 3 | 8/10 · 2 · 1.5 | BoltRifle·2 (3×1.5/2) | MeltaBomb·уровень 3/10, orbitalDeployment |
-| «Вихрь» | 1×24 · 8 · 10 · 4 | 6/8 · 0 · – | WhirlwindMultipleMissileLauncherVengeance·3 (1×8/3) | cycleWeapon, createSmokeScreen·уровень 8/10, HunterKillerMissile?/10, orbitalDeployment |
-| PrimarisHellblaster | 3×7 · 8 · 8 · 3 | 8/8 · 2.5 · 1.5 | PlasmaIncineratorStandard·2 (2×4/8) | orbitalDeployment |
-| StormSpeederThunderstrike | 1×18 · 8 · 8 · 5 | 6/8 · 0 · – | ThunderstrikeLasTalon·2 (2×6/6), StormfuryMissiles·3 (1×12/6), TwinIcarusRocketPod·2 (1×4/2) | jink/3, orbitalDeployment |
-| Vindicator | 1×36 · 8 · 10 · 4 | 6/10 · 0 · – | DemolisherCannon·2 (1×12/6) | createSmokeScreen·уровень 8/10, HunterKillerMissile?/10, orbitalDeployment |
-| Predator | 1×36 · 8 · 10 · 4 | 6/8 · 0 · – | TwinLinkedLascannon·3 (1×8/6), 2×HeavyBolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, HunterKillerMissile?/10, orbitalDeployment |
-| PrimarisInceptor | 2×10 · 8 · 8 · 3 | 8/8 · 2.5 · 1.5 | 2×PlasmaExterminatorStandard·1 (2×4/4) | cycleWeapon, jumpPack/3, orbitalDeployment |
-| RedemptorDreadnought | 1×48 · 8 · 10 · 3 | 8/8 · 3 · 3 | MacroPlasmaIncineratorStandard·2 (1×6/6), PowerFist, IcarusRocketPod·2 (1×4/2), OnslaughtGatlingCannon·2 (6×2/0), TwinLinkedStormBolter·2 (2×1.5/1), TwinLinkedStormBolter·2 (2×1.5/1) | cycleWeapon, hammerOfWrath·HammerOfWrath?/3, orbitalDeployment |
-| StormtalonGunship | 1×16 · 7 · 10 · 6 | 6/8 · 0 · – | TwinLinkedAssaultCannon·2 (4×3/2), SkyhammerMissileLauncher·3 (1×6/6) | jink/3, vectoredAfterburners/10 |
-| терминатор | 5×4 · 10 · 10 · 3 | 8/8 · 1 · 1.5 | StormBolter·2 (2×1.5/1), PowerFist | orbitalDeployment |
-| DevastatorCenturion | 3×8 · 10 · 10 · 3 | 8/8 · 1 · 2 | TwinLinkedLascannon·3 (1×8/6), KrakMissileLauncher·3 (1×6/4) | Omniscope·уровень 9/5, orbitalDeployment, cycleWeapon |
-| «Лэндрейдер» | 1×64 · 10 · 12 · 4 | 6/8 · 0 · – | 2×TwinLinkedLascannon·3 (1×8/6), TwinLinkedHeavyBolter·2 (3×2/2), MultiMelta·2 (1×6/8) | createSmokeScreen·уровень 8/10, HunterKillerMissile?/10, orbitalDeployment, powerOfTheMachineSpirit/5 |
-| AssaultTerminator | 5×4 · 10 · 10 · 3 | 8/8 · 1.5 · 1 | ThunderHammer | orbitalDeployment |
-| PrimarisRepulsorExecutioner | 1×48 · 8 · 12 · 4 | 6/8 · 0 · – | HeavyLaserDestroyer·3 (2×12/8), HeavyOnslaughtGatlingCannon·2 (12×2/0), IronhailHeavyStubber·2 (3×1.5/0), TwinIcarusIronhailHeavyStubber·2 (3×1.5/0), 2×FragstormGrenadeLauncher·1 (1×1.5/0) | createSmokeScreen·уровень 8/10, orbitalDeployment, RepulsorField, powerOfTheMachineSpirit/5 |
-| StormravenGunship | 1×36 · 8 · 12 · 6 | 6/8 · 0 · – | TwinLinkedAssaultCannon·2 (4×3/2), TwinLinkedHeavyBolter·2 (3×2/2), 6×TwinLinkedBoltgunStormraven·1 (2×1/1), StormstrikeMissile·3 (1×6/6) | jink/3, powerOfTheMachineSpirit/5 |
-| ThunderhawkGunship | 1×40 · 8 · 12 · 6 | 6/8 · 0 · – | ThunderhawkCannon·3 (1×8/6), TwinLinkedHeavyBolterThunderhawk·2 (3×1/2), TwinLinkedHeavyBolterThunderhawk·2 (3×1/2), TwinLinkedHeavyBolterThunderhawk·2 (3×1/2), TwinLinkedHeavyBolterThunderhawk·2 (3×1/2), 2×LascannonThunderhawk·3 (1×4/6) | auraOfFear, HellstrikeMissile/5, jink/3, powerOfTheMachineSpirit/5 |
+| тактическое отделение | 5×3 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Boltgun·2 (2×1.5/1) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, orbitalDeployment |
+| Капитан | 1×18 · 8 · 12 · 3 | 12/10 · 5 · 1.5 | Power Sword Captain, Bolt Pistol·1 (1×1.5/1) | powerStrike/3, healingSurge/3, Лучшие из человечества, orbitalStrike/5, orbitalDeployment |
+| скаут | 5×2.6 · 6 · 8 · 3 | 8/8 · 1.5 · 1.5 | Sniper Rifle·3 (2×1/0) | scout/3, Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, clusterMines·уровень 1/5, orbitalDeployment |
+| Скауты-мотоциклисты | 3×5 · 4 · 8 · 4 | 8/8 · 2.5 · – | Space Marine Shotgun·1 (2×1.5/0), Twin Linked Boltgun·1 (2×1.5/1) | turboBoost/3, jink/3, scout/3, Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, clusterMines·уровень 1/5, orbitalDeployment |
+| Апотекарий | 3×3 · 8 · 10 · 3 | 8/8 · 2 · 1.5 | Bolt Pistol·1 (1×1.5/1) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, narthecium/1, orbitalDeployment |
+| Капеллан | 1×22 · 10 · 12 · 3 | 10/8 · 4 · 1 | Пламетчик·1 (1×1.5/1), Crozius Arcanum | ritesOfWar, canticlesOfWrath/3, Крепость воли/5–3, orationOfRestoration/5, orbitalDeployment |
+| Лэндспидеры | 1×16 · 6 · 8 · 4 | 6/7 · 0 · – | Heavy Bolter·2 (3×2/2), Assault Cannon·3 (3×3/2) | jink/3, orbitalDeployment |
+| Секач | 1×24 · 7 · 10 · 4 | 6/8 · 0 · – | Twin Linked Heavy Bolter·2 (3×2/2), Storm Bolter·2 (2×1.5/1) | createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10, orbitalDeployment |
+| Штурмовики Космодесанта | 4×5 · 8 · 8 · 3 | 8/8 · 2 · 1.5 | Bolt Pistol·1 (1×1.5/1), Цепной меч | jumpPack/3, Melta Bomb·уровень 3/10, orbitalDeployment |
+| Опустошители Космодесанта | 3×4 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Lascannon·3 (1×8/6) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, signum/5, orbitalDeployment |
+| Охотник | 1×24 · 8 · 10 · 4 | 6/12 · 0 · – | Skyspear Missile Launcher·2 (1×10/4) | createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10, orbitalDeployment |
+| Библиарий | 1×18 · 8 · 12 · 3 | 10/8 · 2 · 1.5 | Bolt Pistol·1 (1×1.5/1), Force Stave·1 (1×1.5/1) | objurationMechanicum/3, shockwave/2, levitate/3–1, telekineDome/5, orbitalDeployment |
+| МВХ «Захватчик» примарисов | 2×12 · 8 · 8 · 4 | 8/8 · 1 · – | Onslaught Gatling Cannon·2 (6×2/0), Twin Bolt Rifle·2 (1×1.5/2) | turboBoost/3, jink/3, orbitalDeployment |
+| Пушка Громобой | 1×12 · 8 · 10 · 3 | 8/8 · 2 · 1.5 | Пушка Громобой·3 (6×3/1) | clusterMines·уровень 1/5, Clear Tile/1, blessingsOfTheOmnissiah/1, bolsterDefences/5, orbitalDeployment |
+| Дредноут | 1×30 · 8 · 10 · 3 | 8/8 · 3 · 3 | Multi Melta·2 (1×6/8), Power Fist, Storm Bolter·2 (2×1.5/1) | createSmokeScreen·уровень 8/10, orbitalDeployment |
+| Примарисы-агрессоры | 2×8 · 8 · 8 · 3 | 8/8 · 2 · 1.5 | Flamestorm Gauntlets·1 (1×1.5/0), Fragstorm Grenade Launcher·1 (1×1.5/0), Twin Power Fists | orbitalDeployment |
+| Примарисы-заступники | 4×7 · 8 · 8 · 3 | 8/10 · 2 · 1.5 | Bolt Rifle·2 (3×1.5/2) | Melta Bomb·уровень 3/10, orbitalDeployment |
+| «Вихрь» | 1×24 · 8 · 10 · 4 | 6/8 · 0 · – | Whirlwind Multiple Missile Launcher Vengeance·3 (1×8/3) | cycleWeapon, createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10, orbitalDeployment |
+| Примарисы-изничтожители | 3×7 · 8 · 8 · 3 | 8/8 · 2.5 · 1.5 | Plasma Incinerator Standard·2 (2×4/8) | orbitalDeployment |
+| Шторм-челнок «Громобой» | 1×18 · 8 · 8 · 5 | 6/8 · 0 · – | Thunderstrike Las Talon·2 (2×6/6), Stormfury Missiles·3 (1×12/6), Twin Icarus Rocket Pod·2 (1×4/2) | jink/3, orbitalDeployment |
+| Поборник | 1×36 · 8 · 10 · 4 | 6/10 · 0 · – | Demolisher Cannon·2 (1×12/6) | createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10, orbitalDeployment |
+| Хищник | 1×36 · 8 · 10 · 4 | 6/8 · 0 · – | Twin Linked Lascannon·3 (1×8/6), 2×Heavy Bolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10, orbitalDeployment |
+| Примарисы-ударники | 2×10 · 8 · 8 · 3 | 8/8 · 2.5 · 1.5 | 2×Plasma Exterminator Standard·1 (2×4/4) | cycleWeapon, jumpPack/3, orbitalDeployment |
+| Дредноут «Редемптор» примарисов | 1×48 · 8 · 10 · 3 | 8/8 · 3 · 3 | Macro Plasma Incinerator Standard·2 (1×6/6), Power Fist, Icarus Rocket Pod·2 (1×4/2), Onslaught Gatling Cannon·2 (6×2/0), Twin Linked Storm Bolter·2 (2×1.5/1), Twin Linked Storm Bolter·2 (2×1.5/1) | cycleWeapon, hammerOfWrath·Hammer Of Wrath?/3, orbitalDeployment |
+| Канонерка «Грозовой коготь» | 1×16 · 7 · 10 · 6 | 6/8 · 0 · – | Twin Linked Assault Cannon·2 (4×3/2), Skyhammer Missile Launcher·3 (1×6/6) | jink/3, vectoredAfterburners/10 |
+| терминатор | 5×4 · 10 · 10 · 3 | 8/8 · 1 · 1.5 | Storm Bolter·2 (2×1.5/1), Power Fist | orbitalDeployment |
+| Центурионы Опустошители | 3×8 · 10 · 10 · 3 | 8/8 · 1 · 2 | Twin Linked Lascannon·3 (1×8/6), Krak Missile Launcher·3 (1×6/4) | Omniscope·уровень 9/5, orbitalDeployment, cycleWeapon |
+| «Лэндрейдер» | 1×64 · 10 · 12 · 4 | 6/8 · 0 · – | 2×Twin Linked Lascannon·3 (1×8/6), Twin Linked Heavy Bolter·2 (3×2/2), Multi Melta·2 (1×6/8) | createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10, orbitalDeployment, powerOfTheMachineSpirit/5 |
+| Штурмовые терминаторы | 5×4 · 10 · 10 · 3 | 8/8 · 1.5 · 1 | Thunder Hammer | orbitalDeployment |
+| «Репульсор Палач» примарисов | 1×48 · 8 · 12 · 4 | 6/8 · 0 · – | Heavy Laser Destroyer·3 (2×12/8), Heavy Onslaught Gatling Cannon·2 (12×2/0), Ironhail Heavy Stubber·2 (3×1.5/0), Twin Icarus Ironhail Heavy Stubber·2 (3×1.5/0), 2×Fragstorm Grenade Launcher·1 (1×1.5/0) | createSmokeScreen·уровень 8/10, orbitalDeployment, Repulsor Field, powerOfTheMachineSpirit/5 |
+| Канонерка «Грозовой ворон» | 1×36 · 8 · 12 · 6 | 6/8 · 0 · – | Twin Linked Assault Cannon·2 (4×3/2), Twin Linked Heavy Bolter·2 (3×2/2), 6×Twin Linked Boltgun Stormraven·1 (2×1/1), Stormstrike Missile·3 (1×6/6) | jink/3, powerOfTheMachineSpirit/5 |
+| Канонерка «Громовой ястреб» | 1×40 · 8 · 12 · 6 | 6/8 · 0 · – | Thunderhawk Cannon·3 (1×8/6), Twin Linked Heavy Bolter Thunderhawk·2 (3×1/2), Twin Linked Heavy Bolter Thunderhawk·2 (3×1/2), Twin Linked Heavy Bolter Thunderhawk·2 (3×1/2), Twin Linked Heavy Bolter Thunderhawk·2 (3×1/2), 2×Lascannon Thunderhawk·3 (1×4/6) | auraOfFear, Hellstrike Missile/5, jink/3, powerOfTheMachineSpirit/5 |
 
 </details>
 
@@ -221,38 +221,38 @@ FortressOfRedemption имеет 32 HP и KrakstormMissileSilo дальности
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| тактическое отделение | Tactical, AndTheyShallKnowNoFear |
-| Captain | AndTheyShallKnowNoFear, Hero, IronHalo |
-| скаут | Tactical, AndTheyShallKnowNoFear, Infiltrate, MoveThroughCover, ShootSharpAndScarper |
-| ScoutBiker | Assault, AndTheyShallKnowNoFear, Bike, Stealth, MoveThroughCover, Infiltrate, неутомимость, VeryBulky |
-| Apothecary | Assault, AndTheyShallKnowNoFear |
-| Chaplain | Bulky, Hero, неутомимость, Rosarius, TerminatorArmour, Zealot |
-| LandSpeeder | Tactical, Assault, AndTheyShallKnowNoFear, AntiGravUpwash, машина на антигравитационной подушке, техника |
-| Razorback | Tactical, Assault, AndTheyShallKnowNoFear, Tank, Transport, техника, Razortwin, RecoveryGear |
-| AssaultSpaceMarine | Assault, AndTheyShallKnowNoFear, Bulky |
-| DevastatorSpaceMarine | AndTheyShallKnowNoFear |
-| Hunter | Tactical, AndTheyShallKnowNoFear, SavantInterlocution, Tank, техника, HunterTargetingSystem |
-| Librarian | AndTheyShallKnowNoFear, Hero, PsychicHood, Psyker |
-| PrimarisInvaderATV | Assault, AndTheyShallKnowNoFear, Bike, MoveThroughCover, неутомимость, VeryBulky |
-| ThunderfireCannon | Devastator, AndTheyShallKnowNoFear, Bulky, ConvergentTargeting |
-| Dreadnought | Assault, Devastator, AndTheyShallKnowNoFear, техника, Walker |
-| PrimarisAggressor | Assault, Devastator, AndTheyShallKnowNoFear, CloseQuartersFirepower, Bulky |
-| PrimarisIntercessor | Tactical, AndTheyShallKnowNoFear |
-| «Вихрь» | Devastator, AndTheyShallKnowNoFear, SuppressiveBombardment, Tank, техника |
-| PrimarisHellblaster | Tactical, AndTheyShallKnowNoFear |
-| StormSpeederThunderstrike | Assault, Devastator, AndTheyShallKnowNoFear, машина на антигравитационной подушке, Thunderstrike, техника |
-| Vindicator | Devastator, AndTheyShallKnowNoFear, LinebreakerBombardment, Tank, техника |
-| Predator | Tactical, AndTheyShallKnowNoFear, Killshot, Tank, техника |
-| PrimarisInceptor | Assault, AndTheyShallKnowNoFear, Bulky |
-| RedemptorDreadnought | Assault, AndTheyShallKnowNoFear, DutyEternal, техника, Walker |
-| StormtalonGunship | Tactical, Assault, Devastator, AndTheyShallKnowNoFear, CeramitePlating, летательный аппарат, StrafingRun, техника |
-| терминатор | Tactical, AndTheyShallKnowNoFear, Bulky, TerminatorArmour, неутомимость |
-| DevastatorCenturion | AndTheyShallKnowNoFear, Devastator, медленное, но уверенное наступление, VeryBulky |
-| «Лэндрейдер» | Tactical, Assault, Devastator, AndTheyShallKnowNoFear, AssaultVehicle, Tank, Transport, техника |
-| AssaultTerminator | Assault, AndTheyShallKnowNoFear, Bulky, StormShield, TerminatorArmour, неутомимость |
-| PrimarisRepulsorExecutioner | Tactical, AndTheyShallKnowNoFear, машина на антигравитационной подушке, Tank, Transport, машина на антигравитационной подушке, техника |
-| StormravenGunship | AndTheyShallKnowNoFear, AssaultVehicle, CeramitePlating, Tactical, Devastator, Assault, летательный аппарат, Transport, техника |
-| ThunderhawkGunship | CeramitePlating, Tactical, Devastator, Assault, AndTheyShallKnowNoFear, AssaultVehicle, летательный аппарат, SuperHeavy, Transport, техника |
+| тактическое отделение | Тактическое подразделение, And They Shall Know No Fear |
+| Капитан | And They Shall Know No Fear, Hero, Iron Halo |
+| скаут | Тактическое подразделение, And They Shall Know No Fear, Infiltrate, Move Through Cover, Shoot Sharp And Scarper |
+| Скауты-мотоциклисты | Штурмовое подразделение, And They Shall Know No Fear, Bike, Stealth, Move Through Cover, Infiltrate, неутомимость, Very Bulky |
+| Апотекарий | Штурмовое подразделение, And They Shall Know No Fear |
+| Капеллан | Bulky, Hero, неутомимость, Rosarius, Terminator Armour, Zealot |
+| Лэндспидеры | Тактическое подразделение, Штурмовое подразделение, And They Shall Know No Fear, Anti Grav Upwash, машина на антигравитационной подушке, техника |
+| Секач | Тактическое подразделение, Штурмовое подразделение, And They Shall Know No Fear, Tank, Transport, техника, Рейзортвин, Recovery Gear |
+| Штурмовики Космодесанта | Штурмовое подразделение, And They Shall Know No Fear, Bulky |
+| Опустошители Космодесанта | And They Shall Know No Fear |
+| Охотник | Тактическое подразделение, And They Shall Know No Fear, Savant Interlocution, Tank, техника, Система наведения «Хантер» |
+| Библиарий | And They Shall Know No Fear, Hero, Psychic Hood, Psyker |
+| МВХ «Захватчик» примарисов | Штурмовое подразделение, And They Shall Know No Fear, Bike, Move Through Cover, неутомимость, Very Bulky |
+| Пушка Громобой | Подразделение Опустошителей, And They Shall Know No Fear, Bulky, Convergent Targeting |
+| Дредноут | Штурмовое подразделение, Подразделение Опустошителей, And They Shall Know No Fear, техника, Walker |
+| Примарисы-агрессоры | Штурмовое подразделение, Подразделение Опустошителей, And They Shall Know No Fear, Close Quarters Firepower, Bulky |
+| Примарисы-заступники | Тактическое подразделение, And They Shall Know No Fear |
+| «Вихрь» | Подразделение Опустошителей, And They Shall Know No Fear, Подавляющая бомбардировка, Tank, техника |
+| Примарисы-изничтожители | Тактическое подразделение, And They Shall Know No Fear |
+| Шторм-челнок «Громобой» | Штурмовое подразделение, Подразделение Опустошителей, And They Shall Know No Fear, машина на антигравитационной подушке, Thunderstrike, техника |
+| Поборник | Подразделение Опустошителей, And They Shall Know No Fear, Linebreaker Bombardment, Tank, техника |
+| Хищник | Тактическое подразделение, And They Shall Know No Fear, Killshot, Tank, техника |
+| Примарисы-ударники | Штурмовое подразделение, And They Shall Know No Fear, Bulky |
+| Дредноут «Редемптор» примарисов | Штурмовое подразделение, And They Shall Know No Fear, Duty Eternal, техника, Walker |
+| Канонерка «Грозовой коготь» | Тактическое подразделение, Штурмовое подразделение, Подразделение Опустошителей, And They Shall Know No Fear, Ceramite Plating, летательный аппарат, Strafing Run, техника |
+| терминатор | Тактическое подразделение, And They Shall Know No Fear, Bulky, Terminator Armour, неутомимость |
+| Центурионы Опустошители | And They Shall Know No Fear, Подразделение Опустошителей, медленное, но уверенное наступление, Very Bulky |
+| «Лэндрейдер» | Тактическое подразделение, Штурмовое подразделение, Подразделение Опустошителей, And They Shall Know No Fear, Assault Vehicle, Tank, Transport, техника |
+| Штурмовые терминаторы | Штурмовое подразделение, And They Shall Know No Fear, Bulky, Storm Shield, Terminator Armour, неутомимость |
+| «Репульсор Палач» примарисов | Тактическое подразделение, And They Shall Know No Fear, машина на антигравитационной подушке, Tank, Transport, машина на антигравитационной подушке, техника |
+| Канонерка «Грозовой ворон» | And They Shall Know No Fear, Assault Vehicle, Ceramite Plating, Тактическое подразделение, Подразделение Опустошителей, Штурмовое подразделение, летательный аппарат, Transport, техника |
+| Канонерка «Громовой ястреб» | Ceramite Plating, Тактическое подразделение, Подразделение Опустошителей, Штурмовое подразделение, And They Shall Know No Fear, Assault Vehicle, летательный аппарат, Super Heavy, Transport, техника |
 
 </details>
 
@@ -297,22 +297,22 @@ FortressOfRedemption имеет 32 HP и KrakstormMissileSilo дальности
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**План.** Стартовый Techpriest — единственный в начальной группе основатель и ремонтник. До повторного найма на уровень 3 его потеря задерживает и расширение, и ремонт. Три Guardsman позволяют поставить заслон и оставить отряд на разведке. Два новых Guardsman стоят P48, 20F и 20O. Один ScoutSentinel требует P36 и 40O, зато занимает другую очередь и ведёт огонь с трёх клеток.
+**План.** Стартовый Techpriest — единственный в начальной группе основатель и ремонтник. До повторного найма на уровень 3 его потеря задерживает и расширение, и ремонт. Три Гвардеец позволяют поставить заслон и оставить отряд на разведке. Два новых Гвардеец стоят P48, 20F и 20O. Один Разведчики-часовые требует P36 и 40O, зато занимает другую очередь и ведёт огонь с трёх клеток.
 
-**Приказы.** База 20I, радиус 1, один ход, перезарядка 5. BetterCommands задаёт −40% к ней. Сначала выберите участок, где приказ получат несколько союзных отрядов Astra Militarum.
+**Приказы.** База 20I, радиус 1, один ход, перезарядка 5. Улучшенные приказы задаёт −40% к ней. Сначала выберите участок, где приказ получат несколько союзных отрядов Astra Militarum.
 
-- Take Aim с уровень 1 даёт +2 точности при notMovedThisTurn. Подготовьте позиции HeavyWeaponsSquad и Basilisk заранее. Take Cover также требует неподвижности и даёт 0,20 защиты от стрельбы.
+- Take Aim с уровень 1 даёт +2 точности при notMovedThisTurn. Подготовьте позиции Отделение тяжелого оружия и Василиск заранее. Take Cover также требует неподвижности и даёт 0,20 защиты от стрельбы.
 - Move Move Move меняет максимум движения на +1. Остаток после уже сделанного шага проверяйте в интерфейсе. Fix Bayonets даёт 0,20 защиты в ближнем бою. На уровень 6 Duty And Honour даёт 2 морали и −0,25 к коэффициенту потерь морали.
 
-**Экономика эдиктов.** У городских действий отдельный цикл в восемь ходов. AstraBasic за 30I усиливает, среди прочего, производство и науку на 5%, влияние на 10%. AstraRes за 60I имеет множители +25% для E/O/F/I. В AstraProd за 60I перечислены Infantry, Vehicles и AdvancedInfantry (+25% производства), отдельно строительство (+10%). Сходное имя AdvancedVehicles2 не включает его в список. При экономии на эдикте остаётся бюджет трёх приказов.
+**Экономика эдиктов.** У городских действий отдельный цикл в восемь ходов. Эдикт базового производства за 30I усиливает, среди прочего, производство и науку на 5%, влияние на 10%. Эдикт добычи ресурсов за 60I имеет множители +25% для E/O/F/I. В Эдикт производства сухопутных войск за 60I перечислены Имперские казармы, Мануфакторум и Казармы ветеранов (+25% производства), отдельно строительство (+10%). Сходное имя Литейная тяжёлой поддержки не включает его в список. При экономии на эдикте остаётся бюджет трёх приказов.
 
-**Выбор фронта.** уровень 4 AdvancedVehicles2 открывает Basilisk, FieldOrdnanceBattery идёт из Heroes. Обе очереди можно занять параллельно при достаточном сырье. уровень 5 AdvancedVehicles даёт Leman Russ и Tank Commander. Оба стоят P48 и 80O, командир дополнительно требует 160I и вдвое больше содержания рудой. Проверяйте, сколько дополнительных выстрелов союзников оправдывают разницу. Против артиллерии заходите к наблюдателю или вынуждайте батарею менять позицию. В обороне Techpriest разворачивает ImperialStrongpoint и VoidShieldGenerator.
+**Выбор фронта.** уровень 4 Литейная тяжёлой поддержки открывает Василиск, Противотанковое орудие идёт из Казармы ветеранов. Обе очереди можно занять параллельно при достаточном сырье. уровень 5 Комплекс тяжёлой бронетехники даёт Leman Russ и Tank Командующий. Оба стоят P48 и 80O, командир дополнительно требует 160I и вдвое больше содержания рудой. Проверяйте, сколько дополнительных выстрелов союзников оправдывают разницу. Против артиллерии заходите к наблюдателю или вынуждайте батарею менять позицию. В обороне Techpriest разворачивает Имперский бастион и Генератор пустотных щитов.
 
-ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за действие инженера. У первого 32 HP, HeavyBolter и Transport, у второго 16 HP и ProjectedVoidShield. На открытом фронте прикрывайте генератор от прямого фокуса.
+Имперский бастион и Генератор пустотных щитов стоят по 20E и 20O за действие инженера. У первого 32 HP, Heavy Bolter и Transport, у второго 16 HP и Projected Void Shield. На открытом фронте прикрывайте генератор от прямого фокуса.
 
 ### Город и производство
 
-**Старт** — 1 × TechpriestEnginseer, 3 × Guardsman. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 1 × Техножрец машиновидец, 3 × Гвардеец. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -322,34 +322,34 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 | исследование | 0 | P24 30O | 1E | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30O | 1E | 1 / 1 | 6I |
 | лояльность | 0 | P30 40O | 2E | 1 / 1 | 6 лояльн. |
-| Housing | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
-| Infantry | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2 лимита |
-| Vehicles | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
-| Heroes | 3 | P36 50O | 2E | 1 / 1 | P6 2F 2 лояльн. |
-| AdvancedVehicles2 | 4 | P48 80O | 4E | 2 / 2 | P12 2F 2O 2I 2 лояльн. |
+| Загоны для пленных | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
+| Имперские казармы | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2 лимита |
+| Мануфакторум | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
+| Казармы ветеранов | 3 | P36 50O | 2E | 1 / 1 | P6 2F 2 лояльн. |
+| Литейная тяжёлой поддержки | 4 | P48 80O | 4E | 2 / 2 | P12 2F 2O 2I 2 лояльн. |
 | строительство | 4 | P48 80O | 3E | 1 / 1 | P6 2F 2O 2I |
-| AdvancedVehicles | 5 | P48 80O | 4E | 2 / 2 | P12 4O 4I |
+| Комплекс тяжёлой бронетехники | 5 | P48 80O | 4E | 2 / 2 | P12 4O 4I |
 
-Без обычной позиции исследования в этой цепочке — исследования, Psykers, Aircraft, AdvancedInfantry.
+Без обычной позиции исследования в этой цепочке — исследования, Psykers, Пустотный порт, Казармы ветеранов.
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 2 | Infantry → Guardsman (4), Guardsman (4), HeavyWeaponsSquad (5) | P36 50O · 1/1 | P78 35F 35O / 3.5F | +0.25E +2.75F +8O +8I | 13 |
-| уровень 4 | Vehicles → Chimera (6)<br>AdvancedVehicles2 → Basilisk (4)<br>Heroes → FieldOrdnanceBattery (7) | P120 180O · 4/4 | P120 30F 130O / 2.5F 5O | -5.75E +5.75F +7O +12I | 7 |
+| уровень 2 | Имперские казармы → Гвардеец (4), Гвардеец (4), Отделение тяжелого оружия (5) | P36 50O · 1/1 | P78 35F 35O / 3.5F | +0.25E +2.75F +8O +8I | 13 |
+| уровень 4 | Мануфакторум → Химера (6)<br>Литейная тяжёлой поддержки → Василиск (4)<br>Казармы ветеранов → Противотанковое орудие (7) | P120 180O · 4/4 | P120 30F 130O / 2.5F 5O | -5.75E +5.75F +7O +12I | 7 |
 
-**Порядок вложений.** С тремя стартовыми Guardsman против ранней брони ставьте Infantry и заказывайте HeavyWeaponsSquad первым. Это пятый такт вместо тринадцатого после открытия очереди. Если фронт далеко, начните с руда для техники и компенсируйте расход энергии. Даже без руда второй состав оставляет лишь +0,25E после одной энергия. С руда или исследование понадобится ещё источник.
+**Порядок вложений.** С тремя стартовыми Гвардеец против ранней брони ставьте Имперские казармы и заказывайте Отделение тяжелого оружия первым. Это пятый такт вместо тринадцатого после открытия очереди. Если фронт далеко, начните с руда для техники и компенсируйте расход энергии. Даже без руда второй состав оставляет лишь +0,25E после одной энергия. С руда или исследование понадобится ещё источник.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
-| Guardsman · 2 | 5,8 | 3,5 | 2,3 | 1,2 | 3,5 | 1,2 | 1,2 | 4,1 |
-| HeavyWeaponsSquad · 2 | 4,0 | 6,0 | 8,0 | 6,0 | 10,0 | 6,0 | 6,2 | 11,2 |
-| TempestusScion · 2 | 6,7 | 5,6 | 4,4 | 3,3 | 5,6 | 3,3 | 3,5 | 5,2 |
+| Гвардеец · 2 | 5,8 | 3,5 | 2,3 | 1,2 | 3,5 | 1,2 | 1,2 | 4,1 |
+| Отделение тяжелого оружия · 2 | 4,0 | 6,0 | 8,0 | 6,0 | 10,0 | 6,0 | 6,2 | 11,2 |
+| Отпрыски Темпестус · 2 | 6,7 | 5,6 | 4,4 | 3,3 | 5,6 | 3,3 | 3,5 | 5,2 |
 
-**Конкуренция и баланс.** На месте у ракет по П8 почти вдвое больше результата, чем у Scion. После движения 4 против 4,4. Scion освобождает Infantry для пополнений, но занимает Heroes перед батареей. На уровень 4 два артиллерийских заказа можно вести параллельно. Если противник навязывает смену позиции каждый ход, снимите одну батарею из плана в пользу подвижного заслона. Проверяйте, не решает ли дальность 4 у Basilisk бой до появления первого обхода.
+**Конкуренция и баланс.** На месте у ракет по П8 почти вдвое больше результата, чем у Scion. После движения 4 против 4,4. Scion освобождает Имперские казармы для пополнений, но занимает Казармы ветеранов перед батареей. На уровень 4 два артиллерийских заказа можно вести параллельно. Если противник навязывает смену позиции каждый ход, снимите одну батарею из плана в пользу подвижного заслона. Проверяйте, не решает ли дальность 4 у Василиск бой до появления первого обхода.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -360,31 +360,31 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Гвардеец | `Guardsman` | Infantry | P24 10F 10O / 1F | 4 · 15F 10O |
-| 1 | Ратлинги | `Ratling` | Infantry → Ratling | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
-| 1 | Разведчики-часовые | `ScoutSentinel` | Vehicles | P36 40O / 2O | 6 · 50O |
-| 2 | Тяжёлый часовой | `ArmouredSentinel` | Vehicles → ArmouredSentinel | P42 60O / 3O | 7 · 75O |
-| 2 | Химера | `Chimera` | Vehicles → Chimera | P36 40O / 2O | 6 · 50O |
-| 2 | Отделение тяжелого оружия | `HeavyWeaponsSquad` | Infantry → HeavyWeaponsSquad | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
-| 2 | Примарис-псайкер-биомант | `PrimarisPsyker` | Infantry → PrimarisPsyker | P36 20E 20F 80I / 1E 1F | 6 · 25E 25F 80I |
-| 3 | Гидра | `Hydra` | Vehicles → Hydra | P39 50O / 2O | 7 · 60O |
-| 3 | Лорд-комиссар | `LordCommissar` | Heroes | P36 20E 20F 80I / 1E 1F | 6 · 25E 25F 80I |
-| 3 | Техножрец машиновидец | `TechpriestEnginseer` | Infantry → TechpriestEnginseer | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
-| 3 | Отпрыски Темпестус | `TempestusScion` | Heroes | P36 20F 20O / 2F | 6 · 30F 20O |
-| 3 | Псайкеры-вюрдоплёты | `WyrdvanePsyker` | Heroes | P36 20E 20F / 1E 1F | 6 · 25E 25F |
-| 4 | Василиск | `Basilisk` | AdvancedVehicles2 | P42 60O / 3O | 4 · 75O |
-| 4 | Дьявольский пёс | `DevilDog` | Vehicles → DevilDog | P42 60O / 3O | 7 · 75O |
-| 4 | Противотанковое орудие | `FieldOrdnanceBattery` | Heroes → FieldOrdnanceBattery | P42 30F 30O / 2.5F | 7 · 42.5F 30O |
-| 5 | Аттиланские объездчики | `AttilanRoughRider` | Heroes → AttilanRoughRider | P42 30F 30O / 2.5F | 7 · 42.5F 30O |
-| 5 | Быкрин | `Bullgryn` | Heroes → Bullgryn | P48 40F 40O / 3F | 8 · 55F 40O |
-| 5 | Боевой танк Леман Русс | `LemanRussBattleTank` | AdvancedVehicles | P48 80O / 4O | 4 · 100O |
-| 5 | Танковый командир | `TankCommander` | AdvancedVehicles | P48 80O 160I / 8O | 4 · 120O 160I |
-| 6 | Удар молнии | `Thunderbolt` | AdvancedVehicles2 → Thunderbolt | P48 40E 40O / 4E | 4 · 60E 40O |
-| 6 | Валькирия | `Valkyrie` | AdvancedVehicles2 → Valkyrie | P42 30E 30O / 3E | 4 · 45E 30O |
-| 7 | «Смертельный удар» | `Deathstrike` | AdvancedVehicles2 → Deathstrike | P48 80O / 4O | 4 · 100O |
-| 8 | Боевой танк Рогал Дорн | `RogalDornBattleTank` | AdvancedVehicles → RogalDornBattleTank | P60 160O / 8O | 5 · 200O |
-| 9 | Бомбардировщик Мародер | `MarauderBomber` | AdvancedVehicles2 → MarauderBomber | P60 80E 80O / 8E | 5 · 120E 80O |
-| 10 | Гибельный клинок | `Baneblade` | AdvancedVehicles → Baneblade | P66 240O / 12O | 6 · 300O |
+| 0 | Гвардеец | `Гвардеец` | Имперские казармы | P24 10F 10O / 1F | 4 · 15F 10O |
+| 1 | Ратлинги | `Ратлинги` | Имперские казармы → Ратлинги | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
+| 1 | Разведчики-часовые | `Разведчики-часовые` | Мануфакторум | P36 40O / 2O | 6 · 50O |
+| 2 | Тяжёлый часовой | `Тяжёлый часовой` | Мануфакторум → Тяжёлый часовой | P42 60O / 3O | 7 · 75O |
+| 2 | Химера | `Химера` | Мануфакторум → Химера | P36 40O / 2O | 6 · 50O |
+| 2 | Отделение тяжелого оружия | `Отделение тяжелого оружия` | Имперские казармы → Отделение тяжелого оружия | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
+| 2 | Примарис-псайкер-биомант | `Примарис-псайкер-биомант` | Имперские казармы → Примарис-псайкер-биомант | P36 20E 20F 80I / 1E 1F | 6 · 25E 25F 80I |
+| 3 | Гидра | `Гидра` | Мануфакторум → Гидра | P39 50O / 2O | 7 · 60O |
+| 3 | Лорд-комиссар | `Лорд-комиссар` | Казармы ветеранов | P36 20E 20F 80I / 1E 1F | 6 · 25E 25F 80I |
+| 3 | Техножрец машиновидец | `Техножрец машиновидец` | Имперские казармы → Техножрец машиновидец | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
+| 3 | Отпрыски Темпестус | `Отпрыски Темпестус` | Казармы ветеранов | P36 20F 20O / 2F | 6 · 30F 20O |
+| 3 | Псайкеры-вюрдоплёты | `Псайкеры-вюрдоплёты` | Казармы ветеранов | P36 20E 20F / 1E 1F | 6 · 25E 25F |
+| 4 | Василиск | `Василиск` | Литейная тяжёлой поддержки | P42 60O / 3O | 4 · 75O |
+| 4 | Дьявольский пёс | `Дьявольский пёс` | Мануфакторум → Дьявольский пёс | P42 60O / 3O | 7 · 75O |
+| 4 | Противотанковое орудие | `Противотанковое орудие` | Казармы ветеранов → Противотанковое орудие | P42 30F 30O / 2.5F | 7 · 42.5F 30O |
+| 5 | Аттиланские объездчики | `Аттиланские объездчики` | Казармы ветеранов → Аттиланские объездчики | P42 30F 30O / 2.5F | 7 · 42.5F 30O |
+| 5 | Быкрин | `Быкрин` | Казармы ветеранов → Быкрин | P48 40F 40O / 3F | 8 · 55F 40O |
+| 5 | Боевой танк Леман Русс | `Боевой танк Леман Русс` | Комплекс тяжёлой бронетехники | P48 80O / 4O | 4 · 100O |
+| 5 | Танковый командир | `Танковый командир` | Комплекс тяжёлой бронетехники | P48 80O 160I / 8O | 4 · 120O 160I |
+| 6 | Удар молнии | `Удар молнии` | Литейная тяжёлой поддержки → Удар молнии | P48 40E 40O / 4E | 4 · 60E 40O |
+| 6 | Валькирия | `Валькирия` | Литейная тяжёлой поддержки → Валькирия | P42 30E 30O / 3E | 4 · 45E 30O |
+| 7 | «Смертельный удар» | `«Смертельный удар»` | Литейная тяжёлой поддержки → «Смертельный удар» | P48 80O / 4O | 4 · 100O |
+| 8 | Боевой танк Рогал Дорн | `Боевой танк Рогал Дорн` | Комплекс тяжёлой бронетехники → Боевой танк Рогал Дорн | P60 160O / 8O | 5 · 200O |
+| 9 | Бомбардировщик Мародер | `Бомбардировщик Мародер` | Литейная тяжёлой поддержки → Бомбардировщик Мародер | P60 80E 80O / 8E | 5 · 120E 80O |
+| 10 | Гибельный клинок | `Гибельный клинок` | Комплекс тяжёлой бронетехники → Гибельный клинок | P66 240O / 12O | 6 · 300O |
 
 </details>
 
@@ -393,31 +393,31 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| Guardsman | 7×2 · 4 · 6 · 3 | 6/6 · 0.8 · 1 | LasgunGuardsman·2 (2×1/0) | FragstormGrenadeLauncher1·уровень 1/5, FragstormGrenadeLauncher2·уровень 9/5, mediPack·уровень 3/10, DigTrenches/5 |
-| Ratling | 5×2 · 4 · 6 · 3 | 4/8 · 1 · 0.75 | SniperRifle·3 (2×1/0) | mediPack·уровень 3/10, scout/3, FragstormGrenadeLauncher1·уровень 1/5 |
-| ScoutSentinel | 1×16 · 5 · 8 · 4 | 6/6 · 1 · – | 3×KrakMissileLauncher·3 (1×6/4) | scout/3, createSmokeScreen·уровень 8/10, hammerOfWrath·T10/3, cycleWeapon |
-| ArmouredSentinel | 2×16 · 6 · 8 · 3 | 6/6 · 1 · – | PlasmaCannon·2 (1×4/6) | createSmokeScreen·уровень 8/10, hammerOfWrath·T10/3, HunterKillerMissile·уровень 5/10 |
-| Chimera | 1×24 · 6 · 8 · 4 | 6/6 · 0 · – | MultiLaserChimera·2 (5×3/0), HeavyBolter·2 (3×2/2), LasgunArray·2 (8×1/0) | createSmokeScreen·уровень 8/10, HunterKillerMissile·уровень 5/6 |
-| HeavyWeaponsSquad | 4×4 · 4 · 6 · 3 | 6/6 · 2 · 1 | KrakMissileLauncherHeavyWeaponsSquad·2 (1×6/4) | cycleWeapon, mediPack·уровень 3/10, hammerOfWrath·T10/3 |
-| PrimarisPsyker | 1×12 · 4 · 10 · 3 | 8/12 · 2 · 1 | Laspistol·1 (1×1/0), ForceStave·1 (1×1.5/1) | FragGrenade?/10, sciersGaze/3, Sacrifice/2, lifeLeech/2, PsyonicGift, ironWill/10 |
-| Hydra | 1×24 · 6 · 8 · 4 | 6/6 · 0 · – | 2×TwinLinkedHydraAutocannonGround·2 (2×4/4), HeavyBolter·2 (3×2/2) | cycleWeapon, createSmokeScreen·уровень 8/10, HunterKillerMissile·уровень 5/6 |
-| LordCommissar | 1×14 · 6 · 12 · 3 | 10/10 · 5 · 1 | BoltPistol·1 (1×1.5/1), PowerSword | summaryExecution/3, mediPack·уровень 3/10, auraOfDiscipline, bringItDown/3, HearMyCommand/8–4, Bullgrynreinforcements/5 |
-| TechpriestEnginseer | 3×3 · 8 · 10 · 3 | 6/6 · 1 · 1 | PowerAxe | foundCity, ClearTile/1, ServoArm/1, blessingsOfTheOmnissiah/1, awakenTheMachine·уровень 7/5, constructImperialStrongpoint·уровень 4/10, constructVoidShieldGenerator·уровень 7/10 |
-| TempestusScion | 5×2 · 6 · 8 · 3 | 6/8 · 1 · 1 | HotShotLasgun·2 (2×1/4) | mediPack·уровень 3/10, FragstormGrenadeLauncher1·уровень 1/5, FragstormGrenadeLauncher2·уровень 9/5, DimensionalTranslocation/99, hammerOfWrath·T10/3 |
-| WyrdvanePsyker | 5×2 · 4 · 8 · 3 | 4/6 · 1 · 0.75 | Laspistol·1 (1×1/0) | flameBreath/1, enfeeble/2, misfortune/3, mediPack·уровень 7/10 |
-| Basilisk | 1×20 · 6 · 8 · 4 | 6/4 · 0 · – | EarthshakerCannon·4 (2×6/4) | createSmokeScreen·уровень 8/10, HunterKillerMissile?/10 |
-| DevilDog | 1×30 · 7 · 8 · 4 | 6/6 · 0 · – | MeltaCannon·2 (1×6/8), HeavyFlamer·1 (1×2/2) | createSmokeScreen·уровень 8/10, HunterKillerMissile·уровень 5/6 |
-| FieldOrdnanceBattery | 2×10 · 6 · 6 · 3 | 6/6 · 2 · 1 | BombastFieldGun·3 (1×9/6) | cycleWeapon, mediPack·уровень 7/10 |
-| AttilanRoughRider | 5×5.5 · 6 · 8 · 3 | 8/6 · 1 · 1.5 | HuntingLanceFragTip | cycleWeapon, hammerOfWrath·T10/3, mediPack·уровень 7/10 |
-| Bullgryn | 3×12 · 6 · 8 · 3 | 8/6 · 2 · 2 | PowerMaul | hammerOfWrath·T10/3, mediPack·уровень 7/10 |
-| LemanRussBattleTank | 1×42 · 8 · 8 · 3 | 6/6 · 0 · – | BattleCannon·3 (1×6/4), LascannonLemanRuss·3 (1×8/6), 2×HeavyBolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, HunterKillerMissile?/10 |
-| TankCommander | 1×42 · 8 · 10 · 3 | 12/6 · 3 · 4 | BattleCannon·3 (1×6/4), LascannonLemanRuss·3 (1×8/6), 2×HeavyBolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, HunterKillerMissile?/10, fullThrottle/4, gunnersKillOnSight/3, rollOverThem/3, strikeAndShroud/5–5 |
-| Thunderbolt | 1×24 · 7 · 8 · 6 | 6/6 · 0 · – | TwinLinkedLascannon·3 (1×8/6), 2×TwinLinkedAutocannon·3 (2×4/2), 2×SkystrikeMissile·3 (1×4/4) | supersonic/3, jink/3, dispenseChaff·уровень 8/5 |
-| Valkyrie | 1×32 · 8 · 8 · 5 | 6/6 · 0 · – | MultiLaser·2 (3×3/0), HellstrikeMissile·3 (1×8/6), 2×HeavyBolter·2 (3×2/2) | jink/3 |
-| Deathstrike | 1×24 · 6 · 8 · 4 | 6/4 · 0 · – | HeavyBolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, DeathstrikeMissile/3, HunterKillerMissile?/10 |
-| RogalDornBattleTank | 1×64 · 9 · 10 · 3 | 6/6 · 0 · – | OppressorCannon·3 (1×12/6), Autocannon·3 (2×4/2), CastigatorGatlingCannon·2 (12×2/2), HeavyBolter·2 (3×2/2), HeavyBolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, HunterKillerMissile?/10 |
-| MarauderBomber | 1×54 · 7 · 10 · 5 | 6/6 · 0 · – | TwinLinkedLascannon·3 (1×8/6), TwinLinkedHeavyBolter·2 (3×2/2), TwinLinkedHeavyBolter·2 (3×2/2) | auraOfFear, dispenseChaff·уровень 8/5, heavyBombClusters/3 |
-| Baneblade | 1×110 · 9 · 10 · 3 | 6/6 · 0 · – | Autocannon·3 (2×4/2), BanebladeCannon·3 (1×8/6), TwinLinkedHeavyBolter·2 (3×2/2), 2×TwinLinkedHeavyBolter·2 (3×2/2) | auraOfFear, DemolisherCannon/1, Lascannon·BanebladeLascannon?/1, createSmokeScreen·уровень 8/10, HunterKillerMissile?/10 |
+| Гвардеец | 7×2 · 4 · 6 · 3 | 6/6 · 0.8 · 1 | Lasgun Guardsman·2 (2×1/0) | Гранатомёты·уровень 1/5, Гранатомёты — крак-боеприпасы·уровень 9/5, mediPack·уровень 3/10, Рыть траншеи/5 |
+| Ратлинги | 5×2 · 4 · 6 · 3 | 4/8 · 1 · 0.75 | Sniper Rifle·3 (2×1/0) | mediPack·уровень 3/10, scout/3, Гранатомёты·уровень 1/5 |
+| Разведчики-часовые | 1×16 · 5 · 8 · 4 | 6/6 · 1 · – | 3×Krak Missile Launcher·3 (1×6/4) | scout/3, createSmokeScreen·уровень 8/10, hammerOfWrath·T10/3, cycleWeapon |
+| Тяжёлый часовой | 2×16 · 6 · 8 · 3 | 6/6 · 1 · – | Plasma Cannon·2 (1×4/6) | createSmokeScreen·уровень 8/10, hammerOfWrath·T10/3, Hunter Killer Missile·уровень 5/10 |
+| Химера | 1×24 · 6 · 8 · 4 | 6/6 · 0 · – | Мультилазер·2 (5×3/0), Heavy Bolter·2 (3×2/2), Lasgun Array·2 (8×1/0) | createSmokeScreen·уровень 8/10, Hunter Killer Missile·уровень 5/6 |
+| Отделение тяжелого оружия | 4×4 · 4 · 6 · 3 | 6/6 · 2 · 1 | Krak Missile Launcher Heavy Weapons Squad·2 (1×6/4) | cycleWeapon, mediPack·уровень 3/10, hammerOfWrath·T10/3 |
+| Примарис-псайкер-биомант | 1×12 · 4 · 10 · 3 | 8/12 · 2 · 1 | Laspistol·1 (1×1/0), Force Stave·1 (1×1.5/1) | Осколочные и крак-гранаты?/10, sciersGaze/3, Жертва/2, lifeLeech/2, Псионический дар, ironWill/10 |
+| Гидра | 1×24 · 6 · 8 · 4 | 6/6 · 0 · – | 2×Спаренная автопушка «Гидра» — огонь по наземным целям·2 (2×4/4), Heavy Bolter·2 (3×2/2) | cycleWeapon, createSmokeScreen·уровень 8/10, Hunter Killer Missile·уровень 5/6 |
+| Лорд-комиссар | 1×14 · 6 · 12 · 3 | 10/10 · 5 · 1 | Bolt Pistol·1 (1×1.5/1), Power Sword | summaryExecution/3, mediPack·уровень 3/10, auraOfDiscipline, bringItDown/3, Слушай мой приказ!/8–4, Подкрепления буллгринами/5 |
+| Техножрец машиновидец | 3×3 · 8 · 10 · 3 | 6/6 · 1 · 1 | Power Axe | foundCity, Clear Tile/1, Servo Arm/1, blessingsOfTheOmnissiah/1, awakenTheMachine·уровень 7/5, constructImperialStrongpoint·уровень 4/10, constructVoidShieldGenerator·уровень 7/10 |
+| Отпрыски Темпестус | 5×2 · 6 · 8 · 3 | 6/8 · 1 · 1 | Hot Shot Lasgun·2 (2×1/4) | mediPack·уровень 3/10, Гранатомёты·уровень 1/5, Гранатомёты — крак-боеприпасы·уровень 9/5, Dimensional Translocation/99, hammerOfWrath·T10/3 |
+| Псайкеры-вюрдоплёты | 5×2 · 4 · 8 · 3 | 4/6 · 1 · 0.75 | Laspistol·1 (1×1/0) | flameBreath/1, enfeeble/2, misfortune/3, mediPack·уровень 7/10 |
+| Василиск | 1×20 · 6 · 8 · 4 | 6/4 · 0 · – | Earthshaker Cannon·4 (2×6/4) | createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10 |
+| Дьявольский пёс | 1×30 · 7 · 8 · 4 | 6/6 · 0 · – | Melta Cannon·2 (1×6/8), Heavy Flamer·1 (1×2/2) | createSmokeScreen·уровень 8/10, Hunter Killer Missile·уровень 5/6 |
+| Противотанковое орудие | 2×10 · 6 · 6 · 3 | 6/6 · 2 · 1 | Противотанковое орудие·3 (1×9/6) | cycleWeapon, mediPack·уровень 7/10 |
+| Аттиланские объездчики | 5×5.5 · 6 · 8 · 3 | 8/6 · 1 · 1.5 | Hunting Lance Frag Tip | cycleWeapon, hammerOfWrath·T10/3, mediPack·уровень 7/10 |
+| Быкрин | 3×12 · 6 · 8 · 3 | 8/6 · 2 · 2 | Power Maul | hammerOfWrath·T10/3, mediPack·уровень 7/10 |
+| Боевой танк Леман Русс | 1×42 · 8 · 8 · 3 | 6/6 · 0 · – | Battle Cannon·3 (1×6/4), Lascannon Leman Russ·3 (1×8/6), 2×Heavy Bolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10 |
+| Танковый командир | 1×42 · 8 · 10 · 3 | 12/6 · 3 · 4 | Battle Cannon·3 (1×6/4), Lascannon Leman Russ·3 (1×8/6), 2×Heavy Bolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10, fullThrottle/4, gunnersKillOnSight/3, rollOverThem/3, strikeAndShroud/5–5 |
+| Удар молнии | 1×24 · 7 · 8 · 6 | 6/6 · 0 · – | Twin Linked Lascannon·3 (1×8/6), 2×Twin Linked Autocannon·3 (2×4/2), 2×Skystrike Missile·3 (1×4/4) | supersonic/3, jink/3, dispenseChaff·уровень 8/5 |
+| Валькирия | 1×32 · 8 · 8 · 5 | 6/6 · 0 · – | Multi Laser·2 (3×3/0), Hellstrike Missile·3 (1×8/6), 2×Heavy Bolter·2 (3×2/2) | jink/3 |
+| «Смертельный удар» | 1×24 · 6 · 8 · 4 | 6/4 · 0 · – | Heavy Bolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, Deathstrike Missile/3, Hunter Killer Missile?/10 |
+| Боевой танк Рогал Дорн | 1×64 · 9 · 10 · 3 | 6/6 · 0 · – | Oppressor Cannon·3 (1×12/6), Autocannon·3 (2×4/2), Castigator Gatling Cannon·2 (12×2/2), Heavy Bolter·2 (3×2/2), Heavy Bolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10 |
+| Бомбардировщик Мародер | 1×54 · 7 · 10 · 5 | 6/6 · 0 · – | Twin Linked Lascannon·3 (1×8/6), Twin Linked Heavy Bolter·2 (3×2/2), Twin Linked Heavy Bolter·2 (3×2/2) | auraOfFear, dispenseChaff·уровень 8/5, heavyBombClusters/3 |
+| Гибельный клинок | 1×110 · 9 · 10 · 3 | 6/6 · 0 · – | Autocannon·3 (2×4/2), Baneblade Cannon·3 (1×8/6), Twin Linked Heavy Bolter·2 (3×2/2), 2×Twin Linked Heavy Bolter·2 (3×2/2) | auraOfFear, Demolisher Cannon/1, Lascannon·Baneblade Lascannon?/1, createSmokeScreen·уровень 8/10, Hunter Killer Missile?/10 |
 
 </details>
 
@@ -426,31 +426,31 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| Guardsman | — |
-| Ratling | Infiltrate, ShootSharpAndScarper, Stealth |
-| ScoutSentinel | MoveThroughCover, OpenTopped, техника, Walker |
-| ArmouredSentinel | техника, Walker |
-| Chimera | Amphibious, MobileCommand, Tank, Transport, техника |
-| HeavyWeaponsSquad | Bulky |
-| PrimarisPsyker | Hero, Psyker, RefractorField |
-| Hydra | OpenTopped, Tank, техника |
-| LordCommissar | Hero, RefractorField, Stubborn |
-| TechpriestEnginseer | — |
-| TempestusScion | MoveThroughCover, ForestFighter, CityFighter |
-| WyrdvanePsyker | Psyker |
-| Basilisk | Aiming, OpenTopped, Tank, техника |
-| DevilDog | Tank, техника |
-| FieldOrdnanceBattery | VeryBulky, Ambush |
-| AttilanRoughRider | Fleet, MoveThroughCover, VeryBulky |
-| Bullgryn | Stubborn, VeryBulky |
-| LemanRussBattleTank | Tank, техника |
-| TankCommander | Hero, Tank, техника |
-| Thunderbolt | летательный аппарат, техника |
-| Valkyrie | летательный аппарат, Transport, техника |
-| Deathstrike | Tank, Aiming, техника |
-| RogalDornBattleTank | Tank, техника |
-| MarauderBomber | летательный аппарат, SuperHeavy, техника |
-| Baneblade | MoveThroughCover, SuperHeavy, Tank, техника |
+| Гвардеец | — |
+| Ратлинги | Infiltrate, Shoot Sharp And Scarper, Stealth |
+| Разведчики-часовые | Move Through Cover, Open Topped, техника, Walker |
+| Тяжёлый часовой | техника, Walker |
+| Химера | Amphibious, Mobile Command, Tank, Transport, техника |
+| Отделение тяжелого оружия | Bulky |
+| Примарис-псайкер-биомант | Hero, Psyker, Refractor Field |
+| Гидра | Open Topped, Tank, техника |
+| Лорд-комиссар | Hero, Refractor Field, Stubborn |
+| Техножрец машиновидец | — |
+| Отпрыски Темпестус | Move Through Cover, Лесные бойцы, Городские бойцы |
+| Псайкеры-вюрдоплёты | Psyker |
+| Василиск | Прицеливание, Open Topped, Tank, техника |
+| Дьявольский пёс | Tank, техника |
+| Противотанковое орудие | Very Bulky, Засада! |
+| Аттиланские объездчики | Fleet, Move Through Cover, Very Bulky |
+| Быкрин | Stubborn, Very Bulky |
+| Боевой танк Леман Русс | Tank, техника |
+| Танковый командир | Hero, Tank, техника |
+| Удар молнии | летательный аппарат, техника |
+| Валькирия | летательный аппарат, Transport, техника |
+| «Смертельный удар» | Tank, Прицеливание, техника |
+| Боевой танк Рогал Дорн | Tank, техника |
+| Бомбардировщик Мародер | летательный аппарат, Super Heavy, техника |
+| Гибельный клинок | Move Through Cover, Super Heavy, Tank, техника |
 
 </details>
 
@@ -494,28 +494,28 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**Экономика.** EnslavedToThePast задаёт +20% к researchCost, StygianEnlightenment добавляет модификатор −10% после исследования. Одинаковая позиция технологии с другими фракциями не гарантирует одинаковый ход выхода. В начале защищайте CyberneticaDatasmith. Он ставит VoidshieldBastion, а замена в Heroes появляется только на уровень 5. Ранний SkitariiMarshal доступен уже на уровень 1 вне этой очереди.
+**Экономика.** Enslaved To The Past задаёт +20% к researchCost, Stygian Enlightenment добавляет модификатор −10% после исследования. Одинаковая позиция технологии с другими фракциями не гарантирует одинаковый ход выхода. В начале защищайте Инфокузнец Кибернетика. Он ставит Бастион пустотного щита, а замена в Суб-монастырь появляется только на уровень 5. Ранний Cкитарий Маршал доступен уже на уровень 1 вне этой очереди.
 
-**Power Surge.** База 20I, перезарядка 6, действие на три хода на выбранной городской клетке. Для зданий без штаб — +33% производства и +66% E/F/O, исследований, влияния и лояльности. BlessedConduits уменьшает перезарядку вдвое. ThermoExchangeEfficiency добавляет ещё 5% и 10% соответственно. Одна работающая исследование с выходом 6 даёт расчётную прибавку 11,88 за три хода до остальных модификаторов. Две такие постройки на клетке удваивают прибавку. Отслеживайте, пересекает ли это порог завершения технологии.
+**Power Surge.** База 20I, перезарядка 6, действие на три хода на выбранной городской клетке. Для зданий без штаб — +33% производства и +66% E/F/O, исследований, влияния и лояльности. Blessed Conduits уменьшает перезарядку вдвое. Теперь устаревшая технология (1) добавляет ещё 5% и 10% соответственно. Одна работающая исследование с выходом 6 даёт расчётную прибавку 11,88 за три хода до остальных модификаторов. Две такие постройки на клетке удваивают прибавку. Отслеживайте, пересекает ли это порог завершения технологии.
 
-**Два набора усилений.** На Onager есть DoctrinaImperatives. У KataphronBreacher и Neutral/KastelanRobot — CanticlesOfTheOmnissiah. У гимнов проверяйте отдельно источник ранга и получателя.
+**Два набора усилений.** На Onager есть Doctrina Imperatives. У Катафроны-прорывники и Neutral/Робот Кастелян — Canticles Of The Omnissiah. У гимнов проверяйте отдельно источник ранга и получателя.
 
-| Императив | Эффект на два хода | Риск без ControlEdict |
+| Императив | Эффект на два хода | Риск без Control Edict |
 |---|---|---|
 | Bulwark уровень 1 | +2 брони | −1 движения |
 | Protector уровень 3 | +2 точности стрельбы | −2 брони |
 | Aggressor уровень 6 | +1 движения | −2 точности |
 | Conqueror уровень 7 | +2 точности вблизи | −1 обзора |
 
-У императивов база 4I и перезарядка 3. У гимнов базовая перезарядка 5. Shroudpsalm уровень 2 снижает точность выбранного врага на 25–100% по рангу, BenedictionOfOmniscience уровень 3 за базовые 7I на один ход даёт выбранному союзному отряду AdMech Feel No Pain от 0,21 до 0,51 по рангу. Litany уровень 4 наносит урон, Incantation уровень 5 поддерживает мораль. Сравните защиту одной дорогой цели с подавлением опасного стрелка.
+У императивов база 4I и перезарядка 3. У гимнов базовая перезарядка 5. Псалом покрова уровень 2 снижает точность выбранного врага на 25–100% по рангу, Благословение всезнания уровень 3 за базовые 7I на один ход даёт выбранному союзному отряду Ad Mech Feel No Pain от 0,21 до 0,51 по рангу. Litany уровень 4 наносит урон, Incantation уровень 5 поддерживает мораль. Сравните защиту одной дорогой цели с подавлением опасного стрелка.
 
-**Развилка уровень 5.** Heroes открывает повторный найм Datasmith. Для Dominus, Manipulus и робота проверьте и отдельные исследования, у которых Heroes встречается в requiredUpgrades. Через AdvancedVehicles на уровень 6 робот доступен без отдельного условия на действии. Monastery требует три слота и трёх работников, даёт 14E и P12 за 3O в ход. Сначала посчитайте, какие здания придётся выключить.
+**Развилка уровень 5.** Суб-монастырь открывает повторный найм Datasmith. Для Dominus, Manipulus и робота проверьте и отдельные исследования, у которых Суб-монастырь встречается в requiredUpgrades. Через Макро-мануфакторум на уровень 6 робот доступен без отдельного условия на действии. Монастырь Молнии Омниссии требует три слота и трёх работников, даёт 14E и P12 за 3O в ход. Сначала посчитайте, какие здания придётся выключить.
 
-У VoidshieldBastion 40 HP, ProjectedVoidShield, Transport и два стрелковых профиля дальности 2. Сравните с выдвижением того же Datasmith за наступающими роботами.
+У Бастион пустотного щита 40 HP, Projected Void Shield, Transport и два стрелковых профиля дальности 2. Сравните с выдвижением того же Datasmith за наступающими роботами.
 
 ### Город и производство
 
-**Старт** — 1 × CyberneticaDatasmith, 2 × SkitariiVanguard. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 1 × Инфокузнец Кибернетика, 2 × Авангард скитариев. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -525,33 +525,33 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 | исследование | 0 | P24 30O | 1E | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30O | 1E | 1 / 1 | 6I |
 | лояльность | 0 | P30 40O | 2E | 1 / 1 | 6 лояльн. |
-| Housing | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
-| Infantry | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2 лимита |
-| Vehicles | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2 исслед. |
+| Загоны для пленных | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
+| Генетор Каропрадиум | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2 лимита |
+| Мануфакторум Кибернетика | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2 исслед. |
 | строительство | 4 | P48 80O | 3E | 1 / 1 | P6 2F 2O 2I |
-| Heroes | 5 | P36 50O | 2E | 1 / 1 | P6 2I 2 лояльн. |
-| AdvancedInfantry | 5 | P36 50O | 2E | 2 / 2 | P12 4F 4I |
-| AdvancedVehicles | 6 | P48 80O | 4E | 2 / 2 | P12 4O 4I |
-| Monastery | 6 | P60 90O | 3O | 3 / 3 | P12 14E |
+| Суб-монастырь | 5 | P36 50O | 2E | 1 / 1 | P6 2I 2 лояльн. |
+| Нексус Легио Кибернетика | 5 | P36 50O | 2E | 2 / 2 | P12 4F 4I |
+| Макро-мануфакторум | 6 | P48 80O | 4E | 2 / 2 | P12 4O 4I |
+| Монастырь Молнии Омниссии | 6 | P60 90O | 3O | 3 / 3 | P12 14E |
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 1 | Infantry → SkitariiVanguard (5)<br>Vehicles → IronstriderBallistarius (6), SydonianDragoon (6) | P72 100O · 2/2 | P102 15F 95O / 1.5F 3.5O | -2E +4.5F +6.5O +8I | 12 |
-| уровень 5 | Heroes → KastelanRobot (7)<br>AdvancedInfantry → KataphronBreacher (4)<br>Vehicles → OnagerDunecrawler (7) | P108 150O · 4/4 | P126 30E 30F 120O / 1.5E 3F 4.5O | -5.5E +5F +5.5O +14I | 7 |
+| уровень 1 | Генетор Каропрадиум → Авангард скитариев (5)<br>Мануфакторум Кибернетика → Железоходы-баллистарии (6), Сидонский драгун (6) | P72 100O · 2/2 | P102 15F 95O / 1.5F 3.5O | -2E +4.5F +6.5O +8I | 12 |
+| уровень 5 | Суб-монастырь → Робот Кастелян (7)<br>Нексус Легио Кибернетика → Катафроны-прорывники (4)<br>Мануфакторум Кибернетика → Дюнные ползуны Онагр (7) | P108 150O · 4/4 | P126 30E 30F 120O / 1.5E 3F 4.5O | -5.5E +5F +5.5O +14I | 7 |
 
-**Порядок вложений.** При открытом подходе стройте Vehicles к уровень 1, используйте двух стартовых Vanguard. При раннем контакте сначала Infantry. В обоих составах одна энергия выводит E в плюс, во втором останется всего 0,5E. Ранний исследование ради уровень 5 съест этот запас. Перенос KastelanRobot в AdvancedVehicles на уровень 6 освобождает Heroes для замены Datasmith.
+**Порядок вложений.** При открытом подходе стройте Мануфакторум Кибернетика к уровень 1, используйте двух стартовых Vanguard. При раннем контакте сначала Генетор Каропрадиум. В обоих составах одна энергия выводит E в плюс, во втором останется всего 0,5E. Ранний исследование ради уровень 5 съест этот запас. Перенос Робот Кастелян в Макро-мануфакторум на уровень 6 освобождает Суб-монастырь для замены Datasmith.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
-| SkitariiVanguard · 2 | 9,2 | 5,8 | 4,2 | 2,5 | 5,8 | 2,5 | 2,6 | 5,8 |
-| IronstriderBallistarius · 3 | 6,7 | 4,4 | 3,3 | 2,2 | 4,4 | 2,2 | 2,3 | 3,9 |
-| KataphronBreacher · 2 | 4,0 | 3,5 | 2,5 | 1,5 | 12,0 | 1,5 | 12,5 | 2,5 |
+| Авангард скитариев · 2 | 9,2 | 5,8 | 4,2 | 2,5 | 5,8 | 2,5 | 2,6 | 5,8 |
+| Железоходы-баллистарии · 3 | 6,7 | 4,4 | 3,3 | 2,2 | 4,4 | 2,2 | 2,3 | 3,9 |
+| Катафроны-прорывники · 2 | 4,0 | 3,5 | 2,5 | 1,5 | 12,0 | 1,5 | 12,5 | 2,5 |
 
-**Конкуренция и баланс.** Ironstrider уступает Vanguard по П8 за такт производства при одинаковой скорости, но две атаки с трёх клеток дают 6,7 до округления против 4,2 за один ответ. На уровень 5 HeavyArcRifle у Breacher даёт 12 по машине с бронёй 6 против 3,5 по одиночной цели той же брони без техника. Второго Breacher берите только после проверки черты цели. Для баланса измерьте, хватает ли поддержки из разных групп усилений, чтобы обойти это ограничение против монстров.
+**Конкуренция и баланс.** Ironstrider уступает Vanguard по П8 за такт производства при одинаковой скорости, но две атаки с трёх клеток дают 6,7 до округления против 4,2 за один ответ. На уровень 5 Heavy Arc Rifle у Breacher даёт 12 по машине с бронёй 6 против 3,5 по одиночной цели той же брони без техника. Второго Breacher берите только после проверки черты цели. Для баланса измерьте, хватает ли поддержки из разных групп усилений, чтобы обойти это ограничение против монстров.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -562,30 +562,30 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Авангард скитариев | `SkitariiVanguard` | Infantry | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
-| 1 | Железоходы-баллистарии | `IronstriderBallistarius` | Vehicles | P36 40O / 1.5O | 6 · 47.5O |
-| 1 | Скитарий Маршал | `SkitariiMarshal` | Infantry → SkitariiMarshal | P36 20F 20O 80I / 2F | 6 · 30F 20O 80I |
-| 1 | Сидонский драгун | `SydonianDragoon` | Vehicles → SydonianDragoon | P36 40O / 2O | 6 · 50O |
-| 2 | Сернистые Гончие Церберуса | `SerberysSulphurhound` | Infantry → SerberysSulphurhound | P36 20F 20O / 2.5F | 6 · 32.5F 20O |
-| 2 | Скорпиус Дюноходец | `SkorpiusDunerider` | Vehicles → SkorpiusDunerider | P36 40O / 2O | 6 · 50O |
-| 3 | Птераксии-стерилизаторы | `PteraxiiSterylizor` | Infantry → PteraxiiSterylizor | P36 20F 20O / 2.5F | 6 · 32.5F 20O |
-| 3 | Скитарии-егеря | `SkitariiRanger` | Infantry → SkitariiRanger | P42 30F 30O / 3F | 7 · 45F 30O |
-| 4 | Синдерфанг | `Cinderfang` | Vehicles → Cinderfang | P42 60O / 3O | 7 · 75O |
-| 5 | Инфокузнец Кибернетика | `CyberneticaDatasmith` | Heroes | P36 20E 20F / 1E 1F | 6 · 25E 25F |
-| 5 | Робот Кастелян | `KastelanRobot` | Heroes → KastelanRobot, AdvancedVehicles (уровень 6) | P42 30E 30O / 1.5E 1.5O | 7/4 · 37.5E 37.5O |
-| 5 | Катафроны-прорывники | `KataphronBreacher` | AdvancedInfantry | P42 30F 30O / 3F | 4 · 45F 30O |
-| 5 | Дюнные ползуны Онагр | `OnagerDunecrawler` | Vehicles → OnagerDunecrawler | P42 60O / 3O | 7 · 75O |
-| 5 | Сикарийские разведчики | `SicarianInfiltrator` | Infantry → SicarianInfiltrator | P42 30F 30O / 3F | 7 · 45F 30O |
-| 5 | Техножрец-доминус | `TechPriestDominus` | Heroes → TechPriestDominus | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
-| 5 | Техножрец Манипулус | `TechPriestManipulus` | Heroes → TechPriestManipulus | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
-| 6 | Археоптер Трансвектор | `ArchaeopterTransvector` | AdvancedVehicles | P42 30E 30O / 1.5E 1.5O | 4 · 37.5E 37.5O |
-| 6 | Электрожрецы-фульгуриты | `FulguriteElectroPriest` | Monastery | P48 20E 20F / 2E 2F | 4 · 30E 30F |
-| 7 | Оруженосец «Хельверин» | `ArmigerHelverin` | AdvancedVehicles → ArmigerHelverin | P54 60E 60O / 3E 3O | 5 · 75E 75O |
-| 7 | Катафроны-уничтожители | `KataphronDestroyer` | AdvancedInfantry → KataphronDestroyer | P48 40F 40O / 4F | 4 · 60F 40O |
-| 7 | Сикарийские ловцы | `SicarianRuststalker` | AdvancedInfantry → SicarianRuststalker | P54 50F 50O / 5F | 5 · 75F 50O |
-| 8 | Археоптер Стратохищник | `ArchaeopterStratoraptor` | AdvancedVehicles → ArchaeopterStratoraptor | P54 60E 60O / 3E 3O | 5 · 75E 75O |
-| 8 | Скорпиус Дезинтегратор | `SkorpiusDisintegrator` | AdvancedInfantry → SkorpiusDisintegrator | P54 120O / 6O | 5 · 150O |
-| 10 | Рыцарь-крестоносец | `KnightCrusader` | AdvancedVehicles → KnightCrusader | P66 120E 120O / 6E 6O | 6 · 150E 150O |
+| 0 | Авангард скитариев | `Авангард скитариев` | Генетор Каропрадиум | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
+| 1 | Железоходы-баллистарии | `Железоходы-баллистарии` | Мануфакторум Кибернетика | P36 40O / 1.5O | 6 · 47.5O |
+| 1 | Скитарий Маршал | `Cкитарий Маршал` | Генетор Каропрадиум → Cкитарий Маршал | P36 20F 20O 80I / 2F | 6 · 30F 20O 80I |
+| 1 | Сидонский драгун | `Сидонский драгун` | Мануфакторум Кибернетика → Сидонский драгун | P36 40O / 2O | 6 · 50O |
+| 2 | Сернистые Гончие Церберуса | `Сернистые Гончие Церберуса` | Генетор Каропрадиум → Сернистые Гончие Церберуса | P36 20F 20O / 2.5F | 6 · 32.5F 20O |
+| 2 | Скорпиус Дюноходец | `Скорпиус Дюноходец` | Мануфакторум Кибернетика → Скорпиус Дюноходец | P36 40O / 2O | 6 · 50O |
+| 3 | Птераксии-стерилизаторы | `Птераксии-стерилизаторы` | Генетор Каропрадиум → Птераксии-стерилизаторы | P36 20F 20O / 2.5F | 6 · 32.5F 20O |
+| 3 | Скитарии-егеря | `Скитарии-егеря` | Генетор Каропрадиум → Скитарии-егеря | P42 30F 30O / 3F | 7 · 45F 30O |
+| 4 | Синдерфанг | `Синдерфанг` | Мануфакторум Кибернетика → Синдерфанг | P42 60O / 3O | 7 · 75O |
+| 5 | Инфокузнец Кибернетика | `Инфокузнец Кибернетика` | Суб-монастырь | P36 20E 20F / 1E 1F | 6 · 25E 25F |
+| 5 | Робот Кастелян | `Робот Кастелян` | Суб-монастырь → Робот Кастелян, Макро-мануфакторум (уровень 6) | P42 30E 30O / 1.5E 1.5O | 7/4 · 37.5E 37.5O |
+| 5 | Катафроны-прорывники | `Катафроны-прорывники` | Нексус Легио Кибернетика | P42 30F 30O / 3F | 4 · 45F 30O |
+| 5 | Дюнные ползуны Онагр | `Дюнные ползуны Онагр` | Мануфакторум Кибернетика → Дюнные ползуны Онагр | P42 60O / 3O | 7 · 75O |
+| 5 | Сикарийские разведчики | `Сикарийские разведчики` | Генетор Каропрадиум → Сикарийские разведчики | P42 30F 30O / 3F | 7 · 45F 30O |
+| 5 | Техножрец-доминус | `Техножрец-доминус` | Суб-монастырь → Техножрец-доминус | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
+| 5 | Техножрец Манипулус | `Техножрец Манипулус` | Суб-монастырь → Техножрец Манипулус | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
+| 6 | Археоптер Трансвектор | `Археоптер Трансвектор` | Макро-мануфакторум | P42 30E 30O / 1.5E 1.5O | 4 · 37.5E 37.5O |
+| 6 | Электрожрецы-фульгуриты | `Электрожрецы-фульгуриты` | Монастырь Молнии Омниссии | P48 20E 20F / 2E 2F | 4 · 30E 30F |
+| 7 | Оруженосец «Хельверин» | `Оруженосец «Хельверин»` | Макро-мануфакторум → Оруженосец «Хельверин» | P54 60E 60O / 3E 3O | 5 · 75E 75O |
+| 7 | Катафроны-уничтожители | `Катафроны-уничтожители` | Нексус Легио Кибернетика → Катафроны-уничтожители | P48 40F 40O / 4F | 4 · 60F 40O |
+| 7 | Сикарийские ловцы | `Сикарийские ловцы` | Нексус Легио Кибернетика → Сикарийские ловцы | P54 50F 50O / 5F | 5 · 75F 50O |
+| 8 | Археоптер Стратохищник | `Археоптер Стратохищник` | Макро-мануфакторум → Археоптер Стратохищник | P54 60E 60O / 3E 3O | 5 · 75E 75O |
+| 8 | Скорпиус Дезинтегратор | `Скорпиус Дезинтегратор` | Нексус Легио Кибернетика → Скорпиус Дезинтегратор | P54 120O / 6O | 5 · 150O |
+| 10 | Рыцарь-крестоносец | `Рыцарь-крестоносец` | Макро-мануфакторум → Рыцарь-крестоносец | P66 120E 120O / 6E 6O | 6 · 150E 150O |
 
 </details>
 
@@ -594,30 +594,30 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| SkitariiVanguard | 5×2 · 6 · 6 · 3 | 6/8 · 1 · 1 | RadiumCarbine·2 (3×1/1) | OrbsOfTheOmnissiah·уровень 3/10, RadSaturation |
-| IronstriderBallistarius | 1×16 · 7 · 10 · 3 | 8/8 · 1 · – | TwinLinkedCognisAutocannon·3 (4×2/2) | BroadSpectrumDataTether·уровень 7, hammerOfWrath·T10/3 |
-| SkitariiMarshal | 1×14 · 6 · 12 · 3 | 10/10 · 1 · 1 | RadiumSerpenta·1 (1×1/0), ControlStave | OrbsOfTheOmnissiah·уровень 3/10, GiftOfTheOmnissiah, CyberneticaEnhancement/3, ServoSkullUplink, EnrichedRounds/2 |
-| SydonianDragoon | 1×16 · 7 · 10 · 3 | 8/8 · 2 · 2 | TaserLance | BroadSpectrumDataTether·уровень 7, hammerOfWrath·T10/3 |
-| SerberysSulphurhound | 2×10 · 6 · 6 · 4 | 6/8 · 1 · 1 | 2×PhosphorPistol·1 (1×1/2), SulphurBreath·1 (1×1/2) | OrbsOfTheOmnissiah·уровень 3/10, RadSaturation |
-| SkorpiusDunerider | 1×24 · 8 · 10 · 4 | 2/8 · 2 · – | TwinLinkedCognisHeavyStubber·2 (3×3/0), 2×HeavyStubberArray·2 (3×2/0) | BroadSpectrumDataTether·уровень 7 |
-| PteraxiiSterylizor | 4×3.5 · 6 · 6 · 4 | 8/8 · 1.5 · 1.5 | PhosphorTorch·1 (1×1.5/2) | OrbsOfTheOmnissiah·уровень 3/10, jumpPack/3 |
-| SkitariiRanger | 5×2.6 · 6 · 6 · 3 | 6/8 · 1 · 1 | TransuranicArquebus·3 (2×1/4) | scout/3, OrbsOfTheOmnissiah·уровень 3/10 |
-| Cinderfang | 1×30 · 6 · 8 · 4 | 6/8 · 0 · – | MeltaCannon·2 (1×6/8), HeavyPhosphorBlaster·2 (3×3/4) | createSmokeScreen·уровень 6/10, BroadSpectrumDataTether·уровень 7 |
-| CyberneticaDatasmith | 1×9 · 8 · 12 · 3 | 6/8 · 1 · 1.5 | GammaPistol·1 (1×3/6), Dataspike, PowerFist | foundCity, ClearTile/1, MasterOfMachines/1, ReprogramKastelanRobot/10, constructImperialStrongpoint·уровень 6/10 |
-| KastelanRobot | 1×24 · 8 · 6 · 3 | 6/8 · 2 · 3 | TwinLinkedHeavyPhosphorBlaster·2 (3×3/4), IncendineCombustor·1 (1×1.5/1), HeavyPhosphorBlasterKastelan·2 (3×3/4) | BroadSpectrumDataTether·уровень 7, hammerOfWrath·T10/3 |
-| KataphronBreacher | 2×8 · 8 · 10 · 3 | 6/6 · 1 · 2 | HeavyArcRifle·2 (2×3/1), ArcClaw | — |
-| OnagerDunecrawler | 1×30 · 8 · 10 · 3 | 6/8 · 1 · – | TwinLinkedIcarusAutocannon·3 (2×4/2), DaedalusMissileLauncher·3 (1×5/6), GatlingRocketLauncher·3 (5×3/2), CognisHeavyStubber·2 (3×1.5/0) | BroadSpectrumDataTether·уровень 7, hammerOfWrath·T10/3 |
-| SicarianInfiltrator | 3×6 · 6 · 6 · 3 | 8/8 · 1 · 1.5 | FlechetteBlaster·2 (5×0.7/2), TaserGoad | OrbsOfTheOmnissiah·уровень 3/10, VoicesInTheCode |
-| TechPriestDominus | 1×18 · 8 · 12 · 3 | 8/10 · 1 · 1.5 | PowerAxe, Dataspike, PhosphorSerpenta·2 (1×2/2), VolkiteBlaster·2 (3×3/1) | MasterOfMachines/1, ReprogramKastelanRobot/10, DigitalWeapons/3, Armorbane/3, Scryerskull/3–1, DeployBreacher/5 |
-| TechPriestManipulus | 1×12 · 8 · 12 · 3 | 8/10 · 1 · 1.5 | MagnarailLance·2 (1×4/6), ManipulusMechadendrites, OmnissianStaff | MasterOfMachines/1, TechAdept/3, GalvanicAegis/2, ReprogramKastelanRobot/10, ElectroShocked/3–1, GalvanicField/5 |
-| ArchaeopterTransvector | 1×24 · 8 · 12 · 6 | 4/8 · 2 · – | TwinLinkedCognisHeavyStubber·2 (3×3/0), 2×CognisHeavyStubber·2 (3×1.5/0) | jink/3, BroadSpectrumDataTether·уровень 7 |
-| FulguriteElectroPriest | 4×4 · 0 · 12 · 3 | 8/6 · 3 · 1.5 | ElectroleechStave | hammerOfWrath·T10/3, OrbsOfTheOmnissiah·уровень 3/10 |
-| ArmigerHelverin | 1×56 · 6 · 10 · 3 | 8/8 · 2 · 3 | 2×ArmigerAutocannon·2 (4×4/4), Meltagun·2 (1×6/8) | hammerOfWrath·T10/3, BroadSpectrumDataTether·уровень 7 |
-| KataphronDestroyer | 3×8 · 6 · 10 · 3 | 6/6 · 1 · 2 | HeavyGravCannon·2 (5×2.5/6), PhosphorBlaster·2 (1×2/2) | — |
-| SicarianRuststalker | 4×7.5 · 6 · 6 · 3 | 8/8 · 1.5 · 1.5 | TransonicBlade, TransonicBlade | VoicesInTheCode |
-| ArchaeopterStratoraptor | 1×24 · 8 · 12 · 6 | 4/8 · 2 · – | 2×HeavyPhosphorBlaster·2 (3×3/4), TwinLinkedCognisLascannon·3 (1×8/6), 2×CognisHeavyStubber·2 (3×1.5/0) | jink/3, BroadSpectrumDataTether·уровень 7 |
-| SkorpiusDisintegrator | 1×48 · 8 · 10 · 4 | 2/8 · 2 · – | FerrumiteCannon·3 (3×6/6), DisruptorMissileLauncher·2 (3×4/4), 3×CognisHeavyStubber·2 (3×1.5/0) | BroadSpectrumDataTether·уровень 7 |
-| KnightCrusader | 1×72 · 8 · 10 · 3 | 8/8 · 2 · 12 | AvengerGatlingCannonKnightCrusader·2 (6×3/4), RapidFireBattleCannonKnightCrusader·2 (2×3/4), 2×HeavyStubber·2 (3×1.5/0), HeavyFlamer·1 (1×2/2), TwinLinkedIcarusAutocannon·3 (2×4/2) | auraOfFear, BroadSpectrumDataTether·уровень 7, hammerOfWrath·T10/3, stomp/1 |
+| Авангард скитариев | 5×2 · 6 · 6 · 3 | 6/8 · 1 · 1 | Radium Carbine·2 (3×1/1) | Сферы Омниссии·уровень 3/10, Rad Saturation |
+| Железоходы-баллистарии | 1×16 · 7 · 10 · 3 | 8/8 · 1 · – | Twin Linked Cognis Autocannon·3 (4×2/2) | Широкополосная инфопривязь·уровень 7, hammerOfWrath·T10/3 |
+| Cкитарий Маршал | 1×14 · 6 · 12 · 3 | 10/10 · 1 · 1 | Radium Serpenta·1 (1×1/0), Control Stave | Сферы Омниссии·уровень 3/10, Дар Омниссии, Усиление Кибернетики/3, Узел связи сервочерепа, Enriched Rounds/2 |
+| Сидонский драгун | 1×16 · 7 · 10 · 3 | 8/8 · 2 · 2 | Taser Lance | Широкополосная инфопривязь·уровень 7, hammerOfWrath·T10/3 |
+| Сернистые Гончие Церберуса | 2×10 · 6 · 6 · 4 | 6/8 · 1 · 1 | 2×Phosphor Pistol·1 (1×1/2), Sulphur Breath·1 (1×1/2) | Сферы Омниссии·уровень 3/10, Rad Saturation |
+| Скорпиус Дюноходец | 1×24 · 8 · 10 · 4 | 2/8 · 2 · – | Twin Linked Cognis Heavy Stubber·2 (3×3/0), 2×Батарея тяжёлых когнис-стабберов·2 (3×2/0) | Широкополосная инфопривязь·уровень 7 |
+| Птераксии-стерилизаторы | 4×3.5 · 6 · 6 · 4 | 8/8 · 1.5 · 1.5 | Phosphor Torch·1 (1×1.5/2) | Сферы Омниссии·уровень 3/10, jumpPack/3 |
+| Скитарии-егеря | 5×2.6 · 6 · 6 · 3 | 6/8 · 1 · 1 | Transuranic Arquebus·3 (2×1/4) | scout/3, Сферы Омниссии·уровень 3/10 |
+| Синдерфанг | 1×30 · 6 · 8 · 4 | 6/8 · 0 · – | Melta Cannon·2 (1×6/8), Heavy Phosphor Blaster·2 (3×3/4) | createSmokeScreen·уровень 6/10, Широкополосная инфопривязь·уровень 7 |
+| Инфокузнец Кибернетика | 1×9 · 8 · 12 · 3 | 6/8 · 1 · 1.5 | Gamma Pistol·1 (1×3/6), Dataspike, Power Fist | foundCity, Clear Tile/1, Master Of Machines/1, Reprogram Kastelan Robot/10, constructImperialStrongpoint·уровень 6/10 |
+| Робот Кастелян | 1×24 · 8 · 6 · 3 | 6/8 · 2 · 3 | Twin Linked Heavy Phosphor Blaster·2 (3×3/4), Incendine Combustor·1 (1×1.5/1), Установленный тяжёлый фосфорный бластер·2 (3×3/4) | Широкополосная инфопривязь·уровень 7, hammerOfWrath·T10/3 |
+| Катафроны-прорывники | 2×8 · 8 · 10 · 3 | 6/6 · 1 · 2 | Heavy Arc Rifle·2 (2×3/1), Arc Claw | — |
+| Дюнные ползуны Онагр | 1×30 · 8 · 10 · 3 | 6/8 · 1 · – | Twin Linked Icarus Autocannon·3 (2×4/2), Daedalus Missile Launcher·3 (1×5/6), Gatling Rocket Launcher·3 (5×3/2), Тяжёлый когнис-пулемёт и дымовая завеса·2 (3×1.5/0) | Широкополосная инфопривязь·уровень 7, hammerOfWrath·T10/3 |
+| Сикарийские разведчики | 3×6 · 6 · 6 · 3 | 8/8 · 1 · 1.5 | Flechette Blaster·2 (5×0.7/2), Taser Goad | Сферы Омниссии·уровень 3/10, Voices In The Code |
+| Техножрец-доминус | 1×18 · 8 · 12 · 3 | 8/10 · 1 · 1.5 | Power Axe, Dataspike, Phosphor Serpenta·2 (1×2/2), Volkite Blaster·2 (3×3/1) | Master Of Machines/1, Reprogram Kastelan Robot/10, Цифровое оружие/3, Поражение брони/3, Scryerskull/3–1, Развернуть Катафрона-разрушителя/5 |
+| Техножрец Манипулус | 1×12 · 8 · 12 · 3 | 8/10 · 1 · 1.5 | Magnarail Lance·2 (1×4/6), Manipulus Mechadendrites, Omnissian Staff | Master Of Machines/1, Tech Adept/3, Гальванический эгис/2, Reprogram Kastelan Robot/10, Electro Shocked/3–1, Гальваническое поле/5 |
+| Археоптер Трансвектор | 1×24 · 8 · 12 · 6 | 4/8 · 2 · – | Twin Linked Cognis Heavy Stubber·2 (3×3/0), 2×Тяжёлый когнис-пулемёт и дымовая завеса·2 (3×1.5/0) | jink/3, Широкополосная инфопривязь·уровень 7 |
+| Электрожрецы-фульгуриты | 4×4 · 0 · 12 · 3 | 8/6 · 3 · 1.5 | Electroleech Stave | hammerOfWrath·T10/3, Сферы Омниссии·уровень 3/10 |
+| Оруженосец «Хельверин» | 1×56 · 6 · 10 · 3 | 8/8 · 2 · 3 | 2×Armiger Autocannon·2 (4×4/4), Meltagun·2 (1×6/8) | hammerOfWrath·T10/3, Широкополосная инфопривязь·уровень 7 |
+| Катафроны-уничтожители | 3×8 · 6 · 10 · 3 | 6/6 · 1 · 2 | Heavy Grav Cannon·2 (5×2.5/6), Phosphor Blaster·2 (1×2/2) | — |
+| Сикарийские ловцы | 4×7.5 · 6 · 6 · 3 | 8/8 · 1.5 · 1.5 | Transonic Blade, Transonic Blade | Voices In The Code |
+| Археоптер Стратохищник | 1×24 · 8 · 12 · 6 | 4/8 · 2 · – | 2×Heavy Phosphor Blaster·2 (3×3/4), Twin Linked Cognis Lascannon·3 (1×8/6), 2×Тяжёлый когнис-пулемёт и дымовая завеса·2 (3×1.5/0) | jink/3, Широкополосная инфопривязь·уровень 7 |
+| Скорпиус Дезинтегратор | 1×48 · 8 · 10 · 4 | 2/8 · 2 · – | Ferrumite Cannon·3 (3×6/6), Disruptor Missile Launcher·2 (3×4/4), 3×Тяжёлый когнис-пулемёт и дымовая завеса·2 (3×1.5/0) | Широкополосная инфопривязь·уровень 7 |
+| Рыцарь-крестоносец | 1×72 · 8 · 10 · 3 | 8/8 · 2 · 12 | Avenger Gatling Cannon Knight Crusader·2 (6×3/4), Rapid Fire Battle Cannon Knight Crusader·2 (2×3/4), 2×Heavy Stubber·2 (3×1.5/0), Heavy Flamer·1 (1×2/2), Twin Linked Icarus Autocannon·3 (2×4/2) | auraOfFear, Широкополосная инфопривязь·уровень 7, hammerOfWrath·T10/3, stomp/1 |
 
 </details>
 
@@ -626,30 +626,30 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| SkitariiVanguard | DoctrinaImperatives, Bionics |
-| IronstriderBallistarius | Bionics, DoctrinaImperatives, Dunestrider, OpenTopped, PrecisionShots, техника, Walker |
-| SkitariiMarshal | DoctrinaImperatives, FeelNoPain, Hero |
-| SydonianDragoon | Bionics, DoctrinaImperatives, Dunestrider, IncenseCloud, OpenTopped, техника, Walker |
-| SerberysSulphurhound | DoctrinaImperatives, FeelNoPain |
-| SkorpiusDunerider | AssaultVehicle, DoctrinaImperatives, OpenTopped, машина на антигравитационной подушке, Transport, техника |
-| PteraxiiSterylizor | DoctrinaImperatives, Bulky, Bionics, MoveThroughCover |
-| SkitariiRanger | DoctrinaImperatives, Bionics, MoveThroughCover, неутомимость |
-| Cinderfang | DoctrinaImperatives, EmanatusForceField, Tank, техника |
-| CyberneticaDatasmith | CanticlesOfTheOmnissiah, FeelNoPain |
-| KastelanRobot | CanticlesOfTheOmnissiah, Fearless, FeelNoPain, RepulsorGrid, техника, Walker |
-| KataphronBreacher | CanticlesOfTheOmnissiah, Bionics, неутомимость, MoveThroughCover, VeryBulky |
-| OnagerDunecrawler | DoctrinaImperatives, EmanatusForceField, MoveThroughCover, техника, Walker |
-| SicarianInfiltrator | Bulky, DoctrinaImperatives, Dunestrider, BattleFocus, FeelNoPain, Infiltrate, Stealth, MoveThroughCover |
-| TechPriestDominus | CanticlesOfTheOmnissiah, FeelNoPain, Hero, неутомимость |
-| TechPriestManipulus | CanticlesOfTheOmnissiah, FeelNoPain, Hero, неутомимость |
-| ArchaeopterTransvector | DoctrinaImperatives, летательный аппарат, Transport, техника |
-| FulguriteElectroPriest | CanticlesOfTheOmnissiah, FeelNoPain, Zealot, SiphonVigour, VoltagheistField |
-| ArmigerHelverin | CanticlesOfTheOmnissiah, IonShield, техника, Walker |
-| KataphronDestroyer | CanticlesOfTheOmnissiah, Bionics, неутомимость, MoveThroughCover, VeryBulky |
-| SicarianRuststalker | Bulky, DoctrinaImperatives, Dunestrider, FeelNoPain, FuriousCharge |
-| ArchaeopterStratoraptor | DoctrinaImperatives, летательный аппарат, техника |
-| SkorpiusDisintegrator | DoctrinaImperatives, машина на антигравитационной подушке, Tank, техника |
-| KnightCrusader | CanticlesOfTheOmnissiah, IonShield, MoveThroughCover, Strikedown, SuperHeavy, техника, Walker |
+| Авангард скитариев | Doctrina Imperatives, Bionics |
+| Железоходы-баллистарии | Bionics, Doctrina Imperatives, Dunestrider, Open Topped, Precision Shots, техника, Walker |
+| Cкитарий Маршал | Doctrina Imperatives, Feel No Pain, Hero |
+| Сидонский драгун | Bionics, Doctrina Imperatives, Dunestrider, Incense Cloud, Open Topped, техника, Walker |
+| Сернистые Гончие Церберуса | Doctrina Imperatives, Feel No Pain |
+| Скорпиус Дюноходец | Assault Vehicle, Doctrina Imperatives, Open Topped, машина на антигравитационной подушке, Transport, техника |
+| Птераксии-стерилизаторы | Doctrina Imperatives, Bulky, Bionics, Move Through Cover |
+| Скитарии-егеря | Doctrina Imperatives, Bionics, Move Through Cover, неутомимость |
+| Синдерфанг | Doctrina Imperatives, Emanatus Force Field, Tank, техника |
+| Инфокузнец Кибернетика | Canticles Of The Omnissiah, Feel No Pain |
+| Робот Кастелян | Canticles Of The Omnissiah, Fearless, Feel No Pain, Repulsor Grid, техника, Walker |
+| Катафроны-прорывники | Canticles Of The Omnissiah, Bionics, неутомимость, Move Through Cover, Very Bulky |
+| Дюнные ползуны Онагр | Doctrina Imperatives, Emanatus Force Field, Move Through Cover, техника, Walker |
+| Сикарийские разведчики | Bulky, Doctrina Imperatives, Dunestrider, Battle Focus, Feel No Pain, Infiltrate, Stealth, Move Through Cover |
+| Техножрец-доминус | Canticles Of The Omnissiah, Feel No Pain, Hero, неутомимость |
+| Техножрец Манипулус | Canticles Of The Omnissiah, Feel No Pain, Hero, неутомимость |
+| Археоптер Трансвектор | Doctrina Imperatives, летательный аппарат, Transport, техника |
+| Электрожрецы-фульгуриты | Canticles Of The Omnissiah, Feel No Pain, Zealot, Siphon Vigour, Voltagheist Field |
+| Оруженосец «Хельверин» | Canticles Of The Omnissiah, Ion Shield, техника, Walker |
+| Катафроны-уничтожители | Canticles Of The Omnissiah, Bionics, неутомимость, Move Through Cover, Very Bulky |
+| Сикарийские ловцы | Bulky, Doctrina Imperatives, Dunestrider, Feel No Pain, Furious Charge |
+| Археоптер Стратохищник | Doctrina Imperatives, летательный аппарат, техника |
+| Скорпиус Дезинтегратор | Doctrina Imperatives, машина на антигравитационной подушке, Tank, техника |
+| Рыцарь-крестоносец | Canticles Of The Omnissiah, Ion Shield, Move Through Cover, Strikedown, Super Heavy, техника, Walker |
 
 </details>
 
@@ -696,26 +696,26 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**Экономика.** Стартовый Marine прикрывает двух Cultist. Пополнение культистов идёт из Heroes уже на уровень 0, Marine — через Infantry уровень 1, Rhino — Vehicles уровень 1. Не переносите сюда очередь Cult демонов. Дополнительный Cultist стоит P24, 10E и 10F. Выбор между новым городом, NoctilithCrown и сохранением заслона особенно важен, пока пехотная очередь занята.
+**Экономика.** Стартовый Marine прикрывает двух Cultist. Пополнение культистов идёт из Культ Хаоса уже на уровень 0, Marine — через Абоминаторный генолаб уровень 1, Rhino — Проклятый Фабрикатор уровень 1. Не переносите сюда очередь Культ Хаоса демонов. Дополнительный Cultist стоит P24, 10E и 10F. Выбор между новым городом, Ноктилитовая корона и сохранением заслона особенно важен, пока пехотная очередь занята.
 
-Городские обряды Pestilence уровень 1, Change уровень 4 и Blood уровень 5 дают модификаторы +33% соответственно к пище, науке и руде, а также к производству предусмотренных чертой зданий. UnholyPleasure уровень 8 усиливает влияние и лояльность. Выбирайте обряд до начала серии заказов. У действий перезарядка 10.
+Городские обряды Pestilence уровень 1, Change уровень 4 и Blood уровень 5 дают модификаторы +33% соответственно к пище, науке и руде, а также к производству предусмотренных чертой зданий. Unholy Pleasure уровень 8 усиливает влияние и лояльность. Выбирайте обряд до начала серии заказов. У действий перезарядка 10.
 
-**Специализация.** В Factions/Космодесант Хаоса четыре действия без базовой цены и с нулевой перезарядкой. Для обычного Marine проверяются принадлежность, отсутствие укрепление и четырёх меток. Именной маркер Undivided из мод Chaos Demons здесь не требуется.
+**Специализация.** В Factions/Космодесант Хаоса четыре действия без базовой цены и с нулевой перезарядкой. Для обычного Marine проверяются принадлежность, отсутствие укрепление и четырёх меток. Именной маркер Слуга Нерасколотого Хаоса из мод Chaos Demons здесь не требуется.
 
 | Метка | Выгода | Уязвимость и применение |
 |---|---|---|
-| Кхорн | +25% атак, +0,25 защиты вблизи | −3 брони. У уже отмеченного Berzerker сырые 9 превращаются в 6 до других эффектов. BloodForTheBloodGod даёт lifeStealFactor +0,33. Подвозите под защитой Rhino |
-| Нургл | +25% HP, действие добавляет Regeneration | −1 движения. PlagueMarine с обеими чертами держит проход, но плохо преследует |
-| Слаанеш | +1 движения, действие выдаёт HarbringerOfLust с +50% урона по целям ниже половины HP | −25% HP. У NoiseMarine врождённая метка даёт 15 HP на группу вместо сырых 20. Дополнительный эффект кнопки проверять отдельно |
-| Тзинч | +0,17 Feel No Pain, действие добавляет SoulBlaze | +50% к meleeDamageTaken. RubricMarine с этими чертами нужен заслон |
+| Кхорн | +25% атак, +0,25 защиты вблизи | −3 брони. У уже отмеченного Berzerker сырые 9 превращаются в 6 до других эффектов. Blood For The Blood God даёт lifeStealFactor +0,33. Подвозите под защитой Rhino |
+| Нургл | +25% HP, действие добавляет Regeneration | −1 движения. Чумные десантники с обеими чертами держит проход, но плохо преследует |
+| Слаанеш | +1 движения, действие выдаёт Предвестник похоти с +50% урона по целям ниже половины HP | −25% HP. У Шумодесантники врождённая метка даёт 15 HP на группу вместо сырых 20. Дополнительный эффект кнопки проверять отдельно |
+| Тзинч | +0,17 Feel No Pain, действие добавляет Возгорание души | +50% к meleeDamageTaken. Рубриканты с этими чертами нужен заслон |
 
-**Иконы.** Все пять действий отсекают уже имеющих Fearless, Infiltrate или одну из трёх профильных икон. Поэтому NoiseMarine с врождённым Fearless не годится для IconOfExcess. На отмеченном обычном Marine сравните Vengeance уровень 5 (Fearless), Despair уровень 6 (возврат 0,25 урона вблизи), Flame уровень 6 (выдаёт Infiltrate), Excess уровень 7 (consumedMovement max 0) и Wrath уровень 7 (+25% атак при перевесе врагов в радиусе 1).
+**Иконы.** Все пять действий отсекают уже имеющих Fearless, Infiltrate или одну из трёх профильных икон. Поэтому Шумодесантники с врождённым Fearless не годится для Икона Невоздержанности. На отмеченном обычном Marine сравните Vengeance уровень 5 (Fearless), Despair уровень 6 (возврат 0,25 урона вблизи), Flame уровень 6 (выдаёт Infiltrate), Excess уровень 7 (consumedMovement max 0) и Wrath уровень 7 (+25% атак при перевесе врагов в радиусе 1).
 
-**Проверка связок.** У NoiseMarine есть MaliciousVolleys. Удвоение rangedAttacks требует неподвижности, расстояния больше 1 и черты RapidFire у оружия. В SonicBlaster указаны Assault, IgnoresCover и Salvo, прямого RapidFire нет. До проверки не включайте удвоение в расчёт. У KhorneBerzerker BloodRage даёт +1 движения и игнорирование зоны контроля. Для WorthyOffering проверяйте союзных ChampionOfChaos и множитель шанса от +25% до +75% по рангу. GiftOfMutation вызывает случайный дар и удаляет себя при обработке хода.
+**Проверка связок.** У Шумодесантники есть Malicious Volleys. Удвоение rangedAttacks требует неподвижности, расстояния больше 1 и черты Rapid Fire у оружия. В Sonic Blaster указаны Штурмовое подразделение, Ignores Cover и Salvo, прямого Rapid Fire нет. До проверки не включайте удвоение в расчёт. У Берсерки Кхорна Кровавый гнев даёт +1 движения и игнорирование зоны контроля. Для Достойное подношение проверяйте союзных Champion Of Chaos и множитель шанса от +25% до +75% по рангу. Gift Of Mutation вызывает случайный дар и удаляет себя при обработке хода.
 
-**Поздний бой.** Rubric и DaemonPrince конкурируют за AdvancedInfantry уровень 5, причём принц требует ещё 240I. Maulerfiend выходит из другой очереди. При плотной обороне сначала обеспечьте доставку ударной группы. Для WorthyOffering и BoonOfMutation ведите журнал получателей и случайных результатов, иначе удачный герой исказит оценку всей фракции.
+**Поздний бой.** Rubric и Князь демонов конкурируют за Зал Вечноизбранных уровень 5, причём принц требует ещё 240I. Бойцовый дьявол выходит из другой очереди. При плотной обороне сначала обеспечьте доставку ударной группы. Для Достойное подношение и Boon Of Mutation ведите журнал получателей и случайных результатов, иначе удачный герой исказит оценку всей фракции.
 
-У NoctilithCrown 24 HP, LashingWarpEnergies дальности 2, LoathsomeAura и MalevolentLocus. Для обряда на десять ходов нужен один житель. Проверяйте, останется ли персонал в зданиях, которые получат бонус.
+У Ноктилитовая корона 24 HP, Lashing Warp Energies дальности 2, Loathsome Aura и Malevolent Locus. Для обряда на десять ходов нужен один житель. Проверяйте, останется ли персонал в зданиях, которые получат бонус.
 
 ### Город и производство
 
@@ -728,25 +728,25 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 | энергия | 0 | P24 30O | 1O | 1 / 1 | 6E |
 | исследование | 0 | P24 30O | 1E | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30O | 1E | 1 / 1 | 6I |
-| Housing | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
-| Heroes | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2 лояльн. |
-| Infantry | 1 | P36 50O | 2E | 1 / 1 | P6 2I 2 лимита |
-| Vehicles | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
+| Загоны для пленных | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
+| Культ Хаоса | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2 лояльн. |
+| Абоминаторный генолаб | 1 | P36 50O | 2E | 1 / 1 | P6 2I 2 лимита |
+| Проклятый Фабрикатор | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
 | лояльность | 3 | P48 90O | 4E | 1 / 2 | P6 10 лояльн. |
 | строительство | 4 | P48 80O | 3E | 1 / 1 | P6 2F 2O 2I |
-| AdvancedInfantry | 5 | P48 80O | 4E | 2 / 2 | P12 4F 2I 2 лимита |
-| AdvancedVehicles | 5 | P48 80O | 4E | 2 / 2 | P12 4O 2I 2 исслед. |
+| Зал Вечноизбранных | 5 | P48 80O | 4E | 2 / 2 | P12 4F 2I 2 лимита |
+| Тёмная кузница | 5 | P48 80O | 4E | 2 / 2 | P12 4O 2I 2 исслед. |
 
-Без обычной позиции исследования в этой цепочке — Aircraft.
+Без обычной позиции исследования в этой цепочке — Гнездо Хель-призраков.
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 3 | Heroes → культист Хаоса (4)<br>Infantry → космодесантник Хаоса (6), разоритель (7) | P72 100O · 2/2 | P102 10E 60F 50O / 6F | -1E +0F +8O +10I | 13 |
-| уровень 5 | Vehicles → ChaosRhino (5)<br>Infantry → KhorneBerzerker (6)<br>AdvancedInfantry → RubricMarine (4) | P120 180O · 4/4 | P108 30E 60F 70O / 1.5E 4.5F 2O | -6.5E +3.5F +8O +14I | 6 |
+| уровень 3 | Культ Хаоса → культист Хаоса (4)<br>Абоминаторный генолаб → космодесантник Хаоса (6), разоритель (7) | P72 100O · 2/2 | P102 10E 60F 50O / 6F | -1E +0F +8O +10I | 13 |
+| уровень 5 | Проклятый Фабрикатор → Носорог Хаоса (5)<br>Абоминаторный генолаб → Берсерки Кхорна (6)<br>Зал Вечноизбранных → Рубриканты (4) | P120 180O · 4/4 | P108 30E 60F 70O / 1.5E 4.5F 2O | -6.5E +3.5F +8O +14I | 6 |
 
-**Порядок вложений.** При угрозе городу сохраните культиста, начните с Heroes и готовьте Infantry к уровень 1. Для экспансии отдельно отложите цену основания. Первой группе энергия вернёт запас E, но при нулевом F следующий наём потребует пища. Для второй группы одной энергия мало на 0,5E. Отложите Vehicles, если Rhino не сокращает путь до контакта.
+**Порядок вложений.** При угрозе городу сохраните культиста, начните с Культ Хаоса и готовьте Абоминаторный генолаб к уровень 1. Для экспансии отдельно отложите цену основания. Первой группе энергия вернёт запас E, но при нулевом F следующий наём потребует пища. Для второй группы одной энергия мало на 0,5E. Отложите Проклятый Фабрикатор, если Rhino не сокращает путь до контакта.
 
 #### Выбор цели
 
@@ -754,11 +754,11 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 |---|---|---|---|---|---|---|---|---|
 | космодесантник Хаоса · 2 | 9,2 | 5,8 | 4,2 | 2,5 | 5,8 | 2,5 | 2,6 | 4,9 |
 | разоритель · 3 | 8,0 | 10,7 | 8,0 | 5,3 | 10,7 | 5,3 | 5,6 | 8,0 |
-| KhorneBerzerker · Б | 10,9 | 7,3 | 5,5 | 3,6 | 7,3 | 3,6 | 3,8 | 6,4 |
-| NoiseMarine · 2 | 13,3 | 13,3 | 12,2 | 10,0 | 13,3 | 10,0 | 10,4 | 12,2 |
-| RubricMarine · 2 | 13,3 | 11,1 | 8,9 | 6,7 | 11,1 | 6,7 | 6,9 | 8,9 |
+| Берсерки Кхорна · Б | 10,9 | 7,3 | 5,5 | 3,6 | 7,3 | 3,6 | 3,8 | 6,4 |
+| Шумодесантники · 2 | 13,3 | 13,3 | 12,2 | 10,0 | 13,3 | 10,0 | 10,4 | 12,2 |
+| Рубриканты · 2 | 13,3 | 11,1 | 8,9 | 6,7 | 11,1 | 6,7 | 6,9 | 8,9 |
 
-**Конкуренция и баланс.** Против П8 лишний залп разоритель с третьей клетки даёт больше, чем разница между ним и Rubric за несколько ходов на позиции. Зато после движения у разоритель остаётся 4 против 8,9 у Rubric. При равных P42 и 30F 30O особенно опасен NoiseMarine уровень 4. Его 12,2 по П8 и IgnoresCover оставляют разоритель преимущество дальности, а Rubric — более быстрый выпуск из готовой очереди и InfernalFusillade. На уровень 4 Berzerker нужен ради доступа к стрелкам, его базовые 5,5 сами по себе не окупят пропущенный ход атаки. Проверьте стоимость смены специализации на двух последовательных боях с разным составом противника и запишите, кто действительно получил икону.
+**Конкуренция и баланс.** Против П8 лишний залп разоритель с третьей клетки даёт больше, чем разница между ним и Rubric за несколько ходов на позиции. Зато после движения у разоритель остаётся 4 против 8,9 у Rubric. При равных P42 и 30F 30O особенно опасен Шумодесантники уровень 4. Его 12,2 по П8 и Ignores Cover оставляют разоритель преимущество дальности, а Rubric — более быстрый выпуск из готовой очереди и Infernal Fusillade. На уровень 4 Berzerker нужен ради доступа к стрелкам, его базовые 5,5 сами по себе не окупят пропущенный ход атаки. Проверьте стоимость смены специализации на двух последовательных боях с разным составом противника и запишите, кто действительно получил икону.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -769,33 +769,33 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Культисты Хаоса | `культист Хаоса` | Heroes, лояльность (уровень 3) | P24 10E 10F / 1F | 4/4 · 10E 15F |
-| 1 | Носорог Хаоса | `ChaosRhino` | Vehicles | P30 40O / 2O | 5 · 50O |
-| 1 | Космодесантники Хаоса | `космодесантник Хаоса` | Infantry | P36 20F 20O / 2F | 6 · 30F 20O |
-| 2 | Лорд Хаоса | `ChaosLord` | Infantry → ChaosLord | P42 30F 30O 120I / 1.5F 1.5O | 7 · 37.5F 37.5O 120I |
-| 2 | Темные последователи | `DarkDisciple` | Heroes → DarkDisciple | P36 20E 20F / 0.75E 0.75F | 6 · 23.75E 23.75F |
-| 2 | Возвышенный чумной зомби | `ExaltedPoxwalker` | Heroes → ExaltedPoxwalker | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
-| 2 | Варп-кузнец | `Warpsmith` | Vehicles → Warpsmith | P42 30E 30O 120I / 1.5E 1.5O | 7 · 37.5E 37.5O 120I |
-| 3 | Отродье Хаоса | `ChaosSpawn` | Heroes → ChaosSpawn | P39 25E 25F / 1.25E 1.25F | 7 · 31.25E 31.25F |
-| 3 | Разорители | `разоритель` | Infantry → разоритель | P42 30F 30O / 3F | 7 · 45F 30O |
-| 3 | Магистр Одержимости | `MasterOfPossession` | Heroes → MasterOfPossession | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
-| 3 | Чумные десантники | `PlagueMarine` | Infantry → PlagueMarine | P42 30F 30O / 3F | 7 · 45F 30O |
-| 3 | Гибельный ползун | `Venomcrawler` | Vehicles → Venomcrawler | P42 60O / 3O | 7 · 75O |
-| 4 | Хелбрут | `Helbrute` | Vehicles → Helbrute | P42 30E 30O / 1.5E 1.5O | 7 · 37.5E 37.5O |
-| 4 | Берсерки Кхорна | `KhorneBerzerker` | Infantry → KhorneBerzerker | P36 30F 30O / 3F | 6 · 45F 30O |
-| 4 | Шумодесантники | `NoiseMarine` | Infantry → NoiseMarine | P42 30F 30O / 3F | 7 · 45F 30O |
-| 5 | Князь демонов | `DaemonPrince` | AdvancedInfantry | P54 60E 60O 240I / 3E 3O | 5 · 75E 75O 240I |
-| 5 | Бойцовый дьявол | `Maulerfiend` | AdvancedVehicles | P48 80O / 4O | 4 · 100O |
-| 5 | Рубриканты | `RubricMarine` | AdvancedInfantry | P42 30E 30F / 1.5E 1.5F | 4 · 37.5E 37.5F |
-| 6 | Стальной дьявол | `Forgefiend` | AdvancedVehicles → Forgefiend | P48 80O / 4O | 4 · 100O |
-| 6 | Мутанты | `Mutant` | Heroes → Mutant | P54 60E 40F / 3E 2F | 9 · 75E 50F |
-| 6 | Варповые когти | `WarpTalon` | AdvancedInfantry → WarpTalon | P48 40E 20F 20O / 2E 1F 1O | 4 · 50E 25F 25O |
-| 7 | Терминаторы Хаоса | `ChaosTerminator` | AdvancedInfantry → ChaosTerminator | P48 40E 20F 20O / 2E 1F 1O | 4 · 50E 25F 25O |
-| 7 | Осквернитель | `Defiler` | AdvancedVehicles → Defiler | P54 120O / 8O | 5 · 160O |
-| 7 | Хель-драконы | `Heldrake` | AdvancedVehicles → Heldrake | P54 60E 60O / 3E 3O | 5 · 75E 75O |
-| 8 | Ленд-рейдер Хаоса | `«Лэндрейдер» Хаоса` | AdvancedVehicles → «Лэндрейдер» Хаоса | P60 160O / 8O | 5 · 200O |
-| 8 | Облитераторы | `Obliterator` | AdvancedInfantry → Obliterator | P54 60E 30F 30O / 3E 1.5F 1.5O | 5 · 75E 37.5F 37.5O |
-| 10 | Большой медный скорпион | `GreaterBrassScorpionOfKhorne` | AdvancedVehicles → GreaterBrassScorpionOfKhorne | P66 240O / 12O | 6 · 300O |
+| 0 | Культисты Хаоса | `культист Хаоса` | Культ Хаоса, лояльность (уровень 3) | P24 10E 10F / 1F | 4/4 · 10E 15F |
+| 1 | Носорог Хаоса | `Носорог Хаоса` | Проклятый Фабрикатор | P30 40O / 2O | 5 · 50O |
+| 1 | Космодесантники Хаоса | `космодесантник Хаоса` | Абоминаторный генолаб | P36 20F 20O / 2F | 6 · 30F 20O |
+| 2 | Лорд Хаоса | `Лорд Хаоса` | Абоминаторный генолаб → Лорд Хаоса | P42 30F 30O 120I / 1.5F 1.5O | 7 · 37.5F 37.5O 120I |
+| 2 | Темные последователи | `Темные последователи` | Культ Хаоса → Темные последователи | P36 20E 20F / 0.75E 0.75F | 6 · 23.75E 23.75F |
+| 2 | Возвышенный чумной зомби | `Возвышенный чумной зомби` | Культ Хаоса → Возвышенный чумной зомби | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
+| 2 | Варп-кузнец | `Варп-кузнец` | Проклятый Фабрикатор → Варп-кузнец | P42 30E 30O 120I / 1.5E 1.5O | 7 · 37.5E 37.5O 120I |
+| 3 | Отродье Хаоса | `Отродье Хаоса` | Культ Хаоса → Отродье Хаоса | P39 25E 25F / 1.25E 1.25F | 7 · 31.25E 31.25F |
+| 3 | Разорители | `разоритель` | Абоминаторный генолаб → разоритель | P42 30F 30O / 3F | 7 · 45F 30O |
+| 3 | Магистр Одержимости | `Магистр Одержимости` | Культ Хаоса → Магистр Одержимости | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
+| 3 | Чумные десантники | `Чумные десантники` | Абоминаторный генолаб → Чумные десантники | P42 30F 30O / 3F | 7 · 45F 30O |
+| 3 | Гибельный ползун | `Гибельный ползун` | Проклятый Фабрикатор → Гибельный ползун | P42 60O / 3O | 7 · 75O |
+| 4 | Хелбрут | `Хелбрут` | Проклятый Фабрикатор → Хелбрут | P42 30E 30O / 1.5E 1.5O | 7 · 37.5E 37.5O |
+| 4 | Берсерки Кхорна | `Берсерки Кхорна` | Абоминаторный генолаб → Берсерки Кхорна | P36 30F 30O / 3F | 6 · 45F 30O |
+| 4 | Шумодесантники | `Шумодесантники` | Абоминаторный генолаб → Шумодесантники | P42 30F 30O / 3F | 7 · 45F 30O |
+| 5 | Князь демонов | `Князь демонов` | Зал Вечноизбранных | P54 60E 60O 240I / 3E 3O | 5 · 75E 75O 240I |
+| 5 | Бойцовый дьявол | `Бойцовый дьявол` | Тёмная кузница | P48 80O / 4O | 4 · 100O |
+| 5 | Рубриканты | `Рубриканты` | Зал Вечноизбранных | P42 30E 30F / 1.5E 1.5F | 4 · 37.5E 37.5F |
+| 6 | Стальной дьявол | `Стальной дьявол` | Тёмная кузница → Стальной дьявол | P48 80O / 4O | 4 · 100O |
+| 6 | Мутанты | `Мутанты` | Культ Хаоса → Мутанты | P54 60E 40F / 3E 2F | 9 · 75E 50F |
+| 6 | Варповые когти | `Варповые когти` | Зал Вечноизбранных → Варповые когти | P48 40E 20F 20O / 2E 1F 1O | 4 · 50E 25F 25O |
+| 7 | Терминаторы Хаоса | `Терминаторы Хаоса` | Зал Вечноизбранных → Терминаторы Хаоса | P48 40E 20F 20O / 2E 1F 1O | 4 · 50E 25F 25O |
+| 7 | Осквернитель | `Осквернитель` | Тёмная кузница → Осквернитель | P54 120O / 8O | 5 · 160O |
+| 7 | Хель-драконы | `Хель-драконы` | Тёмная кузница → Хель-драконы | P54 60E 60O / 3E 3O | 5 · 75E 75O |
+| 8 | Ленд-рейдер Хаоса | `«Лэндрейдер» Хаоса` | Тёмная кузница → «Лэндрейдер» Хаоса | P60 160O / 8O | 5 · 200O |
+| 8 | Облитераторы | `Облитераторы` | Зал Вечноизбранных → Облитераторы | P54 60E 30F 30O / 3E 1.5F 1.5O | 5 · 75E 37.5F 37.5O |
+| 10 | Большой медный скорпион | `Большой медный скорпион` | Тёмная кузница → Большой медный скорпион | P66 240O / 12O | 6 · 300O |
 
 </details>
 
@@ -804,33 +804,33 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| культист Хаоса | 10×2 · 2 · 4 · 3 | 8/4 · 1 · 1 | Autopistol·1 (1×1/0), CloseCombatWeapon | foundCity, ClearTile/1, CultistSacrifice, constructNoctilithCrown·уровень 4/10 |
-| ChaosRhino | 1×20 · 6 · 10 · 4 | 6/8 · 0 · – | CombiBolter·2 (1×1.5/1), HavocLauncher·3 (2×1.5/1) | DirgeCaster?, SelfRepair/1, createSmokeScreen·уровень 9/10 |
-| космодесантник Хаоса | 5×3 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Boltgun·2 (2×1.5/1) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10 |
-| ChaosLord | 1×18 · 8 · 12 · 3 | 12/10 · 3 · 1.5 | ThunderHammer, PlasmaPistol·1 (1×4/6) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, IchorBlood/2, WorthyOffering, DarkGlory, ExaltedStrike/3 |
-| DarkDisciple | 7×2 · 4 · 6 · 3 | 6/6 · 1 · 1 | CloseCombatWeapon | DeferredAbsolution, DarkSorcery/2, Martyrdom/1 |
-| ExaltedPoxwalker | 7×3.5 · 0 · 6 · 4 | 6/4 · 1.5 · 2 | CloseCombatWeapon | SkullsquirmBlight |
-| Warpsmith | 1×18 · 10 · 12 · 3 | 8/12 · 4 · 1.5 | PowerAxe, BoltPistol·1 (1×1.5/1) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, MasterOfMechanisms/3, ShatterDefences/3–1, Mechatendrils/2, InfernalIndustry |
-| ChaosSpawn | 3×8 · 0 · 12 · 4 | 6/6 · 2 · 2 | DaemonClaws | auraOfFear, MindBreakingMutations |
-| разоритель | 3×4 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Autocannon·3 (2×4/2) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10 |
-| MasterOfPossession | 1×18 · 8 · 12 · 3 | 10/8 · 2 · 1.5 | MasterOfPossessionForceStave | auraOfFear, FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, Sacrifice/1, InfernalPower/3, Possession/5–1, Incursion/5, BindHorror/10 |
-| PlagueMarine | 3×7 · 8 · 8 · 4 | 8/8 · 1 · 1.5 | PlagueSpewer·1 (1×2/0) | NurglesGift, BlightGrenade/5 |
-| Venomcrawler | 1×24 · 4 · 10 · 3 | 6/6 · 2 · 1 | 2×ExcruciatorCannon·2 (6×1/3), SoulflayerTendrils | auraOfFear, ReservoirOfDaemonicEnergy, DaemonforgeBullets·уровень 5/3 |
-| Helbrute | 1×30 · 7 · 10 · 3 | 8/8 · 2 · 2 | PowerScourge, ReaperAutocannon·2 | Daemonforge·уровень 5/3 |
-| KhorneBerzerker | 5×4 · 9 · 8 · 3 | 10/6 · 1.75 · 1.5 | Chainsword, BoltPistol·1 (1×1.5/1) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, BloodRage/1 |
-| NoiseMarine | 5×4 · 9 · 10 · 3 | 8/8 · 1.5 · 1.5 | SonicBlaster·2 (2×2/7) | FragGrenade·уровень 2/10 |
-| DaemonPrince | 1×25 · 8 · 12 · 3 | 12/10 · 3 · 3 | CloseCombatWeapon | auraOfFear, hammerOfWrath/3, PrinceOfChaos, BoonOfMutation/4–2, GiftOfContagion/3, SensoryOverload/5–3/3, GodChosenWarlord/10 |
-| Maulerfiend | 1×36 · 5 · 10 · 4 | 10/6 · 1 · 3 | 2×PowerFist, 2×MagmaCutter·2 (1×6/8) | auraOfFear, LasherTendrils, Daemonforge·уровень 5/3 |
-| RubricMarine | 5×3 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | InfernoBoltgun·2 (2×2/4) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, InfernalFusillade/5 |
-| Forgefiend | 1×32 · 5 · 10 · 3 | 6/6 · 2 · 3 | 2×HadesAutocannon·2 (4×6/2) | auraOfFear, DaemonforgeBullets·уровень 6/3 |
-| Mutant | 4×10 · 9 · 10 · 3 | 6/6 · 0 · – | CloseCombatWeapon | DeathWail/5, PrometheanRend/3, BoonOfMutation/4 |
-| WarpTalon | 5×3 · 8 · 10 · 3 | 8/8 · 1.5 · 1.5 | 2×LightningClaws | auraOfFear, WarpflameStrike/3, FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10 |
-| ChaosTerminator | 5×4 · 10 · 10 · 3 | 10/6 · 2 · 1.5 | Boltgun·2 (2×1.5/1), PowerSword | CombiPlasma/3 |
-| Defiler | 1×48 · 6 · 10 · 3 | 6/6 · 1 · 6 | BattleCannon·3 (1×6/4), 2×PowerFist, TwinLinkedLascannon·3 (1×8/6), 2×HeavyFlamer·1 (1×2/2) | auraOfFear, Daemonforge·уровень 6/3, createSmokeScreen·уровень 9/10 |
-| Heldrake | 1×36 · 8 · 10 · 6 | 6/6 · 0 · – | Baleflamer·1 (3×3/4), MeteoricDescent | auraOfFear, jink/3, Daemonforge·уровень 6/3 |
-| «Лэндрейдер» Хаоса | 1×64 · 10 · 12 · 4 | 6/8 · 0 · – | 2×TwinLinkedLascannon·3 (1×8/6), TwinLinkedHeavyBolter·2 (3×2/2), HavocLauncher·3 (2×1.5/1), DestroyerBlades·1 | DirgeCaster?, createSmokeScreen·уровень 9/10 |
-| Obliterator | 3×7 · 10 · 10 · 3 | 8/8 · 1 · 1.5 | PowerFist, AssaultCannon·3 (3×3/2) | auraOfFear, cycleWeapon |
-| GreaterBrassScorpionOfKhorne | 1×110 · 9 · 12 · 3 | 6/6 · 3 · 12 | ScorpionCannon·2 (10×3/4), 2×HellmawCannon·1 (1×3/4) | auraOfFear, hammerOfWrath·HammerOfWrath?/3, SoulburnerCannon/1, stomp/1 |
+| культист Хаоса | 10×2 · 2 · 4 · 3 | 8/4 · 1 · 1 | Autopistol·1 (1×1/0), Close Combat Weapon | foundCity, Clear Tile/1, Cultist Sacrifice, constructNoctilithCrown·уровень 4/10 |
+| Носорог Хаоса | 1×20 · 6 · 10 · 4 | 6/8 · 0 · – | Combi Bolter·2 (1×1.5/1), Havoc Launcher·3 (2×1.5/1) | Dirge Caster?, Self Repair/1, createSmokeScreen·уровень 9/10 |
+| космодесантник Хаоса | 5×3 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Boltgun·2 (2×1.5/1) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10 |
+| Лорд Хаоса | 1×18 · 8 · 12 · 3 | 12/10 · 3 · 1.5 | Thunder Hammer, Plasma Pistol·1 (1×4/6) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, Ichor Blood/2, Достойное подношение, Прорыв строя, Exalted Strike/3 |
+| Темные последователи | 7×2 · 4 · 6 · 3 | 6/6 · 1 · 1 | Close Combat Weapon | Deferred Absolution, Тёмное колдовство/2, Мученичество/1 |
+| Возвышенный чумной зомби | 7×3.5 · 0 · 6 · 4 | 6/4 · 1.5 · 2 | Close Combat Weapon | Чума корчащихся черепов |
+| Варп-кузнец | 1×18 · 10 · 12 · 3 | 8/12 · 4 · 1.5 | Power Axe, Bolt Pistol·1 (1×1.5/1) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, Master Of Mechanisms/3, Расколотая защита/3–1, Mechatendrils/2, Адская индустрия |
+| Отродье Хаоса | 3×8 · 0 · 12 · 4 | 6/6 · 2 · 2 | Демонические когти | auraOfFear, Сокрушающие разум мутации |
+| разоритель | 3×4 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Autocannon·3 (2×4/2) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10 |
+| Магистр Одержимости | 1×18 · 8 · 12 · 3 | 10/8 · 2 · 1.5 | Master Of Possession Force Stave | auraOfFear, Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, Жертва/1, Infernal Power/3, Possession/5–1, Incursion/5, Подчинить Ужаса/10 |
+| Чумные десантники | 3×7 · 8 · 8 · 4 | 8/8 · 1 · 1.5 | Plague Spewer·1 (1×2/0) | Nurgles Gift, Blight Grenade/5 |
+| Гибельный ползун | 1×24 · 4 · 10 · 3 | 6/6 · 2 · 1 | 2×Excruciator Cannon·2 (6×1/3), Soulflayer Tendrils | auraOfFear, Reservoir Of Daemonic Energy, Демоническая кузница — боеприпасы·уровень 5/3 |
+| Хелбрут | 1×30 · 7 · 10 · 3 | 8/8 · 2 · 2 | Power Scourge, Reaper Autocannon·2 | Daemonforge·уровень 5/3 |
+| Берсерки Кхорна | 5×4 · 9 · 8 · 3 | 10/6 · 1.75 · 1.5 | Цепной меч, Bolt Pistol·1 (1×1.5/1) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, Кровавый гнев/1 |
+| Шумодесантники | 5×4 · 9 · 10 · 3 | 8/8 · 1.5 · 1.5 | Sonic Blaster·2 (2×2/7) | Осколочные и крак-гранаты·уровень 2/10 |
+| Князь демонов | 1×25 · 8 · 12 · 3 | 12/10 · 3 · 3 | Close Combat Weapon | auraOfFear, hammerOfWrath/3, Prince Of Chaos, Boon Of Mutation/4–2, Дар заражения/3, Перегрузка Сенсоров/5–3/3, Избранный богами военачальник/10 |
+| Бойцовый дьявол | 1×36 · 5 · 10 · 4 | 10/6 · 1 · 3 | 2×Power Fist, 2×Магмовый резак·2 (1×6/8) | auraOfFear, Lasher Tendrils, Daemonforge·уровень 5/3 |
+| Рубриканты | 5×3 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Inferno Boltgun·2 (2×2/4) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, Infernal Fusillade/5 |
+| Стальной дьявол | 1×32 · 5 · 10 · 3 | 6/6 · 2 · 3 | 2×Hades Autocannon·2 (4×6/2) | auraOfFear, Демоническая кузница — боеприпасы·уровень 6/3 |
+| Мутанты | 4×10 · 9 · 10 · 3 | 6/6 · 0 · – | Close Combat Weapon | Смертельный Вой/5, Разорвать/3, Boon Of Mutation/4 |
+| Варповые когти | 5×3 · 8 · 10 · 3 | 8/8 · 1.5 · 1.5 | 2×Lightning Claws | auraOfFear, Warpflame Strike/3, Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10 |
+| Терминаторы Хаоса | 5×4 · 10 · 10 · 3 | 10/6 · 2 · 1.5 | Boltgun·2 (2×1.5/1), Power Sword | Combi Plasma/3 |
+| Осквернитель | 1×48 · 6 · 10 · 3 | 6/6 · 1 · 6 | Battle Cannon·3 (1×6/4), 2×Power Fist, Twin Linked Lascannon·3 (1×8/6), 2×Heavy Flamer·1 (1×2/2) | auraOfFear, Daemonforge·уровень 6/3, createSmokeScreen·уровень 9/10 |
+| Хель-драконы | 1×36 · 8 · 10 · 6 | 6/6 · 0 · – | Baleflamer·1 (3×3/4), Meteoric Descent | auraOfFear, jink/3, Daemonforge·уровень 6/3 |
+| «Лэндрейдер» Хаоса | 1×64 · 10 · 12 · 4 | 6/8 · 0 · – | 2×Twin Linked Lascannon·3 (1×8/6), Twin Linked Heavy Bolter·2 (3×2/2), Havoc Launcher·3 (2×1.5/1), Destroyer Blades·1 | Dirge Caster?, createSmokeScreen·уровень 9/10 |
+| Облитераторы | 3×7 · 10 · 10 · 3 | 8/8 · 1 · 1.5 | Power Fist, Assault Cannon·3 (3×3/2) | auraOfFear, cycleWeapon |
+| Большой медный скорпион | 1×110 · 9 · 12 · 3 | 6/6 · 3 · 12 | Scorpion Cannon·2 (10×3/4), 2×Hellmaw Cannon·1 (1×3/4) | auraOfFear, hammerOfWrath·Hammer Of Wrath?/3, Soulburner Cannon/1, stomp/1 |
 
 </details>
 
@@ -839,33 +839,33 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| культист Хаоса | ChampionOfChaos, LeaderInRange |
-| ChaosRhino | Tank, Transport, техника |
-| космодесантник Хаоса | ChampionOfChaos, LeaderOfChaos |
-| ChaosLord | ChampionOfChaos, LeaderOfChaos, Fearless, Hero |
-| DarkDisciple | MarkOfTzeentch, DarkDisciple, ChampionOfChaos, LeaderInRange |
-| ExaltedPoxwalker | ChampionOfChaos, UnendingHorde, LeaderInRange, MarkOfNurgle, Regeneration |
-| Warpsmith | ChampionOfChaos, LeaderOfChaos, Hero |
-| ChaosSpawn | MoveThroughCover, Daemon, MutatedBeyondReason, VeryBulky |
-| разоритель | ChampionOfChaos, LeaderOfChaos |
-| MasterOfPossession | ChampionOfChaos, Daemon, LeaderOfChaos, Hero, Psyker |
-| PlagueMarine | ChampionOfChaos, MarkOfNurgle, Regeneration |
-| Venomcrawler | Daemon, Fleet, техника, Walker |
-| Helbrute | Crazed, Flail, техника, Walker |
-| KhorneBerzerker | BloodForTheBloodGod, ChampionOfChaos, LeaderOfChaos, MarkOfKhorne |
-| NoiseMarine | LeaderOfChaos, ChampionOfChaos, Fearless, MaliciousVolleys, MarkOfSlaanesh, TerrifyingCrescendo |
-| DaemonPrince | Daemon, Fearless, Hero, LeaderOfChaos, монстр, MoveThroughCover, Psyker, неутомимость, Smash |
-| Maulerfiend | Daemon, MoveThroughCover, SiegeCrawler, техника, Walker |
-| RubricMarine | AuraOfDarkGlory, ChampionOfChaos, LeaderOfChaos, MarkOfTzeentch, SoulBlaze |
-| Forgefiend | Daemon, техника, Walker |
-| Mutant | ChampionOfChaos |
-| WarpTalon | Bulky, ChampionOfChaos, LeaderOfChaos, Daemon |
-| ChaosTerminator | Bulky, ChampionOfChaos, LeaderOfChaos, неутомимость, TerminatorArmour |
-| Defiler | Daemon, техника, Walker |
-| Heldrake | Daemon, летательный аппарат, ItWillNotDie, техника |
-| «Лэндрейдер» Хаоса | AssaultVehicle, Tank, Transport, техника |
-| Obliterator | Bulky, Daemon, медленное, но уверенное наступление, LeaderOfChaos |
-| GreaterBrassScorpionOfKhorne | Daemon, ItWillNotDie, MultiLeggedTerror, MoveThroughCover, RunesOfTheBloodGod, Smash, Strikedown, SuperHeavy, техника, Walker |
+| культист Хаоса | Champion Of Chaos, Чемпион Хаоса поблизости |
+| Носорог Хаоса | Tank, Transport, техника |
+| космодесантник Хаоса | Champion Of Chaos, Предводитель Хаоса |
+| Лорд Хаоса | Champion Of Chaos, Предводитель Хаоса, Fearless, Hero |
+| Темные последователи | Знак Тзинча, Темные последователи, Champion Of Chaos, Чемпион Хаоса поблизости |
+| Возвышенный чумной зомби | Champion Of Chaos, Unending Horde, Чемпион Хаоса поблизости, Знак Нургла, Regeneration |
+| Варп-кузнец | Champion Of Chaos, Предводитель Хаоса, Hero |
+| Отродье Хаоса | Move Through Cover, Daemon, Мутации безумца, Very Bulky |
+| разоритель | Champion Of Chaos, Предводитель Хаоса |
+| Магистр Одержимости | Champion Of Chaos, Daemon, Предводитель Хаоса, Hero, Psyker |
+| Чумные десантники | Champion Of Chaos, Знак Нургла, Regeneration |
+| Гибельный ползун | Daemon, Fleet, техника, Walker |
+| Хелбрут | Сумасшедший, Flail, техника, Walker |
+| Берсерки Кхорна | Blood For The Blood God, Champion Of Chaos, Предводитель Хаоса, Знак Кхорна |
+| Шумодесантники | Предводитель Хаоса, Champion Of Chaos, Fearless, Malicious Volleys, Знак Слаанеша, Terrifying Crescendo |
+| Князь демонов | Daemon, Fearless, Hero, Предводитель Хаоса, монстр, Move Through Cover, Psyker, неутомимость, Smash |
+| Бойцовый дьявол | Daemon, Move Through Cover, Siege Crawler, техника, Walker |
+| Рубриканты | Aura Of Dark Glory, Champion Of Chaos, Предводитель Хаоса, Знак Тзинча, Возгорание души |
+| Стальной дьявол | Daemon, техника, Walker |
+| Мутанты | Champion Of Chaos |
+| Варповые когти | Bulky, Champion Of Chaos, Предводитель Хаоса, Daemon |
+| Терминаторы Хаоса | Bulky, Champion Of Chaos, Предводитель Хаоса, неутомимость, Terminator Armour |
+| Осквернитель | Daemon, техника, Walker |
+| Хель-драконы | Daemon, летательный аппарат, It Will Not Die, техника |
+| «Лэндрейдер» Хаоса | Assault Vehicle, Tank, Transport, техника |
+| Облитераторы | Bulky, Daemon, медленное, но уверенное наступление, Предводитель Хаоса |
+| Большой медный скорпион | Daemon, It Will Not Die, Multi Legged Terror, Move Through Cover, Runes Of The Blood God, Smash, Strikedown, Super Heavy, техника, Walker |
 
 </details>
 
@@ -906,22 +906,22 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**План рейда.** KabaliteWarrior и Wyche выходят из Infantry без исследования. За два заказа нужно 30F и 30O. Альтернативный Wyche1 из Heroes уровень 1 заменяет 15O на 15E, а содержание 1,5F на 0,75F и 0,75E. Профиль 6×2 HP с бронёй 3 сохраняется. Если руда нужна на Raider, этот путь одновременно освобождает Infantry и позволяет строить транспорт.
+**План рейда.** Воины-кабалиты и Ведьмы выходят из Кабалитская крепость без исследования. За два заказа нужно 30F и 30O. Альтернативный Ведьмы из Ковен ваятелей плоти уровень 1 заменяет 15O на 15E, а содержание 1,5F на 0,75F и 0,75E. Профиль 6×2 HP с бронёй 3 сохраняется. Если руда нужна на Рейдер, этот путь одновременно освобождает Кабалитская крепость и позволяет строить транспорт.
 
-**Доход от убийств.** Все 21 позиции имеют SoulHunger с influencePerKillValue +3. SoulHungerUpgrade добавляет researchPerKillValue +2, Upgrade1 и Upgrade2 дают ещё по 2 к коэффициенту влияния. Сравните добивания дешёвой и дорогой цели до оплаты следующего рейда. У 16 типов PowerFromPain добавляет 0,10 Feel No Pain.
+**Доход от убийств.** Все 21 позиции имеют Soul Hunger с influencePerKillValue +3. Голод душ: исследование добавляет researchPerKillValue +2, Upgrade1 и Upgrade2 дают ещё по 2 к коэффициенту влияния. Сравните добивания дешёвой и дорогой цели до оплаты следующего рейда. У 16 типов Боль приносит силу добавляет 0,10 Feel No Pain.
 
-**Маршрут и усиления.** Активация WebwayGate стоит базовые 10I. RaiderFortress на уровень 3 требует 60I, 30F и 30O у подходящих ворот. RaidFromTheWebway стоит 60I и назначает Summon на три хода. Оценивайте ворота по сокращению времени доставки. Противник может выгодно перекрыть сам выход дешёвым отрядом.
+**Маршрут и усиления.** Активация Врата Паутины стоит базовые 10I. Raider Fortress на уровень 3 требует 60I, 30F и 30O у подходящих ворот. Raid From The Webway стоит 60I и назначает Summon на три хода. Оценивайте ворота по сокращению времени доставки. Противник может выгодно перекрыть сам выход дешёвым отрядом.
 
-- У Kabalite базовый SplinterRifle имеет дальность 1. Hypex добавляет 1 и меняет число стрелков, способных участвовать в бою. Painbringer даёт +33% к circumstanceMeleeDamage. Проверяйте набор препаратов конкретного бойца по профилю. У GraveLotus +1 брони зависит от EnhancedCombatDrugs1, дальнейшие ступени дают 0,10 Feel No Pain, 0,20 вампиризма и −0,33 к потерям морали.
-- При наличии WeaponRacks высадка даёт TwinLinked на ход. Отдельно у носителей RaidersTactics, например Trueborn, профильные исследования добавляют на ход +17% урона и минимум защиты 0,17. Отделяйте пользу доставки Incubi в контакт от выигрыша стрелков Trueborn при высадке. Учитывайте, переживёт ли транспорт обратный путь.
+- У Kabalite базовый Splinter Rifle имеет дальность 1. Гипекс добавляет 1 и меняет число стрелков, способных участвовать в бою. Болеприноситель даёт +33% к circumstanceMeleeDamage. Проверяйте набор препаратов конкретного бойца по профилю. У Могильный лотос +1 брони зависит от Улучшенные боевые наркотики 1/4, дальнейшие ступени дают 0,10 Feel No Pain, 0,20 вампиризма и −0,33 к потерям морали.
+- При наличии Weapon Racks высадка даёт Twin Linked на ход. Отдельно у носителей Raiders Tactics, например Trueborn, профильные исследования добавляют на ход +17% урона и минимум защиты 0,17. Отделяйте пользу доставки Инкубы в контакт от выигрыша стрелков Trueborn при высадке. Учитывайте, переживёт ли транспорт обратный путь.
 
-**Долгая партия.** На уровень 5 Archon стоит 160I. Это две базовые активации по 80I. Для BonusResources записаны +17% производства и +33% к ряду выходов, WealthPlunder даёт исследование за убийство, FeastOfTorment лечит на 2, SacrificeToKhaine даёт +17% урона, SoulHungerLoyalty добавляет 3 лояльности. У этих действий длительность 10, SoulHungerCost даёт −20% цены. Их скрытые требования не позволяют считать все эффекты доступными с первого хода. Сравните доход от рейда и длительного удержания ворот при одинаковой доступности этих действий.
+**Долгая партия.** На уровень 5 Архонт стоит 160I. Это две базовые активации по 80I. Для Bonus Resources записаны +17% производства и +33% к ряду выходов, Wealth Plunder даёт исследование за убийство, Feast Of Torment лечит на 2, Sacrifice To Khaine даёт +17% урона, Soul Hunger Loyalty добавляет 3 лояльности. У этих действий длительность 10, Soul Hunger Cost даёт −20% цены. Их скрытые требования не позволяют считать все эффекты доступными с первого хода. Сравните доход от рейда и длительного удержания ворот при одинаковой доступности этих действий.
 
-Не смешивайте временный WebwayPortal на 16 HP с WebwayGate на 32 HP. Для RaiderFortress нужен именно тип Eldar/WebwayGate. Если портал уничтожат до завершения рейда, отдельно запишите стоимость выхода группы из боя.
+Не смешивайте временный Портал Паутины на 16 HP с Врата Паутины на 32 HP. Для Raider Fortress нужен именно тип Eldar/Врата Паутины. Если портал уничтожат до завершения рейда, отдельно запишите стоимость выхода группы из боя.
 
 ### Город и производство
 
-**Старт** — 2 × KabaliteWarrior. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 2 × Воины-кабалиты. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -930,37 +930,37 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 | энергия | 0 | P24 30O | 1O | 1 / 1 | 6E |
 | исследование | 0 | P24 30O | 1E | 1 / 1 | 6 исслед. |
 | лояльность | 0 | P30 40O | 2E | 1 / 1 | 6 лояльн. |
-| Housing | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
-| Infantry | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2I |
+| Загоны для пленных | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
+| Кабалитская крепость | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2I |
 | влияние | 1 | P24 30O | — | 1 / 2 | 6I 2 лимита |
-| Vehicles | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
-| Heroes | 1 | P36 50O | 2E | 1 / 1 | P6 2E 2 лимита |
+| Тёмная литейная | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
+| Ковен ваятелей плоти | 1 | P36 50O | 2E | 1 / 1 | P6 2E 2 лимита |
 | строительство | 4 | P48 80O | 3E | 1 / 1 | P6 2F 2O 2I |
-| AdvancedInfantry | 5 | P48 80O | 2E 2O | 2 / 2 | P12 2E 4F 2O |
-| AdvancedVehicles | 6 | P48 80O | 2E 2O | 2 / 2 | P12 4E 4O |
+| Святилище Обсидианового Клинка | 5 | P48 80O | 2E 2O | 2 / 2 | P12 2E 4F 2O |
+| Доки пустотных барж | 6 | P48 80O | 2E 2O | 2 / 2 | P12 4E 4O |
 
-Без обычной позиции исследования в этой цепочке — Aircraft.
+Без обычной позиции исследования в этой цепочке — Гнездо.
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 1 | Infantry → KabaliteWarrior (5), Wyche (5)<br>Vehicles → Venom (5) | P72 100O · 2/2 | P90 30F 60O / 3F 1.5O | -1E +4F +8.5O +12I | 10 |
-| уровень 6 | Infantry → Scourge (7), Scourge (7)<br>AdvancedVehicles → Ravager (4) | P84 130O · 3/3 | P132 60F 140O / 6F 4O | +3E +1F +6O +10I | 14 |
+| уровень 1 | Кабалитская крепость → Воины-кабалиты (5), Ведьмы (5)<br>Тёмная литейная → Яд (5) | P72 100O · 2/2 | P90 30F 60O / 3F 1.5O | -1E +4F +8.5O +12I | 10 |
+| уровень 6 | Кабалитская крепость → Бичеватели (7), Бичеватели (7)<br>Доки пустотных барж → Губитель (4) | P84 130O · 3/3 | P132 60F 140O / 6F 4O | +3E +1F +6O +10I | 14 |
 
-**Порядок вложений.** При близком противнике первым берите Wyche из Infantry под две стартовые группы Kabalite. На дальнем маршруте откройте Venom и компенсируйте −1E. Во втором составе первый Scourge выходит на семь тактов раньше второго. Не ждите пару, если уже есть доступ к одиночной машине. Оставьте влияние на возврат через сеть.
+**Порядок вложений.** При близком противнике первым берите Ведьмы из Кабалитская крепость под две стартовые группы Kabalite. На дальнем маршруте откройте Яд и компенсируйте −1E. Во втором составе первый Бичеватели выходит на семь тактов раньше второго. Не ждите пару, если уже есть доступ к одиночной машине. Оставьте влияние на возврат через сеть.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
-| KabaliteWarrior · 1 | 11,0 | 7,0 | 5,0 | 3,0 | 7,0 | 3,0 | 3,1 | 7,0 |
-| Wyche · Б | 10,3 | 6,5 | 4,7 | 2,8 | 6,5 | 2,8 | 2,9 | 6,5 |
-| Scourge · 1 | 5,0 | 3,3 | 2,5 | 1,7 | 15,0 | 1,7 | 15,6 | 2,5 |
-| KabaliteTrueborn · 2 | 20,0 | 15,0 | 15,6 | 11,1 | 20,0 | 11,1 | 11,6 | 13,6 |
-| Ravager · 2 | 12,0 | 15,0 | 15,0 | 12,0 | 18,0 | 12,0 | 12,5 | 13,1 |
+| Воины-кабалиты · 1 | 11,0 | 7,0 | 5,0 | 3,0 | 7,0 | 3,0 | 3,1 | 7,0 |
+| Ведьмы · Б | 10,3 | 6,5 | 4,7 | 2,8 | 6,5 | 2,8 | 2,9 | 6,5 |
+| Бичеватели · 1 | 5,0 | 3,3 | 2,5 | 1,7 | 15,0 | 1,7 | 15,6 | 2,5 |
+| Вернорождённые кабалиты · 2 | 20,0 | 15,0 | 15,6 | 11,1 | 20,0 | 11,1 | 11,6 | 13,6 |
+| Губитель · 2 | 12,0 | 15,0 | 15,0 | 12,0 | 18,0 | 12,0 | 12,5 | 13,1 |
 
-**Конкуренция и баланс.** У Scourge против Т6 оценка 15, против монстра с той же бронёй только 3,3. В последнем случае дороже всего обойдётся попытка подойти на одну клетку. На уровень 6 Trueborn с дистанции 2 даёт 15,6 по П8 против 10 у двух Kabalite в упор, стоит на 10F и 10O больше пары, зато занимает одну клетку. У Ravager три DisintegratorCannon дают 15 по П8 и 12 по М10 при тех же P48. При дефиците пищи выбирайте машину за 80O, при угрозе Haywire — пехоту. Проверяйте Trueborn на повторяемость двух полных залпов без потери моделей.
+**Конкуренция и баланс.** У Бичеватели против Т6 оценка 15, против монстра с той же бронёй только 3,3. В последнем случае дороже всего обойдётся попытка подойти на одну клетку. На уровень 6 Trueborn с дистанции 2 даёт 15,6 по П8 против 10 у двух Kabalite в упор, стоит на 10F и 10O больше пары, зато занимает одну клетку. У Губитель три Disintegrator Cannon дают 15 по П8 и 12 по М10 при тех же P48. При дефиците пищи выбирайте машину за 80O, при угрозе Безумное — пехоту. Проверяйте Trueborn на повторяемость двух полных залпов без потери моделей.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -971,27 +971,27 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Воины-кабалиты | `KabaliteWarrior` | Infantry | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
-| 0 | Ведьмы (за руду) | `Wyche` | Infantry | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
-| 1 | Суккуб | `Succubus` | Infantry → Succubus | P36 20F 20O 80I / 2F | 6 · 30F 20O 80I |
-| 1 | Яд | `Venom` | Vehicles | P30 30O / 1.5O | 5 · 37.5O |
-| 1 | Ведьмы (за энергию) | `Wyche1` | Heroes | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
-| 2 | Разбойники | `Reaver` | Vehicles → Reaver | P36 40O / 2O | 6 · 50O |
-| 2 | Угробища | `Wrack` | Heroes → Wrack | P36 20E 20F / 1E 1F | 6 · 25E 25F |
-| 3 | Гемункул | `Haemonculus` | Heroes → Haemonculus | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
-| 3 | Мандрагоры | `Mandrake` | Infantry → Mandrake | P42 30F 30O / 2F | 7 · 40F 30O |
-| 4 | Кронос | `Cronos` | Heroes → Cronos | P42 30E 30O / 1.5E 1.5O | 7 · 37.5E 37.5O |
-| 4 | Рейдер | `Raider` | Vehicles → Raider | P42 60O / 2O | 7 · 70O |
-| 4 | Бичеватели | `Scourge` | Infantry → Scourge | P42 30F 30O / 3F | 7 · 45F 30O |
-| 5 | Архонт | `Archon` | AdvancedInfantry | P48 40E 40F 160I / 2E 2F | 4 · 50E 50F 160I |
-| 5 | Гелионы | `Hellion` | AdvancedInfantry | P36 30F 30O / 3F | 3 · 45F 30O |
-| 6 | Вернорождённые кабалиты | `KabaliteTrueborn` | AdvancedInfantry → KabaliteTrueborn | P48 40F 40O / 4F | 4 · 60F 40O |
-| 6 | Губитель | `Ravager` | AdvancedVehicles | P48 80O / 4O | 4 · 100O |
-| 7 | Инкубы | `Incubi` | AdvancedInfantry → Incubi | P48 40F 40O / 4F | 4 · 60F 40O |
-| 7 | Истребитель «Острокрыл» | `RazorwingJetfighter` | AdvancedInfantry → RazorwingJetfighter | P54 60E 60O / 4E | 5 · 80E 60O |
-| 7 | Талос | `Talos` | AdvancedVehicles → Talos | P54 60E 60O / 3E 3O | 5 · 75E 75O |
-| 8 | Бомбардировщик «Пустотный ворон» | `VoidravenBomber` | AdvancedVehicles → VoidravenBomber | P60 80E 80O / 6E | 5 · 110E 80O |
-| 9 | Тантал | `Tantalus` | AdvancedVehicles → Tantalus | P60 160O / 8O | 5 · 200O |
+| 0 | Воины-кабалиты | `Воины-кабалиты` | Кабалитская крепость | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
+| 0 | Ведьмы (за руду) | `Ведьмы` | Кабалитская крепость | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
+| 1 | Суккуб | `Суккуб` | Кабалитская крепость → Суккуб | P36 20F 20O 80I / 2F | 6 · 30F 20O 80I |
+| 1 | Яд | `Яд` | Тёмная литейная | P30 30O / 1.5O | 5 · 37.5O |
+| 1 | Ведьмы (за энергию) | `Ведьмы` | Ковен ваятелей плоти | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
+| 2 | Разбойники | `Разбойники` | Тёмная литейная → Разбойники | P36 40O / 2O | 6 · 50O |
+| 2 | Угробища | `Угробища` | Ковен ваятелей плоти → Угробища | P36 20E 20F / 1E 1F | 6 · 25E 25F |
+| 3 | Гемункул | `Гемункул` | Ковен ваятелей плоти → Гемункул | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
+| 3 | Мандрагоры | `Мандрагоры` | Кабалитская крепость → Мандрагоры | P42 30F 30O / 2F | 7 · 40F 30O |
+| 4 | Кронос | `Кронос` | Ковен ваятелей плоти → Кронос | P42 30E 30O / 1.5E 1.5O | 7 · 37.5E 37.5O |
+| 4 | Рейдер | `Рейдер` | Тёмная литейная → Рейдер | P42 60O / 2O | 7 · 70O |
+| 4 | Бичеватели | `Бичеватели` | Кабалитская крепость → Бичеватели | P42 30F 30O / 3F | 7 · 45F 30O |
+| 5 | Архонт | `Архонт` | Святилище Обсидианового Клинка | P48 40E 40F 160I / 2E 2F | 4 · 50E 50F 160I |
+| 5 | Гелионы | `Гелионы` | Святилище Обсидианового Клинка | P36 30F 30O / 3F | 3 · 45F 30O |
+| 6 | Вернорождённые кабалиты | `Вернорождённые кабалиты` | Святилище Обсидианового Клинка → Вернорождённые кабалиты | P48 40F 40O / 4F | 4 · 60F 40O |
+| 6 | Губитель | `Губитель` | Доки пустотных барж | P48 80O / 4O | 4 · 100O |
+| 7 | Инкубы | `Инкубы` | Святилище Обсидианового Клинка → Инкубы | P48 40F 40O / 4F | 4 · 60F 40O |
+| 7 | Истребитель «Острокрыл» | `Истребитель «Острокрыл»` | Святилище Обсидианового Клинка → Истребитель «Острокрыл» | P54 60E 60O / 4E | 5 · 80E 60O |
+| 7 | Талос | `Талос` | Доки пустотных барж → Талос | P54 60E 60O / 3E 3O | 5 · 75E 75O |
+| 8 | Бомбардировщик «Пустотный ворон» | `Бомбардировщик «Пустотный ворон»` | Доки пустотных барж → Бомбардировщик «Пустотный ворон» | P60 80E 80O / 6E | 5 · 110E 80O |
+| 9 | Тантал | `Тантал` | Доки пустотных барж → Тантал | P60 160O / 8O | 5 · 200O |
 
 </details>
 
@@ -1000,27 +1000,27 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| KabaliteWarrior | 6×2 · 4 · 8 · 3 | 8/8 · 1 · 1 | SplinterRifle·1 (2×1.5/1) | WebwayTravel, PlasmaGrenade·уровень 1/10, HaywireGrenade·уровень 3/10, Hypex/5, GraveLotus·уровень 4/5 |
-| Wyche | 6×2 · 3 · 8 · 3 | 8/8 · 1 · 1.4 | 2×Razorflail | WebwayTravel, PlasmaGrenade·уровень 1/10, HaywireGrenade·уровень 3/10, GraveLotus·уровень 4/5, Painbringer/5 |
-| Succubus | 1×20 · 5 · 10 · 4 | 10/12 · 3 · 1 | ArchiteGlaive, Agoniser | WebwayTravel, GraveLotus·уровень 4/5, Painbringer/5, SirensCall/3, NoEscape/3, BridesOfDeath, WhirlingDeath/3 |
-| Venom | 1×16 · 6 · 8 · 5 | 6/8 · 0 · – | SplinterCannon·2 (4×2/3), 2×SplinterRifleArray·1 (2×1.5/1) | WebwayTravel, FieldRepairs·уровень 7/3, GrislyTrophies?, jink/3, Hypex/5 |
-| Wyche1 | 6×2 · 3 · 8 · 3 | 8/8 · 1 · 1.4 | 2×Razorflail | WebwayTravel, PlasmaGrenade·уровень 1/10, HaywireGrenade·уровень 3/10, GraveLotus·уровень 4/5, Painbringer/5 |
-| Reaver | 3×4 · 6 · 8 · 5 | 8/8 · 1 · 1 | HeatLance·1 (1×5/8) | WebwayTravel, turboBoost/3, SkilledJink/3, Hypex/5, GraveLotus·уровень 4/5, hammerOfWrath·T10/3 |
-| Wrack | 6×3 · 2 · 8 · 4 | 8/8 · 1 · 1 | 2×WrackTools | WebwayTravel, GraveLotus/5, ClearTile/1 |
-| Haemonculus | 1×18 · 2 · 10 · 3 | 6/6 · 1 · 1 | Scissorhand, StingerPistol·1 (3×4/1) | WebwayTravel, Hypex/5, GraveLotus·уровень 4/5, TwistedAnimator/1, IWantThisForMyCollection/8–4, Fleshcraft/3, CrucibleOfMalediction/3, MasterOfPain |
-| Mandrake | 4×4 · 0 · 8 · 3 | 8/8 · 2 · 1.5 | CloseCombatWeapon, Baleblast·1 (3×2/0) | auraOfFear, WebwayTravel, HaywireGrenade·уровень 3/10, Hypex/5, GraveLotus·уровень 4/5, hammerOfWrath·T10/3, FadeAway/10 |
-| Cronos | 1×24 · 8 · 12 · 3 | 6/6 · 6 · 2 | SpiritSyphon·1 (1×1/4), CloseCombatWeapon | WebwayTravel, auraOfFear, ReservoirOfPain/1, GraveLotus·уровень 4/5, Painbringer/5, LasherTendrils |
-| Raider | 1×24 · 6 · 8 · 5 | 6/8 · 0 · – | DisintegratorCannon·2 (3×3/6), TormentGrenadeLaunchers·2 (3×2/8), 4×SplinterRifleArray·1 (2×1.5/1) | WebwayTravel, FieldRepairs·уровень 7/3, GrislyTrophies?, jink/3, EnhancedAethersails·уровень 8/2, Hypex/5 |
-| Scourge | 5×2.5 · 6 · 8 · 3 | 8/8 · 1.2 · 1 | HaywireBlaster·1 (1×1.5/2) | PlasmaGrenade·уровень 1/10, WebwayTravel, jumpPack/3, Hypex/5, GraveLotus·уровень 4/5 |
-| Archon | 1×28 · 6 · 12 · 4 | 10/10 · 1 · 1 | BlastPistol·1 (3×4/6), Huskblade | WebwayTravel, Hypex/5, GraveLotus·уровень 4/5, Painbringer/5, Shadowfield/3, Overlord, AnimusVitae/3, SplinteredGenius/8–4, HonorGuard/8 |
-| Hellion | 5×3 · 4 · 8 · 3 | 8/8 · 1.5 · 1 | SplinterPods·1 (3×2/0), Hellglaive | jumpPack/3, WebwayTravel, PlasmaGrenade·уровень 1/10, HaywireGrenade·уровень 3/10, Hypex/5, GraveLotus·уровень 4/5, Painbringer/5 |
-| KabaliteTrueborn | 5×4 · 6 · 10 · 3 | 8/8 · 1.5 · 1 | SplinterCannon·2 (4×2/3) | WebwayTravel, PlasmaGrenade·уровень 1/10, HaywireGrenade·уровень 3/10, Hypex/5, GraveLotus·уровень 4/5 |
-| Ravager | 1×24 · 7 · 8 · 5 | 6/8 · 0 · – | 3×DisintegratorCannon·2 (3×3/6), TormentGrenadeLaunchers·2 (3×2/8) | WebwayTravel, jink/3, FieldRepairs·уровень 7/3, GrislyTrophies?, EnhancedAethersails·уровень 8/2, Hypex/5 |
-| Incubi | 4×6 · 8 · 10 · 3 | 10/8 · 2 · 1 | Klaive | WebwayTravel, PlasmaGrenade·уровень 1/10, HaywireGrenade·уровень 3/10, GraveLotus·уровень 4/5, Painbringer/5 |
-| RazorwingJetfighter | 1×24 · 6 · 8 · 6 | 6/8 · 0 · – | 2×DisintegratorCannon·2 (3×3/6), 2×ShatterfieldMissile·2 (1×4/0) | WebwayTravel, jink/3, supersonic/3, FieldRepairs·уровень 7/2, Hypex/5 |
-| Talos | 1×32 · 8 · 12 · 3 | 10/6 · 2 · 4 | ChainFlails, CloseCombatWeapon | WebwayTravel, auraOfFear, hammerOfWrath·T10/3, GraveLotus·уровень 4/5, Painbringer/5, PainEngine, StingerPod/1 |
-| VoidravenBomber | 1×24 · 6 · 8 · 6 | 6/8 · 0 · – | 3×VoidLance·2 (1×8/6), 3×ImplosionMissile·2 (1×3/6) | WebwayTravel, jink/3, supersonic/3, FieldRepairs·уровень 7/2, heavyBombClusters/3, Hypex/5 |
-| Tantalus | 1×60 · 8 · 8 · 5 | 6/8 · 0 · – | 2×PulseDisintegrator·2 (6×2/6), TormentGrenadeLaunchers·2 (3×2/8), 10×SplinterRifleArray·1 (2×1.5/1) | WebwayTravel, jink/3, FieldRepairs·уровень 7/3, GrislyTrophies?, EnhancedAethersails·уровень 8/2, Hypex/5 |
+| Воины-кабалиты | 6×2 · 4 · 8 · 3 | 8/8 · 1 · 1 | Splinter Rifle·1 (2×1.5/1) | Webway Travel, Plasma Grenade·уровень 1/10, Haywire Grenade·уровень 3/10, Гипекс/5, Могильный лотос·уровень 4/5 |
+| Ведьмы | 6×2 · 3 · 8 · 3 | 8/8 · 1 · 1.4 | 2×Razorflail | Webway Travel, Plasma Grenade·уровень 1/10, Haywire Grenade·уровень 3/10, Могильный лотос·уровень 4/5, Болеприноситель/5 |
+| Суккуб | 1×20 · 5 · 10 · 4 | 10/12 · 3 · 1 | Archite Glaive, Agoniser | Webway Travel, Могильный лотос·уровень 4/5, Болеприноситель/5, Порыв победы/3, Отступление невозможно/3, Невесты смерти, Whirling Death/3 |
+| Яд | 1×16 · 6 · 8 · 5 | 6/8 · 0 · – | Splinter Cannon·2 (4×2/3), 2×Батарея осколочных винтовок·1 (2×1.5/1) | Webway Travel, Field Repairs·уровень 7/3, Grisly Trophies?, jink/3, Гипекс/5 |
+| Ведьмы | 6×2 · 3 · 8 · 3 | 8/8 · 1 · 1.4 | 2×Razorflail | Webway Travel, Plasma Grenade·уровень 1/10, Haywire Grenade·уровень 3/10, Могильный лотос·уровень 4/5, Болеприноситель/5 |
+| Разбойники | 3×4 · 6 · 8 · 5 | 8/8 · 1 · 1 | Heat Lance·1 (1×5/8) | Webway Travel, turboBoost/3, Skilled Jink/3, Гипекс/5, Могильный лотос·уровень 4/5, hammerOfWrath·T10/3 |
+| Угробища | 6×3 · 2 · 8 · 4 | 8/8 · 1 · 1 | 2×Wrack Tools | Webway Travel, Могильный лотос/5, Clear Tile/1 |
+| Гемункул | 1×18 · 2 · 10 · 3 | 6/6 · 1 · 1 | Scissorhand, Stinger Pistol·1 (3×4/1) | Webway Travel, Гипекс/5, Могильный лотос·уровень 4/5, Twisted Animator/1, Выпустить эксперименты/8–4, Fleshcraft/3, Горнило проклятия/3, Master Of Pain |
+| Мандрагоры | 4×4 · 0 · 8 · 3 | 8/8 · 2 · 1.5 | Close Combat Weapon, Baleblast·1 (3×2/0) | auraOfFear, Webway Travel, Haywire Grenade·уровень 3/10, Гипекс/5, Могильный лотос·уровень 4/5, hammerOfWrath·T10/3, Fade Away/10 |
+| Кронос | 1×24 · 8 · 12 · 3 | 6/6 · 6 · 2 | Spirit Syphon·1 (1×1/4), Close Combat Weapon | Webway Travel, auraOfFear, Reservoir Of Pain/1, Могильный лотос·уровень 4/5, Болеприноситель/5, Lasher Tendrils |
+| Рейдер | 1×24 · 6 · 8 · 5 | 6/8 · 0 · – | Disintegrator Cannon·2 (3×3/6), Torment Grenade Launchers·2 (3×2/8), 4×Батарея осколочных винтовок·1 (2×1.5/1) | Webway Travel, Field Repairs·уровень 7/3, Grisly Trophies?, jink/3, Enhanced Aethersails·уровень 8/2, Гипекс/5 |
+| Бичеватели | 5×2.5 · 6 · 8 · 3 | 8/8 · 1.2 · 1 | Haywire Blaster·1 (1×1.5/2) | Plasma Grenade·уровень 1/10, Webway Travel, jumpPack/3, Гипекс/5, Могильный лотос·уровень 4/5 |
+| Архонт | 1×28 · 6 · 12 · 4 | 10/10 · 1 · 1 | Blast Pistol·1 (3×4/6), Huskblade | Webway Travel, Гипекс/5, Могильный лотос·уровень 4/5, Болеприноситель/5, Shadowfield/3, Владыка, Анимус Витэ/3, Расколотый гений/8–4, Почётная гвардия/8 |
+| Гелионы | 5×3 · 4 · 8 · 3 | 8/8 · 1.5 · 1 | Splinter Pods·1 (3×2/0), Hellglaive | jumpPack/3, Webway Travel, Plasma Grenade·уровень 1/10, Haywire Grenade·уровень 3/10, Гипекс/5, Могильный лотос·уровень 4/5, Болеприноситель/5 |
+| Вернорождённые кабалиты | 5×4 · 6 · 10 · 3 | 8/8 · 1.5 · 1 | Splinter Cannon·2 (4×2/3) | Webway Travel, Plasma Grenade·уровень 1/10, Haywire Grenade·уровень 3/10, Гипекс/5, Могильный лотос·уровень 4/5 |
+| Губитель | 1×24 · 7 · 8 · 5 | 6/8 · 0 · – | 3×Disintegrator Cannon·2 (3×3/6), Torment Grenade Launchers·2 (3×2/8) | Webway Travel, jink/3, Field Repairs·уровень 7/3, Grisly Trophies?, Enhanced Aethersails·уровень 8/2, Гипекс/5 |
+| Инкубы | 4×6 · 8 · 10 · 3 | 10/8 · 2 · 1 | Klaive | Webway Travel, Plasma Grenade·уровень 1/10, Haywire Grenade·уровень 3/10, Могильный лотос·уровень 4/5, Болеприноситель/5 |
+| Истребитель «Острокрыл» | 1×24 · 6 · 8 · 6 | 6/8 · 0 · – | 2×Disintegrator Cannon·2 (3×3/6), 2×Shatterfield Missile·2 (1×4/0) | Webway Travel, jink/3, supersonic/3, Field Repairs·уровень 7/2, Гипекс/5 |
+| Талос | 1×32 · 8 · 12 · 3 | 10/6 · 2 · 4 | Chain Flails, Close Combat Weapon | Webway Travel, auraOfFear, hammerOfWrath·T10/3, Могильный лотос·уровень 4/5, Болеприноситель/5, Машина боли, Stinger Pod/1 |
+| Бомбардировщик «Пустотный ворон» | 1×24 · 6 · 8 · 6 | 6/8 · 0 · – | 3×Void Lance·2 (1×8/6), 3×Implosion Missile·2 (1×3/6) | Webway Travel, jink/3, supersonic/3, Field Repairs·уровень 7/2, heavyBombClusters/3, Гипекс/5 |
+| Тантал | 1×60 · 8 · 8 · 5 | 6/8 · 0 · – | 2×Pulse Disintegrator·2 (6×2/6), Torment Grenade Launchers·2 (3×2/8), 10×Батарея осколочных винтовок·1 (2×1.5/1) | Webway Travel, jink/3, Field Repairs·уровень 7/3, Grisly Trophies?, Enhanced Aethersails·уровень 8/2, Гипекс/5 |
 
 </details>
 
@@ -1029,27 +1029,27 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| KabaliteWarrior | Fleet, PowerFromPain, RaidersTactics, SoulHunger |
-| Wyche | Fleet, Dodge, PowerFromPain, RaidersTactics, SoulHunger |
-| Succubus | Dodge, PowerFromPain, Hero, Fleet, RaidersTactics, SoulHunger |
-| Venom | AssaultVehicle, Flickerfield, машина на антигравитационной подушке, Transport, техника, OpenTopped, SoulHunger |
-| Wyche1 | Fleet, Dodge, PowerFromPain, RaidersTactics, SoulHunger |
-| Reaver | HitAndRun, реактивный мотоцикл, PowerFromPain, RaidersTactics, неутомимость, VeryBulky, SoulHunger |
-| Wrack | BladeArtists, FeelNoPain, RaidersTactics, SoulHunger |
-| Haemonculus | FeelNoPain, Hero, RaidersTactics, SoulHunger |
-| Mandrake | Fleet, Infiltrate, MoveThroughCover, Shrouded, Stealth, PowerFromPain, RaidersTactics, SoulHunger |
-| Cronos | Fearless, монстр, FeelNoPain, MoveThroughCover, неутомимость, Smash, SoulHunger |
-| Raider | PowerFromPain, машина на антигравитационной подушке, Transport, техника, AssaultVehicle, OpenTopped, SoulHunger |
-| Scourge | Bulky, Fleet, GhostplateArmour, PowerFromPain, RaidersTactics, SoulHunger |
-| Archon | BladeArtists, Fleet, Hero, PowerFromPain, RaidersTactics, SoulHunger |
-| Hellion | Bulky, Fleet, HitAndRun, PowerFromPain, RaidersTactics, SoulHunger |
-| KabaliteTrueborn | Fleet, PowerFromPain, RaidersTactics, SoulHunger |
-| Ravager | PowerFromPain, машина на антигравитационной подушке, техника, OpenTopped, SoulHunger |
-| Incubi | Fleet, Rampage, BladeArtists, PowerFromPain, RaidersTactics, SoulHunger |
-| RazorwingJetfighter | PowerFromPain, летательный аппарат, техника, SoulHunger |
-| Talos | Fearless, монстр, FeelNoPain, MoveThroughCover, неутомимость, Smash, SoulHunger |
-| VoidravenBomber | PowerFromPain, летательный аппарат, техника, SoulHunger |
-| Tantalus | Flickerfield, PowerFromPain, машина на антигравитационной подушке, Transport, техника, AssaultVehicle, OpenTopped, SoulHunger |
+| Воины-кабалиты | Fleet, Боль приносит силу, Raiders Tactics, Soul Hunger |
+| Ведьмы | Fleet, Dodge, Боль приносит силу, Raiders Tactics, Soul Hunger |
+| Суккуб | Dodge, Боль приносит силу, Hero, Fleet, Raiders Tactics, Soul Hunger |
+| Яд | Assault Vehicle, Flickerfield, машина на антигравитационной подушке, Transport, техника, Open Topped, Soul Hunger |
+| Ведьмы | Fleet, Dodge, Боль приносит силу, Raiders Tactics, Soul Hunger |
+| Разбойники | Hit And Run, реактивный мотоцикл, Боль приносит силу, Raiders Tactics, неутомимость, Very Bulky, Soul Hunger |
+| Угробища | Blade Artists, Feel No Pain, Raiders Tactics, Soul Hunger |
+| Гемункул | Feel No Pain, Hero, Raiders Tactics, Soul Hunger |
+| Мандрагоры | Fleet, Infiltrate, Move Through Cover, Shrouded, Stealth, Боль приносит силу, Raiders Tactics, Soul Hunger |
+| Кронос | Fearless, монстр, Feel No Pain, Move Through Cover, неутомимость, Smash, Soul Hunger |
+| Рейдер | Боль приносит силу, машина на антигравитационной подушке, Transport, техника, Assault Vehicle, Open Topped, Soul Hunger |
+| Бичеватели | Bulky, Fleet, Ghostplate Armour, Боль приносит силу, Raiders Tactics, Soul Hunger |
+| Архонт | Blade Artists, Fleet, Hero, Боль приносит силу, Raiders Tactics, Soul Hunger |
+| Гелионы | Bulky, Fleet, Hit And Run, Боль приносит силу, Raiders Tactics, Soul Hunger |
+| Вернорождённые кабалиты | Fleet, Боль приносит силу, Raiders Tactics, Soul Hunger |
+| Губитель | Боль приносит силу, машина на антигравитационной подушке, техника, Open Topped, Soul Hunger |
+| Инкубы | Fleet, Rampage, Blade Artists, Боль приносит силу, Raiders Tactics, Soul Hunger |
+| Истребитель «Острокрыл» | Боль приносит силу, летательный аппарат, техника, Soul Hunger |
+| Талос | Fearless, монстр, Feel No Pain, Move Through Cover, неутомимость, Smash, Soul Hunger |
+| Бомбардировщик «Пустотный ворон» | Боль приносит силу, летательный аппарат, техника, Soul Hunger |
+| Тантал | Flickerfield, Боль приносит силу, машина на антигравитационной подушке, Transport, техника, Assault Vehicle, Open Topped, Soul Hunger |
 
 </details>
 
@@ -1093,19 +1093,19 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**Экономика.** RemnantsOfTheFall даёт −15% роста. При дефиците работников второй производственный комплекс может отложить выход армии. У городских AsuryaniArrivals, Forgehosts и Freewinds базовая цена 60I и перезарядка 10. У каждого есть +20% к росту и профильному производству, ресурсный бонус +25% идёт соответственно в пищу, руду или энергию. Для партии через Fire Prism сначала проверьте Forgehosts. Доступ к Heroes проходит через исследование Ranger.
+**Экономика.** Remnants Of The Fall даёт −15% роста. При дефиците работников второй производственный комплекс может отложить выход армии. У городских Прибытие Азуриан, Forgehosts и Freewinds базовая цена 60I и перезарядка 10. У каждого есть +20% к росту и профильному производству, ресурсный бонус +25% идёт соответственно в пищу, руду или энергию. Для партии через Fire Prism сначала проверьте Forgehosts. Доступ к Анклав путников проходит через исследование Странники.
 
-Все 24 позиции имеют SpiritPreservation. При onUnitDisappeared для игрока задан коэффициент energyFromExperienceValueFactor +3, после SpiritPreservationBonus ещё +1. Проверяйте поступление энергии при потере опытного отряда отдельно от затрат на его замену.
+Все 24 позиции имеют Spirit Preservation. При onUnitDisappeared для игрока задан коэффициент energyFromExperienceValueFactor +3, после Spirit Preservation Bonus ещё +1. Проверяйте поступление энергии при потере опытного отряда отдельно от затрат на его замену.
 
-**Удар и отход.** У 13 типов есть BattleFocus. Эта черта ограничивает расход движения, поэтому заранее оставляйте свободную клетку выхода. У Ranger разведка и StalkersGrace помогают подготовить удар. FireDragon доступен на уровень 3, но только с уровень 4 CrackShot за 10I даёт +1 дальности на ход с перезарядкой 4. Сравните обычный подход на одну клетку с выстрелом с двух под Doom от FarseerSkyrunner. Противник может заставить тратить усиление на заслон.
+**Удар и отход.** У 13 типов есть Battle Focus. Эта черта ограничивает расход движения, поэтому заранее оставляйте свободную клетку выхода. У Странники разведка и Грация охотника помогают подготовить удар. Огненные Драконы доступен на уровень 3, но только с уровень 4 Раскалывающий удар за 10I даёт +1 дальности на ход с перезарядкой 4. Сравните обычный подход на одну клетку с выстрелом с двух под Гибель от Провидец Оседлавший ветер. Противник может заставить тратить усиление на заслон.
 
-**Два способа прорыва.** На уровень 4 Wraithblade уже можно накопить к выходу WaveSerpent уровень 5. Для стрельбы на открытой местности пара FirePrism уровень 6 требует 160O, P96 и 8O за ход. LinkedFire выбирает соседнюю союзную призму ровно в одной клетке, исключает уже отмеченную и даёт на ход +100% damage и +2 пробития. Повторное применение к уже усиленной цели блокируется. Сравните два независимых выстрела с усиленным ударом по одной бронецели. Для лёгких целей важна потеря возможности разделить огонь. CrystalTargetingMatrix уровень 7 и VectoredEngines уровень 9 требуют по 10I на FirePrism.
+**Два способа прорыва.** На уровень 4 Призрачные клинки уже можно накопить к выходу Волновой змей уровень 5. Для стрельбы на открытой местности пара Огненная призма уровень 6 требует 160O, P96 и 8O за ход. Linked Fire выбирает соседнюю союзную призму ровно в одной клетке, исключает уже отмеченную и даёт на ход +100% damage и +2 пробития. Повторное применение к уже усиленной цели блокируется. Сравните два независимых выстрела с усиленным ударом по одной бронецели. Для лёгких целей важна потеря возможности разделить огонь. Crystal Targeting Matrix уровень 7 и Vectored Engines уровень 9 требуют по 10I на Огненная призма.
 
-Для WebwayRedoubt уровень 3 важна сохранность ворот. Сравните пользу ещё одной точки для WebwayTravel и нового города, который займёт эту клетку.
+Для Webway Redoubt уровень 3 важна сохранность ворот. Сравните пользу ещё одной точки для Webway Travel и нового города, который займёт эту клетку.
 
 ### Город и производство
 
-**Старт** — 2 × Guardian. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 2 × Стражники. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -1115,34 +1115,34 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 | исследование | 0 | P24 30O | 1E | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30O | 1E | 1 / 1 | 6I |
 | лояльность | 0 | P30 40O | 2E | 1 / 1 | 6 лояльн. |
-| Housing | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
-| Infantry | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2I |
-| Heroes (Ranger) | 1 | P36 50O | 2O | 1 / 1 | P6 2E 2 лимита |
-| Vehicles | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
+| Загоны для пленных | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
+| Горнило Азуриана | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2I |
+| Анклав путников (Странники) | 1 | P36 50O | 2O | 1 / 1 | P6 2E 2 лимита |
+| Великий вход | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
 | строительство | 4 | P48 80O | 3E | 1 / 1 | P6 2F 2O 2I |
-| AdvancedInfantry | 5 | P48 80O | 4O | 2 / 2 | P12 4E 2O 2I |
-| AdvancedVehicles | 5 | P48 80O | 4E | 2 / 2 | P12 4O 2 лимита |
+| Кузница духов | 5 | P48 80O | 4O | 2 / 2 | P12 4E 2O 2I |
+| Призменная литейная | 5 | P48 80O | 4E | 2 / 2 | P12 4O 2 лимита |
 
-Без обычной позиции исследования в этой цепочке — Aircraft.
+Без обычной позиции исследования в этой цепочке — Портальная спираль.
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 2 | Infantry → Guardian (5), HowlingBanshee (7)<br>Heroes → Ranger (6) | P72 100O · 2/2 | P105 20E 60F 40O / 1E 4.5F | +2E +2.5F +6O +10I | 12 |
-| уровень 5 | Infantry → FireDragon (7), тёмный жнец (7)<br>AdvancedVehicles → WaveSerpent (4) | P84 130O · 3/3 | P126 60F 120O / 6F 3O | -3E +1F +9O +10I | 14 |
+| уровень 2 | Горнило Азуриана → Стражники (5), Воющие Баньши (7)<br>Анклав путников → Странники (6) | P72 100O · 2/2 | P105 20E 60F 40O / 1E 4.5F | +2E +2.5F +6O +10I | 12 |
+| уровень 5 | Горнило Азуриана → Огненные Драконы (7), тёмный жнец (7)<br>Призменная литейная → Волновой змей (4) | P84 130O · 3/3 | P126 60F 120O / 6F 3O | -3E +1F +9O +10I | 14 |
 
-**Порядок вложений.** При угрозе быстрого обхода сначала Infantry и Banshee, Ranger из Heroes оставьте для свободного работника. При безопасном подходе развивайте производство руды к WaveSerpent. Перед вторым составом энергия поднимет запас до +3E. Транспорт строится за 4 такта в готовой очереди, пассажиры за 14 в одной Infantry. Начните обучать их ещё до окончания стройки.
+**Порядок вложений.** При угрозе быстрого обхода сначала Горнило Азуриана и Banshee, Странники из Анклав путников оставьте для свободного работника. При безопасном подходе развивайте производство руды к Волновой змей. Перед вторым составом энергия поднимет запас до +3E. Транспорт строится за 4 такта в готовой очереди, пассажиры за 14 в одной Горнило Азуриана. Начните обучать их ещё до окончания стройки.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
-| Guardian · 2 | 11,0 | 7,0 | 5,0 | 3,0 | 7,0 | 3,0 | 3,1 | 7,0 |
-| FireDragon · 1 | 5,3 | 8,0 | 10,7 | 13,3 | 16,0 | 13,3 | 13,9 | 10,7 |
+| Стражники · 2 | 11,0 | 7,0 | 5,0 | 3,0 | 7,0 | 3,0 | 3,1 | 7,0 |
+| Огненные Драконы · 1 | 5,3 | 8,0 | 10,7 | 13,3 | 16,0 | 13,3 | 13,9 | 10,7 |
 | тёмный жнец · 3 | 4,0 | 6,0 | 8,0 | 8,0 | 13,3 | 8,0 | 8,3 | 8,0 |
 
-**Конкуренция и баланс.** На уровень 3 FireDragon и на уровень 4 тёмный жнец стоят одинаково. Против М10 два выстрела Reaper дают 16 против 13,3 за один выход Dragon. При доставке без пропуска атаки выгоднее Dragon. В бою за ворота отслеживайте, удаётся ли сделать второй выстрел после отхода. Если Reaper стреляет без потерь и в открытом поле, и у ворот, проверяйте сочетание дальности с медленное, но уверенное наступление.
+**Конкуренция и баланс.** На уровень 3 Огненные Драконы и на уровень 4 тёмный жнец стоят одинаково. Против М10 два выстрела Reaper дают 16 против 13,3 за один выход Дракон. При доставке без пропуска атаки выгоднее Дракон. В бою за ворота отслеживайте, удаётся ли сделать второй выстрел после отхода. Если Reaper стреляет без потерь и в открытом поле, и у ворот, проверяйте сочетание дальности с медленное, но уверенное наступление.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -1153,30 +1153,30 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Стражники | `Guardian` | Infantry | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
-| 1 | Автарх | `Autarch` | Infantry → Autarch | P36 20F 20O 80I / 2F | 6 · 30F 20O 80I |
-| 1 | Странники | `Ranger` | Heroes | P36 20E 20F / 1E 1F | 6 · 25E 25F |
-| 1 | Сияющие Копья | `ShiningSpear` | Vehicles | P36 40O / 2O | 6 · 50O |
-| 2 | Провидец Оседлавший ветер | `FarseerSkyrunner` | Vehicles → FarseerSkyrunner | P42 30F 30O 120I / 1.5F 1.5O | 7 · 37.5F 37.5O 120I |
-| 2 | Воющие Баньши | `HowlingBanshee` | Infantry → HowlingBanshee | P39 25F 25O / 2F | 7 · 35F 25O |
-| 2 | Духовидец | `Spiritseer` | Heroes → Spiritseer | P36 20E 20F 80I / 1E 1F | 6 · 25E 25F 80I |
-| 3 | Огненные Драконы | `FireDragon` | Infantry → FireDragon | P42 30F 30O / 3F | 7 · 45F 30O |
-| 3 | Шершень | `Hornet` | Vehicles → Hornet | P36 40O / 2O | 6 · 50O |
-| 3 | Платформа тяжёлого оружия: лазерное копьё | `VaulsWrathSupportBattery` | Heroes → VaulsWrathSupportBattery | P42 30E 30O / 1.5E 1.5O | 7 · 37.5E 37.5O |
-| 4 | Тёмные Жнецы | `тёмный жнец` | Infantry → тёмный жнец | P42 30F 30O / 3F | 7 · 45F 30O |
-| 4 | «Гадюки» | `Vyper` | Vehicles → Vyper | P42 60O / 3O | 7 · 75O |
-| 4 | Призрачные клинки | `Wraithblade` | Heroes → Wraithblade | P48 40E 40O / 2E 2O | 8 · 50E 50O |
-| 5 | Волновой змей | `WaveSerpent` | AdvancedVehicles | P42 60O / 3O | 4 · 75O |
-| 5 | Призрачный Лорд | `Wraithlord` | AdvancedInfantry | P48 40E 40O / 2E 2O | 4 · 50E 50O |
-| 6 | Огненная призма | `FirePrism` | AdvancedVehicles → FirePrism | P48 80O / 4O | 4 · 100O |
-| 6 | Колдуны | `Warlock` | AdvancedInfantry → Warlock | P48 40E 40F / 3E | 4 · 55E 40F |
-| 6 | Варповые Пауки | `WarpSpider` | Infantry → WarpSpider | P39 25F 25O / 2F | 7 · 35F 25O |
-| 7 | Аватар Кхейна | `AvatarOfKhaine` | AdvancedInfantry → AvatarOfKhaine | P54 60E 60O 240I / 2E 2O | 5 · 70E 70O 240I |
-| 7 | Багровый охотник | `CrimsonHunter` | AdvancedVehicles → CrimsonHunter | P48 40E 40O / 4E | 4 · 60E 40O |
-| 7 | Истребитель Болиголов | `HemlockWraithfighter` | AdvancedInfantry → HemlockWraithfighter | P54 60E 60O / 6E | 5 · 90E 60O |
-| 8 | Боевой шагоход | `WarWalker` | AdvancedVehicles → WarWalker | P60 160O / 8O | 5 · 200O |
-| 8 | Призрачный рыцарь | `Wraithknight` | AdvancedInfantry → Wraithknight | P60 80E 80O / 4E 4O | 5 · 100E 100O |
-| 10 | Скорпион | `Scorpion` | AdvancedInfantry → Scorpion, AdvancedVehicles → Scorpion | P66 240O / 12O | 6/6 · 300O |
+| 0 | Стражники | `Стражники` | Горнило Азуриана | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
+| 1 | Автарх | `Автарх` | Горнило Азуриана → Автарх | P36 20F 20O 80I / 2F | 6 · 30F 20O 80I |
+| 1 | Странники | `Странники` | Анклав путников | P36 20E 20F / 1E 1F | 6 · 25E 25F |
+| 1 | Сияющие Копья | `Сияющие Копья` | Великий вход | P36 40O / 2O | 6 · 50O |
+| 2 | Провидец Оседлавший ветер | `Провидец Оседлавший ветер` | Великий вход → Провидец Оседлавший ветер | P42 30F 30O 120I / 1.5F 1.5O | 7 · 37.5F 37.5O 120I |
+| 2 | Воющие Баньши | `Воющие Баньши` | Горнило Азуриана → Воющие Баньши | P39 25F 25O / 2F | 7 · 35F 25O |
+| 2 | Духовидец | `Духовидец` | Анклав путников → Духовидец | P36 20E 20F 80I / 1E 1F | 6 · 25E 25F 80I |
+| 3 | Огненные Драконы | `Огненные Драконы` | Горнило Азуриана → Огненные Драконы | P42 30F 30O / 3F | 7 · 45F 30O |
+| 3 | Шершень | `Шершень` | Великий вход → Шершень | P36 40O / 2O | 6 · 50O |
+| 3 | Платформа тяжёлого оружия: лазерное копьё | `Платформа тяжёлого оружия: лазерное копьё` | Анклав путников → Платформа тяжёлого оружия: лазерное копьё | P42 30E 30O / 1.5E 1.5O | 7 · 37.5E 37.5O |
+| 4 | Тёмные Жнецы | `тёмный жнец` | Горнило Азуриана → тёмный жнец | P42 30F 30O / 3F | 7 · 45F 30O |
+| 4 | «Гадюки» | `«Гадюки»` | Великий вход → «Гадюки» | P42 60O / 3O | 7 · 75O |
+| 4 | Призрачные клинки | `Призрачные клинки` | Анклав путников → Призрачные клинки | P48 40E 40O / 2E 2O | 8 · 50E 50O |
+| 5 | Волновой змей | `Волновой змей` | Призменная литейная | P42 60O / 3O | 4 · 75O |
+| 5 | Призрачный Лорд | `Призрачный Лорд` | Кузница духов | P48 40E 40O / 2E 2O | 4 · 50E 50O |
+| 6 | Огненная призма | `Огненная призма` | Призменная литейная → Огненная призма | P48 80O / 4O | 4 · 100O |
+| 6 | Колдуны | `Колдуны` | Кузница духов → Колдуны | P48 40E 40F / 3E | 4 · 55E 40F |
+| 6 | Варповые Пауки | `Варповые Пауки` | Горнило Азуриана → Варповые Пауки | P39 25F 25O / 2F | 7 · 35F 25O |
+| 7 | Аватар Кхейна | `Аватар Кхейна` | Кузница духов → Аватар Кхейна | P54 60E 60O 240I / 2E 2O | 5 · 70E 70O 240I |
+| 7 | Багровый охотник | `Багровый охотник` | Призменная литейная → Багровый охотник | P48 40E 40O / 4E | 4 · 60E 40O |
+| 7 | Истребитель Болиголов | `Истребитель Болиголов` | Кузница духов → Истребитель Болиголов | P54 60E 60O / 6E | 5 · 90E 60O |
+| 8 | Боевой шагоход | `Боевой шагоход` | Призменная литейная → Боевой шагоход | P60 160O / 8O | 5 · 200O |
+| 8 | Призрачный рыцарь | `Призрачный рыцарь` | Кузница духов → Призрачный рыцарь | P60 80E 80O / 4E 4O | 5 · 100E 100O |
+| 10 | Скорпион | `Скорпион` | Кузница духов → Скорпион, Призменная литейная → Скорпион | P66 240O / 12O | 6/6 · 300O |
 
 </details>
 
@@ -1185,30 +1185,30 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| Guardian | 6×2 · 6 · 8 · 3 | 8/8 · 1 · 1 | ShurikenCatapult·2 (2×1.5/1) | WebwayTravel, PlasmaGrenade·уровень 1/10, PychoReactiveArmor·уровень 2/3 |
-| Autarch | 1×18 · 6 · 12 · 4 | 12/12 · 5 · 1 | PowerSword, FusionPistol·1 (1×6/8) | WebwayTravel, HaywireGrenade/10, PlasmaGrenade·уровень 1/10, jumpPack/3, PychoReactiveArmor·уровень 2/4, KhainesMight/3, Command/4, AutarchsAssault/3, ReturnOfTheAeldari/5 |
-| Ranger | 5×2 · 4 · 8 · 3 | 8/8 · 1 · 1 | RangerLongRifle·3 (2×1/2) | WebwayTravel, PlasmaGrenade·уровень 1/10, scout/3, StalkersGrace·уровень 3/4 |
-| ShiningSpear | 2×5 · 8 · 10 · 5 | 8/8 · 1 · 1 | LaserLanceMelee, LaserLanceRanged·2 (1×3/4), TwinLinkedShurikenCatapult·2 (2×1.5/1) | WebwayTravel, scout/3, turboBoost/3, SkilledJink/3, ExpertHunter·уровень 2/4 |
-| FarseerSkyrunner | 1×18 · 8 · 12 · 5 | 10/10 · 2 · 1 | Witchblade, TwinLinkedShurikenCatapult·2 (2×1.5/1) | WebwayTravel, jink/3, ExpertHunter·уровень 2/4, MindWar/3, Doom/3, JetBikeAssault/10–6, eldritchStorm/5 |
-| HowlingBanshee | 4×4.5 · 6 · 10 · 4 | 8/4 · 1.5 · 1 | ShurikenPistol·1 (1×1.5/1), PowerSwordBanshee | WebwayTravel, auraOfFear, WarShout·уровень 3/3, PlasmaGrenade·уровень 1/10 |
-| Spiritseer | 1×16 · 0 · 10 · 3 | 10/10 · 1 · 1 | CloseCombatWeapon, WitchStaff | WebwayTravel, SpiritMark, DestructorRenewer/2, ProtectJinx/2, EmboldenHorrify/2, Hallucination/3 |
-| FireDragon | 4×3.5 · 8 · 10 · 3 | 8/8 · 1 · 1 | FusionGun·1 (1×6/8) | WebwayTravel, PlasmaGrenade·уровень 1/10, CrackShot·уровень 4/4 |
-| Hornet | 1×20 · 6 · 10 · 4 | 6/8 · 0 · – | 2×HornetPulseLaser·2 (5×2/4) | WebwayTravel, scout/3, jink/3, CrystalTargetingMatrix·уровень 7/5, VectoredEngines·уровень 9/5, VoidStrike·уровень 5/4 |
-| VaulsWrathSupportBattery | 2×12 · 6 · 8 · 3 | 8/8 · 1 · 1 | LaserLanceSupportBattery·3 (1×10/8) | WebwayTravel, ClearTile/1, StalkersGrace·уровень 3/4 |
-| тёмный жнец | 3×3 · 8 · 10 · 3 | 8/8 · 2 · 1 | ReaperLauncherStarshotMissile·3 (1×8/4) | cycleWeapon, WebwayTravel, PlasmaGrenade·уровень 1/10, VoidStrike·уровень 5/4 |
-| Vyper | 1×24 · 6 · 10 · 4 | 6/8 · 0 · – | EldarMissileLauncherPlasmaMissile·3 (4×1.5/2), 2×TwinLinkedShurikenCatapult·2 (2×1.5/1) | cycleWeapon, WebwayTravel, jink/3, CrystalTargetingMatrix·уровень 7/5, VectoredEngines·уровень 9/5 |
-| Wraithblade | 5×5.5 · 5 · 12 · 3 | 8/8 · 1 · 2 | Ghostaxe | WebwayTravel |
-| WaveSerpent | 1×32 · 6 · 10 · 4 | 6/8 · 0 · – | TwinLinkedShurikenCannon·2 (3×3/1), TwinLinkedShurikenCatapult·2 (2×1.5/1) | WebwayTravel, jink/3, serpentShield/5, CrystalTargetingMatrix·уровень 7/5, VectoredEngines·уровень 9/5 |
-| Wraithlord | 1×36 · 8 · 12 · 3 | 8/8 · 2 · 6 | 2×BrightLance·2 (1×6/6), 2×Flamer·1 (1×1.5/1), Ghostglaive | WebwayTravel, auraOfFear, hammerOfWrath·T10/3 |
-| FirePrism | 1×36 · 8 · 10 · 4 | 6/8 · 0 · – | PrismCannonLance·3 (1×8/7), ShurikenCannonFirePrism·2 (3×2/1) | WebwayTravel, jink/3, cycleWeapon, LinkedFire/1, CrystalTargetingMatrix·уровень 7/5, VectoredEngines·уровень 9/5 |
-| Warlock | 4×4 · 0 · 10 · 3 | 8/8 · 2 · 1 | SingingSpearMelee, SingingSpearRanged·2 (1×4/4), ShurikenPistol·1 (1×1.5/1) | WebwayTravel, GateOfInfinity/5, Hammerhand/3, CleansingFlame?/5 |
-| WarpSpider | 5×3.5 · 8 · 10 · 3 | 8/8 · 1 · 1 | DeathSpinner·1 (2×3/0) | WebwayTravel, WarpJumpGenerator/3 |
-| AvatarOfKhaine | 1×30 · 8 · 12 · 3 | 12/12 · 5 · 3 | WailingDoomMelee | WebwayTravel, auraOfFear, KhaineAwakened, PresenceOfKhain, Impaled/3, GodOfWar/10, hammerOfWrath·T10/3 |
-| CrimsonHunter | 1×24 · 6 · 10 · 6 | 6/8 · 0 · – | 2×BrightLance·2 (1×6/6), PulseLaser·3 (4×3/6) | WebwayTravel, jink/3, VectorDancer/5 |
-| HemlockWraithfighter | 1×24 · 6 · 10 · 6 | 6/8 · 0 · – | 2×HeavyDScythe·1 (1×12/6) | WebwayTravel, auraOfFear, jink/3, VectorDancer/5, Shrouding/3, Dominate·уровень 9/1 |
-| WarWalker | 3×16 · 6 · 10 · 3 | 6/8 · 0 · – | BrightLance·2 (1×6/6), Starcannon·2 (3×3/6) | WebwayTravel, scout/3, CrystalTargetingMatrix·уровень 7/5, VectoredEngines·уровень 9/5, hammerOfWrath·T10/3 |
-| Wraithknight | 1×56 · 8 · 12 · 3 | 8/8 · 2 · 6 | Suncannon·3 (8×3/6), 2×Starcannon·2 (3×3/6) | WebwayTravel, auraOfFear, jumpPack/3, stomp/1, hammerOfWrath·T10/3 |
-| Scorpion | 1×92 · 8 · 10 · 3 | 6/8 · 0 · – | TwinLinkedPulsar·3 (6×6/8), ShurikenCannon·2 (3×3/1) | WebwayTravel, auraOfFear, VectoredEngines·уровень 9/5 |
+| Стражники | 6×2 · 6 · 8 · 3 | 8/8 · 1 · 1 | Shuriken Catapult·2 (2×1.5/1) | Webway Travel, Plasma Grenade·уровень 1/10, Психореактивная броня·уровень 2/3 |
+| Автарх | 1×18 · 6 · 12 · 4 | 12/12 · 5 · 1 | Power Sword, Fusion Pistol·1 (1×6/8) | Webway Travel, Haywire Grenade/10, Plasma Grenade·уровень 1/10, jumpPack/3, Психореактивная броня·уровень 2/4, Khaines Might/3, Приказ/4, Штурм Автарха/3, Возвращение Эльдар/5 |
+| Странники | 5×2 · 4 · 8 · 3 | 8/8 · 1 · 1 | Ranger Long Rifle·3 (2×1/2) | Webway Travel, Plasma Grenade·уровень 1/10, scout/3, Грация охотника·уровень 3/4 |
+| Сияющие Копья | 2×5 · 8 · 10 · 5 | 8/8 · 1 · 1 | Laser Lance Melee, Laser Lance Ranged·2 (1×3/4), Twin Linked Shuriken Catapult·2 (2×1.5/1) | Webway Travel, scout/3, turboBoost/3, Skilled Jink/3, Эксперт-охотник·уровень 2/4 |
+| Провидец Оседлавший ветер | 1×18 · 8 · 12 · 5 | 10/10 · 2 · 1 | Witchblade, Twin Linked Shuriken Catapult·2 (2×1.5/1) | Webway Travel, jink/3, Эксперт-охотник·уровень 2/4, Mind War/3, Гибель/3, Атака на гравициклах/10–6, eldritchStorm/5 |
+| Воющие Баньши | 4×4.5 · 6 · 10 · 4 | 8/4 · 1.5 · 1 | Shuriken Pistol·1 (1×1.5/1), Силовой меч | Webway Travel, auraOfFear, War Shout·уровень 3/3, Plasma Grenade·уровень 1/10 |
+| Духовидец | 1×16 · 0 · 10 · 3 | 10/10 · 1 · 1 | Close Combat Weapon, Witch Staff | Webway Travel, Spirit Mark, Destructor Renewer/2, Protect Jinx/2, Embolden Horrify/2, Hallucination/3 |
+| Огненные Драконы | 4×3.5 · 8 · 10 · 3 | 8/8 · 1 · 1 | Fusion Gun·1 (1×6/8) | Webway Travel, Plasma Grenade·уровень 1/10, Раскалывающий удар·уровень 4/4 |
+| Шершень | 1×20 · 6 · 10 · 4 | 6/8 · 0 · – | 2×Hornet Pulse Laser·2 (5×2/4) | Webway Travel, scout/3, jink/3, Crystal Targeting Matrix·уровень 7/5, Vectored Engines·уровень 9/5, Пустотный Удар·уровень 5/4 |
+| Платформа тяжёлого оружия: лазерное копьё | 2×12 · 6 · 8 · 3 | 8/8 · 1 · 1 | Лазерное копьё·3 (1×10/8) | Webway Travel, Clear Tile/1, Грация охотника·уровень 3/4 |
+| тёмный жнец | 3×3 · 8 · 10 · 3 | 8/8 · 2 · 1 | Reaper Launcher Starshot Missile·3 (1×8/4) | cycleWeapon, Webway Travel, Plasma Grenade·уровень 1/10, Пустотный Удар·уровень 5/4 |
+| «Гадюки» | 1×24 · 6 · 10 · 4 | 6/8 · 0 · – | Eldar Missile Launcher Plasma Missile·3 (4×1.5/2), 2×Twin Linked Shuriken Catapult·2 (2×1.5/1) | cycleWeapon, Webway Travel, jink/3, Crystal Targeting Matrix·уровень 7/5, Vectored Engines·уровень 9/5 |
+| Призрачные клинки | 5×5.5 · 5 · 12 · 3 | 8/8 · 1 · 2 | Ghostaxe | Webway Travel |
+| Волновой змей | 1×32 · 6 · 10 · 4 | 6/8 · 0 · – | Twin Linked Shuriken Cannon·2 (3×3/1), Twin Linked Shuriken Catapult·2 (2×1.5/1) | Webway Travel, jink/3, serpentShield/5, Crystal Targeting Matrix·уровень 7/5, Vectored Engines·уровень 9/5 |
+| Призрачный Лорд | 1×36 · 8 · 12 · 3 | 8/8 · 2 · 6 | 2×Bright Lance·2 (1×6/6), 2×Пламетчик·1 (1×1.5/1), Ghostglaive | Webway Travel, auraOfFear, hammerOfWrath·T10/3 |
+| Огненная призма | 1×36 · 8 · 10 · 4 | 6/8 · 0 · – | Prism Cannon Lance·3 (1×8/7), Shuriken Cannon Fire Prism·2 (3×2/1) | Webway Travel, jink/3, cycleWeapon, Linked Fire/1, Crystal Targeting Matrix·уровень 7/5, Vectored Engines·уровень 9/5 |
+| Колдуны | 4×4 · 0 · 10 · 3 | 8/8 · 2 · 1 | Singing Spear Melee, Singing Spear Ranged·2 (1×4/4), Shuriken Pistol·1 (1×1.5/1) | Webway Travel, Gate Of Infinity/5, Hammerhand/3, Cleansing Flame?/5 |
+| Варповые Пауки | 5×3.5 · 8 · 10 · 3 | 8/8 · 1 · 1 | Death Spinner·1 (2×3/0) | Webway Travel, Warp Jump Generator/3 |
+| Аватар Кхейна | 1×30 · 8 · 12 · 3 | 12/12 · 5 · 3 | Wailing Doom Melee | Webway Travel, auraOfFear, Пробуждение Кхейна, Присутствие Кхейна, Пронзить/3, Бог войны/10, hammerOfWrath·T10/3 |
+| Багровый охотник | 1×24 · 6 · 10 · 6 | 6/8 · 0 · – | 2×Bright Lance·2 (1×6/6), Pulse Laser·3 (4×3/6) | Webway Travel, jink/3, Vector Dancer/5 |
+| Истребитель Болиголов | 1×24 · 6 · 10 · 6 | 6/8 · 0 · – | 2×HeavyDScythe·1 (1×12/6) | Webway Travel, auraOfFear, jink/3, Vector Dancer/5, Shrouding/3, Dominate·уровень 9/1 |
+| Боевой шагоход | 3×16 · 6 · 10 · 3 | 6/8 · 0 · – | Bright Lance·2 (1×6/6), Starcannon·2 (3×3/6) | Webway Travel, scout/3, Crystal Targeting Matrix·уровень 7/5, Vectored Engines·уровень 9/5, hammerOfWrath·T10/3 |
+| Призрачный рыцарь | 1×56 · 8 · 12 · 3 | 8/8 · 2 · 6 | Suncannon·3 (8×3/6), 2×Starcannon·2 (3×3/6) | Webway Travel, auraOfFear, jumpPack/3, stomp/1, hammerOfWrath·T10/3 |
+| Скорпион | 1×92 · 8 · 10 · 3 | 6/8 · 0 · – | Twin Linked Pulsar·3 (6×6/8), Shuriken Cannon·2 (3×3/1) | Webway Travel, auraOfFear, Vectored Engines·уровень 9/5 |
 
 </details>
 
@@ -1217,30 +1217,30 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| Guardian | BattleFocus, Fleet, SpiritPreservation |
-| Autarch | BattleFocus, Bulky, Forceshield, Hero, Psyker, SpiritPreservation |
-| Ranger | BattleFocus, Fleet, Infiltrate, MoveThroughCover, Shrouded, SpiritPreservation |
-| ShiningSpear | AerobaticGrace, BattleFocus, реактивный мотоцикл, неутомимость, VeryBulky, SpiritPreservation |
-| FarseerSkyrunner | BattleFocus, Hero, реактивный мотоцикл, Psyker, неутомимость, RuneArmour, SpiritPreservation, VeryBulky |
-| HowlingBanshee | BansheeMask, Dodge, BattleFocus, Fleet, SpiritPreservation |
-| Spiritseer | BattleFocus, Fleet, Hero, Psyker, RuneArmour, SpiritPreservation |
-| FireDragon | AssuredDestruction, BattleFocus, Fleet, SpiritPreservation |
-| Hornet | машина на антигравитационной подушке, техника, SpiritPreservation |
-| VaulsWrathSupportBattery | BattleFocus, Fleet, SpiritPreservation, VeryBulky |
-| тёмный жнец | InescapableAccuracy, медленное, но уверенное наступление, ReaperRangefinder, SpiritPreservation |
-| Vyper | OpenTopped, машина на антигравитационной подушке, техника, SpiritPreservation |
-| Wraithblade | Bulky, Forceshield, Fearless, Rage, SpiritPreservation |
-| WaveSerpent | SerpentShield, машина на антигравитационной подушке, Tank, Transport, техника, SpiritPreservation |
-| Wraithlord | Fearless, монстр, MoveThroughCover, неутомимость, SpiritPreservation |
-| FirePrism | машина на антигравитационной подушке, Tank, техника, SpiritPreservation |
-| Warlock | BattleFocus, Fleet, Psyker, RuneArmour, SpiritPreservation |
-| WarpSpider | BattleFocus, Bulky, Fleet, HitAndRun, SpiritPreservation |
-| AvatarOfKhaine | BattleFocus, Daemon, Fleet, Hero, MoltenBody, монстр, MoveThroughCover, SpiritPreservation, Unique, Fearless |
-| CrimsonHunter | MarksmansEye, летательный аппарат, Skyhunter, SpiritPreservation, техника |
-| HemlockWraithfighter | SpiritStones, летательный аппарат, техника, SpiritPreservation |
-| WarWalker | BattleFocus, PowerField, Fleet, OpenTopped, техника, Walker, SpiritPreservation |
-| Wraithknight | Fearless, FeelNoPain, Gargantuan, монстр, MoveThroughCover, неутомимость, Scattershield, Smash, Strikedown, SpiritPreservation |
-| Scorpion | ScorpionDamage, TitanHoloFields, MoveThroughCover, машина на антигравитационной подушке, SuperHeavy, Tank, техника, SpiritPreservation |
+| Стражники | Battle Focus, Fleet, Spirit Preservation |
+| Автарх | Battle Focus, Bulky, Forceshield, Hero, Psyker, Spirit Preservation |
+| Странники | Battle Focus, Fleet, Infiltrate, Move Through Cover, Shrouded, Spirit Preservation |
+| Сияющие Копья | Aerobatic Grace, Battle Focus, реактивный мотоцикл, неутомимость, Very Bulky, Spirit Preservation |
+| Провидец Оседлавший ветер | Battle Focus, Hero, реактивный мотоцикл, Psyker, неутомимость, Rune Armour, Spirit Preservation, Very Bulky |
+| Воющие Баньши | Banshee Mask, Dodge, Battle Focus, Fleet, Spirit Preservation |
+| Духовидец | Battle Focus, Fleet, Hero, Psyker, Rune Armour, Spirit Preservation |
+| Огненные Драконы | Assured Destruction, Battle Focus, Fleet, Spirit Preservation |
+| Шершень | машина на антигравитационной подушке, техника, Spirit Preservation |
+| Платформа тяжёлого оружия: лазерное копьё | Battle Focus, Fleet, Spirit Preservation, Very Bulky |
+| тёмный жнец | Inescapable Accuracy, медленное, но уверенное наступление, Reaper Rangefinder, Spirit Preservation |
+| «Гадюки» | Open Topped, машина на антигравитационной подушке, техника, Spirit Preservation |
+| Призрачные клинки | Bulky, Forceshield, Fearless, Rage, Spirit Preservation |
+| Волновой змей | Serpent Shield, машина на антигравитационной подушке, Tank, Transport, техника, Spirit Preservation |
+| Призрачный Лорд | Fearless, монстр, Move Through Cover, неутомимость, Spirit Preservation |
+| Огненная призма | машина на антигравитационной подушке, Tank, техника, Spirit Preservation |
+| Колдуны | Battle Focus, Fleet, Psyker, Rune Armour, Spirit Preservation |
+| Варповые Пауки | Battle Focus, Bulky, Fleet, Hit And Run, Spirit Preservation |
+| Аватар Кхейна | Battle Focus, Daemon, Fleet, Hero, Molten Body, монстр, Move Through Cover, Spirit Preservation, Unique, Fearless |
+| Багровый охотник | Marksmans Eye, летательный аппарат, Skyhunter, Spirit Preservation, техника |
+| Истребитель Болиголов | Spirit Stones, летательный аппарат, техника, Spirit Preservation |
+| Боевой шагоход | Battle Focus, Power Field, Fleet, Open Topped, техника, Walker, Spirit Preservation |
+| Призрачный рыцарь | Fearless, Feel No Pain, Gargantuan, монстр, Move Through Cover, неутомимость, Scattershield, Smash, Strikedown, Spirit Preservation |
+| Скорпион | Scorpion Damage, Titan Holo Fields, Move Through Cover, машина на антигравитационной подушке, Super Heavy, Tank, техника, Spirit Preservation |
 
 </details>
 
@@ -1286,19 +1286,19 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**План.** При штабе 12O и 9E неудобно заказывать только пехоту. Warrior требует 30E, GhostArk — 40O. Их пара расходует разные запасы. В начале берегите Spyder для города и ремонта. На уровень 3 CanoptekSpyder и Reanimator можно нанять в Heroes, с уровень 4 также через строительство. Ищите NecronTomb для основания города и время сопровождения. Покупки PurchaseOre и PurchaseEnergy конкурируют за влияние с восстановлением на фронте.
+**План.** При штабе 12O и 9E неудобно заказывать только пехоту. Воины Некронов требует 30E, Ковчег духов — 40O. Их пара расходует разные запасы. В начале берегите Spyder для города и ремонта. На уровень 3 Каноптековые пауки и Reanimator можно нанять в Каноптекская матрица, с уровень 4 также через строительство. Ищите Necron Tomb для основания города и время сопровождения. Покупки Преобразование материи и Преобразование энергии конкурируют за влияние с восстановлением на фронте.
 
-**Два источника восстановления.** У Warrior, Immortal и SkorpekhDestroyer есть ReanimationProtocols. Это +1 HP за ход и ещё по единице с исследованиями уровень 3, уровень 5 и уровень 8. LivingMetal задаёт те же ступени для своих носителей. У Cryptek, Lord и DestroyerLord вместе с ReanimationProtocols есть HeroReanimationBonus (+0,5 HP и ещё +0,5 с ReanimationProtocols2). NecrodermisRepair — отдельное действие. У Warrior оно требует повреждения, 10I, одного доступного очка действия, восстанавливает 25% максимума и имеет перезарядку 5. На уровень 2 расход очка ограничен нулём, исходное требование остаётся. На уровень 7 добавляется 15% максимума, на уровень 9 перезарядка сокращается на 2. Сравните ремонт перед выстрелом и после него. Отмечайте также число вернувшихся моделей.
+**Два источника восстановления.** У Воины Некронов, Бессмертные и Скорпехи-уничтожители есть Reanimation Protocols. Это +1 HP за ход и ещё по единице с исследованиями уровень 3, уровень 5 и уровень 8. Living Metal задаёт те же ступени для своих носителей. У Криптеки, Лорд и Лорд-уничтожитель вместе с Reanimation Protocols есть Hero Reanimation Bonus (+0,5 HP и ещё +0,5 с Оптимизированная регенерация). Necrodermis Repair — отдельное действие. У Воины Некронов оно требует повреждения, 10I, одного доступного очка действия, восстанавливает 25% максимума и имеет перезарядку 5. На уровень 2 расход очка ограничен нулём, исходное требование остаётся. На уровень 7 добавляется 15% максимума, на уровень 9 перезарядка сокращается на 2. Сравните ремонт перед выстрелом и после него. Отмечайте также число вернувшихся моделей.
 
-**Размен.** Два Warrior и один Immortal стоят одинаковые 60E и 3E за ход. У пары 30 HP и броня 6, у одиночной группы 24 HP и броня 8. Пара требует P60 и две клетки, Immortal — P42 и одну. Фиксированное лечение выгоднее при распределённом уроне по нескольким уцелевшим группам. Противник должен концентрировать огонь. Ремонт Immortal стоит уже 20I, Skorpekh — 30I. На уровень 7 Skorpekh с 40 HP выигрывает от процентного ремонта, если доживает до своего хода.
+**Размен.** Два Воины Некронов и один Бессмертные стоят одинаковые 60E и 3E за ход. У пары 30 HP и броня 6, у одиночной группы 24 HP и броня 8. Пара требует P60 и две клетки, Бессмертные — P42 и одну. Фиксированное лечение выгоднее при распределённом уроне по нескольким уцелевшим группам. Противник должен концентрировать огонь. Ремонт Бессмертные стоит уже 20I, Skorpekh — 30I. На уровень 7 Skorpekh с 40 HP выигрывает от процентного ремонта, если доживает до своего хода.
 
-**Другие пути.** На уровень 4 ScarabHive у Spyder и Reanimator создаёт CanoptekScarab1 с Summon на три хода. Это временный заслон. Малый пилон ставит Spyder, большой — штаб. На T10 TheBoundCoalescent у TranscendentCtan выбирает соседний союзный Obelisk. В endTargets есть удаление компонентов и создание TesseractVault. Сравнивайте полученную платформу с двумя отдельными отрядами и двумя независимыми действиями.
+**Другие пути.** На уровень 4 Scarab Hive у Spyder и Reanimator создаёт Каноптековые скарабеи с Summon на три хода. Это временный заслон. Малый пилон ставит Spyder, большой — штаб. На T10 The Bound Coalescent у Трансцендентный К'тан выбирает соседний союзный Обелиск. В endTargets есть удаление компонентов и создание Тессерактовый Склеп. Сравнивайте полученную платформу с двумя отдельными отрядами и двумя независимыми действиями.
 
-У SmallGaussPylon 36 HP и дальность 3, у GaussPylon 96 HP и дальность 4. Для TesseractVault с 100 HP базовая сумма затрат на Obelisk и TranscendentCtan составляет P108 в двух очередях, 130E, 130O и 100I. Содержание компонентов до слияния — по 6,5E и 6,5O.
+У Малый гаусс-пилон 36 HP и дальность 3, у Гауссов пилон 96 HP и дальность 4. Для Тессерактовый Склеп с 100 HP базовая сумма затрат на Обелиск и Трансцендентный К'тан составляет P108 в двух очередях, 130E, 130O и 100I. Содержание компонентов до слияния — по 6,5E и 6,5O.
 
 ### Город и производство
 
-**Старт** — 1 × CanoptekSpyder, 2 × Warrior. Ресурсы — 50E 50O 25I. Базовые бонусы штаба — 9E 12O 6I 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 1 × Каноптековые пауки, 2 × Воины Некронов. Ресурсы — 50E 50O 25I. Базовые бонусы штаба — 9E 12O 6I 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -1307,33 +1307,33 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 | исследование | 0 | P24 15E 15O | 0.5E 0.5O | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 15E 15O | 0.5E 0.5O | 1 / 1 | 6I |
 | лояльность | 0 | P30 20E 20O | 1E 1O | 1 / 1 | 6 лояльн. |
-| Housing | 0 | P30 20E 20O | 1E 1O | 0 / 1 | 6 лимита |
-| Infantry | 0 | P36 25E 25O | 1E 1O | 1 / 1 | P6 2E 2I |
-| Heroes | 1 | P36 25E 25O | 1E 1O | 1 / 1 | P6 1E 1O 2 лимита |
-| Vehicles | 1 | P36 25E 25O | 1E 1O | 1 / 1 | P6 2O 2I |
+| Загоны для пленных | 0 | P30 20E 20O | 1E 1O | 0 / 1 | 6 лимита |
+| Призывающее ядро | 0 | P36 25E 25O | 1E 1O | 1 / 1 | P6 2E 2I |
+| Каноптекская матрица | 1 | P36 25E 25O | 1E 1O | 1 / 1 | P6 1E 1O 2 лимита |
+| Гипостильный храм | 1 | P36 25E 25O | 1E 1O | 1 / 1 | P6 2O 2I |
 | строительство | 4 | P48 40E 40O | 1.5E 1.5O | 1 / 1 | P6 2E 2O 2I |
-| AdvancedVehicles | 5 | P48 40E 40O | 4E | 2 / 2 | P12 4O 2I 1 лимита |
-| AdvancedInfantry | 5 | P48 40E 40O | 4O | 2 / 2 | P12 4E 2I 1 лимита |
-| EnergyOre | 7 | P42 30E 30O | 1E 1O | 2 / 2 | 7E 7O 1I 1 лимита |
+| Гиперфазовый нексус | 5 | P48 40E 40O | 4E | 2 / 2 | P12 4O 2I 1 лимита |
+| Некрополь Бессмертных | 5 | P48 40E 40O | 4O | 2 / 2 | P12 4E 2I 1 лимита |
+| Матрица добычи | 7 | P42 30E 30O | 1E 1O | 2 / 2 | 7E 7O 1I 1 лимита |
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 2 | Infantry → Warrior (5), Warrior (5)<br>Vehicles → GhostArk (6) | P72 50E 50O · 2/2 | P96 60E 40O / 3E 2O | +2.5E +9.5O +12I | 10 |
-| уровень 5 | Infantry → HeavyDestroyer (7)<br>AdvancedInfantry → Immortal (4)<br>Heroes → CanoptekReanimator (6) | P120 90E 90O · 4/4 | P120 140E 20O / 7E 1O | +3.5E +5.5O +12I | 7 |
+| уровень 2 | Призывающее ядро → Воины Некронов (5), Воины Некронов (5)<br>Гипостильный храм → Ковчег духов (6) | P72 50E 50O · 2/2 | P96 60E 40O / 3E 2O | +2.5E +9.5O +12I | 10 |
+| уровень 5 | Призывающее ядро → Уничтожители (7)<br>Некрополь Бессмертных → Бессмертные (4)<br>Каноптекская матрица → Каноптековый реаниматор (6) | P120 90E 90O · 4/4 | P120 140E 20O / 7E 1O | +3.5E +5.5O +12I | 7 |
 
-**Порядок вложений.** При старте через Infantry на два Warrior после постройки нужно ещё 60E, в начальном запасе останется 25E. Если энергия задерживает заказ, переводите руду в GhostArk через Vehicles. Второй состав требует 230E вместе со стройкой. Даже при положительном остатке после выпуска отложите покупку Immortal, если она задержит ответ на броню.
+**Порядок вложений.** При старте через Призывающее ядро на два Воины Некронов после постройки нужно ещё 60E, в начальном запасе останется 25E. Если энергия задерживает заказ, переводите руду в Ковчег духов через Гипостильный храм. Второй состав требует 230E вместе со стройкой. Даже при положительном остатке после выпуска отложите покупку Бессмертные, если она задержит ответ на броню.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
-| Warrior · 2 | 4,6 | 2,9 | 2,1 | 1,2 | 2,9 | 1,2 | 1,3 | 2,9 |
-| HeavyDestroyer · 2 | 3,3 | 5,0 | 6,7 | 8,9 | 13,3 | 8,9 | 9,3 | 6,7 |
-| Immortal · 2 | 12,0 | 13,5 | 10,5 | 7,5 | 13,5 | 7,5 | 7,8 | 10,5 |
+| Воины Некронов · 2 | 4,6 | 2,9 | 2,1 | 1,2 | 2,9 | 1,2 | 1,3 | 2,9 |
+| Уничтожители · 2 | 3,3 | 5,0 | 6,7 | 8,9 | 13,3 | 8,9 | 9,3 | 6,7 |
+| Бессмертные · 2 | 12,0 | 13,5 | 10,5 | 7,5 | 13,5 | 7,5 | 7,8 | 10,5 |
 
-**Конкуренция и баланс.** На уровень 3 HeavyDestroyer уже доступен за те же 60E, что Immortal на уровень 5. По М10 он впереди даже до проверки Gauss, по П2 сильно проигрывает. Потеря одной модели убирает половину его стволов против четверти у Immortal. Два Warrior обеспечивают два независимых направления восстановления. Проверяйте, сколько залпов Tesla нужно, чтобы оправдать AdvancedInfantry, и сравнивайте с двумя полными группами на двух клетках.
+**Конкуренция и баланс.** На уровень 3 Уничтожители уже доступен за те же 60E, что Бессмертные на уровень 5. По М10 он впереди даже до проверки Gauss, по П2 сильно проигрывает. Потеря одной модели убирает половину его стволов против четверти у Бессмертные. Два Воины Некронов обеспечивают два независимых направления восстановления. Проверяйте, сколько залпов Tesla нужно, чтобы оправдать Некрополь Бессмертных, и сравнивайте с двумя полными группами на двух клетках.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -1344,32 +1344,32 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Воины Некронов | `Warrior` | Infantry | P30 30E / 1.5E | 5 · 37.5E |
-| 1 | Каноптековые скарабеи | `CanoptekScarab` | Heroes | P30 15E 15O / 0.75E 0.75O | 5 · 18.75E 18.75O |
-| 1 | Криптеки | `Cryptek` | Heroes | P36 20E 20O 80I / 1E 1O | 6 · 25E 25O 80I |
-| 1 | Освежёванные | `FlayedOne` | Infantry → FlayedOne | P30 30E / 1.5E | 5 · 37.5E |
-| 1 | Лорд | `Lord` | Infantry → Lord | P36 40E 80I / 2E | 6 · 50E 80I |
-| 1 | Могильный клинок | `TombBlade` | Vehicles | P36 40O / 2O | 6 · 50O |
-| 2 | Смертоуказатели | `Deathmark` | Infantry → Deathmark | P36 40E / 2E | 6 · 50E |
-| 2 | Ковчег духов | `GhostArk` | Vehicles → GhostArk | P36 40O / 2O | 6 · 50O |
-| 3 | Аннигиляционная баржа | `AnnihilationBarge` | Vehicles → AnnihilationBarge | P42 60O / 3O | 7 · 75O |
-| 3 | Каноптековый реаниматор | `CanoptekReanimator` | Heroes → CanoptekReanimator, строительство → CanoptekReanimator (уровень 4) | P36 20E 20O / 1E 1O | 6/6 · 25E 25O |
-| 3 | Каноптековые пауки | `CanoptekSpyder` | Heroes → CanoptekSpyder, строительство → CanoptekSpyder (уровень 4) | P36 20E 20O / 1E 1O | 6/6 · 25E 25O |
-| 3 | Уничтожители | `HeavyDestroyer` | Infantry → HeavyDestroyer | P42 60E / 3E | 7 · 75E |
-| 4 | Лорд-уничтожитель | `DestroyerLord` | Vehicles → DestroyerLord | P42 30E 30O 120I / 1.5E 1.5O | 7 · 37.5E 37.5O 120I |
-| 4 | Преторианцы Триархии | `TriarchPraetorian` | Infantry → TriarchPraetorian | P42 60E / 3E | 7 · 75E |
-| 4 | Триархические охотники | `TriarchStalker` | Vehicles → TriarchStalker | P42 60O / 3O | 7 · 75O |
-| 5 | Каноптековые призраки | `CanoptekWraith` | AdvancedVehicles | P42 30E 30O / 1.5E 1.5O | 4 · 37.5E 37.5O |
-| 5 | Уничтожитель-хексмарк | `HexmarkDestroyer` | AdvancedVehicles | P36 60O / 2O | 3 · 70O |
-| 5 | Бессмертные | `Immortal` | AdvancedInfantry | P42 60E / 3E | 4 · 75E |
-| 6 | Ковчег «Судный день» | `DoomsdayArk` | AdvancedVehicles → DoomsdayArk | P48 80O / 4O | 4 · 100O |
-| 6 | Ночная коса | `NightScythe` | AdvancedInfantry → NightScythe | P42 30E 30O / 3E 3O | 4 · 45E 45O |
-| 6 | Трансцендентный К'тан | `TranscendentCtan` | AdvancedInfantry → TranscendentCtan | P48 50E 50O 100I / 2.5E 2.5O | 4 · 62.5E 62.5O 100I |
-| 7 | Гибельная коса | `DoomScythe` | AdvancedVehicles → DoomScythe | P48 40E 40O / 4E 4O | 4 · 60E 60O |
-| 7 | Скорпехи-уничтожители | `SkorpekhDestroyer` | AdvancedInfantry → SkorpekhDestroyer | P48 80E / 4E | 4 · 100E |
-| 8 | Монолит | `Monolith` | AdvancedInfantry → Monolith | P60 160O / 8O | 5 · 200O |
-| 8 | Обелиск | `Obelisk` | AdvancedVehicles → Obelisk | P60 80E 80O / 4E 4O | 5 · 100E 100O |
-| 10 | Тяжёлый конструкт сераптек | `SeraptekHeavyConstruct` | AdvancedVehicles → SeraptekHeavyConstruct | P72 160E 160O / 8E 8O | 6 · 200E 200O |
+| 0 | Воины Некронов | `Воины Некронов` | Призывающее ядро | P30 30E / 1.5E | 5 · 37.5E |
+| 1 | Каноптековые скарабеи | `Каноптековые скарабеи` | Каноптекская матрица | P30 15E 15O / 0.75E 0.75O | 5 · 18.75E 18.75O |
+| 1 | Криптеки | `Криптеки` | Каноптекская матрица | P36 20E 20O 80I / 1E 1O | 6 · 25E 25O 80I |
+| 1 | Освежёванные | `Освежёванные` | Призывающее ядро → Освежёванные | P30 30E / 1.5E | 5 · 37.5E |
+| 1 | Лорд | `Лорд` | Призывающее ядро → Лорд | P36 40E 80I / 2E | 6 · 50E 80I |
+| 1 | Могильный клинок | `Могильный клинок` | Гипостильный храм | P36 40O / 2O | 6 · 50O |
+| 2 | Смертоуказатели | `Смертоуказатели` | Призывающее ядро → Смертоуказатели | P36 40E / 2E | 6 · 50E |
+| 2 | Ковчег духов | `Ковчег духов` | Гипостильный храм → Ковчег духов | P36 40O / 2O | 6 · 50O |
+| 3 | Аннигиляционная баржа | `Аннигиляционная баржа` | Гипостильный храм → Аннигиляционная баржа | P42 60O / 3O | 7 · 75O |
+| 3 | Каноптековый реаниматор | `Каноптековый реаниматор` | Каноптекская матрица → Каноптековый реаниматор, строительство → Каноптековый реаниматор (уровень 4) | P36 20E 20O / 1E 1O | 6/6 · 25E 25O |
+| 3 | Каноптековые пауки | `Каноптековые пауки` | Каноптекская матрица → Каноптековые пауки, строительство → Каноптековые пауки (уровень 4) | P36 20E 20O / 1E 1O | 6/6 · 25E 25O |
+| 3 | Уничтожители | `Уничтожители` | Призывающее ядро → Уничтожители | P42 60E / 3E | 7 · 75E |
+| 4 | Лорд-уничтожитель | `Лорд-уничтожитель` | Гипостильный храм → Лорд-уничтожитель | P42 30E 30O 120I / 1.5E 1.5O | 7 · 37.5E 37.5O 120I |
+| 4 | Преторианцы Триархии | `Преторианцы Триархии` | Призывающее ядро → Преторианцы Триархии | P42 60E / 3E | 7 · 75E |
+| 4 | Триархические охотники | `Триархические охотники` | Гипостильный храм → Триархические охотники | P42 60O / 3O | 7 · 75O |
+| 5 | Каноптековые призраки | `Каноптековые призраки` | Гиперфазовый нексус | P42 30E 30O / 1.5E 1.5O | 4 · 37.5E 37.5O |
+| 5 | Уничтожитель-хексмарк | `Уничтожитель-хексмарк` | Гиперфазовый нексус | P36 60O / 2O | 3 · 70O |
+| 5 | Бессмертные | `Бессмертные` | Некрополь Бессмертных | P42 60E / 3E | 4 · 75E |
+| 6 | Ковчег «Судный день» | `Ковчег «Судный день»` | Гиперфазовый нексус → Ковчег «Судный день» | P48 80O / 4O | 4 · 100O |
+| 6 | Ночная коса | `Ночная коса` | Некрополь Бессмертных → Ночная коса | P42 30E 30O / 3E 3O | 4 · 45E 45O |
+| 6 | Трансцендентный К'тан | `Трансцендентный К'тан` | Некрополь Бессмертных → Трансцендентный К'тан | P48 50E 50O 100I / 2.5E 2.5O | 4 · 62.5E 62.5O 100I |
+| 7 | Гибельная коса | `Гибельная коса` | Гиперфазовый нексус → Гибельная коса | P48 40E 40O / 4E 4O | 4 · 60E 60O |
+| 7 | Скорпехи-уничтожители | `Скорпехи-уничтожители` | Некрополь Бессмертных → Скорпехи-уничтожители | P48 80E / 4E | 4 · 100E |
+| 8 | Монолит | `Монолит` | Некрополь Бессмертных → Монолит | P60 160O / 8O | 5 · 200O |
+| 8 | Обелиск | `Обелиск` | Гиперфазовый нексус → Обелиск | P60 80E 80O / 4E 4O | 5 · 100E 100O |
+| 10 | Тяжёлый конструкт сераптек | `Тяжёлый конструкт сераптек` | Гиперфазовый нексус → Тяжёлый конструкт сераптек | P72 160E 160O / 8E 8O | 6 · 200E 200O |
 
 </details>
 
@@ -1378,32 +1378,32 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| Warrior | 5×3 · 6 · 10 · 3 | 8/8 · 1 · 1.5 | GaussFlayer·2 (1×1.5/1) | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3 |
-| CanoptekScarab | 5×5 · 2 · 12 · 4 | 6/4 · 3 · 1 | CloseCombatWeapon | EndlessSwarm, NecrodermisRepair/5 |
-| Cryptek | 1×18 · 6 · 12 · 3 | 8/8 · 1 · 1.5 | StaffOfLight·2 (1×8/4) | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3, ResurrectionOrb/3, Chronometron/1, MindshackleScarabs/1, SolarPulse/5 |
-| FlayedOne | 5×3 · 6 · 10 · 3 | 8/2 · 1 · 1.5 | 2×FlayerClaws | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3, auraOfFear |
-| Lord | 1×22 · 8 · 12 · 3 | 8/8 · 3 · 2 | StaffOfLight·2 (1×8/4), Voidblade | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3, VoidStrike/3, StaffofSearingLight/5–3, TheArtOfWar, RoyalGuard/5 |
-| TombBlade | 2×7 · 6 · 10 · 5 | 8/8 · 1 · 1.5 | 2×TwinLinkedGaussBlaster·2 (2×1/0) | NecrodermisRepair/5, turboBoost/3, jink/3, hammerOfWrath·уровень 9/3, DimensionalCorridor·уровень 1/3 |
-| Deathmark | 5×3 · 6 · 10 · 3 | 8/8 · 1 · 1.5 | SynapticDisintegrator·3 (2×1/1) | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3, HuntersFromHyperspace/10, scout/3 |
-| GhostArk | 1×24 · 6 · 12 · 4 | 6/8 · 0 · – | GaussFlayerArrayGhostark·2 (6×1.5/1), GaussFlayerArrayManned·2 (6×1.5/1) | NecrodermisRepair/5, jink/3, QuantumShielding·уровень 7/2 |
-| AnnihilationBarge | 1×24 · 7 · 12 · 4 | 6/8 · 0 · – | GaussCannon·2 (2×2/4), TwinLinkedTeslaDestructor·2 (6.5×2/0) | NecrodermisRepair/5, jink/3, QuantumShielding·уровень 7/2 |
-| CanoptekReanimator | 1×24 · 6 · 12 · 3 | 6/6 · 1 · 2 | 2×AtomiserBeam·2 (3×3/0) | FoundCityNecrons, NecrodermisRepair/5, ClearTile/1, auraOfFear, hammerOfWrath·уровень 9/3, NanoscarabReanimationBeam, ScarabHive·уровень 4/7, GloomPrism·уровень 8 |
-| CanoptekSpyder | 1×24 · 6 · 12 · 3 | 6/6 · 2 · 2 | 2×CloseCombatWeapon, TwinLinkedParticleBeamer·2 (1×3/1) | NecrodermisRepair/5, FoundCityNecrons, ClearTile/1, auraOfFear, ScarabHive·уровень 4/7, FabricatorClawArray/1, GloomPrism·уровень 8, hammerOfWrath·уровень 9/3, SmallGaussPylon·уровень 6/10 |
-| HeavyDestroyer | 2×10 · 8 · 12 · 3 | 8/10 · 1 · 1.5 | HeavyGaussCannon·2 (1×8/6) | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3 |
-| DestroyerLord | 1×32 · 8 · 12 · 3 | 8/8 · 5 · 1 | Warscythe | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3, JetCharge/3, BloodyCrusade, DestructionProtocols, Reaper/10 |
-| TriarchPraetorian | 3×7 · 8 · 12 · 4 | 8/8 · 3 · 2 | RodOfCovenantMelee, RodOfCovenantRanged·2 (3×1/2) | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3, jumpPack/3 |
-| TriarchStalker | 1×24 · 7 · 12 · 4 | 8/8 · 3 · – | HeatRayFocused·2 (3×6/8) | NecrodermisRepair/5, QuantumShielding·уровень 7/2, cycleWeapon, hammerOfWrath·уровень 9/3 |
-| CanoptekWraith | 2×10 · 8 · 12 · 5 | 8/8 · 3 · 3 | WhipCoils | NecrodermisRepair/5 |
-| HexmarkDestroyer | 2×15 · 6 · 12 · 3 | 8/8 · 2 · 2 | 6×EnmiticDisintegratorPistol·1 (1×1.2/2) | NecrodermisRepair/1, DimensionalCorridor·уровень 1/3, DimensionalTranslocation/10 |
-| Immortal | 4×6 · 8 · 12 · 3 | 8/8 · 1 · 1.5 | TeslaCarbine·2 (1.5×3/3) | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3 |
-| DoomsdayArk | 1×32 · 8 · 12 · 4 | 6/8 · 0 · – | DoomsdayCannonHighPower·3 (1×10/8), DoomsdayCannonLowPower·2 (1×6/4) | NecrodermisRepair/5, GaussFlayerArray/1, jink/3, QuantumShielding·уровень 7/2 |
-| NightScythe | 1×30 · 7 · 12 · 5 | 6/8 · 0 · – | 2×TeslaDestructor·2 (5×2/0) | NecrodermisRepair/5, jink/3, supersonic/3 |
-| TranscendentCtan | 1×20 · 6 · 12 · 3 | 12/12 · 4 · 3 | CloseCombatWeapon | NecrodermisRepair/5, auraOfFear, WrithingWorldscape, hammerOfWrath·уровень 9/3, transdimensionalThunderbolt/3, skyOfFallingStars/3, seismicAssault·уровень 9/3, TheBoundCoalescent·T10 |
-| DoomScythe | 1×24 · 7 · 12 · 6 | 6/8 · 0 · – | 2×DeathRay·2 (1×12/8) | NecrodermisRepair/5, jink/3, supersonic/3 |
-| SkorpekhDestroyer | 5×8 · 8 · 12 · 3 | 8/8 · 2 · 2 | HyperphaseThreshers | NecrodermisRepair/5, DimensionalCorridor·уровень 1/3 |
-| Monolith | 1×64 · 10 · 12 · 3 | 6/8 · 0 · – | ParticleWhip·2 (1×10/6) | NecrodermisRepair/5, GaussFluxArc/1 |
-| Obelisk | 1×64 · 10 · 12 · 3 | 6/8 · 0 · – | 4×TeslaSphere·2 (5×4/0) | auraOfFear, NecrodermisRepair/5, GravityPulse |
-| SeraptekHeavyConstruct | 1×72 · 8 · 12 · 3 | 8/8 · 3 · 6 | 2×SynapticObliterator·3 (2×12/6), 2×TransdimensionalProjector·2 (1×3/4) | NecrodermisRepair/5, hammerOfWrath·уровень 9/3, auraOfFear, stomp/1 |
+| Воины Некронов | 5×3 · 6 · 10 · 3 | 8/8 · 1 · 1.5 | Gauss Flayer·2 (1×1.5/1) | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3 |
+| Каноптековые скарабеи | 5×5 · 2 · 12 · 4 | 6/4 · 3 · 1 | Close Combat Weapon | Бесконечный рой, Necrodermis Repair/5 |
+| Криптеки | 1×18 · 6 · 12 · 3 | 8/8 · 1 · 1.5 | Staff Of Light·2 (1×8/4) | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3, Resurrection Orb/3, Chronometron/1, Mindshackle Scarabs/1, Solar Pulse/5 |
+| Освежёванные | 5×3 · 6 · 10 · 3 | 8/2 · 1 · 1.5 | 2×Flayer Claws | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3, auraOfFear |
+| Лорд | 1×22 · 8 · 12 · 3 | 8/8 · 3 · 2 | Staff Of Light·2 (1×8/4), Voidblade | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3, Пустотный Удар/3, Посох испепеляющего света/5–3, Искусство войны, Royal Guard/5 |
+| Могильный клинок | 2×7 · 6 · 10 · 5 | 8/8 · 1 · 1.5 | 2×Twin Linked Gauss Blaster·2 (2×1/0) | Necrodermis Repair/5, turboBoost/3, jink/3, hammerOfWrath·уровень 9/3, Dimensional Corridor·уровень 1/3 |
+| Смертоуказатели | 5×3 · 6 · 10 · 3 | 8/8 · 1 · 1.5 | Synaptic Disintegrator·3 (2×1/1) | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3, Глубокий удар/10, scout/3 |
+| Ковчег духов | 1×24 · 6 · 12 · 4 | 6/8 · 0 · – | Гаусс-расщепители «Призрачного ковчега»·2 (6×1.5/1), Батарея гаусс-расщепителей·2 (6×1.5/1) | Necrodermis Repair/5, jink/3, Quantum Shielding·уровень 7/2 |
+| Аннигиляционная баржа | 1×24 · 7 · 12 · 4 | 6/8 · 0 · – | Gauss Cannon·2 (2×2/4), Twin Linked Tesla Destructor·2 (6.5×2/0) | Necrodermis Repair/5, jink/3, Quantum Shielding·уровень 7/2 |
+| Каноптековый реаниматор | 1×24 · 6 · 12 · 3 | 6/6 · 1 · 2 | 2×Atomiser Beam·2 (3×3/0) | Found City Necrons, Necrodermis Repair/5, Clear Tile/1, auraOfFear, hammerOfWrath·уровень 9/3, Реанимационный поток наноскарабеев, Scarab Hive·уровень 4/7, Gloom Prism·уровень 8 |
+| Каноптековые пауки | 1×24 · 6 · 12 · 3 | 6/6 · 2 · 2 | 2×Close Combat Weapon, Twin Linked Particle Beamer·2 (1×3/1) | Necrodermis Repair/5, Found City Necrons, Clear Tile/1, auraOfFear, Scarab Hive·уровень 4/7, Fabricator Claw Array/1, Gloom Prism·уровень 8, hammerOfWrath·уровень 9/3, Малый гаусс-пилон·уровень 6/10 |
+| Уничтожители | 2×10 · 8 · 12 · 3 | 8/10 · 1 · 1.5 | Heavy Gauss Cannon·2 (1×8/6) | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3 |
+| Лорд-уничтожитель | 1×32 · 8 · 12 · 3 | 8/8 · 5 · 1 | Warscythe | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3, Jet Charge/3, Bloody Crusade, Destruction Protocols, Reaper/10 |
+| Преторианцы Триархии | 3×7 · 8 · 12 · 4 | 8/8 · 3 · 2 | Rod Of Covenant Melee, Rod Of Covenant Ranged·2 (3×1/2) | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3, jumpPack/3 |
+| Триархические охотники | 1×24 · 7 · 12 · 4 | 8/8 · 3 · – | Heat Ray Focused·2 (3×6/8) | Necrodermis Repair/5, Quantum Shielding·уровень 7/2, cycleWeapon, hammerOfWrath·уровень 9/3 |
+| Каноптековые призраки | 2×10 · 8 · 12 · 5 | 8/8 · 3 · 3 | Whip Coils | Necrodermis Repair/5 |
+| Уничтожитель-хексмарк | 2×15 · 6 · 12 · 3 | 8/8 · 2 · 2 | 6×Enmitic Disintegrator Pistol·1 (1×1.2/2) | Necrodermis Repair/1, Dimensional Corridor·уровень 1/3, Dimensional Translocation/10 |
+| Бессмертные | 4×6 · 8 · 12 · 3 | 8/8 · 1 · 1.5 | Tesla Carbine·2 (1.5×3/3) | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3 |
+| Ковчег «Судный день» | 1×32 · 8 · 12 · 4 | 6/8 · 0 · – | Doomsday Cannon High Power·3 (1×10/8), Doomsday Cannon Low Power·2 (1×6/4) | Necrodermis Repair/5, Gauss Flayer Array/1, jink/3, Quantum Shielding·уровень 7/2 |
+| Ночная коса | 1×30 · 7 · 12 · 5 | 6/8 · 0 · – | 2×Тесла-деструктор·2 (5×2/0) | Necrodermis Repair/5, jink/3, supersonic/3 |
+| Трансцендентный К'тан | 1×20 · 6 · 12 · 3 | 12/12 · 4 · 3 | Close Combat Weapon | Necrodermis Repair/5, auraOfFear, Writhing Worldscape, hammerOfWrath·уровень 9/3, transdimensionalThunderbolt/3, skyOfFallingStars/3, seismicAssault·уровень 9/3, The Bound Coalescent·T10 |
+| Гибельная коса | 1×24 · 7 · 12 · 6 | 6/8 · 0 · – | 2×Death Ray·2 (1×12/8) | Necrodermis Repair/5, jink/3, supersonic/3 |
+| Скорпехи-уничтожители | 5×8 · 8 · 12 · 3 | 8/8 · 2 · 2 | Hyperphase Threshers | Necrodermis Repair/5, Dimensional Corridor·уровень 1/3 |
+| Монолит | 1×64 · 10 · 12 · 3 | 6/8 · 0 · – | Particle Whip·2 (1×10/6) | Necrodermis Repair/5, Gauss Flux Arc/1 |
+| Обелиск | 1×64 · 10 · 12 · 3 | 6/8 · 0 · – | 4×Tesla Sphere·2 (5×4/0) | auraOfFear, Necrodermis Repair/5, Gravity Pulse |
+| Тяжёлый конструкт сераптек | 1×72 · 8 · 12 · 3 | 8/8 · 3 · 6 | 2×Synaptic Obliterator·3 (2×12/6), 2×Transdimensional Projector·2 (1×3/4) | Necrodermis Repair/5, hammerOfWrath·уровень 9/3, auraOfFear, stomp/1 |
 
 </details>
 
@@ -1412,32 +1412,32 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| Warrior | ReanimationProtocols |
-| CanoptekScarab | EntropicStrike, Fearless, LivingMetal, MoveThroughCover, Swarms |
-| Cryptek | Hero, ReanimationProtocols, Technomancer, HeroReanimationBonus |
-| FlayedOne | ReanimationProtocols, Infiltrate |
-| Lord | Hero, ReanimationProtocols, HeroReanimationBonus |
-| TombBlade | реактивный мотоцикл, Nebuloscope, LivingMetal, VeryBulky |
-| Deathmark | ReanimationProtocols |
-| GhostArk | AssaultVehicle, LivingMetal, OpenTopped, машина на антигравитационной подушке, Transport, техника |
-| AnnihilationBarge | LivingMetal, OpenTopped, машина на антигравитационной подушке, техника |
-| CanoptekReanimator | Fearless, VeryBulky, MoveThroughCover, LivingMetal, неутомимость, монстр, Walker |
-| CanoptekSpyder | Fearless, VeryBulky, MoveThroughCover, LivingMetal, неутомимость, монстр |
-| HeavyDestroyer | Bulky, реактивный ранец, неутомимость, ReanimationProtocols |
-| DestroyerLord | Bulky, Hero, реактивный ранец, PreferredEnemy, ReanimationProtocols, HeroReanimationBonus |
-| TriarchPraetorian | Bulky, Fearless, ReanimationProtocols |
-| TriarchStalker | LivingMetal, OpenTopped, TargetingRelay, техника, Walker |
-| CanoptekWraith | Fearless, Fleet, LivingMetal, MoveThroughCover, VeryBulky, WraithForm, Wraithflight |
-| HexmarkDestroyer | InescapableDeath, MultiThreatEliminator1, LivingMetal, FeelNoPain, Walker |
-| Immortal | ReanimationProtocols |
-| DoomsdayArk | LivingMetal, OpenTopped, машина на антигравитационной подушке, техника |
-| NightScythe | летательный аппарат, InvasionBeams, LivingMetal, Transport, техника |
-| TranscendentCtan | Fearless, ImmuneToNaturalLaw, MoveThroughCover, неутомимость, Smash |
-| DoomScythe | летательный аппарат, LivingMetal, техника |
-| SkorpekhDestroyer | Bulky, HardwiredForDestruction, ReanimationProtocols |
-| Monolith | EternityGate, LivingMetal, машина на антигравитационной подушке, Tank, техника |
-| Obelisk | MoveThroughCover, LivingMetal, машина на антигравитационной подушке, SuperHeavy, техника |
-| SeraptekHeavyConstruct | ContainmentField, LivingMetal, MoveThroughCover, Smash, Strikedown, SuperHeavy, техника, Walker |
+| Воины Некронов | Reanimation Protocols |
+| Каноптековые скарабеи | Entropic Strike, Fearless, Living Metal, Move Through Cover, Swarms |
+| Криптеки | Hero, Reanimation Protocols, Technomancer, Hero Reanimation Bonus |
+| Освежёванные | Reanimation Protocols, Infiltrate |
+| Лорд | Hero, Reanimation Protocols, Hero Reanimation Bonus |
+| Могильный клинок | реактивный мотоцикл, Nebuloscope, Living Metal, Very Bulky |
+| Смертоуказатели | Reanimation Protocols |
+| Ковчег духов | Assault Vehicle, Living Metal, Open Topped, машина на антигравитационной подушке, Transport, техника |
+| Аннигиляционная баржа | Living Metal, Open Topped, машина на антигравитационной подушке, техника |
+| Каноптековый реаниматор | Fearless, Very Bulky, Move Through Cover, Living Metal, неутомимость, монстр, Walker |
+| Каноптековые пауки | Fearless, Very Bulky, Move Through Cover, Living Metal, неутомимость, монстр |
+| Уничтожители | Bulky, реактивный ранец, неутомимость, Reanimation Protocols |
+| Лорд-уничтожитель | Bulky, Hero, реактивный ранец, Preferred Enemy, Reanimation Protocols, Hero Reanimation Bonus |
+| Преторианцы Триархии | Bulky, Fearless, Reanimation Protocols |
+| Триархические охотники | Living Metal, Open Topped, Targeting Relay, техника, Walker |
+| Каноптековые призраки | Fearless, Fleet, Living Metal, Move Through Cover, Very Bulky, Wraith Form, Wraithflight |
+| Уничтожитель-хексмарк | Неизбежная смерть, Устранитель множественных угроз, Living Metal, Feel No Pain, Walker |
+| Бессмертные | Reanimation Protocols |
+| Ковчег «Судный день» | Living Metal, Open Topped, машина на антигравитационной подушке, техника |
+| Ночная коса | летательный аппарат, Invasion Beams, Living Metal, Transport, техника |
+| Трансцендентный К'тан | Fearless, Immune To Natural Law, Move Through Cover, неутомимость, Smash |
+| Гибельная коса | летательный аппарат, Living Metal, техника |
+| Скорпехи-уничтожители | Bulky, Hardwired For Destruction, Reanimation Protocols |
+| Монолит | Eternity Gate, Living Metal, машина на антигравитационной подушке, Tank, техника |
+| Обелиск | Move Through Cover, Living Metal, машина на антигравитационной подушке, Super Heavy, техника |
+| Тяжёлый конструкт сераптек | Containment Field, Living Metal, Move Through Cover, Smash, Strikedown, Super Heavy, техника, Walker |
 
 </details>
 
@@ -1483,19 +1483,19 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**План.** Наступайте волнами, чтобы оплачивать следующий бой. Стартовый Mek нужен и для города, и для ремонта. На уровень 2 Colonizers открывает нового Mek. Housing того же тира стоит P30 и 60O, занимает два слота, даёт лимит +6, P4 и позволяет выпускать Boy. На уровень 4 из Colonizers выходит MekGun. Потеря инженера в этот момент вытесняет из очереди огневую поддержку.
+**План.** Наступайте волнами, чтобы оплачивать следующий бой. Стартовый Меки нужен и для города, и для ремонта. На уровень 2 Двор Меков открывает нового Меки. Загон банды того же тира стоит P30 и 60O, занимает два слота, даёт лимит +6, P4 и позволяет выпускать Парни. На уровень 4 из Двор Меков выходит Мека-пушка. Потеря инженера в этот момент вытесняет из очереди огневую поддержку.
 
-**Доход от боя.** На Boy и меганоб есть MightMakesRight с influencePerCombatFromUpkeepFactor +3 и Scavenger с orePerKillValue +3. Их улучшения дают по +33% к соответствующим коэффициентам. Это разные события. Один бой без убийства и одно добивание нужно записывать раздельно. GreenTideHealing усиливает healingRate на 50%, с HealingRate есть дополнительный модификатор 25%.
+**Доход от боя.** На Парни и меганоб есть Might Makes Right с influencePerCombatFromUpkeepFactor +3 и Scavenger с orePerKillValue +3. Их улучшения дают по +33% к соответствующим коэффициентам. Это разные события. Один бой без убийства и одно добивание нужно записывать раздельно. Green Tide Healing усиливает healingRate на 50%, с Healing Rate есть дополнительный модификатор 25%.
 
-У MobRule вклад союзника в области равен −0,03 к коэффициенту потерь морали с нижней границей −0,30. Сгруппировав Boy, проверьте, окупает ли устойчивость к морали уязвимость к площадному урону. У Waaagh и Animosity записаны изменения атак и лояльности от 2 до 20% с разными знаками. Эти диапазоны не определяют пороги перехода между рангами. Записывайте запас и изменение I, текущий ранг и число атак до и после боя. Проверяйте отдельно ProphetOfTheWaaagh у Warboss с +1 движения, +2 брони и усилением коэффициента дохода от боя.
+У Mob Rule вклад союзника в области равен −0,03 к коэффициенту потерь морали с нижней границей −0,30. Сгруппировав Парни, проверьте, окупает ли устойчивость к морали уязвимость к площадному урону. У Waaagh и Animosity записаны изменения атак и лояльности от 2 до 20% с разными знаками. Эти диапазоны не определяют пороги перехода между рангами. Записывайте запас и изменение I, текущий ранг и число атак до и после боя. Проверяйте отдельно Пророк Вааагх! у Варбосс с +1 движения, +2 брони и усилением коэффициента дохода от боя.
 
-**Пик уровень 4–уровень 5.** Warboss, FlashGitz и меганоб занимают Heroes. При нехватке I ставьте FlashGitz позади Boy и не задерживайте подход ради героя. Warboss и два меганоб требуют 10I содержания за ход ещё до транспорта. С Battlewagon это 13I. Штаб, Heroes и Vehicles вместе дают 10I. Если учитывать только их и этот отряд с транспортом, за пять ходов без боя уйдёт 15I из запаса. С строительство, тремя Boy и Mek из примера ниже расход запаса составит уже 27,5I. Против такой группы выгодно отступать с огнём, избегая дешёвых жертв. На уровень 8 Gorkanaut добавит ещё 6I в ход, поэтому перед заказом проверьте доход без сражений.
+**Пик уровень 4–уровень 5.** Варбосс, Понторезы и меганоб занимают Боссовская яма. При нехватке I ставьте Понторезы позади Парни и не задерживайте подход ради героя. Варбосс и два меганоб требуют 10I содержания за ход ещё до транспорта. С Баивая фура это 13I. Штаб, Боссовская яма и Культ скорости вместе дают 10I. Если учитывать только их и этот отряд с транспортом, за пять ходов без боя уйдёт 15I из запаса. С строительство, тремя Парни и Меки из примера ниже расход запаса составит уже 27,5I. Против такой группы выгодно отступать с огнём, избегая дешёвых жертв. На уровень 8 Горканавт добавит ещё 6I в ход, поэтому перед заказом проверьте доход без сражений.
 
-При потере темпа используйте запас руды на Warbuggy для разведки или прикрытия открытого фланга. Сравнивайте с расходом того же ресурса на выход к Heroes. Вторая машина не должна задерживать первую полноценную ударную группу.
+При потере темпа используйте запас руды на Баивые багги для разведки или прикрытия открытого фланга. Сравнивайте с расходом того же ресурса на выход к Боссовская яма. Вторая машина не должна задерживать первую полноценную ударную группу.
 
 ### Город и производство
 
-**Старт** — 1 × Mek, 3 × Boy. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 1 × Меки, 3 × Парни. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -1505,32 +1505,32 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 | исследование | 0 | P24 30O | 1E | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30O | 1E | 1 / 1 | 6I |
 | лояльность | 0 | P30 40O | 2E | 1 / 1 | 6 лояльн. |
-| Infantry | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2I |
-| Vehicles | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
-| Housing | 2 | P30 60O | 2E | 0 / 2 | P4 6 лимита |
-| Colonizers | 2 | P36 50O | 2E | 1 / 1 | P6 2E 2I |
-| Heroes | 4 | P48 80O | 4E | 2 / 2 | P12 4F 2O 2I |
+| Куча для Дакки | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2I |
+| Культ скорости | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
+| Загон банды | 2 | P30 60O | 2E | 0 / 2 | P4 6 лимита |
+| Двор Меков | 2 | P36 50O | 2E | 1 / 1 | P6 2E 2I |
+| Боссовская яма | 4 | P48 80O | 4E | 2 / 2 | P12 4F 2O 2I |
 | строительство | 4 | P48 80O | 3E | 1 / 1 | P6 2O 2I 1 лимита |
-| AdvancedVehicles | 5 | P48 80O | 4E | 2 / 2 | P12 2E 4O 2I |
+| Кузня дредов | 5 | P48 80O | 4E | 2 / 2 | P12 2E 4O 2I |
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 3 | Infantry → Boy (4), Boy (4), Tankbusta (6) | P36 50O · 1/1 | P84 40F 40O / 4F 4I | +1E -0.5F +8O +1.5I | 14 |
-| уровень 5 | Heroes → Warboss (4), меганоб (4), меганоб (4)<br>Vehicles → Battlewagon (7) | P84 130O · 3/3 | P174 100F 160O 80I / 10F 3O 13I | -3E -4.5F +9O -5.5I | 12 |
+| уровень 3 | Куча для Дакки → Парни (4), Парни (4), Танкобои (6) | P36 50O · 1/1 | P84 40F 40O / 4F 4I | +1E -0.5F +8O +1.5I | 14 |
+| уровень 5 | Боссовская яма → Варбосс (4), меганоб (4), меганоб (4)<br>Культ скорости → Баивая фура (7) | P84 130O · 3/3 | P174 100F 160O 80I / 10F 3O 13I | -3E -4.5F +9O -5.5I | 12 |
 
-**Порядок вложений.** Если оппонент отступает, начните с Infantry и пища. Первая группа тогда даёт +5,5F, но 0E. Для второй группы энергия, пища и влияние вместе меняют остаток на +1E, +1,5F, +8O и +0,5I. На них дополнительно нужны P72 и 90O. Даже без потерь нет достаточного запаса I для частых новых расходов.
+**Порядок вложений.** Если оппонент отступает, начните с Куча для Дакки и пища. Первая группа тогда даёт +5,5F, но 0E. Для второй группы энергия, пища и влияние вместе меняют остаток на +1E, +1,5F, +8O и +0,5I. На них дополнительно нужны P72 и 90O. Даже без потерь нет достаточного запаса I для частых новых расходов.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
-| Boy · Б | 6,7 | 4,0 | 2,7 | 1,3 | 4,0 | 1,3 | 1,4 | 4,7 |
-| Tankbusta · 2 | 3,3 | 5,0 | 6,7 | 5,0 | 8,3 | 5,0 | 5,2 | 7,8 |
-| FlashGitz · 2 | 16,0 | 12,0 | 9,3 | 6,7 | 12,0 | 6,7 | 6,9 | 9,3 |
+| Парни · Б | 6,7 | 4,0 | 2,7 | 1,3 | 4,0 | 1,3 | 1,4 | 4,7 |
+| Танкобои · 2 | 3,3 | 5,0 | 6,7 | 5,0 | 8,3 | 5,0 | 5,2 | 7,8 |
+| Понторезы · 2 | 16,0 | 12,0 | 9,3 | 6,7 | 12,0 | 6,7 | 6,9 | 9,3 |
 
-**Конкуренция и баланс.** На уровень 3 TankHunters увеличивает пробитие ракет против техника с 4 до 6. По Т6 это 10 вместо 8,3. У FlashGitz Gitfinda при movement больше нуля поднимает точность с 6 до 8 и результат по Т6 с 12 до 16. Проверьте именно остаток движения перед атакой. Если проход простреливается, первый FlashGitz разумнее второго меганоб. Риск вытеснения Tankbusta проверяйте отдельно до и после открытия бомбы.
+**Конкуренция и баланс.** На уровень 3 Tank Hunters увеличивает пробитие ракет против техника с 4 до 6. По Т6 это 10 вместо 8,3. У Понторезы Gitfinda при movement больше нуля поднимает точность с 6 до 8 и результат по Т6 с 12 до 16. Проверьте именно остаток движения перед атакой. Если проход простреливается, первый Понторезы разумнее второго меганоб. Риск вытеснения Танкобои проверяйте отдельно до и после открытия бомбы.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -1541,32 +1541,32 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Парни | `Boy` | Infantry, Housing (уровень 2) | P24 10F 10O / 1F 1I | 4/6 · 15F 10O 5I |
-| 1 | Айболила | `Painboy` | Infantry → Painboy | P36 20F 20O 80I / 2F 2I | 6 · 30F 20O 90I |
-| 1 | Баивые багги | `Warbuggy` | Vehicles | P30 30O / 1.5O 1.5I | 5 · 37.5O 7.5I |
-| 2 | Жыгало-парни | `BurnaBoy` | Infantry → BurnaBoy | P30 15F 15O / 1.5F 1.5I | 5 · 22.5F 15O 7.5I |
-| 2 | Меки | `Mek` | Colonizers | P30 15E 15F / 1.5F 1.5I | 5 · 15E 22.5F 7.5I |
-| 2 | Баивые матациклисты | `Warbiker` | Vehicles → Warbiker | P36 40O / 2O 2I | 6 · 50O 10I |
-| 2 | Чудила | `Weirdboy` | Infantry → Weirdboy | P36 20E 20F 80I / 2F 2I | 6 · 20E 30F 90I |
-| 3 | Банки-убийцы | `KillaKan` | Colonizers → KillaKan | P36 20E 20O / 1E 1O 2I | 6 · 25E 25O 10I |
-| 3 | Мегатрак Реактивный лом | `MegatrakkScrapjet` | Vehicles → MegatrakkScrapjet | P36 40O / 2O 2I | 6 · 50O 10I |
-| 3 | Танкобои | `Tankbusta` | Infantry → Tankbusta | P36 20F 20O / 2F 2I | 6 · 30F 20O 10I |
-| 4 | Понторезы | `FlashGitz` | Heroes | P42 30F 30O / 2.5F 2.5I | 4 · 42.5F 30O 12.5I |
-| 4 | Камандос | `Kommando` | Infantry → Kommando | P39 25F 25O / 3F 3I | 7 · 40F 25O 15I |
-| 4 | Мека-пушка | `MekGun` | Colonizers → MekGun | P36 30E 30O / 1.5E 1.5O 3I | 6 · 37.5E 37.5O 15I |
-| 4 | Варбосс | `Warboss` | Heroes | P48 40F 40O 80I / 4F 4I | 4 · 60F 40O 100I |
-| 5 | Баивая фура | `Battlewagon` | Vehicles → Battlewagon | P42 60O / 3O 3I | 7 · 75O 15I |
-| 5 | Смертодред | `DeffDread` | AdvancedVehicles | P42 60O / 3O 3I | 4 · 75O 15I |
-| 5 | Смертолёт | `Deffkopta` | Colonizers → Deffkopta | P42 30E 30O / 1.5E 1.5O 3I | 7 · 37.5E 37.5O 15I |
-| 5 | Меганоб | `меганоб` | Heroes → меганоб | P42 30F 30O / 3F 3I | 4 · 45F 30O 15I |
-| 6 | Башой Мек | `BigMek` | AdvancedVehicles → BigMek | P48 40E 40F / 2E 2F 4I | 4 · 50E 50F 20I |
-| 6 | Дакка-истребитель | `Dakkajet` | Heroes → Dakkajet | P48 40E 40O / 2E 2O 4I | 4 · 50E 50O 20I |
-| 6 | Убойный разрывала | `KillBursta` | AdvancedVehicles → KillBursta | P48 80O / 4O 4I | 4 · 100O 20I |
-| 7 | Жыгало-бомбила | `BurnaBommer` | AdvancedVehicles → BurnaBommer | P54 50E 50O / 2.5E 2.5O 5I | 5 · 62.5E 62.5O 25I |
-| 7 | Сквигосвинщики | `SquighogBoy` | Heroes → SquighogBoy | P48 40F 40O / 2F 2O 4I | 4 · 50F 50O 20I |
-| 8 | Горканавт | `Gorkanaut` | AdvancedVehicles → Gorkanaut | P54 60E 60O / 3E 3O 6I | 5 · 75E 75O 30I |
-| 9 | Разразила-истребитель | `WazbomBlastajet` | AdvancedVehicles → WazbomBlastajet | P60 60E 60O / 3E 3O 6I | 5 · 75E 75O 30I |
-| 10 | Гигантский Сквиггот | `GargantuanSquiggoth` | Heroes → GargantuanSquiggoth | P60 100F 100O / 10F 10I | 5 · 150F 100O 50I |
+| 0 | Парни | `Парни` | Куча для Дакки, Загон банды (уровень 2) | P24 10F 10O / 1F 1I | 4/6 · 15F 10O 5I |
+| 1 | Айболила | `Айболила` | Куча для Дакки → Айболила | P36 20F 20O 80I / 2F 2I | 6 · 30F 20O 90I |
+| 1 | Баивые багги | `Баивые багги` | Культ скорости | P30 30O / 1.5O 1.5I | 5 · 37.5O 7.5I |
+| 2 | Жыгало-парни | `Жыгало-парни` | Куча для Дакки → Жыгало-парни | P30 15F 15O / 1.5F 1.5I | 5 · 22.5F 15O 7.5I |
+| 2 | Меки | `Меки` | Двор Меков | P30 15E 15F / 1.5F 1.5I | 5 · 15E 22.5F 7.5I |
+| 2 | Баивые матациклисты | `Баивые матациклисты` | Культ скорости → Баивые матациклисты | P36 40O / 2O 2I | 6 · 50O 10I |
+| 2 | Чудила | `Чудила` | Куча для Дакки → Чудила | P36 20E 20F 80I / 2F 2I | 6 · 20E 30F 90I |
+| 3 | Банки-убийцы | `Банки-убийцы` | Двор Меков → Банки-убийцы | P36 20E 20O / 1E 1O 2I | 6 · 25E 25O 10I |
+| 3 | Мегатрак Реактивный лом | `Мегатрак Реактивный лом` | Культ скорости → Мегатрак Реактивный лом | P36 40O / 2O 2I | 6 · 50O 10I |
+| 3 | Танкобои | `Танкобои` | Куча для Дакки → Танкобои | P36 20F 20O / 2F 2I | 6 · 30F 20O 10I |
+| 4 | Понторезы | `Понторезы` | Боссовская яма | P42 30F 30O / 2.5F 2.5I | 4 · 42.5F 30O 12.5I |
+| 4 | Камандос | `Камандос` | Куча для Дакки → Камандос | P39 25F 25O / 3F 3I | 7 · 40F 25O 15I |
+| 4 | Мека-пушка | `Мека-пушка` | Двор Меков → Мека-пушка | P36 30E 30O / 1.5E 1.5O 3I | 6 · 37.5E 37.5O 15I |
+| 4 | Варбосс | `Варбосс` | Боссовская яма | P48 40F 40O 80I / 4F 4I | 4 · 60F 40O 100I |
+| 5 | Баивая фура | `Баивая фура` | Культ скорости → Баивая фура | P42 60O / 3O 3I | 7 · 75O 15I |
+| 5 | Смертодред | `Смертодред` | Кузня дредов | P42 60O / 3O 3I | 4 · 75O 15I |
+| 5 | Смертолёт | `Смертолёт` | Двор Меков → Смертолёт | P42 30E 30O / 1.5E 1.5O 3I | 7 · 37.5E 37.5O 15I |
+| 5 | Меганоб | `меганоб` | Боссовская яма → меганоб | P42 30F 30O / 3F 3I | 4 · 45F 30O 15I |
+| 6 | Башой Мек | `Башой Мек` | Кузня дредов → Башой Мек | P48 40E 40F / 2E 2F 4I | 4 · 50E 50F 20I |
+| 6 | Дакка-истребитель | `Дакка-истребитель` | Боссовская яма → Дакка-истребитель | P48 40E 40O / 2E 2O 4I | 4 · 50E 50O 20I |
+| 6 | Убойный разрывала | `Убойный разрывала` | Кузня дредов → Убойный разрывала | P48 80O / 4O 4I | 4 · 100O 20I |
+| 7 | Жыгало-бомбила | `Жыгало-бомбила` | Кузня дредов → Жыгало-бомбила | P54 50E 50O / 2.5E 2.5O 5I | 5 · 62.5E 62.5O 25I |
+| 7 | Сквигосвинщики | `Сквигосвинщики` | Боссовская яма → Сквигосвинщики | P48 40F 40O / 2F 2O 4I | 4 · 50F 50O 20I |
+| 8 | Горканавт | `Горканавт` | Кузня дредов → Горканавт | P54 60E 60O / 3E 3O 6I | 5 · 75E 75O 30I |
+| 9 | Разразила-истребитель | `Разразила-истребитель` | Кузня дредов → Разразила-истребитель | P60 60E 60O / 3E 3O 6I | 5 · 75E 75O 30I |
+| 10 | Гигантский Сквиггот | `Гигантский Сквиггот` | Боссовская яма → Гигантский Сквиггот | P60 100F 100O / 10F 10I | 5 · 150F 100O 50I |
 
 </details>
 
@@ -1575,32 +1575,32 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| Boy | 6×3 · 2 · 6 · 3 | 8/4 · 2 · 1 | Slugga·1 (1×1.5/0), Choppa | ereWeGo/5, Stikkbomb·уровень 1/10 |
-| Painboy | 1×24 · 5 · 6 · 3 | 8/4 · 2 · 1 | UrtySyringe | ereWeGo/5, DoksTools/1, PickYaPoizon/3, CyborkImplants/3, ExperimentalProcedure/5 |
-| Warbuggy | 1×18 · 6 · 6 · 4 | 8/6 · 6 · – | 2×TwinLinkedBigShoota·2 (3×2/1) | Stikkbomb·уровень 1/10 |
-| BurnaBoy | 4×3 · 4 · 6 · 3 | 8/4 · 2 · 1 | Burna·1 (1×1.5/1) | ereWeGo/5, Stikkbomb·уровень 1/10 |
-| Mek | 5×3 · 3 · 6 · 3 | 8/4 · 2 · 1 | KustomMegaSlugga·1 (1×6/6) | foundCity, ClearTile/1, ereWeGo/5, meksTools/1, TankbustaBomb·уровень 4/10 |
-| Warbiker | 3×6 · 5 · 6 · 4 | 8/4 · 3 · 1 | TwinLinkedDakkagun·1 (2×2/1), Choppa | ereWeGo/5, WarbikeTurboBoost/3, hammerOfWrath·T10/3, TankbustaBomb·уровень 4/10 |
-| Weirdboy | 1×24 · 2 · 6 · 3 | 8/4 · 2 · 1.5 | WeirdboyStaff | ereWeGo/5, Frazzle/1, DaBigZzap/2, Krumpify/3, DaJump/5–5 |
-| KillaKan | 2×12 · 5 · 6 · 3 | 4/6 · 1 · 2 | Skorcha·1 (1×2/2), KanKlaw | hammerOfWrath·T10/3 |
-| MegatrakkScrapjet | 1×20 · 6 · 8 · 4 | 6/4 · 2 · 3 | RokkitKannon·2 (1×6/4), TwinLinkedBigShoota·2 (3×2/1), 2×WingMissiles·2 (1×6/4), NoseDrill | ereWeGo/5 |
-| Tankbusta | 5×3 · 4 · 6 · 3 | 8/4 · 2 · 1 | RokkitLauncha·2 (1×6/4) | ereWeGo/5, Stikkbomb·уровень 1/10, TankbustaBomb·уровень 4/10, ammoRunt·уровень 6/5 |
-| FlashGitz | 4×7 · 6 · 6 · 3 | 8/6 · 2 · 1.5 | Snazzgun·2 (4×2/3) | ereWeGo/5, Stikkbomb·уровень 1/10, ammoRunt·уровень 6/5 |
-| Kommando | 5×5 · 2 · 6 · 4 | 8/6 · 2 · 1 | KustomShoota·1 (4×1.5/1) | ereWeGo/5, Stikkbomb·уровень 1/5, TankbustaBomb·уровень 4/5, DaBigAlphaKrump/5 |
-| MekGun | 2×10 · 6 · 4 · 3 | 4/6 · 1 · 0.75 | TraktorKannon·3 (1×12/6) | ammoRunt·уровень 6/5 |
-| Warboss | 1×32 · 5 · 10 · 3 | 10/4 · 3 · 1 | PowerKlaw, AttackSquig, SnazzgunWarboss·2 (8×2/1) | cycleWeapon, ereWeGo/5, DaMegaKrumpa, DakkaDiscipline, BustHeads, ProphetOfTheWaaagh/10 |
-| Battlewagon | 1×40 · 6 · 8 · 4 | 6/4 · 0 · – | BigShoota·2 (3×2/1), ZzapGun·2 (1×8/6), RokkitLauncha·2 (1×6/4), BigShootaarray·2 (3×2/1), RokkitLaunchaarray·2 (1×6/4), RokkitLaunchaarray·2 (1×6/4), BigShootaarray·2 (3×2/1) | grabbinKlaw·уровень 6/3 |
-| DeffDread | 1×32 · 9 · 8 · 3 | 8/6 · 2 · 2 | 2×RokkitLauncha·2 (1×6/4), 2×PowerKlaw | hammerOfWrath·T10/3, ereWeGo/5 |
-| Deffkopta | 3×9 · 6 · 6 · 4 | 8/6 · 2 · 1.5 | TwinLinkedBigShoota·2 (3×2/1) | turboBoost/3, jink/3, scout/3, hammerOfWrath·T10/3, Bigbomm/10 |
-| меганоб | 3×8 · 10 · 6 · 3 | 8/4 · 2 · 1.5 | TwinLinkedShoota·1 (2×1.5/0), PowerKlaw | ereWeGo/5, Stikkbomb·уровень 1/10 |
-| BigMek | 3×8 · 6 · 10 · 3 | 8/4 · 2 · 1.5 | KustomMegaBlasta·2 (2×5/6) | KustomForceField, ereWeGo/5, meksTools/1, ammoRunt·уровень 6/5, TankbustaBomb·уровень 4/10 |
-| Dakkajet | 1×24 · 6 · 6 · 6 | 6/6 · 0 · – | 3×TwinLinkedSupaShoota·2 (3×3/2) | supersonic/3, jink/3 |
-| KillBursta | 1×48 · 7 · 10 · 4 | 6/4 · 0 · – | BurstaKannon·2 (1×12/6), BigShootaarray·2 (3×2/1), RokkitLaunchaarray·2 (1×6/4), BigShootaarray·2 (3×2/1), RokkitLaunchaarray·2 (1×6/4) | auraOfFear |
-| BurnaBommer | 1×40 · 6 · 6 · 5 | 6/6 · 0 · – | TwinLinkedSupaShoota·2 (3×3/2), 4×SkorchaMissile·1 (1×6/6) | supersonic/3, jink/3, burnaBomb/3 |
-| SquighogBoy | 3×12 · 6 · 6 · 4 | 6/6 · 1 · 2 | StikkaRanged·2 (2×4/4), SquighogJaws | ereWeGo/5, hammerOfWrath·T10/3 |
-| Gorkanaut | 1×60 · 9 · 8 · 3 | 8/4 · 1 · 6 | DeffstormMegaShoota·2 (7×3/2), 2×TwinLinkedBigShoota·2 (3×2/1), 2×RokkitLauncha·2 (1×6/4), Skorcha·1 (1×2/2), KlawOfGork | hammerOfWrath·T10/3 |
-| WazbomBlastajet | 1×40 · 6 · 6 · 6 | 6/6 · 0 · – | TwinLinkedSupaShoota·2 (3×3/2), TwinLinkedWazbomMegaKannon·2 (1×12/4), SmashaGun·3 (1×8/6) | supersonic/3, jink/3 |
-| GargantuanSquiggoth | 1×120 · 6 · 8 · 3 | 4/4 · 3 · 12 | CloseCombatWeapon, 3×BigShootaarray·2 (3×2/1), 3×RokkitLaunchaarray·2 (1×6/4) | auraOfFear, hammerOfWrath·T10/3, SupaLobba/1, stomp/1 |
+| Парни | 6×3 · 2 · 6 · 3 | 8/4 · 2 · 1 | Slugga·1 (1×1.5/0), Choppa | ereWeGo/5, Stikkbomb·уровень 1/10 |
+| Айболила | 1×24 · 5 · 6 · 3 | 8/4 · 2 · 1 | Urty Syringe | ereWeGo/5, Doks Tools/1, Выбери свой ядок/3, Cybork Implants/3, Experimental Procedure/5 |
+| Баивые багги | 1×18 · 6 · 6 · 4 | 8/6 · 6 · – | 2×Twin Linked Big Shoota·2 (3×2/1) | Stikkbomb·уровень 1/10 |
+| Жыгало-парни | 4×3 · 4 · 6 · 3 | 8/4 · 2 · 1 | Burna·1 (1×1.5/1) | ereWeGo/5, Stikkbomb·уровень 1/10 |
+| Меки | 5×3 · 3 · 6 · 3 | 8/4 · 2 · 1 | Kustom Mega Slugga·1 (1×6/6) | foundCity, Clear Tile/1, ereWeGo/5, meksTools/1, Tankbusta Bomb·уровень 4/10 |
+| Баивые матациклисты | 3×6 · 5 · 6 · 4 | 8/4 · 3 · 1 | Twin Linked Dakkagun·1 (2×2/1), Choppa | ereWeGo/5, Warbike Turbo Boost/3, hammerOfWrath·T10/3, Tankbusta Bomb·уровень 4/10 |
+| Чудила | 1×24 · 2 · 6 · 3 | 8/4 · 2 · 1.5 | Weirdboy Staff | ereWeGo/5, Frazzle/1, Большой ззап/2, Крампнуть/3, Da Jump/5–5 |
+| Банки-убийцы | 2×12 · 5 · 6 · 3 | 4/6 · 1 · 2 | Skorcha·1 (1×2/2), Kan Klaw | hammerOfWrath·T10/3 |
+| Мегатрак Реактивный лом | 1×20 · 6 · 8 · 4 | 6/4 · 2 · 3 | Rokkit Kannon·2 (1×6/4), Twin Linked Big Shoota·2 (3×2/1), 2×Wing Missiles·2 (1×6/4), Nose Drill | ereWeGo/5 |
+| Танкобои | 5×3 · 4 · 6 · 3 | 8/4 · 2 · 1 | Rokkit Launcha·2 (1×6/4) | ereWeGo/5, Stikkbomb·уровень 1/10, Tankbusta Bomb·уровень 4/10, ammoRunt·уровень 6/5 |
+| Понторезы | 4×7 · 6 · 6 · 3 | 8/6 · 2 · 1.5 | Snazzgun·2 (4×2/3) | ereWeGo/5, Stikkbomb·уровень 1/10, ammoRunt·уровень 6/5 |
+| Камандос | 5×5 · 2 · 6 · 4 | 8/6 · 2 · 1 | Kustom Shoota·1 (4×1.5/1) | ereWeGo/5, Stikkbomb·уровень 1/5, Tankbusta Bomb·уровень 4/5, Большой альфа-крамп/5 |
+| Мека-пушка | 2×10 · 6 · 4 · 3 | 4/6 · 1 · 0.75 | Traktor Kannon·3 (1×12/6) | ammoRunt·уровень 6/5 |
+| Варбосс | 1×32 · 5 · 10 · 3 | 10/4 · 3 · 1 | Power Klaw, Attack Squig, Мега-сназзган·2 (8×2/1) | cycleWeapon, ereWeGo/5, Мега-крампила, Дисциплина дакки, Голова-Бюст, Пророк Вааагх!/10 |
+| Баивая фура | 1×40 · 6 · 8 · 4 | 6/4 · 0 · – | Big Shoota·2 (3×2/1), Zzap Gun·2 (1×8/6), Rokkit Launcha·2 (1×6/4), Батарея больших шут·2 (3×2/1), Батарея роккит-ланч·2 (1×6/4), Батарея роккит-ланч·2 (1×6/4), Батарея больших шут·2 (3×2/1) | grabbinKlaw·уровень 6/3 |
+| Смертодред | 1×32 · 9 · 8 · 3 | 8/6 · 2 · 2 | 2×Rokkit Launcha·2 (1×6/4), 2×Power Klaw | hammerOfWrath·T10/3, ereWeGo/5 |
+| Смертолёт | 3×9 · 6 · 6 · 4 | 8/6 · 2 · 1.5 | Twin Linked Big Shoota·2 (3×2/1) | turboBoost/3, jink/3, scout/3, hammerOfWrath·T10/3, Bigbomm/10 |
+| меганоб | 3×8 · 10 · 6 · 3 | 8/4 · 2 · 1.5 | Twin Linked Shoota·1 (2×1.5/0), Power Klaw | ereWeGo/5, Stikkbomb·уровень 1/10 |
+| Башой Мек | 3×8 · 6 · 10 · 3 | 8/4 · 2 · 1.5 | Kustom Mega Blasta·2 (2×5/6) | Kustom Force Field, ereWeGo/5, meksTools/1, ammoRunt·уровень 6/5, Tankbusta Bomb·уровень 4/10 |
+| Дакка-истребитель | 1×24 · 6 · 6 · 6 | 6/6 · 0 · – | 3×Twin Linked Supa Shoota·2 (3×3/2) | supersonic/3, jink/3 |
+| Убойный разрывала | 1×48 · 7 · 10 · 4 | 6/4 · 0 · – | Bursta Kannon·2 (1×12/6), Батарея больших шут·2 (3×2/1), Батарея роккит-ланч·2 (1×6/4), Батарея больших шут·2 (3×2/1), Батарея роккит-ланч·2 (1×6/4) | auraOfFear |
+| Жыгало-бомбила | 1×40 · 6 · 6 · 5 | 6/6 · 0 · – | Twin Linked Supa Shoota·2 (3×3/2), 4×Skorcha Missile·1 (1×6/6) | supersonic/3, jink/3, burnaBomb/3 |
+| Сквигосвинщики | 3×12 · 6 · 6 · 4 | 6/6 · 1 · 2 | Stikka Ranged·2 (2×4/4), Squighog Jaws | ereWeGo/5, hammerOfWrath·T10/3 |
+| Горканавт | 1×60 · 9 · 8 · 3 | 8/4 · 1 · 6 | Deffstorm Mega Shoota·2 (7×3/2), 2×Twin Linked Big Shoota·2 (3×2/1), 2×Rokkit Launcha·2 (1×6/4), Skorcha·1 (1×2/2), Klaw Of Gork | hammerOfWrath·T10/3 |
+| Разразила-истребитель | 1×40 · 6 · 6 · 6 | 6/6 · 0 · – | Twin Linked Supa Shoota·2 (3×3/2), Twin Linked Wazbom Mega Kannon·2 (1×12/4), Smasha Gun·3 (1×8/6) | supersonic/3, jink/3 |
+| Гигантский Сквиггот | 1×120 · 6 · 8 · 3 | 4/4 · 3 · 12 | Close Combat Weapon, 3×Батарея больших шут·2 (3×2/1), 3×Батарея роккит-ланч·2 (1×6/4) | auraOfFear, hammerOfWrath·T10/3, Supa Lobba/1, stomp/1 |
 
 </details>
 
@@ -1609,32 +1609,32 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| Boy | CreateOrkoidFungusOnDeath, FuriousCharge, MightMakesRight, MobRule, GreenTideHealing, Scavenger |
-| Painboy | CreateOrkoidFungusOnDeath, Hero, FuriousCharge, MightMakesRight, MobRule, GreenTideHealing, Scavenger |
-| Warbuggy | CreateOrkoidFungusOnDeath, MightMakesRight, OpenTopped, GreenTideHealing, Scavenger, техника |
-| BurnaBoy | CreateOrkoidFungusOnDeath, FuriousCharge, MightMakesRight, MobRule, GreenTideHealing, Scavenger |
-| Mek | CreateOrkoidFungusOnDeath, MightMakesRight, MobRule, GreenTideHealing, Scavenger |
-| Warbiker | Bike, CreateOrkoidFungusOnDeath, FuriousCharge, MightMakesRight, MobRule, GreenTideHealing, Scavenger, VeryBulky |
-| Weirdboy | Hero, MightMakesRight, MobRule, GreenTideHealing, Scavenger, FeelNoPain, Psyker |
-| KillaKan | CreateOrkoidFungusOnDeath, MightMakesRight, GreenTideHealing, Scavenger, техника, Walker |
-| MegatrakkScrapjet | CreateOrkoidFungusOnDeath, MightMakesRight, GreenTideHealing, Scavenger, техника |
-| Tankbusta | CreateOrkoidFungusOnDeath, MightMakesRight, MobRule, GreenTideHealing, Scavenger, TankHunters |
-| FlashGitz | CreateOrkoidFungusOnDeath, MightMakesRight, MobRule, Gitfinda, GreenTideHealing, Scavenger |
-| Kommando | Infiltrate, ForestStalker, RuinStalker, MoveThroughCover, CreateOrkoidFungusOnDeath, GreenTideHealing, MightMakesRight, MobRule, Scavenger |
-| MekGun | CreateOrkoidFungusOnDeath, MightMakesRight, GreenTideHealing, Scavenger |
-| Warboss | CreateOrkoidFungusOnDeath, Hero, MightMakesRight, MobRule, Warboss, GreenTideHealing, Scavenger |
-| Battlewagon | AssaultVehicle, CreateOrkoidFungusOnDeath, MightMakesRight, OpenTopped, GreenTideHealing, Scavenger, Tank, Transport, техника |
-| DeffDread | CreateOrkoidFungusOnDeath, MightMakesRight, GreenTideHealing, Scavenger, техника, Walker |
-| Deffkopta | CreateOrkoidFungusOnDeath, HitAndRun, реактивный мотоцикл, MightMakesRight, MobRule, неутомимость, GreenTideHealing, Scavenger, VeryBulky |
-| меганоб | Bulky, CreateOrkoidFungusOnDeath, FuriousCharge, MightMakesRight, MobRule, GreenTideHealing, Scavenger, медленное, но уверенное наступление |
-| BigMek | Bulky, CreateOrkoidFungusOnDeath, FuriousCharge, Gitfinda, MightMakesRight, MobRule, GreenTideHealing, Scavenger |
-| Dakkajet | CreateOrkoidFungusOnDeath, Flyboss, летательный аппарат, GreenTideHealing, MightMakesRight, Scavenger, техника |
-| KillBursta | AssaultVehicle, CreateOrkoidFungusOnDeath, MightMakesRight, MoveThroughCover, GreenTideHealing, Scavenger, Tank, Transport, техника |
-| BurnaBommer | CreateOrkoidFungusOnDeath, летательный аппарат, GreenTideHealing, GrotGunner, MightMakesRight, Scavenger, техника |
-| SquighogBoy | BeastSnagga, MobRule, CreateOrkoidFungusOnDeath, GreenTideHealing, MightMakesRight, Scavenger, FuriousCharge, VeryBulky |
-| Gorkanaut | CreateOrkoidFungusOnDeath, GreenTideHealing, MightMakesRight, Scavenger, Transport, техника, Walker |
-| WazbomBlastajet | BlastajetAttackRun, BlastajetForceField, CreateOrkoidFungusOnDeath, летательный аппарат, GreenTideHealing, MightMakesRight, Scavenger, техника |
-| GargantuanSquiggoth | AssaultVehicle, Fearless, Gargantuan, MightMakesRight, монстр, MoveThroughCover, неутомимость, GreenTideHealing, Smash, Strikedown, Transport |
+| Парни | Create Orkoid Fungus On Death, Furious Charge, Might Makes Right, Mob Rule, Green Tide Healing, Scavenger |
+| Айболила | Create Orkoid Fungus On Death, Hero, Furious Charge, Might Makes Right, Mob Rule, Green Tide Healing, Scavenger |
+| Баивые багги | Create Orkoid Fungus On Death, Might Makes Right, Open Topped, Green Tide Healing, Scavenger, техника |
+| Жыгало-парни | Create Orkoid Fungus On Death, Furious Charge, Might Makes Right, Mob Rule, Green Tide Healing, Scavenger |
+| Меки | Create Orkoid Fungus On Death, Might Makes Right, Mob Rule, Green Tide Healing, Scavenger |
+| Баивые матациклисты | Bike, Create Orkoid Fungus On Death, Furious Charge, Might Makes Right, Mob Rule, Green Tide Healing, Scavenger, Very Bulky |
+| Чудила | Hero, Might Makes Right, Mob Rule, Green Tide Healing, Scavenger, Feel No Pain, Psyker |
+| Банки-убийцы | Create Orkoid Fungus On Death, Might Makes Right, Green Tide Healing, Scavenger, техника, Walker |
+| Мегатрак Реактивный лом | Create Orkoid Fungus On Death, Might Makes Right, Green Tide Healing, Scavenger, техника |
+| Танкобои | Create Orkoid Fungus On Death, Might Makes Right, Mob Rule, Green Tide Healing, Scavenger, Tank Hunters |
+| Понторезы | Create Orkoid Fungus On Death, Might Makes Right, Mob Rule, Gitfinda, Green Tide Healing, Scavenger |
+| Камандос | Infiltrate, Лесной охотник, Охотник в руинах, Move Through Cover, Create Orkoid Fungus On Death, Green Tide Healing, Might Makes Right, Mob Rule, Scavenger |
+| Мека-пушка | Create Orkoid Fungus On Death, Might Makes Right, Green Tide Healing, Scavenger |
+| Варбосс | Create Orkoid Fungus On Death, Hero, Might Makes Right, Mob Rule, Варбосс, Green Tide Healing, Scavenger |
+| Баивая фура | Assault Vehicle, Create Orkoid Fungus On Death, Might Makes Right, Open Topped, Green Tide Healing, Scavenger, Tank, Transport, техника |
+| Смертодред | Create Orkoid Fungus On Death, Might Makes Right, Green Tide Healing, Scavenger, техника, Walker |
+| Смертолёт | Create Orkoid Fungus On Death, Hit And Run, реактивный мотоцикл, Might Makes Right, Mob Rule, неутомимость, Green Tide Healing, Scavenger, Very Bulky |
+| меганоб | Bulky, Create Orkoid Fungus On Death, Furious Charge, Might Makes Right, Mob Rule, Green Tide Healing, Scavenger, медленное, но уверенное наступление |
+| Башой Мек | Bulky, Create Orkoid Fungus On Death, Furious Charge, Gitfinda, Might Makes Right, Mob Rule, Green Tide Healing, Scavenger |
+| Дакка-истребитель | Create Orkoid Fungus On Death, Flyboss, летательный аппарат, Green Tide Healing, Might Makes Right, Scavenger, техника |
+| Убойный разрывала | Assault Vehicle, Create Orkoid Fungus On Death, Might Makes Right, Move Through Cover, Green Tide Healing, Scavenger, Tank, Transport, техника |
+| Жыгало-бомбила | Create Orkoid Fungus On Death, летательный аппарат, Green Tide Healing, Grot Gunner, Might Makes Right, Scavenger, техника |
+| Сквигосвинщики | Beast Snagga, Mob Rule, Create Orkoid Fungus On Death, Green Tide Healing, Might Makes Right, Scavenger, Furious Charge, Very Bulky |
+| Горканавт | Create Orkoid Fungus On Death, Green Tide Healing, Might Makes Right, Scavenger, Transport, техника, Walker |
+| Разразила-истребитель | Blastajet Attack Run, Blastajet Force Field, Create Orkoid Fungus On Death, летательный аппарат, Green Tide Healing, Might Makes Right, Scavenger, техника |
+| Гигантский Сквиггот | Assault Vehicle, Fearless, Gargantuan, Might Makes Right, монстр, Move Through Cover, неутомимость, Green Tide Healing, Smash, Strikedown, Transport |
 
 </details>
 
@@ -1679,21 +1679,21 @@ ImperialStrongpoint и VoidShieldGenerator стоят по 20E и 20O за де�
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**План.** У стартового Hospitaller два назначения, SacredHealing и основание города. До уровень 3 замены нет. При сильных нейтралах сначала сохраните обе группы BattleSister, при безопасной границе сравните это с ранним расширением. На уровень 3 различайте Retributor против брони и RetributorHeavyBolter против пехоты. На уровень 4 HolySite даёт по 1,5R, I и исследований до других эффектов. Одна исследование даёт 6 исследований, поэтому ради конкретного технологического срока смешанный выход может оказаться невыгодным.
+**План.** У стартового Госпитальерки два назначения, Sacred Healing и основание города. До уровень 3 замены нет. При сильных нейтралах сначала сохраните обе группы Сёстры Битвы, при безопасной границе сравните это с ранним расширением. На уровень 3 различайте Воздаятельницы против брони и Воздаятельницы с тяжёлыми болтерами против пехоты. На уровень 4 Коронная базилика Императора даёт по 1,5R, I и исследований до других эффектов. Одна исследование даёт 6 исследований, поэтому ради конкретного технологического срока смешанный выход может оказаться невыгодным.
 
-**Мораль открывает действия.** У BattleSister LightOfTheEmperor стоит 5I, даёт +3 HP и UsedActOfFaith на ход. Перезарядка 5, с SimulacrumImperialis меньше на 2. Broken запрещает действие. При Shaken нужен LaudHailer, например от Dialogus. У OathOfFaith при Broken есть ещё −17% точности. ShieldOfFaith даёт минимумы 0,17 неуязвимости и защиты от witchfire при отсутствии Broken. VowOfTheMilitantOrder распространяет эти минимумы на Broken. Проверяйте доступ к лечению отдельно от сохранения защиты.
+**Мораль открывает действия.** У Сёстры Битвы Свет Императора стоит 5I, даёт +3 HP и Used Act Of Faith на ход. Перезарядка 5, с Simulacrum Imperialis меньше на 2. Broken запрещает действие. При Shaken нужен Laud Hailer, например от Диалогус. У Oath Of Faith при Broken есть ещё −17% точности. Shield Of Faith даёт минимумы 0,17 неуязвимости и защиты от witchfire при отсутствии Broken. Vow Of The Militant Order распространяет эти минимумы на Broken. Проверяйте доступ к лечению отдельно от сохранения защиты.
 
-При исчезновении носителя MartyrSpirit союзные Sisters в радиусе 1 получают AvengingZeal на ход. Это −0,17 к потерям морали, с AvengeTheMartyrs есть ещё −0,17. Проверьте порядок применения относительно самой потери отряда.
+При исчезновении носителя Martyr Spirit союзные Sisters в радиусе 1 получают Avenging Zeal на ход. Это −0,17 к потерям морали, с Месть за мучеников есть ещё −0,17. Проверьте порядок применения относительно самой потери отряда.
 
-**Чудеса.** Для Repentia на уровень 4 MiracleOfPurifyingAgony даёт +75% атак и Agony на три хода за 40I. Применяйте перед контактом и вычитайте собственные потери. MiracleOfDivineShielding уровень 5 за те же 40I действует один ход. В файле буквально заданы invulnerableDamageReduction min 10.00, movementMax add −99 и accuracy mul −10.00. Это повод измерить ограничения движка. До проверки используйте как гипотезу для удержания точки ценой потери активности. У обоих чудес перезарядка 5.
+**Чудеса.** Для Repentia на уровень 4 Чудо очищающей агонии даёт +75% атак и Чудо очищающей агонии на три хода за 40I. Применяйте перед контактом и вычитайте собственные потери. Чудо божественного щита уровень 5 за те же 40I действует один ход. В файле буквально заданы invulnerableDamageReduction min 10.00, movementMax add −99 и accuracy mul −10.00. Это повод измерить ограничения движка. До проверки используйте как гипотезу для удержания точки ценой потери активности. У обоих чудес перезарядка 5.
 
-**Поздний бой.** На уровень 5 Castigator и Zephyrim дают разные ответы на один заслон, огонь через него или обход. На уровень 7 проверяйте Bodyguard у Sacresant рядом с Celestine. На уровень 8 ParagonWarsuit имеет две модели по 16 HP, броню 10, техника и ShieldOfFaith. Полученные 16 единиц урона могут убрать половину группы. В тесте сравните число оставшихся атак до и после потери модели с одноцелевой машиной.
+**Поздний бой.** На уровень 5 Каратели и Зефирим дают разные ответы на один заслон, огонь через него или обход. На уровень 7 проверяйте Телохранитель у Sacresant рядом с Celestine. На уровень 8 Шагоход «Парагон» имеет две модели по 16 HP, броню 10, техника и Shield Of Faith. Полученные 16 единиц урона могут убрать половину группы. В тесте сравните число оставшихся атак до и после потери модели с одноцелевой машиной.
 
-StrongpointOfFaith от инженера на уровень 6 имеет 50 HP, Transport и три профиля вооружения. Для проверки разместите его так, чтобы огнемёт дальности 1 прикрывал точку, а мультимельта дальности 2 перекрывала подход техники.
+Опорный пункт веры от инженера на уровень 6 имеет 50 HP, Transport и три профиля вооружения. Для проверки разместите его так, чтобы огнемёт дальности 1 прикрывал точку, а мультимельта дальности 2 перекрывала подход техники.
 
 ### Город и производство
 
-**Старт** — 1 × Hospitaller, 2 × BattleSister. Ресурсы — 75R 25E 25I. Базовые бонусы штаба — 12R 6E 6I 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 1 × Госпитальерки, 2 × Сёстры Битвы. Ресурсы — 75R 25E 25I. Базовые бонусы штаба — 12R 6E 6I 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -1702,37 +1702,37 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 | исследование | 0 | P24 30R | 1E | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30R | 1E | 1 / 1 | 6I |
 | лояльность | 0 | P30 40R | 2E | 1 / 1 | 6 лояльн. |
-| Housing | 0 | P30 40R | 2E | 0 / 1 | 6 лимита |
-| Infantry | 0 | P36 50R | 2E | 1 / 1 | P6 2R 2I |
-| Heroes | 1 | P36 50R | 2R | 1 / 1 | P6 2E 2 лимита |
-| Vehicles | 1 | P36 50R | 2E | 1 / 1 | P6 2R 2I |
-| HolySite | 4 | P24 40R | 1E | 1 / 1 | 1.5R 1.5I 1.5 исслед. |
+| Загоны для пленных | 0 | P30 40R | 2E | 0 / 1 | 6 лимита |
+| Боевая часовня | 0 | P36 50R | 2E | 1 / 1 | P6 2R 2I |
+| Монастырь легатин | 1 | P36 50R | 2R | 1 / 1 | P6 2E 2 лимита |
+| Помазанный ангар | 1 | P36 50R | 2E | 1 / 1 | P6 2R 2I |
+| Коронная базилика Императора | 4 | P24 40R | 1E | 1 / 1 | 1.5R 1.5I 1.5 исслед. |
 | строительство | 4 | P48 80R | 3E | 1 / 1 | P6 2R 2E 2I |
-| AdvancedInfantry | 5 | P48 80R | 4E | 2 / 2 | P12 4R 4I |
-| AdvancedVehicles | 5 | P48 80R | 4E | 2 / 2 | P12 4R 4I |
+| Святилище Святой-Мученицы | 5 | P48 80R | 4E | 2 / 2 | P12 4R 4I |
+| Арсенал верных | 5 | P48 80R | 4E | 2 / 2 | P12 4R 4I |
 
-Без обычной позиции исследования в этой цепочке — Auxiliaries.
+Без обычной позиции исследования в этой цепочке — Подкрепления Экклезиархии.
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 3 | Infantry → BattleSister (6), RetributorHeavyBolter (7)<br>Vehicles → Seraphim (6) | P72 100R · 2/2 | P114 140R / 7R | +6R +0E +12I | 13 |
-| уровень 3 | Vehicles → Immolator (7)<br>Infantry → Retributor (7), Retributor (7) | P72 100R · 2/2 | P126 180R / 9R | +4R +0E +12I | 14 |
+| уровень 3 | Боевая часовня → Сёстры Битвы (6), Воздаятельницы с тяжёлыми болтерами (7)<br>Помазанный ангар → Серафим (6) | P72 100R · 2/2 | P114 140R / 7R | +6R +0E +12I | 13 |
+| уровень 3 | Помазанный ангар → Испепелитель (7)<br>Боевая часовня → Воздаятельницы (7), Воздаятельницы (7) | P72 100R · 2/2 | P126 180R / 9R | +4R +0E +12I | 14 |
 
-**Порядок вложений.** Когда пехота соперника уже рядом, ставьте Infantry. Против обхода стройте Vehicles для Seraphim. В обоих вариантах E выходит в ноль. энергия перед дополнительной исследование оставит второй группе +3R и +5E с учётом обеих построек. Две группы Retributor требуют 120R, поэтому при дефиците сначала выпускайте одну и используйте стартовых сестёр для прикрытия.
+**Порядок вложений.** Когда пехота соперника уже рядом, ставьте Боевая часовня. Против обхода стройте Помазанный ангар для Серафим. В обоих вариантах E выходит в ноль. энергия перед дополнительной исследование оставит второй группе +3R и +5E с учётом обеих построек. Две группы Воздаятельницы требуют 120R, поэтому при дефиците сначала выпускайте одну и используйте стартовых сестёр для прикрытия.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
-| BattleSister · 2 | 9,2 | 5,8 | 4,2 | 2,5 | 5,8 | 2,5 | 2,6 | 4,9 |
-| ArcoFlagellant · Б | 11,1 | 6,7 | 4,4 | 2,2 | 6,7 | 2,2 | 2,3 | 6,2 |
-| Retributor · 2 | 5,3 | 8,0 | 10,7 | 13,3 | 16,0 | 13,3 | 13,9 | 10,7 |
-| RetributorHeavyBolter · 2 | 16,0 | 10,7 | 8,0 | 5,3 | 10,7 | 5,3 | 5,6 | 8,0 |
-| SisterRepentia · Б | 10,7 | 15,0 | 13,3 | 10,7 | 16,0 | 10,7 | 11,1 | 13,3 |
+| Сёстры Битвы · 2 | 9,2 | 5,8 | 4,2 | 2,5 | 5,8 | 2,5 | 2,6 | 4,9 |
+| Арко-флагеллянты · Б | 11,1 | 6,7 | 4,4 | 2,2 | 6,7 | 2,2 | 2,3 | 6,2 |
+| Воздаятельницы · 2 | 5,3 | 8,0 | 10,7 | 13,3 | 16,0 | 13,3 | 13,9 | 10,7 |
+| Воздаятельницы с тяжёлыми болтерами · 2 | 16,0 | 10,7 | 8,0 | 5,3 | 10,7 | 5,3 | 5,6 | 8,0 |
+| Сёстры-репентии · Б | 10,7 | 15,0 | 13,3 | 10,7 | 16,0 | 10,7 | 11,1 | 13,3 |
 
-**Конкуренция и баланс.** На уровень 3 выбор специализации почти чистый эксперимент с теми же ценой, защитой и дальностью. Heavy Bolter выигрывает по П2 втрое, MultiMelta по М10 в 2,5 раза. Против смешанной группы разделите профили. На уровень 4 Repentia дают 13,3 по П8, но при потере одной из четырёх моделей до контакта останется 10. Проверяйте доставку и Божественная защита до вывода о превосходстве штурма.
+**Конкуренция и баланс.** На уровень 3 выбор специализации почти чистый эксперимент с теми же ценой, защитой и дальностью. Heavy Bolter выигрывает по П2 втрое, Multi Melta по М10 в 2,5 раза. Против смешанной группы разделите профили. На уровень 4 Repentia дают 13,3 по П8, но при потере одной из четырёх моделей до контакта останется 10. Проверяйте доставку и Божественная защита до вывода о превосходстве штурма.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -1743,31 +1743,31 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Сёстры Битвы | `BattleSister` | Infantry | P36 40R / 2R | 6 · 50R |
-| 1 | Арко-флагеллянты | `ArcoFlagellant` | Infantry → ArcoFlagellant | P30 30R / 1.5R | 5 · 37.5R |
-| 1 | Инквизитор Ордо Еретикус | `OrdoHereticusInquisitor` | Heroes | P42 60R 120I / 1R 1E | 7 · 65R 5E 120I |
-| 1 | Серафим | `Seraphim` | Vehicles | P36 40R / 2R | 6 · 50R |
-| 2 | Целестинки-инсидиантки | `CelestianInsidiant` | Infantry → CelestianInsidiant | P36 40R / 2R | 6 · 50R |
-| 2 | Диалогус | `Dialogus` | Heroes → Dialogus | P36 20R 20E 80I / 1R 1E | 6 · 25R 25E 80I |
-| 2 | Икононосицы | `Imagifier` | Heroes → Imagifier | P36 20R 20E / 1R 1E | 6 · 25R 25E |
-| 2 | Испепелитель | `Immolator` | Vehicles → Immolator | P42 60R / 3R | 7 · 75R |
-| 3 | Канонисса | `Canoness` | Heroes → Canoness | P36 20R 20E 80I / 1R 1E | 6 · 25R 25E 80I |
-| 3 | Госпитальерки | `Hospitaller` | Heroes → Hospitaller, строительство → Hospitaller (уровень 4) | P36 25R 25E / 1R 1E | 6/6 · 30R 30E |
-| 3 | Умертвитель | `Mortifier` | Vehicles → Mortifier | P42 60R / 3R | 7 · 75R |
-| 3 | Воздаятельницы | `Retributor` | Infantry → Retributor | P42 60R / 3R | 7 · 75R |
-| 3 | Воздаятельницы с тяжёлыми болтерами | `RetributorHeavyBolter` | Infantry → Retributor | P42 60R / 3R | 7 · 75R |
-| 3 | Техножрец машиновидец | `TechpriestEnginseerSisterOfBattle` | Heroes → TechpriestEnginseerSisterOfBattle, строительство → TechpriestEnginseerSisterOfBattle (уровень 4) | P36 20R 20E / 1R 1E | 6/6 · 25R 25E |
-| 4 | Доминионки | `Dominion` | Infantry → Dominion | P42 60R / 3R | 7 · 75R |
-| 4 | Сёстры-репентии | `SisterRepentia` | Infantry → SisterRepentia | P42 30R 30E / 1.5R 1.5E | 7 · 37.5R 37.5E |
-| 5 | Каратели | `Castigator` | AdvancedVehicles | P48 80R / 4R | 4 · 100R |
-| 5 | Зефирим | `Zephyrim` | AdvancedInfantry | P42 60R / 3R | 4 · 75R |
-| 6 | Экзорцист | `Exorcist` | AdvancedVehicles → Exorcist | P54 120R / 6R | 5 · 150R |
-| 6 | Истребитель «Молния» | `LightningFighter` | AdvancedInfantry → LightningFighter | P42 30R 30E / 3E | 4 · 30R 45E |
-| 7 | Неприкосновенные целестинки | `CelestianSacresant` | AdvancedInfantry → CelestianSacresant | P48 80R / 4R | 4 · 100R |
-| 7 | Святая Целестина | `SaintCelestine` | AdvancedInfantry → SaintCelestine | P54 60R 60E 240I / 3R 3E | 5 · 75R 75E 240I |
-| 8 | Штурмовик «Мститель» | `AvengerStrikeFighter` | AdvancedVehicles → AvengerStrikeFighter | P54 60R 60E / 4E | 5 · 60R 80E |
-| 8 | Шагоход «Парагон» | `ParagonWarsuit` | AdvancedInfantry → ParagonWarsuit | P54 120R / 6R | 5 · 150R |
-| 10 | Рыцарь-копейщик «Церастус» | `CerastusKnightLancer` | AdvancedVehicles → CerastusKnightLancer | P66 240R / 12R | 6 · 300R |
+| 0 | Сёстры Битвы | `Сёстры Битвы` | Боевая часовня | P36 40R / 2R | 6 · 50R |
+| 1 | Арко-флагеллянты | `Арко-флагеллянты` | Боевая часовня → Арко-флагеллянты | P30 30R / 1.5R | 5 · 37.5R |
+| 1 | Инквизитор Ордо Еретикус | `Инквизитор Ордо Еретикус` | Монастырь легатин | P42 60R 120I / 1R 1E | 7 · 65R 5E 120I |
+| 1 | Серафим | `Серафим` | Помазанный ангар | P36 40R / 2R | 6 · 50R |
+| 2 | Целестинки-инсидиантки | `Целестинки-инсидиантки` | Боевая часовня → Целестинки-инсидиантки | P36 40R / 2R | 6 · 50R |
+| 2 | Диалогус | `Диалогус` | Монастырь легатин → Диалогус | P36 20R 20E 80I / 1R 1E | 6 · 25R 25E 80I |
+| 2 | Икононосицы | `Икононосицы` | Монастырь легатин → Икононосицы | P36 20R 20E / 1R 1E | 6 · 25R 25E |
+| 2 | Испепелитель | `Испепелитель` | Помазанный ангар → Испепелитель | P42 60R / 3R | 7 · 75R |
+| 3 | Канонисса | `Канонисса` | Монастырь легатин → Канонисса | P36 20R 20E 80I / 1R 1E | 6 · 25R 25E 80I |
+| 3 | Госпитальерки | `Госпитальерки` | Монастырь легатин → Госпитальерки, строительство → Госпитальерки (уровень 4) | P36 25R 25E / 1R 1E | 6/6 · 30R 30E |
+| 3 | Умертвитель | `Умертвитель` | Помазанный ангар → Умертвитель | P42 60R / 3R | 7 · 75R |
+| 3 | Воздаятельницы | `Воздаятельницы` | Боевая часовня → Воздаятельницы | P42 60R / 3R | 7 · 75R |
+| 3 | Воздаятельницы с тяжёлыми болтерами | `Воздаятельницы с тяжёлыми болтерами` | Боевая часовня → Воздаятельницы | P42 60R / 3R | 7 · 75R |
+| 3 | Техножрец машиновидец | `Техножрец машиновидец` | Монастырь легатин → Техножрец машиновидец, строительство → Техножрец машиновидец (уровень 4) | P36 20R 20E / 1R 1E | 6/6 · 25R 25E |
+| 4 | Доминионки | `Доминионки` | Боевая часовня → Доминионки | P42 60R / 3R | 7 · 75R |
+| 4 | Сёстры-репентии | `Сёстры-репентии` | Боевая часовня → Сёстры-репентии | P42 30R 30E / 1.5R 1.5E | 7 · 37.5R 37.5E |
+| 5 | Каратели | `Каратели` | Арсенал верных | P48 80R / 4R | 4 · 100R |
+| 5 | Зефирим | `Зефирим` | Святилище Святой-Мученицы | P42 60R / 3R | 4 · 75R |
+| 6 | Экзорцист | `Экзорцист` | Арсенал верных → Экзорцист | P54 120R / 6R | 5 · 150R |
+| 6 | Истребитель «Молния» | `Истребитель «Молния»` | Святилище Святой-Мученицы → Истребитель «Молния» | P42 30R 30E / 3E | 4 · 30R 45E |
+| 7 | Неприкосновенные целестинки | `Неприкосновенные целестинки` | Святилище Святой-Мученицы → Неприкосновенные целестинки | P48 80R / 4R | 4 · 100R |
+| 7 | Святая Целестина | `Святая Целестина` | Святилище Святой-Мученицы → Святая Целестина | P54 60R 60E 240I / 3R 3E | 5 · 75R 75E 240I |
+| 8 | Штурмовик «Мститель» | `Штурмовик «Мститель»` | Арсенал верных → Штурмовик «Мститель» | P54 60R 60E / 4E | 5 · 60R 80E |
+| 8 | Шагоход «Парагон» | `Шагоход «Парагон»` | Святилище Святой-Мученицы → Шагоход «Парагон» | P54 120R / 6R | 5 · 150R |
+| 10 | Рыцарь-копейщик «Церастус» | `Рыцарь-копейщик «Церастус»` | Арсенал верных → Рыцарь-копейщик «Церастус» | P66 240R / 12R | 6 · 300R |
 
 </details>
 
@@ -1776,31 +1776,31 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| BattleSister | 5×2.5 · 8 · 8 · 3 | 6/8 · 1.5 · 1 | Boltgun·2 (2×1.5/1) | FragGrenade·уровень 1/10, MeltaBomb·уровень 3/10, LightOfTheEmperor/5 |
-| ArcoFlagellant | 10×1.8 · 0 · 8 · 4 | 8/2 · 1 · 1 | 2×ArcoFlail | — |
-| OrdoHereticusInquisitor | 1×18 · 8 · 12 · 3 | 10/10 · 2 · 1.5 | WitchbaneCrossbow·1 (4×1.5/6), AbsolutionMaul | InquisitorialResolve, SummonCelestianInsidiants/5–3, AbsolutionMaul/3, Crusade |
-| Seraphim | 5×3 · 8 · 8 · 3 | 8/6 · 1 · 1 | 2×HandFlamer·1 (2×1/0) | jumpPack/3, FragGrenade·уровень 1/10, LightOfTheEmperor/5 |
-| CelestianInsidiant | 5×2.7 · 8 · 10 · 3 | 8/8 · 1.5 · 1 | CondemnorBoltPistol·1 (1×1.5/1), NullMace | FragGrenade·уровень 1/10, VirtueOfIntolerance/10 |
-| Dialogus | 1×14 · 8 · 10 · 3 | 6/8 · 1.35 · 1 | DialogusStaff | SacredHealing/3, LaudHailer, EndlessCrusade/3, VerseOfHolyPiety/3–1, CatechismOfRepugnance/1, StirringRhetoric/3–1, WarHymn/3 |
-| Imagifier | 3×2.5 · 8 · 8 · 3 | 8/8 · 1.5 · 1 | Boltgun·2 (2×1.5/1) | TaleOfTheWarrior/1, TaleOfTheStoic/1, TaleOfTheFaithful/1, EndlessCrusade/3, LitanyOfHealingGrace·уровень 8, FragGrenade·уровень 1/10, MeltaBomb·уровень 3/10 |
-| Immolator | 1×24 · 7 · 8 · 4 | 6/8 · 0 · – | TwinLinkedHeavyFlamerImmolator·1 (2×2/2), HeavyBolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, LaudHailer, HunterKillerMissile·уровень 4/6 |
-| Canoness | 1×14 · 9 · 12 · 3 | 10/10 · 4 · 1.2 | PowerSword, CombiFlamer·1 (1×1.5/1) | CondemnorBoltgunSilverStake/3, ThePassion/6, LeadTheRighteous/3, BringTheCondemned!/5–3, DivineDeliverance, RighteousJudgement/3 |
-| Hospitaller | 3×2.5 · 8 · 8 · 3 | 6/8 · 1.5 · 1 | BoltPistol·1 (1×1.5/1) | foundCity, ClearTile/1, EndlessCrusade/3, SacredHealing/1, MedicusMinistorum·уровень 7 |
-| Mortifier | 1×24 · 6 · 8 · 3 | 8/8 · 1 · 2 | 2×HeavyFlamer·1 (1×2/2), 2×PenitentBuzzBlade | hammerOfWrath·уровень 9/3, EndlessCrusade/3 |
-| Retributor | 4×2.5 · 8 · 8 · 3 | 6/8 · 1.5 · 1 | MultiMelta·2 (1×6/8) | FragGrenade·уровень 1/10, MeltaBomb·уровень 3/10, DivineBurden/6 |
-| RetributorHeavyBolter | 4×2.5 · 8 · 8 · 3 | 6/8 · 1.5 · 1 | HeavyBolterSororitas·2 (3×2/2) | FragGrenade·уровень 1/10, MeltaBomb·уровень 3/10, DivineBurden/6 |
-| TechpriestEnginseerSisterOfBattle | 3×3 · 8 · 10 · 3 | 6/6 · 1 · 1 | PowerAxe | foundCity, ClearTile/1, ServoArm/1, blessingsOfTheOmnissiah/1, awakenTheMachine·уровень 6/5, constructImperialStrongpoint·уровень 6/10 |
-| Dominion | 4×3.75 · 8 · 8 · 3 | 6/8 · 2 · 1 | DominionFlamer·1 (1×1.8/1) | scout/3, FragGrenade·уровень 1/10, MeltaBomb·уровень 3/10, DominionRange/6 |
-| SisterRepentia | 4×4 · 0 · 8 · 3 | 8/8 · 2 · 1 | Eviscerator | FragGrenade·уровень 1/10, MeltaBomb·уровень 3/10, SolaceInAnguish/6 |
-| Castigator | 1×36 · 8 · 8 · 4 | 6/8 · 0 · – | CastigatorBattleCannonSanctifiedShell·2 (1×10/6), 2×HeavyBolter·2 (3×2/2), HeavyBolter·2 (3×2/2) | cycleWeapon, createSmokeScreen·уровень 8/10, BenedictionOfTheHolyMachine/4 |
-| Zephyrim | 5×3.5 · 8 · 8 · 3 | 8/4 · 1.5 · 1 | BoltPistol·1 (1×1.5/1), PowerSwordZephyrim | jumpPack/3, FragGrenade·уровень 1/10, MeltaBomb·уровень 3/10, LightOfTheEmperor/5 |
-| Exorcist | 1×30 · 8 · 8 · 4 | 6/8 · 0 · – | ExorcistMissileLauncher·3 (3×8/6), HeavyBolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, LaudHailer?, BenedictionOfTheHolyMachine/4 |
-| LightningFighter | 1×16 · 7 · 8 · 6 | 6/6 · 0 · – | 2×Lascannon·3 (1×8/6), 2×SkystrikeMissile·3 (1×4/4) | FaithDrivenAfterburn/3, jink/3, dispenseChaff·уровень 9/5 |
-| CelestianSacresant | 3×7 · 10 · 10 · 3 | 8/8 · 2.5 · 1 | AnointedHalberd, BoltPistol·1 (1×1.5/1) | Bodyguard, KeepersOfTheFaith, FragGrenade·уровень 1/10, MeltaBomb·уровень 3/10 |
-| SaintCelestine | 1×20 · 10 · 12 · 3 | 12/12 · 7 · 1 | TheArdentBladeMelee, TheArdentBladeRanged·2 (1×2/2) | jumpPack/3, MiraculousIntervention/10, BeaconOfFaith/5, HealingTears/3, SaintlyBlessings, TheEmperorsVengeance/5 |
-| AvengerStrikeFighter | 1×24 · 7 · 8 · 5 | 6/6 · 0 · – | AvengerBoltCannon·2 (10×3/4), 2×HellstrikeMissile·3 (1×8/6) | FaithDrivenAfterburn/3, jink/3, dispenseChaff·уровень 9/5 |
-| ParagonWarsuit | 2×16 · 10 · 10 · 3 | 8/8 · 2 · 1.5 | MultiMelta·2 (1×6/8), ParagonGrenadeLauncher·2 (2×3/2), ParagonWarBlade | EndlessCrusade/3, hammerOfWrath·уровень 9/3 |
-| CerastusKnightLancer | 1×72 · 8 · 12 · 3 | 8/8 · 2 · 12 | CerastusShockLanceRanged·3 (6×4/6), CerastusShockLanceMelee | auraOfFear, LanceOfTheEmperor/3, hammerOfWrath·уровень 9/3, stomp/1 |
+| Сёстры Битвы | 5×2.5 · 8 · 8 · 3 | 6/8 · 1.5 · 1 | Boltgun·2 (2×1.5/1) | Фраг-граната·уровень 1/10, Melta Bomb·уровень 3/10, Свет Императора/5 |
+| Арко-флагеллянты | 10×1.8 · 0 · 8 · 4 | 8/2 · 1 · 1 | 2×Arco Flail | — |
+| Инквизитор Ордо Еретикус | 1×18 · 8 · 12 · 3 | 10/10 · 2 · 1.5 | Арбалет «Ведьмобой»·1 (4×1.5/6), Булава отпущения | Стойкость Инквизитора, Призыв целестинок-инсидианток/5–3, Булава отпущения/3, Крестовый Поход |
+| Серафим | 5×3 · 8 · 8 · 3 | 8/6 · 1 · 1 | 2×Hand Flamer·1 (2×1/0) | jumpPack/3, Фраг-граната·уровень 1/10, Свет Императора/5 |
+| Целестинки-инсидиантки | 5×2.7 · 8 · 10 · 3 | 8/8 · 1.5 · 1 | Condemnor Bolt Pistol·1 (1×1.5/1), Null Mace | Фраг-граната·уровень 1/10, Virtue Of Intolerance/10 |
+| Диалогус | 1×14 · 8 · 10 · 3 | 6/8 · 1.35 · 1 | Dialogus Staff | Sacred Healing/3, Laud Hailer, Endless Crusade/3, Verse Of Holy Piety/3–1, Catechism Of Repugnance/1, Волнующая речь/3–1, War Hymn/3 |
+| Икононосицы | 3×2.5 · 8 · 8 · 3 | 8/8 · 1.5 · 1 | Boltgun·2 (2×1.5/1) | Tale Of The Warrior/1, Tale Of The Stoic/1, Tale Of The Faithful/1, Endless Crusade/3, Литания исцеляющей благодати·уровень 8, Фраг-граната·уровень 1/10, Melta Bomb·уровень 3/10 |
+| Испепелитель | 1×24 · 7 · 8 · 4 | 6/8 · 0 · – | Спаренный тяжёлый огнемёт «Иммолятора»·1 (2×2/2), Heavy Bolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, Laud Hailer, Hunter Killer Missile·уровень 4/6 |
+| Канонисса | 1×14 · 9 · 12 · 3 | 10/10 · 4 · 1.2 | Power Sword, Комби-огнемёт·1 (1×1.5/1) | Condemnor Boltgun Silver Stake/3, Неистовство/6, Lead The Righteous/3, Приведите осуждённых!/5–3, Divine Deliverance, Righteous Judgement/3 |
+| Госпитальерки | 3×2.5 · 8 · 8 · 3 | 6/8 · 1.5 · 1 | Bolt Pistol·1 (1×1.5/1) | foundCity, Clear Tile/1, Endless Crusade/3, Sacred Healing/1, Medicus Ministorum·уровень 7 |
+| Умертвитель | 1×24 · 6 · 8 · 3 | 8/8 · 1 · 2 | 2×Heavy Flamer·1 (1×2/2), 2×Penitent Buzz Blade | hammerOfWrath·уровень 9/3, Endless Crusade/3 |
+| Воздаятельницы | 4×2.5 · 8 · 8 · 3 | 6/8 · 1.5 · 1 | Multi Melta·2 (1×6/8) | Фраг-граната·уровень 1/10, Melta Bomb·уровень 3/10, Божественное бремя/6 |
+| Воздаятельницы с тяжёлыми болтерами | 4×2.5 · 8 · 8 · 3 | 6/8 · 1.5 · 1 | Тяжёлый болтер·2 (3×2/2) | Фраг-граната·уровень 1/10, Melta Bomb·уровень 3/10, Божественное бремя/6 |
+| Техножрец машиновидец | 3×3 · 8 · 10 · 3 | 6/6 · 1 · 1 | Power Axe | foundCity, Clear Tile/1, Servo Arm/1, blessingsOfTheOmnissiah/1, awakenTheMachine·уровень 6/5, constructImperialStrongpoint·уровень 6/10 |
+| Доминионки | 4×3.75 · 8 · 8 · 3 | 6/8 · 2 · 1 | Огнемёт доминионок·1 (1×1.8/1) | scout/3, Фраг-граната·уровень 1/10, Melta Bomb·уровень 3/10, +1 к дальности атаки/6 |
+| Сёстры-репентии | 4×4 · 0 · 8 · 3 | 8/8 · 2 · 1 | Eviscerator | Фраг-граната·уровень 1/10, Melta Bomb·уровень 3/10, Solace In Anguish/6 |
+| Каратели | 1×36 · 8 · 8 · 4 | 6/8 · 0 · – | Castigator Battle Cannon Sanctified Shell·2 (1×10/6), 2×Heavy Bolter·2 (3×2/2), Heavy Bolter·2 (3×2/2) | cycleWeapon, createSmokeScreen·уровень 8/10, Благословение святой машины/4 |
+| Зефирим | 5×3.5 · 8 · 8 · 3 | 8/4 · 1.5 · 1 | Bolt Pistol·1 (1×1.5/1), Силовой меч | jumpPack/3, Фраг-граната·уровень 1/10, Melta Bomb·уровень 3/10, Свет Императора/5 |
+| Экзорцист | 1×30 · 8 · 8 · 4 | 6/8 · 0 · – | Exorcist Missile Launcher·3 (3×8/6), Heavy Bolter·2 (3×2/2) | createSmokeScreen·уровень 8/10, Laud Hailer?, Благословение святой машины/4 |
+| Истребитель «Молния» | 1×16 · 7 · 8 · 6 | 6/6 · 0 · – | 2×Lascannon·3 (1×8/6), 2×Skystrike Missile·3 (1×4/4) | Форсаж веры/3, jink/3, dispenseChaff·уровень 9/5 |
+| Неприкосновенные целестинки | 3×7 · 10 · 10 · 3 | 8/8 · 2.5 · 1 | Anointed Halberd, Bolt Pistol·1 (1×1.5/1) | Телохранитель, Keepers Of The Faith, Фраг-граната·уровень 1/10, Melta Bomb·уровень 3/10 |
+| Святая Целестина | 1×20 · 10 · 12 · 3 | 12/12 · 7 · 1 | The Ardent Blade Melee, The Ardent Blade Ranged·2 (1×2/2) | jumpPack/3, Miraculous Intervention/10, Beacon Of Faith/5, Healing Tears/3, Saintly Blessings, The Emperors Vengeance/5 |
+| Штурмовик «Мститель» | 1×24 · 7 · 8 · 5 | 6/6 · 0 · – | Avenger Bolt Cannon·2 (10×3/4), 2×Hellstrike Missile·3 (1×8/6) | Форсаж веры/3, jink/3, dispenseChaff·уровень 9/5 |
+| Шагоход «Парагон» | 2×16 · 10 · 10 · 3 | 8/8 · 2 · 1.5 | Multi Melta·2 (1×6/8), Paragon Grenade Launcher·2 (2×3/2), Paragon War Blade | Endless Crusade/3, hammerOfWrath·уровень 9/3 |
+| Рыцарь-копейщик «Церастус» | 1×72 · 8 · 12 · 3 | 8/8 · 2 · 12 | Cerastus Shock Lance Ranged·3 (6×4/6), Cerastus Shock Lance Melee | auraOfFear, Копьё Императора/3, hammerOfWrath·уровень 9/3, stomp/1 |
 
 </details>
 
@@ -1809,31 +1809,31 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| BattleSister | ShieldOfFaith, MartyrSpirit, OathOfFaith |
-| ArcoFlagellant | FeelNoPain, SacrificeForTheEcclesiarchy, Fearless |
-| OrdoHereticusInquisitor | ShieldOfFaith, Martyrdom, Fearless, Hero |
-| Seraphim | AngelicVisage, Bulky, MartyrSpirit, OathOfFaith |
-| CelestianInsidiant | ShieldOfFaith, MartyrSpirit, OathOfFaith, DenunciaOratory, RitualeNullificatus |
-| Dialogus | ShieldOfFaith, OathOfFaith, MartyrSpirit, Hero, Stubborn |
-| Imagifier | ShieldOfFaith, MartyrSpirit, OathOfFaith |
-| Immolator | ShieldOfFaith, MartyrSpirit, OathOfFaith, Tank, Transport, техника |
-| Canoness | ShieldOfFaith, Martyrdom, OathOfFaith, Hero, Rosarius, Stubborn |
-| Hospitaller | ShieldOfFaith, MartyrSpirit, FeelNoPain, OathOfFaith |
-| Mortifier | Zealot, техника, Walker, AnguishOfTheUnredeemed, BerserkKillingMachine |
-| Retributor | ShieldOfFaith, MartyrSpirit, OathOfFaith |
-| RetributorHeavyBolter | ShieldOfFaith, MartyrSpirit, OathOfFaith |
-| TechpriestEnginseerSisterOfBattle | — |
-| Dominion | ShieldOfFaith, MartyrSpirit, OathOfFaith |
-| SisterRepentia | AngelicVisage, MartyrSpirit, OathOfFaith, Fleet, Fearless |
-| Castigator | ShieldOfFaith, MartyrSpirit, OathOfFaith, Tank, техника |
-| Zephyrim | HitAndRun, AngelicVisage, Bulky, MartyrSpirit, OathOfFaith |
-| Exorcist | ShieldOfFaith, MartyrSpirit, OathOfFaith, Tank, техника |
-| LightningFighter | ShieldOfFaith, MartyrSpirit, летательный аппарат, техника |
-| CelestianSacresant | ShieldOfFaith, MartyrSpirit, SacresantShield, OathOfFaith |
-| SaintCelestine | ShieldOfFaith, Martyrdom, OathOfFaith, ArmourOfSaintKatherine, Hero, Fearless, HitAndRun, машина на антигравитационной подушке, Unique |
-| AvengerStrikeFighter | ShieldOfFaith, MartyrSpirit, StrafingRun, техника, летательный аппарат |
-| ParagonWarsuit | ShieldOfFaith, MartyrSpirit, OathOfFaith, ParagonWarsuit, техника, Walker |
-| CerastusKnightLancer | IonGauntletShield, ShieldOfFaith, MartyrSpirit, MoveThroughCover, Smash, Strikedown, SuperHeavy, техника, Walker |
+| Сёстры Битвы | Shield Of Faith, Martyr Spirit, Oath Of Faith |
+| Арко-флагеллянты | Feel No Pain, Жертва Экклезиархии, Fearless |
+| Инквизитор Ордо Еретикус | Shield Of Faith, Мученичество, Fearless, Hero |
+| Серафим | Angelic Visage, Bulky, Martyr Spirit, Oath Of Faith |
+| Целестинки-инсидиантки | Shield Of Faith, Martyr Spirit, Oath Of Faith, Denuncia Oratory, Rituale Nullificatus |
+| Диалогус | Shield Of Faith, Oath Of Faith, Martyr Spirit, Hero, Stubborn |
+| Икононосицы | Shield Of Faith, Martyr Spirit, Oath Of Faith |
+| Испепелитель | Shield Of Faith, Martyr Spirit, Oath Of Faith, Tank, Transport, техника |
+| Канонисса | Shield Of Faith, Мученичество, Oath Of Faith, Hero, Rosarius, Stubborn |
+| Госпитальерки | Shield Of Faith, Martyr Spirit, Feel No Pain, Oath Of Faith |
+| Умертвитель | Zealot, техника, Walker, Anguish Of The Unredeemed, Berserk Killing Machine |
+| Воздаятельницы | Shield Of Faith, Martyr Spirit, Oath Of Faith |
+| Воздаятельницы с тяжёлыми болтерами | Shield Of Faith, Martyr Spirit, Oath Of Faith |
+| Техножрец машиновидец | — |
+| Доминионки | Shield Of Faith, Martyr Spirit, Oath Of Faith |
+| Сёстры-репентии | Angelic Visage, Martyr Spirit, Oath Of Faith, Fleet, Fearless |
+| Каратели | Shield Of Faith, Martyr Spirit, Oath Of Faith, Tank, техника |
+| Зефирим | Hit And Run, Angelic Visage, Bulky, Martyr Spirit, Oath Of Faith |
+| Экзорцист | Shield Of Faith, Martyr Spirit, Oath Of Faith, Tank, техника |
+| Истребитель «Молния» | Shield Of Faith, Martyr Spirit, летательный аппарат, техника |
+| Неприкосновенные целестинки | Shield Of Faith, Martyr Spirit, Sacresant Shield, Oath Of Faith |
+| Святая Целестина | Shield Of Faith, Мученичество, Oath Of Faith, Armour Of Saint Katherine, Hero, Fearless, Hit And Run, машина на антигравитационной подушке, Unique |
+| Штурмовик «Мститель» | Shield Of Faith, Martyr Spirit, Strafing Run, техника, летательный аппарат |
+| Шагоход «Парагон» | Shield Of Faith, Martyr Spirit, Oath Of Faith, Шагоход «Парагон», техника, Walker |
+| Рыцарь-копейщик «Церастус» | Ion Gauntlet Shield, Shield Of Faith, Martyr Spirit, Move Through Cover, Smash, Strikedown, Super Heavy, техника, Walker |
 
 </details>
 
@@ -1878,26 +1878,26 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**Экономика.** У штаба Utopia даёт +1 за тип здания и −1 за повтор. UtopiaBonus1 на уровень 5 и UtopiaBonus на уровень 9 добавляют по 0,75 к бонусу за тип. Для повторной очереди сравните дополнительный выпуск с потерей лояльности относительно нового типа. Начальный BuilderDrone до уровень 3 незаменим. Затем его можно заказывать в нескольких очередях. KrootHound1 и VespidStingwing1 из Heroes уровень 1 — собственные варианты. ConvertWildlife выбирает нейтральные KrootHound или VespidStingwing.
+**Экономика.** У штаба Utopia даёт +1 за тип здания и −1 за повтор. В сотрудничестве — единство на уровень 5 и Единство в Многообразии на уровень 9 добавляют по 0,75 к бонусу за тип. Для повторной очереди сравните дополнительный выпуск с потерей лояльности относительно нового типа. Начальный Дрон-строитель до уровень 3 незаменим. Затем его можно заказывать в нескольких очередях. Обученные гончие круутов и Веспид-жалокрыл из Центр развёртывания вспомогательных сил уровень 1 — собственные варианты. Convert Wildlife выбирает нейтральные Дикие гончие круутов или Дикие веспиды.
 
 **Порядок залпа.** У воин Огня маркерный маяк имеет дальность 3, требует видимость, исключает укрепления и уже отмеченную цель. На один ход выдаётся отмеченная цель. В AIO это `damageTaken mul="0.33"` для встречного участника Тау без сеть маркерных маяков. Ванильные добавка точности, сброс дистанционной защиты и снятие метки после атаки отсутствуют в замещающем файле. Сначала ставьте метку, затем стреляйте несколькими подходящими группами. сеть маркерных маяков даёт собственные +1 точности и 1,0 обхода дистанционной защиты. В контрольном опыте разделяйте этих стрелков.
 
-**Системы поддержки.** У боевой костюм «Кризис» и Broadside ранг SupportSystems 0, у Hammerhead 1. Диапазон черты — от одного до трёх слотов по рангам 0–2. Все десять действий требуют положительного остатка.
+**Системы поддержки.** У боевой костюм «Кризис» и Broadside ранг Support Systems 0, у Hammerhead 1. Диапазон черты — от одного до трёх слотов по рангам 0–2. Все десять действий требуют положительного остатка.
 
-- Восемь выдаваемых черт списывают по слоту. Для перестрелки сравните AdvancedTargetingSystem (+2 точности стрельбы) с AutomatedRepairSystem (+2 HP за ход). Для узкой специализации есть RestorativeNanites, система наведения по воздушным целям, CounterfireDefenceSystem, VectoredRetroThrusters, StimulantInjector и ShieldGenerator. Последний исключает также носителей IntegratedShieldGenerator и RiptideShieldGenerator. Counterfire даёт +2 точности на ответном огне, Thrusters добавляет движение и игнорирование зоны контроля, Stimulant даёт 0,17 Feel No Pain.
-- CamouflageSystem выдаёт Infiltrate. Трассирующие боеприпасы проверяет отсутствие Тау/Трассирующие боеприпасы, но выдаёт свечение цели. В этих двух выдаваемых чертах списания слота нет. Попробуйте обе до платной системы, затем в обратном порядке. Проверяйте остаток и повторное применение, включая союзного носителя слотов другой фракции.
+- Восемь выдаваемых черт списывают по слоту. Для перестрелки сравните Advanced Targeting System (+2 точности стрельбы) с Автоматическая система ремонта (+2 HP за ход). Для узкой специализации есть Система поддержки восстановительными нанитами, система наведения по воздушным целям, Counterfire Defence System, Vectored Retro Thrusters, Stimulant Injector и Shield Generator. Последний исключает также носителей Integrated Shield Generator и Riptide Shield Generator. Counterfire даёт +2 точности на ответном огне, Thrusters добавляет движение и игнорирование зоны контроля, Stimulant даёт 0,17 Feel No Pain.
+- Система маскировки выдаёт Infiltrate. Трассирующие боеприпасы проверяет отсутствие Тау/Трассирующие боеприпасы, но выдаёт свечение цели. В этих двух выдаваемых чертах списания слота нет. Попробуйте обе до платной системы, затем в обратном порядке. Проверяйте остаток и повторное применение, включая союзного носителя слотов другой фракции.
 
 **система наведения по воздушным целям.** В положительной ветке +33% точности стрельбы стоят четыре trait в одном opponent без match="Any" (летательный аппарат, реактивный ранец, реактивный мотоцикл, машина на антигравитационной подушке). В отрицательной стоят четыре noTrait и −33%. Проверьте чистого летательный аппарат, чистого машина на антигравитационной подушке и наземную цель без этих признаков. Если для плюса нужны все четыре признака сразу, система может давать только штраф и расходовать слот.
 
-**Темп.** боевой костюм «Кризис» уровень 4 доступен сразу из AdvancedInfantry, его три действия дронов требуют уровень 5. У воин Огня уже на уровень 2 базовые перезарядки Gun, Shield и Marker Drone составляют 10, 7 и 5. Pathfinder добавляет Recon, PulseAccelerator и GravInhibitor. Помимо урона дрона считайте сорванные вражеские атаки.
+**Темп.** боевой костюм «Кризис» уровень 4 доступен сразу из Кризисный центр Хар'веса, его три действия дронов требуют уровень 5. У воин Огня уже на уровень 2 базовые перезарядки Gun, Shield и Marker Drone составляют 10, 7 и 5. Следопыты добавляет Recon, Pulse Accelerator и Grav Inhibitor. Помимо урона дрона считайте сорванные вражеские атаки.
 
-На уровень 6 Broadside и Hammerhead стоят по P48 и 40O. Доплата первого — 40F, второго — 40E. Первый имеет три модели и броню 10, второй — 36 HP на одной машине и движение 4. На уровень 7 BuilderDrone ставит орудийная установка «Тайдволл» за 40E и 40O в пределах одной клетки, перезарядка 10. В Vehicles действие найма скрыто и отключено. У самой позиции 32 HP, броня 6, движение 0 и SupremacyRailgun дальности 3. На уровень 8 у Riptide и R’Varna сравните режимы NovaShield, Boost и Fire. На уровень 9 заставляйте Stormsurge двигаться, иначе StabilisingAnchors даёт +100% rangedAttacks.
+На уровень 6 Broadside и Hammerhead стоят по P48 и 40O. Доплата первого — 40F, второго — 40E. Первый имеет три модели и броню 10, второй — 36 HP на одной машине и движение 4. На уровень 7 Дрон-строитель ставит орудийная установка «Тайдволл» за 40E и 40O в пределах одной клетки, перезарядка 10. В Арсенал Фио'хар действие найма скрыто и отключено. У самой позиции 32 HP, броня 6, движение 0 и Supremacy Railgun дальности 3. На уровень 8 у Riptide и R’Varna сравните режимы Nova Shield, Boost и Fire. На уровень 9 заставляйте Команда в АСК KV128 Нагон двигаться, иначе Stabilising Anchors даёт +100% rangedAttacks.
 
-У GunDrone дальность 1. ShieldDrone даёт ProjectShield, MarkerDrone ставит метку, StealthDrone использует StealthField. У PulseAcceleratorDrone и GravInhibitorDrone есть соответственно PulseAccelerator и GravityWaveProjector. ReconDrone совмещает разведку и BurstCannon дальности 2. У SunShark есть InterceptorDrone со сменой оружия, у тяжёлых костюмов ShieldedMissileDrone с MissilePod. Отдельно проверяйте ForTheGreaterGood на цели с положительным максимумом морали, действие ограничивает текущую мораль нулём.
+У Дроны-стрелки MV1 дальность 1. Дроны-щиты MV4 даёт Project Shield, Дроны-целеуказатели MV7 ставит метку, Стелс-дроны MV5 использует Stealth Field. У Дроны с импульсным ускорителем MV31 и Дроны с гравизамедлителем MV33 есть соответственно Pulse Accelerator и Gravity Wave Projector. Дроны-разведчики MB3 совмещает разведку и Burst Cannon дальности 2. У Sun Shark есть Дроны-перехватчики MV17 со сменой оружия, у тяжёлых костюмов Экранированные ракетные дроны MV84 с Missile Pod. Отдельно проверяйте Для Высшего Блага на цели с положительным максимумом морали, действие ограничивает текущую мораль нулём.
 
 ### Город и производство
 
-**Старт** — 1 × BuilderDrone, 2 × воин Огня. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 1 × Дрон-строитель, 2 × воин Огня. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -1907,36 +1907,36 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 | исследование | 0 | P24 30O | 1E | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30O | 1E | 1 / 1 | 6I |
 | лояльность | 0 | P30 40O | 2E | 1 / 1 | 6 лояльн. |
-| Housing | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
-| Infantry | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2I |
-| Heroes | 1 | P36 50O | 2I | 1 / 1 | P6 2 лимита |
-| Vehicles | 1 | P36 50O | 2E | 1 / 1 | P6 1E 1O 2I |
-| AdvancedInfantry | 4 | P48 80O | 4E | 2 / 2 | P12 4F 2O 2I |
+| Загоны для пленных | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
+| Казармы Шас'm | 0 | P36 50O | 2E | 1 / 1 | P6 2F 2I |
+| Центр развёртывания вспомогательных сил | 1 | P36 50O | 2I | 1 / 1 | P6 2 лимита |
+| Арсенал Фио'хар | 1 | P36 50O | 2E | 1 / 1 | P6 1E 1O 2I |
+| Кризисный центр Хар'веса | 4 | P48 80O | 4E | 2 / 2 | P12 4F 2O 2I |
 | строительство | 4 | P48 80O | 3E | 1 / 1 | P6 2F 2O 2I |
-| AdvancedVehicles | 5 | P48 80O | 4E | 2 / 2 | P12 4O 4I |
+| Комплекс поддержки Кор’ваттра | 5 | P48 80O | 4E | 2 / 2 | P12 4O 4I |
 
-Без обычной позиции исследования в этой цепочке — MonstrousCreatures, Aircraft.
+Без обычной позиции исследования в этой цепочке — Кризисный центр Хар'веса, Гондола Кор'ваттра.
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 3 | Infantry → воин Огня (5), воин Огня (5), Pathfinder (7) | P36 50O · 1/1 | P102 60F 60O / 6F | +1E +1F +6O +10I | 17 |
-| уровень 4 | Infantry → StealthBattlesuit (7)<br>AdvancedInfantry → CrisisBattlesuit (4), CrisisBattlesuit (4) | P84 130O · 3/3 | P126 90F 90O / 9F | -3E +2F +8O +12I | 8 |
+| уровень 3 | Казармы Шас'm → воин Огня (5), воин Огня (5), Следопыты (7) | P36 50O · 1/1 | P102 60F 60O / 6F | +1E +1F +6O +10I | 17 |
+| уровень 4 | Казармы Шас'm → Команда в БСК XV25 Невидимка (7)<br>Кризисный центр Хар'веса → Команда в БСК XV8 «Кризис» (4), Команда в БСК XV8 «Кризис» (4) | P84 130O · 3/3 | P126 90F 90O / 9F | -3E +2F +8O +12I | 8 |
 
-**Порядок вложений.** При хорошем обзоре выпускайте Pathfinder первым за 7 тактов вместо 17. На тесном участке сравните замену одного воин Огня на Breacher без изменения цены найма. К уровень 4 одна энергия меняет остаток второй группы на +3E и +7O при прежних +2F. Для следующих 3F содержания уже нужен прирост пищи. Уникальный тип здания заодно поддерживает Utopia.
+**Порядок вложений.** При хорошем обзоре выпускайте Следопыты первым за 7 тактов вместо 17. На тесном участке сравните замену одного воин Огня на Breacher без изменения цены найма. К уровень 4 одна энергия меняет остаток второй группы на +3E и +7O при прежних +2F. Для следующих 3F содержания уже нужен прирост пищи. Уникальный тип здания заодно поддерживает Utopia.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
 | воин Огня · 2 | 9,2 | 5,8 | 4,2 | 2,5 | 5,8 | 2,5 | 2,6 | 5,8 |
-| FireWarriorBreacher · 1 | 10,0 | 7,5 | 5,8 | 4,2 | 7,5 | 4,2 | 4,3 | 8,2 |
-| Pathfinder · 2 | 8,0 | 12,0 | 11,7 | 8,3 | 15,0 | 8,3 | 8,7 | 11,7 |
-| CrisisBattlesuit · 2 | 6,0 | 8,0 | 6,0 | 4,0 | 8,0 | 4,0 | 4,2 | 6,0 |
-| StealthBattlesuit · 2 | 4,0 | 6,0 | 8,0 | 10,0 | 12,0 | 10,0 | 10,4 | 8,0 |
+| Команда прорыва воинов Огня · 1 | 10,0 | 7,5 | 5,8 | 4,2 | 7,5 | 4,2 | 4,3 | 8,2 |
+| Следопыты · 2 | 8,0 | 12,0 | 11,7 | 8,3 | 15,0 | 8,3 | 8,7 | 11,7 |
+| Команда в БСК XV8 «Кризис» · 2 | 6,0 | 8,0 | 6,0 | 4,0 | 8,0 | 4,0 | 4,2 | 6,0 |
+| Команда в БСК XV25 Невидимка · 2 | 4,0 | 6,0 | 8,0 | 10,0 | 12,0 | 10,0 | 10,4 | 8,0 |
 
-**Конкуренция и баланс.** На уровень 4 оба костюма требуют P42, 30F, 30O и 3F за ход. При готовой Infantry Stealth успеет за 7 тактов, боевой костюм «Кризис» с новой AdvancedInfantry за 12, следующий уже за 4. У боевой костюм «Кризис» 24 HP против 9. По одиночной цели с бронёй 8 и достаточным HP у ракет 6 против 12 у FusionBlaster. По П8 ограничение на попадание сокращает разрыв до 6 против 8. Сравните с Pathfinder уровень 3 за ту же цену. Он даёт 11,7 по П8, но при броне 4 теряет стрелков быстрее под слабым пробитием при равной прочей защите. Отдельно измерьте Shrouded и Stealth под огнём, маркерный маяк и дронов до и после уровень 5.
+**Конкуренция и баланс.** На уровень 4 оба костюма требуют P42, 30F, 30O и 3F за ход. При готовой Казармы Шас'm Stealth успеет за 7 тактов, боевой костюм «Кризис» с новой Кризисный центр Хар'веса за 12, следующий уже за 4. У боевой костюм «Кризис» 24 HP против 9. По одиночной цели с бронёй 8 и достаточным HP у ракет 6 против 12 у Fusion Blaster. По П8 ограничение на попадание сокращает разрыв до 6 против 8. Сравните с Следопыты уровень 3 за ту же цену. Он даёт 11,7 по П8, но при броне 4 теряет стрелков быстрее под слабым пробитием при равной прочей защите. Отдельно измерьте Shrouded и Stealth под огнём, маркерный маяк и дронов до и после уровень 5.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -1947,31 +1947,31 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Воины Огня | `воин Огня` | Infantry | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
-| 1 | Команда прорыва воинов Огня | `FireWarriorBreacher` | Infantry → FireWarriorBreacher | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
-| 1 | Обученные гончие круутов | `KrootHound1` | Heroes | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
-| 1 | TX4 Пиранья | `Piranha` | Vehicles | P36 20E 20O / 1.5O | 6 · 20E 27.5O |
-| 1 | Веспид-жалокрыл | `VespidStingwing1` | Heroes | P36 20E 20F / 1E 1F | 6 · 25E 25F |
-| 2 | Кадровый Огненный Клинок | `CadreFireblade` | Infantry → CadreFireblade | P36 20F 20O 80I / 1F 1O | 6 · 25F 25O 80I |
-| 2 | Эфирный | `Ethereal` | Heroes → Ethereal | P36 20E 20F 80I / 1E 1F | 6 · 25E 25F 80I |
-| 3 | Дрон-строитель | `BuilderDrone` | Heroes → BuilderDrone, Infantry → BuilderDrone, Vehicles → BuilderDrone, строительство → BuilderDrone (уровень 4) | P36 20E 20O / 2O | 6/6/6/6 · 20E 30O |
-| 3 | TY7 «Рыба-дьявол» | `Devilfish` | Vehicles → Devilfish | P42 30E 30O / 3O | 7 · 30E 45O |
-| 3 | Наездники на крутоксах | `KrootoxRider` | Heroes → KrootoxRider | P42 30E 30F / 1.5E 1.5F | 7 · 37.5E 37.5F |
-| 3 | Следопыты | `Pathfinder` | Infantry → Pathfinder | P42 30F 30O / 3F | 7 · 45F 30O |
-| 4 | Командующий | `Commander` | AdvancedInfantry, AdvancedVehicles (уровень 5) | P42 30E 30O 120I / 1.5E 1.5O | 4/4 · 37.5E 37.5O 120I |
-| 4 | Команда в БСК XV8 «Кризис» | `CrisisBattlesuit` | AdvancedInfantry | P42 30F 30O / 3F | 4 · 45F 30O |
-| 4 | Налётчики на крутоксах | `KrootoxRampager` | Heroes → KrootoxRampager | P42 30E 30F / 1.5E 1.5F | 7 · 37.5E 37.5F |
-| 4 | Команда в БСК XV25 Невидимка | `StealthBattlesuit` | Infantry → StealthBattlesuit | P42 30F 30O / 3F | 7 · 45F 30O |
-| 5 | Команда в БСК XV95 Фантом | `GhostkeelBattlesuit` | AdvancedVehicles | P48 40E 40O / 2E 2O | 4 · 50E 50O |
-| 5 | Корабль ПВО ТХ78 Небесный скат | `SkyRayGunship` | Vehicles → SkyRayGunship | P48 40E 40O / 4O | 8 · 40E 60O |
-| 6 | Команда в БСК XV88 «Залп» | `BroadsideBattlesuit` | AdvancedInfantry → BroadsideBattlesuit | P48 40F 40O / 4F | 4 · 60F 40O |
-| 6 | Боевой корабль TX7 Рыба-молот | `HammerheadGunship` | AdvancedVehicles → HammerheadGunship | P48 40E 40O / 4O | 4 · 40E 60O |
-| 6 | Истребитель AX3 Акула-Бритва | `RazorsharkStrikeFighter` | AdvancedVehicles → RazorsharkStrikeFighter | P42 30E 30O / 3E | 4 · 45E 30O |
-| 7 | БСК XV104 Быстрина | `RiptideBattlesuit` | AdvancedInfantry → RiptideBattlesuit | P54 60E 60O / 3E 3O | 5 · 75E 75O |
-| 7 | Бомбардировщик АХ39 Солнечная акула | `SunSharkBomber` | AdvancedInfantry → SunSharkBomber | P48 40E 40O / 4E | 4 · 60E 40O |
-| 8 | БСК XV107 Р'Варна | `RVarnaBattlesuit` | AdvancedVehicles → RVarnaBattlesuit | P60 80E 80O / 4E 4O | 5 · 100E 100O |
-| 9 | Команда в АСК KV128 Нагон | `Stormsurge` | AdvancedInfantry → Stormsurge | P66 120E 120O / 6E 6O | 6 · 150E 150O |
-| 10 | Тигровая акула | `TigerShark` | AdvancedVehicles → TigerShark | P72 160E 160O / 16E | 6 · 240E 160O |
+| 0 | Воины Огня | `воин Огня` | Казармы Шас'm | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
+| 1 | Команда прорыва воинов Огня | `Команда прорыва воинов Огня` | Казармы Шас'm → Команда прорыва воинов Огня | P30 15F 15O / 1.5F | 5 · 22.5F 15O |
+| 1 | Обученные гончие круутов | `Обученные гончие круутов` | Центр развёртывания вспомогательных сил | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
+| 1 | TX4 Пиранья | `TX4 Пиранья` | Арсенал Фио'хар | P36 20E 20O / 1.5O | 6 · 20E 27.5O |
+| 1 | Веспид-жалокрыл | `Веспид-жалокрыл` | Центр развёртывания вспомогательных сил | P36 20E 20F / 1E 1F | 6 · 25E 25F |
+| 2 | Кадровый Огненный Клинок | `Кадровый Огненный Клинок` | Казармы Шас'm → Кадровый Огненный Клинок | P36 20F 20O 80I / 1F 1O | 6 · 25F 25O 80I |
+| 2 | Эфирный | `Эфирный` | Центр развёртывания вспомогательных сил → Эфирный | P36 20E 20F 80I / 1E 1F | 6 · 25E 25F 80I |
+| 3 | Дрон-строитель | `Дрон-строитель` | Центр развёртывания вспомогательных сил → Дрон-строитель, Казармы Шас'm → Дрон-строитель, Арсенал Фио'хар → Дрон-строитель, строительство → Дрон-строитель (уровень 4) | P36 20E 20O / 2O | 6/6/6/6 · 20E 30O |
+| 3 | TY7 «Рыба-дьявол» | `TY7 «Рыба-дьявол»` | Арсенал Фио'хар → TY7 «Рыба-дьявол» | P42 30E 30O / 3O | 7 · 30E 45O |
+| 3 | Наездники на крутоксах | `Наездники на крутоксах` | Центр развёртывания вспомогательных сил → Наездники на крутоксах | P42 30E 30F / 1.5E 1.5F | 7 · 37.5E 37.5F |
+| 3 | Следопыты | `Следопыты` | Казармы Шас'm → Следопыты | P42 30F 30O / 3F | 7 · 45F 30O |
+| 4 | Командующий | `Командующий` | Кризисный центр Хар'веса, Комплекс поддержки Кор’ваттра (уровень 5) | P42 30E 30O 120I / 1.5E 1.5O | 4/4 · 37.5E 37.5O 120I |
+| 4 | Команда в БСК XV8 «Кризис» | `Команда в БСК XV8 «Кризис»` | Кризисный центр Хар'веса | P42 30F 30O / 3F | 4 · 45F 30O |
+| 4 | Налётчики на крутоксах | `Налётчики на крутоксах` | Центр развёртывания вспомогательных сил → Налётчики на крутоксах | P42 30E 30F / 1.5E 1.5F | 7 · 37.5E 37.5F |
+| 4 | Команда в БСК XV25 Невидимка | `Команда в БСК XV25 Невидимка` | Казармы Шас'm → Команда в БСК XV25 Невидимка | P42 30F 30O / 3F | 7 · 45F 30O |
+| 5 | Команда в БСК XV95 Фантом | `Команда в БСК XV95 Фантом` | Комплекс поддержки Кор’ваттра | P48 40E 40O / 2E 2O | 4 · 50E 50O |
+| 5 | Корабль ПВО ТХ78 Небесный скат | `Корабль ПВО ТХ78 Небесный скат` | Арсенал Фио'хар → Корабль ПВО ТХ78 Небесный скат | P48 40E 40O / 4O | 8 · 40E 60O |
+| 6 | Команда в БСК XV88 «Залп» | `Команда в БСК XV88 «Залп»` | Кризисный центр Хар'веса → Команда в БСК XV88 «Залп» | P48 40F 40O / 4F | 4 · 60F 40O |
+| 6 | Боевой корабль TX7 Рыба-молот | `Боевой корабль TX7 Рыба-молот` | Комплекс поддержки Кор’ваттра → Боевой корабль TX7 Рыба-молот | P48 40E 40O / 4O | 4 · 40E 60O |
+| 6 | Истребитель AX3 Акула-Бритва | `Истребитель AX3 Акула-Бритва` | Комплекс поддержки Кор’ваттра → Истребитель AX3 Акула-Бритва | P42 30E 30O / 3E | 4 · 45E 30O |
+| 7 | БСК XV104 Быстрина | `БСК XV104 Быстрина` | Кризисный центр Хар'веса → БСК XV104 Быстрина | P54 60E 60O / 3E 3O | 5 · 75E 75O |
+| 7 | Бомбардировщик АХ39 Солнечная акула | `Бомбардировщик АХ39 Солнечная акула` | Кризисный центр Хар'веса → Бомбардировщик АХ39 Солнечная акула | P48 40E 40O / 4E | 4 · 60E 40O |
+| 8 | БСК XV107 Р'Варна | `БСК XV107 Р'Варна` | Комплекс поддержки Кор’ваттра → БСК XV107 Р'Варна | P60 80E 80O / 4E 4O | 5 · 100E 100O |
+| 9 | Команда в АСК KV128 Нагон | `Команда в АСК KV128 Нагон` | Кризисный центр Хар'веса → Команда в АСК KV128 Нагон | P66 120E 120O / 6E 6O | 6 · 150E 150O |
+| 10 | Тигровая акула | `Тигровая акула` | Комплекс поддержки Кор’ваттра → Тигровая акула | P72 160E 160O / 16E | 6 · 240E 160O |
 
 </details>
 
@@ -1980,31 +1980,31 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| воин Огня | 5×2 · 6 · 6 · 3 | 4/6 · 1 · 1 | PulseRifle·2 (2×2/1) | PhotonGrenade·уровень 1/10, EMPGrenade·уровень 1/10, BondingKnifeRitual·уровень 1/10, маркерный маяк/3, GunDrone·уровень 2/10, ShieldDrone·уровень 2/7, MarkerDrone·уровень 2/5 |
-| FireWarriorBreacher | 5×2.5 · 6 · 6 · 3 | 4/6 · 1 · 1 | PulseBlaster·1 (2×2/3) | PhotonGrenade·уровень 1/10, EMPGrenade·уровень 1/10, BondingKnifeRitual·уровень 1/10, маркерный маяк/3, GunDrone·уровень 2/10, ShieldDrone·уровень 2/7, MarkerDrone·уровень 2/5 |
-| KrootHound1 | 6×3 · 2 · 4 · 5 | 6/6 · 3 · 1 | CloseCombatWeapon | — |
-| Piranha | 1×16 · 6 · 10 · 5 | 6/8 · 0 · – | FusionBlaster·2 (1×6/8), 2×TwinLinkedPulseCarbineVehicle·2 (2×2/1) | SeekerMissile·уровень 2/5, GunDrone·уровень 2/6, ShieldDrone·уровень 2/5, MarkerDrone·уровень 2/4, jink/3 |
-| VespidStingwing1 | 4×4 · 5 · 4 · 4 | 6/6 · 1 · 1 | NeutronBlaster1·1 (2×2/4) | PhotonGrenade·уровень 1/10, EMPGrenade·уровень 1/10, jumpPack/3, маркерный маяк/3 |
-| CadreFireblade | 1×14 · 6 · 10 · 3 | 8/12 · 2 · 1 | PulseRifleFireblade·2 (4×2/1) | PhotonGrenade·уровень 1/10, EMPGrenade·уровень 1/10, маркерный маяк/3, GunDrone·уровень 2/10, ShieldDrone·уровень 2/7, MarkerDrone·уровень 2/5, VolleyFire/3, BreakComposure, PreciseShot/3, DroneFlood/1 |
-| Ethereal | 1×16 · 0 · 12 · 3 | 8/6 · 2 · 1 | HonourBlade | GunDrone·уровень 2/10, ShieldDrone·уровень 2/7, MarkerDrone·уровень 2/5, EtheralCommand/5–3, SummonMyGuard!/8–4, CalmOfTides/3, TheGreaterGood |
-| BuilderDrone | 3×2 · 6 · 6 · 3 | 4/4 · 1 · 1 | — | foundCity, ClearTile/1, repair/1, constructTidewallGunrig·уровень 7/10 |
-| Devilfish | 1×30 · 7 · 10 · 4 | 6/8 · 0 · – | BurstCannon·2 (4×3/3), 2×TwinLinkedPulseCarbineVehicle·2 (2×2/1) | SeekerMissile·уровень 2/5, GunDrone·уровень 2/6, ShieldDrone·уровень 2/5, MarkerDrone·уровень 2/4, jink/3 |
-| KrootoxRider | 3×10 · 4 · 6 · 4 | 6/8 · 2 · 3 | KrootGun·2 (4×2/2), CloseCombatWeaponKrootox | SummonTheHounds/10 |
-| Pathfinder | 4×3 · 4 · 6 · 3 | 4/6 · 1 · 1 | IonRifleStandard·2 (2×5/3) | cycleWeapon, PhotonGrenade·уровень 1/10, EMPGrenade·уровень 1/10, BondingKnifeRitual·уровень 1/10, маркерный маяк/3, ReconDrone·уровень 2/10, PulseAcceleratorDrone·уровень 2/6, GravInhibitorDrone·уровень 2/6, scout/3 |
-| Commander | 1×24 · 8 · 12 · 3 | 8/10 · 3 · 2 | BurstCannon·2 (4×3/3), MissilePod·2 (2×4/2) | GunDrone·уровень 5/8, ShieldDrone·уровень 5/6, MarkerDrone·уровень 5/5, Montka/3, Kauyon/3, Rinyon/5–3, Ripyka |
-| CrisisBattlesuit | 3×8 · 8 · 8 · 3 | 4/6 · 2 · 2 | Flamer·1 (1×1.5/1), MissilePod·2 (2×4/2) | BondingKnifeRitual·уровень 1/10, GunDrone·уровень 5/8, ShieldDrone·уровень 5/6, MarkerDrone·уровень 5/5 |
-| KrootoxRampager | 3×10 · 4 · 6 · 4 | 8/6 · 2 · 2 | KrootPistolAndHuntingJavelin·1 (2×1.5/0), 2×CloseCombatWeaponKrootox | scout/3, RampagerCharge/4 |
-| StealthBattlesuit | 3×3 · 8 · 8 · 3 | 6/8 · 1 · 1.5 | FusionBlaster·2 (1×6/8) | BondingKnifeRitual·уровень 1/10, маркерный маяк/3, GunDrone·уровень 2/8, ShieldDrone·уровень 2/6, MarkerDrone·уровень 2/5 |
-| GhostkeelBattlesuit | 1×20 · 8 · 10 · 4 | 4/8 · 2 · 3 | CyclicIonRakerStandard·2 (8×4/0), TwinLinkedFusionBlaster·2 (1×6/8) | auraOfFear, cycleWeapon, BondingKnifeRitual·уровень 1/10, HolophotonCountermeasures/3, StealthDrone/6 |
-| SkyRayGunship | 1×36 · 7 · 10 · 4 | 6/8 · 0 · – | TwinLinkedSmartMissileSystemTX78·3 (10×2/3) | SeekerMissile0/5, SeekerMissile1/5, GunDrone·уровень 5/6, ShieldDrone·уровень 5/5, MarkerDrone·уровень 5/4, jink/3 |
-| BroadsideBattlesuit | 3×8 · 10 · 8 · 3 | 4/6 · 2 · 2 | TwinLinkedHeavyRailRifle·3 (1×6/8), TwinLinkedSmartMissileSystem·3 (4×2/1) | BondingKnifeRitual·уровень 1/10, SeekerMissile/5, GunDrone·уровень 5/8, ShieldDrone·уровень 5/6, MarkerDrone·уровень 5/5 |
-| HammerheadGunship | 1×36 · 7 · 10 · 4 | 6/8 · 0 · – | RailgunWithSolidShot·3 (1×10/8), TwinLinkedBurstCannon·2 (4×3/3) | GunDrone·уровень 5/6, ShieldDrone·уровень 5/5, MarkerDrone·уровень 5/4, jink/3 |
-| RazorsharkStrikeFighter | 1×24 · 6 · 6 · 6 | 6/6 · 0 · – | QuadIonTurretStandard·2 (4×4/2), BurstCannon·2 (4×3/3) | jink/3, cycleWeapon, SeekerMissile/5 |
-| RiptideBattlesuit | 1×30 · 10 · 10 · 3 | 4/8 · 2 · 3 | IonAcceleratorStandard·3 (5×4/3), TwinLinkedPlasmaRifle·2 (1×8/6) | auraOfFear, cycleWeapon, BondingKnifeRitual·уровень 1/10, NovaShield·уровень 8/2, NovaBoost·уровень 8/2, NovaFire·уровень 8/2, ShieldedMissileDrone/6 |
-| SunSharkBomber | 1×32 · 8 · 6 · 5 | 6/6 · 0 · – | TwinLinkedMissilePod·2 (2×4/2) | jink/3, SeekerMissile/5, heavyBombClusters/3, InterceptorDrone/5 |
-| RVarnaBattlesuit | 1×48 · 10 · 10 · 3 | 4/8 · 3 · 3 | 2×PulseSubmunitionsCannon·3 (4×4/4) | auraOfFear, NovaShield·уровень 8/2, NovaBoost·уровень 8/2, NovaFire·уровень 8/2, NovaElectromagneticShockwave/2, ShieldedMissileDrone/6 |
-| Stormsurge | 1×48 · 8 · 10 · 3 | 4/6 · 2 · 3 | PulseDriverCannon·3 (1×12/6), TwinLinkedSmartMissileSystem·3 (4×2/1), ClusterRocketSystem·3 (14×2/1), TwinLinkedAirburstingFragmentationProjector·2 (1×1.5/1) | auraOfFear, DestroyerMissile/5, stomp/1 |
-| TigerShark | 1×72 · 8 · 10 · 5 | 6/8 · 0 · – | TwinLinkedIonCannonStandard·3 (3×4/4), TwinLinkedMissilePod·2 (2×4/2), 2×BurstCannon·2 (4×3/3) | auraOfFear, supersonic/3, cycleWeapon, SeekerMissile0/5, SeekerMissile1/5 |
+| воин Огня | 5×2 · 6 · 6 · 3 | 4/6 · 1 · 1 | Pulse Rifle·2 (2×2/1) | Photon Grenade·уровень 1/10, EMPGrenade·уровень 1/10, Bonding Knife Ritual·уровень 1/10, маркерный маяк/3, Дроны-стрелки MV1·уровень 2/10, Дроны-щиты MV4·уровень 2/7, Дроны-целеуказатели MV7·уровень 2/5 |
+| Команда прорыва воинов Огня | 5×2.5 · 6 · 6 · 3 | 4/6 · 1 · 1 | Pulse Blaster·1 (2×2/3) | Photon Grenade·уровень 1/10, EMPGrenade·уровень 1/10, Bonding Knife Ritual·уровень 1/10, маркерный маяк/3, Дроны-стрелки MV1·уровень 2/10, Дроны-щиты MV4·уровень 2/7, Дроны-целеуказатели MV7·уровень 2/5 |
+| Обученные гончие круутов | 6×3 · 2 · 4 · 5 | 6/6 · 3 · 1 | Close Combat Weapon | — |
+| TX4 Пиранья | 1×16 · 6 · 10 · 5 | 6/8 · 0 · – | Fusion Blaster·2 (1×6/8), 2×Спаренный импульсный карабин·2 (2×2/1) | Seeker Missile·уровень 2/5, Дроны-стрелки MV1·уровень 2/6, Дроны-щиты MV4·уровень 2/5, Дроны-целеуказатели MV7·уровень 2/4, jink/3 |
+| Веспид-жалокрыл | 4×4 · 5 · 4 · 4 | 6/6 · 1 · 1 | Нейтронный бластер·1 (2×2/4) | Photon Grenade·уровень 1/10, EMPGrenade·уровень 1/10, jumpPack/3, маркерный маяк/3 |
+| Кадровый Огненный Клинок | 1×14 · 6 · 10 · 3 | 8/12 · 2 · 1 | Ветеранская импульсная винтовка·2 (4×2/1) | Photon Grenade·уровень 1/10, EMPGrenade·уровень 1/10, маркерный маяк/3, Дроны-стрелки MV1·уровень 2/10, Дроны-щиты MV4·уровень 2/7, Дроны-целеуказатели MV7·уровень 2/5, Залповый огонь/3, Слом самообладания, Precise Shot/3, Нашествие дронов/1 |
+| Эфирный | 1×16 · 0 · 12 · 3 | 8/6 · 2 · 1 | Honour Blade | Дроны-стрелки MV1·уровень 2/10, Дроны-щиты MV4·уровень 2/7, Дроны-целеуказатели MV7·уровень 2/5, Приказ эфирного/5–3, Призвать мою гвардию!/8–4, Calm Of Tides/3, Для Высшего Блага |
+| Дрон-строитель | 3×2 · 6 · 6 · 3 | 4/4 · 1 · 1 | — | foundCity, Clear Tile/1, repair/1, constructTidewallGunrig·уровень 7/10 |
+| TY7 «Рыба-дьявол» | 1×30 · 7 · 10 · 4 | 6/8 · 0 · – | Burst Cannon·2 (4×3/3), 2×Спаренный импульсный карабин·2 (2×2/1) | Seeker Missile·уровень 2/5, Дроны-стрелки MV1·уровень 2/6, Дроны-щиты MV4·уровень 2/5, Дроны-целеуказатели MV7·уровень 2/4, jink/3 |
+| Наездники на крутоксах | 3×10 · 4 · 6 · 4 | 6/8 · 2 · 3 | Kroot Gun·2 (4×2/2), Кулак круткса | Призвать гончих круутов/10 |
+| Следопыты | 4×3 · 4 · 6 · 3 | 4/6 · 1 · 1 | Ion Rifle Standard·2 (2×5/3) | cycleWeapon, Photon Grenade·уровень 1/10, EMPGrenade·уровень 1/10, Bonding Knife Ritual·уровень 1/10, маркерный маяк/3, Дроны-разведчики MB3·уровень 2/10, Дроны с импульсным ускорителем MV31·уровень 2/6, Дроны с гравизамедлителем MV33·уровень 2/6, scout/3 |
+| Командующий | 1×24 · 8 · 12 · 3 | 8/10 · 3 · 2 | Burst Cannon·2 (4×3/3), Missile Pod·2 (2×4/2) | Дроны-стрелки MV1·уровень 5/8, Дроны-щиты MV4·уровень 5/6, Дроны-целеуказатели MV7·уровень 5/5, Montka/3, Kauyon/3, Rinyon/5–3, Ripyka |
+| Команда в БСК XV8 «Кризис» | 3×8 · 8 · 8 · 3 | 4/6 · 2 · 2 | Пламетчик·1 (1×1.5/1), Missile Pod·2 (2×4/2) | Bonding Knife Ritual·уровень 1/10, Дроны-стрелки MV1·уровень 5/8, Дроны-щиты MV4·уровень 5/6, Дроны-целеуказатели MV7·уровень 5/5 |
+| Налётчики на крутоксах | 3×10 · 4 · 6 · 4 | 8/6 · 2 · 2 | Kroot Pistol And Hunting Javelin·1 (2×1.5/0), 2×Кулак круткса | scout/3, Натиск рампейджеров/4 |
+| Команда в БСК XV25 Невидимка | 3×3 · 8 · 8 · 3 | 6/8 · 1 · 1.5 | Fusion Blaster·2 (1×6/8) | Bonding Knife Ritual·уровень 1/10, маркерный маяк/3, Дроны-стрелки MV1·уровень 2/8, Дроны-щиты MV4·уровень 2/6, Дроны-целеуказатели MV7·уровень 2/5 |
+| Команда в БСК XV95 Фантом | 1×20 · 8 · 10 · 4 | 4/8 · 2 · 3 | Cyclic Ion Raker Standard·2 (8×4/0), Twin Linked Fusion Blaster·2 (1×6/8) | auraOfFear, cycleWeapon, Bonding Knife Ritual·уровень 1/10, Holophoton Countermeasures/3, Стелс-дроны MV5/6 |
+| Корабль ПВО ТХ78 Небесный скат | 1×36 · 7 · 10 · 4 | 6/8 · 0 · – | Спаренная система управляемых ракет TX78·3 (10×2/3) | Seeker Missile0/5, Seeker Missile1/5, Дроны-стрелки MV1·уровень 5/6, Дроны-щиты MV4·уровень 5/5, Дроны-целеуказатели MV7·уровень 5/4, jink/3 |
+| Команда в БСК XV88 «Залп» | 3×8 · 10 · 8 · 3 | 4/6 · 2 · 2 | Twin Linked Heavy Rail Rifle·3 (1×6/8), Twin Linked Smart Missile System·3 (4×2/1) | Bonding Knife Ritual·уровень 1/10, Seeker Missile/5, Дроны-стрелки MV1·уровень 5/8, Дроны-щиты MV4·уровень 5/6, Дроны-целеуказатели MV7·уровень 5/5 |
+| Боевой корабль TX7 Рыба-молот | 1×36 · 7 · 10 · 4 | 6/8 · 0 · – | Railgun With Solid Shot·3 (1×10/8), Twin Linked Burst Cannon·2 (4×3/3) | Дроны-стрелки MV1·уровень 5/6, Дроны-щиты MV4·уровень 5/5, Дроны-целеуказатели MV7·уровень 5/4, jink/3 |
+| Истребитель AX3 Акула-Бритва | 1×24 · 6 · 6 · 6 | 6/6 · 0 · – | Quad Ion Turret Standard·2 (4×4/2), Burst Cannon·2 (4×3/3) | jink/3, cycleWeapon, Seeker Missile/5 |
+| БСК XV104 Быстрина | 1×30 · 10 · 10 · 3 | 4/8 · 2 · 3 | Ion Accelerator Standard·3 (5×4/3), Twin Linked Plasma Rifle·2 (1×8/6) | auraOfFear, cycleWeapon, Bonding Knife Ritual·уровень 1/10, Nova Shield·уровень 8/2, Nova Boost·уровень 8/2, Nova Fire·уровень 8/2, Экранированные ракетные дроны MV84/6 |
+| Бомбардировщик АХ39 Солнечная акула | 1×32 · 8 · 6 · 5 | 6/6 · 0 · – | Twin Linked Missile Pod·2 (2×4/2) | jink/3, Seeker Missile/5, heavyBombClusters/3, Дроны-перехватчики MV17/5 |
+| БСК XV107 Р'Варна | 1×48 · 10 · 10 · 3 | 4/8 · 3 · 3 | 2×Pulse Submunitions Cannon·3 (4×4/4) | auraOfFear, Nova Shield·уровень 8/2, Nova Boost·уровень 8/2, Nova Fire·уровень 8/2, Nova Electromagnetic Shockwave/2, Экранированные ракетные дроны MV84/6 |
+| Команда в АСК KV128 Нагон | 1×48 · 8 · 10 · 3 | 4/6 · 2 · 3 | Pulse Driver Cannon·3 (1×12/6), Twin Linked Smart Missile System·3 (4×2/1), Cluster Rocket System·3 (14×2/1), Twin Linked Airbursting Fragmentation Projector·2 (1×1.5/1) | auraOfFear, Destroyer Missile/5, stomp/1 |
+| Тигровая акула | 1×72 · 8 · 10 · 5 | 6/8 · 0 · – | Twin Linked Ion Cannon Standard·3 (3×4/4), Twin Linked Missile Pod·2 (2×4/2), 2×Burst Cannon·2 (4×3/3) | auraOfFear, supersonic/3, cycleWeapon, Seeker Missile0/5, Seeker Missile1/5 |
 
 </details>
 
@@ -2013,31 +2013,31 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| воин Огня | NanitesInRange |
-| FireWarriorBreacher | FieldAmplifierRelay, NanitesInRange |
-| KrootHound1 | Infiltrate, NanitesInRange, MoveThroughCover, ForestStalker, RuinStalker |
-| Piranha | OpenTopped, машина на антигравитационной подушке, техника, SupportSystems (0) |
-| VespidStingwing1 | Bulky, HitAndRun, NanitesInRange, MoveThroughCover, ForestStalker, RuinStalker |
-| CadreFireblade | Hero, NanitesInRange |
-| Ethereal | Hero, Stubborn, NanitesInRange |
-| BuilderDrone | реактивный ранец |
-| Devilfish | машина на антигравитационной подушке, Tank, техника, Transport, SupportSystems (0) |
-| KrootoxRider | Bulky, ForestStalker, RuinStalker, Infiltrate, NanitesInRange, MoveThroughCover |
-| Pathfinder | NanitesInRange |
-| Commander | Hero, реактивный ранец, неутомимость, SupportSystems (1), VeryBulky |
-| CrisisBattlesuit | реактивный ранец, SupportSystems (0), неутомимость, VeryBulky |
-| KrootoxRampager | Bulky, ForestStalker, RuinStalker, Infiltrate, MoveThroughCover |
-| StealthBattlesuit | Bulky, реактивный ранец, SupportSystems (0), Infiltrate, Shrouded, Stealth, неутомимость |
-| GhostkeelBattlesuit | GhostkeelElectrowarfareSuite, реактивный ранец, техника, Walker, MoveThroughCover, неутомимость, Stealth, SupportSystems (1) |
-| SkyRayGunship | машина на антигравитационной подушке, Tank, техника, SupportSystems (1) |
-| BroadsideBattlesuit | SupportSystems (0), VeryBulky |
-| HammerheadGunship | машина на антигравитационной подушке, Tank, техника, SupportSystems (1) |
-| RazorsharkStrikeFighter | летательный аппарат, техника, SupportSystems (1) |
-| RiptideBattlesuit | реактивный ранец, техника, Walker, MoveThroughCover, неутомимость, RiptideShieldGenerator, SupportSystems (1) |
-| SunSharkBomber | летательный аппарат, техника, сеть маркерных маяков, SupportSystems (1) |
-| RVarnaBattlesuit | IntegratedShieldGenerator, техника, Walker, MoveThroughCover, неутомимость, ArmourHunter, SupportSystems (1) |
-| Stormsurge | Fearless, FeelNoPain, Gargantuan, техника, Walker, MoveThroughCover, неутомимость, Smash, StabilisingAnchors, Strikedown, SupportSystems (2) |
-| TigerShark | летательный аппарат, StrafingRun, SuperHeavy, техника, сеть маркерных маяков, SupportSystems (1) |
+| воин Огня | Наниты в радиусе |
+| Команда прорыва воинов Огня | Field Amplifier Relay, Наниты в радиусе |
+| Обученные гончие круутов | Infiltrate, Наниты в радиусе, Move Through Cover, Лесной охотник, Охотник в руинах |
+| TX4 Пиранья | Open Topped, машина на антигравитационной подушке, техника, Support Systems (0) |
+| Веспид-жалокрыл | Bulky, Hit And Run, Наниты в радиусе, Move Through Cover, Лесной охотник, Охотник в руинах |
+| Кадровый Огненный Клинок | Hero, Наниты в радиусе |
+| Эфирный | Hero, Stubborn, Наниты в радиусе |
+| Дрон-строитель | реактивный ранец |
+| TY7 «Рыба-дьявол» | машина на антигравитационной подушке, Tank, техника, Transport, Support Systems (0) |
+| Наездники на крутоксах | Bulky, Лесной охотник, Охотник в руинах, Infiltrate, Наниты в радиусе, Move Through Cover |
+| Следопыты | Наниты в радиусе |
+| Командующий | Hero, реактивный ранец, неутомимость, Support Systems (1), Very Bulky |
+| Команда в БСК XV8 «Кризис» | реактивный ранец, Support Systems (0), неутомимость, Very Bulky |
+| Налётчики на крутоксах | Bulky, Лесной охотник, Охотник в руинах, Infiltrate, Move Through Cover |
+| Команда в БСК XV25 Невидимка | Bulky, реактивный ранец, Support Systems (0), Infiltrate, Shrouded, Stealth, неутомимость |
+| Команда в БСК XV95 Фантом | Ghostkeel Electrowarfare Suite, реактивный ранец, техника, Walker, Move Through Cover, неутомимость, Stealth, Support Systems (1) |
+| Корабль ПВО ТХ78 Небесный скат | машина на антигравитационной подушке, Tank, техника, Support Systems (1) |
+| Команда в БСК XV88 «Залп» | Support Systems (0), Very Bulky |
+| Боевой корабль TX7 Рыба-молот | машина на антигравитационной подушке, Tank, техника, Support Systems (1) |
+| Истребитель AX3 Акула-Бритва | летательный аппарат, техника, Support Systems (1) |
+| БСК XV104 Быстрина | реактивный ранец, техника, Walker, Move Through Cover, неутомимость, Riptide Shield Generator, Support Systems (1) |
+| Бомбардировщик АХ39 Солнечная акула | летательный аппарат, техника, сеть маркерных маяков, Support Systems (1) |
+| БСК XV107 Р'Варна | Integrated Shield Generator, техника, Walker, Move Through Cover, неутомимость, Охотник на броню, Support Systems (1) |
+| Команда в АСК KV128 Нагон | Fearless, Feel No Pain, Gargantuan, техника, Walker, Move Through Cover, неутомимость, Smash, Stabilising Anchors, Strikedown, Support Systems (2) |
+| Тигровая акула | летательный аппарат, Strafing Run, Super Heavy, техника, сеть маркерных маяков, Support Systems (1) |
 
 </details>
 
@@ -2083,27 +2083,27 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 <details>
 <summary>Тактика, экономика и расчёты по файлам игры</summary>
 
-**Экономика.** Штаб даёт 9B и 9I. Из начальных 100B можно потратить 50B на Infantry или Vehicles и оставить 50B для заказа Warrior после исследования. Обе очереди доступны без технологии. Возведение сразу обеих съест весь исходный запас. Стартовый Malanthrope совмещает ConsumeTile, основание города и синапс. Сравните немедленный доход с потерей полезной клетки и временем без прикрытия.
+**Экономика.** Штаб даёт 9B и 9I. Из начальных 100B можно потратить 50B на Логово хищников или Нексус выводка и оставить 50B для заказа Воины-тираниды (Синапс) после исследования. Обе очереди доступны без технологии. Возведение сразу обеих съест весь исходный запас. Стартовый Малантроп (Синапс) совмещает Consume Tile, основание города и синапс. Сравните немедленный доход с потерей полезной клетки и временем без прикрытия.
 
-На уровень 3 CityPopulationLimit даёт штабу +2 к лимиту, а через Cities/Tyranids включает CityLoyalty с loyaltyPerCity add 3. В изоляции базовые −6 становятся −3. Housing требует другой технологии CityPopulationLimit1 на уровень 6. До неё следите за занятостью, особенно при постройке AdvancedInfantry и AdvancedVehicles. Каждое требует двух работников и 3I за ход.
+На уровень 3 Ускоренный цикл выводка даёт штабу +2 к лимиту, а через Cities/Tyranids включает Расщепление серого вещества с loyaltyPerCity add 3. В изоляции базовые −6 становятся −3. Загоны для пленных требует другой технологии Массовое расширение выводка на уровень 6. До неё следите за занятостью, особенно при постройке Малецепториум и Яма созревания Бегемота. Каждое требует двух работников и 3I за ход.
 
-**Синапс.** Malanthrope распространяет SynapseLink на клетки радиуса 1. Для союзных Tyranids ограничение moraleMax равно 0. У Termagant вне связи и без InstinctiveBehaviourOverride черта InstinctiveBehaviour ограничивает восстановление морали нулём и отнимает 1 морали за ход. Принудительного выбора цели в этой черте нет. Override даёт три хода для отдельного манёвра. Второй источник синапса — Prime уровень 1 за 80I или Warrior уровень 2 за 50B. SporeCloud у Malanthrope имеет enabled 0. Для прикрытия от стрельбы смотрите Venomthrope с аурой +0,17.
+**Синапс.** Малантроп (Синапс) распространяет Synapse Link на клетки радиуса 1. Для союзных Tyranids ограничение moraleMax равно 0. У Термаганты вне связи и без Instinctive Behaviour Override черта Instinctive Behaviour ограничивает восстановление морали нулём и отнимает 1 морали за ход. Принудительного выбора цели в этой черте нет. Override даёт три хода для отдельного манёвра. Второй источник синапса — Prime уровень 1 за 80I или Воины-тираниды (Синапс) уровень 2 за 50B. Spore Cloud у Малантроп (Синапс) имеет enabled 0. Для прикрытия от стрельбы смотрите Веномтропы с аурой +0,17.
 
-**Выбор адаптаций.** У Carnifex и Tyrannofex ранг 2 даёт три слота. BioAdaptationLimit уровень 8 добавляет один. Проверяйте три варианта при одинаковой сумме слотов.
+**Выбор адаптаций.** У Карнифекс и Тиранофекс ранг 2 даёт три слота. Гиперметаморфическая пластичность уровень 8 добавляет один. Проверяйте три варианта при одинаковой сумме слотов.
 
-- Для контакта AdrenalGlands (+1 движения), CorrosiveStrikes (Corrosion при атаке, дополнительно Lacerations в ближнем бою, обе на два хода) и AcidicCarapace (0,15 защиты вблизи и 0,20 возврата). ToxinSacs усиливает урон и атаки вблизи, FleshHooks меняет расход движения и число атак.
-- Для стрелка SwollenBioChambers уровень 7 занимает два слота и добавляет 1 дальности. HunterWormHive за один даёт по +15% дальнего урона и атак. EnhancedSenses даёт +1 обзора и точности. У Tyrannofex переход с двух клеток на три может дать лишний залп до контакта.
-- Для выживания Regeneration восстанавливает 2 HP за один слот, GreaterRegeneration — 5 HP и +20% к максимуму за два. VampiricSymbiote за два даёт 0,5 вампиризма и +2 точности вблизи. SporeburstCarapace проверяйте на группе, BroodleechHive оценивайте с потерей 25% максимальных HP.
+- Для контакта Adrenal Glands (+1 движения), Corrosive Strikes (Коррозия при атаке, дополнительно Рваные раны в ближнем бою, обе на два хода) и Acidic Carapace (0,15 защиты вблизи и 0,20 возврата). Toxin Sacs усиливает урон и атаки вблизи, Flesh Hooks меняет расход движения и число атак.
+- Для стрелка Swollen Bio Chambers уровень 7 занимает два слота и добавляет 1 дальности. Hunter Worm Hive за один даёт по +15% дальнего урона и атак. Enhanced Senses даёт +1 обзора и точности. У Тиранофекс переход с двух клеток на три может дать лишний залп до контакта.
+- Для выживания Regeneration восстанавливает 2 HP за один слот, Greater Regeneration — 5 HP и +20% к максимуму за два. Vampiric Symbiote за два даёт 0,5 вампиризма и +2 точности вблизи. Sporeburst Carapace проверяйте на группе, Улей выводковых пиявок оценивайте с потерей 25% максимальных HP.
 
-Сюжетный Doom выдаётся в startRewards задания Tyranids/Story5 после Story4. Его выживание и посещение клетки входят в цели задания. В обычный заказ армии он не входит.
+Сюжетный Гибель выдаётся в startRewards задания Tyranids/Story5 после Story4. Его выживание и посещение клетки входят в цели задания. В обычный заказ армии он не входит.
 
-**Пик и ответ.** На уровень 4 Tervigon из Vehicles требует 160I и 80B. Для плотной обороны сравните восстановление заслона с минами Biovore. На уровень 5 Carnifex стоит 80B, P48, 4B в ход. Два таких монстра и один Tyrannofex обходятся в 160B и 8B за ход. Сравнение возможно только после открытия обоих путей. У Trygon и Tyrannofex позиция 8, но в requiredUpgrades перечислены раннее профильное здание и LateGameUnits уровень 9. Проверьте доступ отдельно с каждым требованием. Туннели через DeployBroodHive и Trygon сокращают путь ударной группы, но на выходе нужен свой синапс.
+**Пик и ответ.** На уровень 4 Тервигон (Синапс) из Нексус выводка требует 160I и 80B. Для плотной обороны сравните восстановление заслона с минами Биовор. На уровень 5 Карнифекс стоит 80B, P48, 4B в ход. Два таких монстра и один Тиранофекс обходятся в 160B и 8B за ход. Сравнение возможно только после открытия обоих путей. У Тригон и Тиранофекс позиция 8, но в requiredUpgrades перечислены раннее профильное здание и Биокузня Левиафана уровень 9. Проверьте доступ отдельно с каждым требованием. Туннели через Развернуть выводковый улей и Тригон сокращают путь ударной группы, но на выходе нужен свой синапс.
 
-У Tunnel 24 HP и StranglethornCannon дальности 2. Защитите выход до переброски. Мина SporeMine с 1 HP и Suicider полезна, если вынуждает врага изменить маршрут или потратить атаку. Сравнивайте этот выигрыш с альтернативным действием Biovore или Harpy.
+У Выводок улья 24 HP и Stranglethorn Cannon дальности 2. Защитите выход до переброски. Мина Споровые мины с 1 HP и Suicider полезна, если вынуждает врага изменить маршрут или потратить атаку. Сравнивайте этот выигрыш с альтернативным действием Биовор или Гарпия.
 
 ### Город и производство
 
-**Старт** — 1 × Malanthrope, 3 × Termagant. Ресурсы — 25I 100B. Базовые бонусы штаба — 9I 9B 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 1 × Малантроп (Синапс), 3 × Термаганты. Ресурсы — 25I 100B. Базовые бонусы штаба — 9I 9B 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -2111,39 +2111,39 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 | исследование | 0 | P24 30B | 1I | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30B | 1B | 1 / 1 | 6I |
 | лояльность | 0 | P30 40B | 2I | 1 / 1 | 6 лояльн. |
-| Infantry | 0 | P36 50B | 2I | 1 / 1 | P6 2I 2B |
-| Vehicles | 0 | P36 50B | 2I | 1 / 1 | P6 2I 2B |
-| Heroes | 1 | P36 50B | 2I | 1 / 1 | P6 2I 2B |
-| Thropes | 2 | P36 50B | 2I | 1 / 1 | P6 2I 2 исслед. |
-| AdvancedInfantry | 4 | P48 80B | 3I | 2 / 2 | P12 2I 4B 2 исслед. |
+| Логово хищников | 0 | P36 50B | 2I | 1 / 1 | P6 2I 2B |
+| Нексус выводка | 0 | P36 50B | 2I | 1 / 1 | P6 2I 2B |
+| Гнездо охотников | 1 | P36 50B | 2I | 1 / 1 | P6 2I 2B |
+| Аэдантропум | 2 | P36 50B | 2I | 1 / 1 | P6 2I 2 исслед. |
+| Малецепториум | 4 | P48 80B | 3I | 2 / 2 | P12 2I 4B 2 исслед. |
 | строительство | 4 | P48 80B | 3I | 1 / 1 | P6 3I 3B |
-| AdvancedVehicles | 5 | P48 80B | 3I | 2 / 2 | P12 2I 4B 2 исслед. |
-| Housing (CityPopulationLimit1) | 6 | P30 40B | 2I | 0 / 1 | 6 лимита |
-| LateGameUnits | 9 | P60 120B | 3I | 3 / 3 | P18 4I 8B |
+| Яма созревания Бегемота | 5 | P48 80B | 3I | 2 / 2 | P12 2I 4B 2 исслед. |
+| Загоны для пленных (Массовое расширение выводка) | 6 | P30 40B | 2I | 0 / 1 | 6 лимита |
+| Биокузня Левиафана | 9 | P60 120B | 3I | 3 / 3 | P18 4I 8B |
 
-Без обычной позиции исследования в этой цепочке — Aircraft.
+Без обычной позиции исследования в этой цепочке — Капилярная башня.
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 2 | Infantry → Hormagaunt (4), Warrior (7)<br>Vehicles → Termagant (4) | P72 100B · 2/2 | P87 90B / 4.5B | +9I +6.5B | 11 |
-| уровень 5 | Vehicles → HiveGuard (7)<br>Thropes → Venomthrope (7)<br>AdvancedVehicles → Carnifex (4) | P120 180B · 4/4 | P132 200B / 10B | +8I +3B | 7 |
+| уровень 2 | Логово хищников → Гормагаунты (4), Воины-тираниды (Синапс) (7)<br>Нексус выводка → Термаганты (4) | P72 100B · 2/2 | P87 90B / 4.5B | +9I +6.5B | 11 |
+| уровень 5 | Нексус выводка → Стражи Улья (7)<br>Аэдантропум → Веномтропы (7)<br>Яма созревания Бегемота → Карнифекс (4) | P120 180B · 4/4 | P132 200B / 10B | +8I +3B | 7 |
 
-**Порядок вложений.** Для защиты сначала Infantry, чтобы добавить Hormagaunt к трём Termagant. Для развития первыми поставьте биомасса и Vehicles. Один Warrior доступен в обеих очередях, поэтому в первую очередь займите ту, которая раньше освободится. У второй группы +3B в ход. Без накоплений даже замена одного Termagant за 20B займёт 7 ходов ожидания сырья, с одной биомасса — 3.
+**Порядок вложений.** Для защиты сначала Логово хищников, чтобы добавить Гормагаунты к трём Термаганты. Для развития первыми поставьте биомасса и Нексус выводка. Один Воины-тираниды (Синапс) доступен в обеих очередях, поэтому в первую очередь займите ту, которая раньше освободится. У второй группы +3B в ход. Без накоплений даже замена одного Термаганты за 20B займёт 7 ходов ожидания сырья, с одной биомасса — 3.
 
 #### Выбор цели
 
 | Профиль · дальность | П2 | П6 | П8 | П10 | Т6 | М10 | У10, % | П8/P42 |
 |---|---|---|---|---|---|---|---|---|
-| Hormagaunt · Б | 8,3 | 5,0 | 3,3 | 1,7 | 5,0 | 1,7 | 1,7 | 5,8 |
-| Termagant · 2 | 6,2 | 3,8 | 2,5 | 1,2 | 3,8 | 1,2 | 1,3 | 4,4 |
-| Warrior · 2 | 5,6 | 3,4 | 2,2 | 1,1 | 3,4 | 1,1 | 1,2 | 2,4 |
-| HiveGuard · 2 | 4,0 | 6,0 | 8,0 | 6,0 | 10,0 | 6,0 | 6,2 | 8,0 |
-| Exocrine · 2 | 6,0 | 9,0 | 10,0 | 8,0 | 12,0 | 8,0 | 8,3 | 7,8 |
-| Tyrannofex · 2 | 4,0 | 6,0 | 8,0 | 13,3 | 20,0 | 13,3 | 13,9 | 5,6 |
+| Гормагаунты · Б | 8,3 | 5,0 | 3,3 | 1,7 | 5,0 | 1,7 | 1,7 | 5,8 |
+| Термаганты · 2 | 6,2 | 3,8 | 2,5 | 1,2 | 3,8 | 1,2 | 1,3 | 4,4 |
+| Воины-тираниды (Синапс) · 2 | 5,6 | 3,4 | 2,2 | 1,1 | 3,4 | 1,1 | 1,2 | 2,4 |
+| Стражи Улья · 2 | 4,0 | 6,0 | 8,0 | 6,0 | 10,0 | 6,0 | 6,2 | 8,0 |
+| Экзокрин · 2 | 6,0 | 9,0 | 10,0 | 8,0 | 12,0 | 8,0 | 8,3 | 7,8 |
+| Тиранофекс · 2 | 4,0 | 6,0 | 8,0 | 13,3 | 20,0 | 13,3 | 13,9 | 5,6 |
 
-**Конкуренция и баланс.** У Warrior меньше прямого результата по П8, чем у Termagant, при цене в 2,5 раза выше. Его вклад измеряйте сохранёнными действиями роя. К уровень 7 две группы HiveGuard за 120B дают 16 по П8 против 10 у Exocrine за те же 120B, но требуют двух клеток и P84 против P54. После открытия Tyrannofex его основной профиль выигрывает по М10. Сравните фокус до порога монстр с потерей одной из двух моделей HiveGuard.
+**Конкуренция и баланс.** У Воины-тираниды (Синапс) меньше прямого результата по П8, чем у Термаганты, при цене в 2,5 раза выше. Его вклад измеряйте сохранёнными действиями роя. К уровень 7 две группы Стражи Улья за 120B дают 16 по П8 против 10 у Экзокрин за те же 120B, но требуют двух клеток и P84 против P54. После открытия Тиранофекс его основной профиль выигрывает по М10. Сравните фокус до порога монстр с потерей одной из двух моделей Стражи Улья.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -2154,32 +2154,32 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Гормагаунты | `Hormagaunt` | Infantry | P24 20B / 1B | 4 · 25B |
-| 0 | Термаганты | `Termagant` | Vehicles | P24 20B / 1B | 4 · 25B |
-| 1 | Гаргульи | `Gargoyle` | Heroes | P30 20B / 1B | 5 · 25B |
-| 1 | Тиранид-прайм (Синапс) | `TyranidPrime` | Infantry → TyranidPrime | P36 80I 40B / 2B | 6 · 80I 50B |
-| 2 | Малантроп (Синапс) | `Malanthrope` | Thropes | P36 40B / 2B | 6 · 50B |
-| 2 | Тираноцит | `Tyrannocyte` | Heroes → Tyrannocyte | P36 40B / 2B | 6 · 50B |
-| 2 | Воины-тираниды (Синапс) | `Warrior` | Infantry → Warrior, Vehicles → Warrior | P39 50B / 2.5B | 7/7 · 62.5B |
-| 3 | Генокрады | `Genestealer` | Heroes → Genestealer | P36 40B / 2B | 6 · 50B |
-| 3 | Стражи Улья | `HiveGuard` | Vehicles → HiveGuard | P42 60B / 3B | 7 · 75B |
-| 3 | Равенеры | `Ravener` | Infantry → Ravener | P42 60B / 3B | 7 · 75B |
-| 3 | Веномтропы | `Venomthrope` | Thropes → Venomthrope | P42 60B / 3B | 7 · 75B |
-| 4 | Биовор | `Biovore` | AdvancedInfantry | P42 60B / 3B | 4 · 75B |
-| 4 | Ликторы | `Lictor` | Heroes → Lictor | P42 60B / 3B | 7 · 75B |
-| 4 | Тервигон (Синапс) | `Tervigon` | Vehicles → Tervigon | P48 160I 80B / 4B | 8 · 160I 100B |
-| 4 | Зоантропы (Синапс) | `Zoanthrope` | Thropes → Zoanthrope | P48 80B / 4B | 8 · 100B |
-| 5 | Карнифекс | `Carnifex` | AdvancedVehicles | P48 80B / 4B | 4 · 100B |
-| 6 | Гаруспик | `Haruspex` | AdvancedInfantry → Haruspex | P48 80B / 4B | 4 · 100B |
-| 7 | Экзокрин | `Exocrine` | AdvancedVehicles → Exocrine | P54 120B / 5B | 5 · 145B |
-| 7 | Карга | `HiveCrone` | AdvancedVehicles → HiveCrone | P54 120B / 6B | 5 · 150B |
-| 7 | Тиран Улья (Синапс) | `HiveTyrant` | AdvancedInfantry → HiveTyrant, AdvancedVehicles → HiveTyrant | P54 240I 120B / 3I 3B | 5/5 · 255I 135B |
-| 7 | Малецептор (Синапс) | `Maleceptor` | AdvancedInfantry → Maleceptor | P54 120B / 6B | 5 · 150B |
-| 8 | Гарпия | `Harpy` | AdvancedVehicles → Harpy | P48 80B / 4B | 4 · 100B |
-| 8 | Тригон | `Trygon` | AdvancedVehicles → Trygon, LateGameUnits → Trygon (уровень 9) | P60 160B / 8B | 5/4 · 200B |
-| 8 | Тиранофекс | `Tyrannofex` | AdvancedInfantry → Tyrannofex, LateGameUnits → Tyrannofex (уровень 9) | P60 160B / 8B | 5/4 · 200B |
-| 9 | Эмиссар Норн (Синапс) | `NornEmissary` | LateGameUnits | P66 200B / 10B | 4 · 250B |
-| 10 | Серпоносный Иеродул | `ScythedHierodule` | LateGameUnits → ScythedHierodule | P66 240B / 12B | 4 · 300B |
+| 0 | Гормагаунты | `Гормагаунты` | Логово хищников | P24 20B / 1B | 4 · 25B |
+| 0 | Термаганты | `Термаганты` | Нексус выводка | P24 20B / 1B | 4 · 25B |
+| 1 | Гаргульи | `Гаргульи` | Гнездо охотников | P30 20B / 1B | 5 · 25B |
+| 1 | Тиранид-прайм (Синапс) | `Тиранид-прайм (Синапс)` | Логово хищников → Тиранид-прайм (Синапс) | P36 80I 40B / 2B | 6 · 80I 50B |
+| 2 | Малантроп (Синапс) | `Малантроп (Синапс)` | Аэдантропум | P36 40B / 2B | 6 · 50B |
+| 2 | Тираноцит | `Тираноцит` | Гнездо охотников → Тираноцит | P36 40B / 2B | 6 · 50B |
+| 2 | Воины-тираниды (Синапс) | `Воины-тираниды (Синапс)` | Логово хищников → Воины-тираниды (Синапс), Нексус выводка → Воины-тираниды (Синапс) | P39 50B / 2.5B | 7/7 · 62.5B |
+| 3 | Генокрады | `Генокрады` | Гнездо охотников → Генокрады | P36 40B / 2B | 6 · 50B |
+| 3 | Стражи Улья | `Стражи Улья` | Нексус выводка → Стражи Улья | P42 60B / 3B | 7 · 75B |
+| 3 | Равенеры | `Равенеры` | Логово хищников → Равенеры | P42 60B / 3B | 7 · 75B |
+| 3 | Веномтропы | `Веномтропы` | Аэдантропум → Веномтропы | P42 60B / 3B | 7 · 75B |
+| 4 | Биовор | `Биовор` | Малецепториум | P42 60B / 3B | 4 · 75B |
+| 4 | Ликторы | `Ликторы` | Гнездо охотников → Ликторы | P42 60B / 3B | 7 · 75B |
+| 4 | Тервигон (Синапс) | `Тервигон (Синапс)` | Нексус выводка → Тервигон (Синапс) | P48 160I 80B / 4B | 8 · 160I 100B |
+| 4 | Зоантропы (Синапс) | `Зоантропы (Синапс)` | Аэдантропум → Зоантропы (Синапс) | P48 80B / 4B | 8 · 100B |
+| 5 | Карнифекс | `Карнифекс` | Яма созревания Бегемота | P48 80B / 4B | 4 · 100B |
+| 6 | Гаруспик | `Гаруспик` | Малецепториум → Гаруспик | P48 80B / 4B | 4 · 100B |
+| 7 | Экзокрин | `Экзокрин` | Яма созревания Бегемота → Экзокрин | P54 120B / 5B | 5 · 145B |
+| 7 | Карга | `Карга` | Яма созревания Бегемота → Карга | P54 120B / 6B | 5 · 150B |
+| 7 | Тиран Улья (Синапс) | `Тиран Улья (Синапс)` | Малецепториум → Тиран Улья (Синапс), Яма созревания Бегемота → Тиран Улья (Синапс) | P54 240I 120B / 3I 3B | 5/5 · 255I 135B |
+| 7 | Малецептор (Синапс) | `Малецептор (Синапс)` | Малецепториум → Малецептор (Синапс) | P54 120B / 6B | 5 · 150B |
+| 8 | Гарпия | `Гарпия` | Яма созревания Бегемота → Гарпия | P48 80B / 4B | 4 · 100B |
+| 8 | Тригон | `Тригон` | Яма созревания Бегемота → Тригон, Биокузня Левиафана → Тригон (уровень 9) | P60 160B / 8B | 5/4 · 200B |
+| 8 | Тиранофекс | `Тиранофекс` | Малецепториум → Тиранофекс, Биокузня Левиафана → Тиранофекс (уровень 9) | P60 160B / 8B | 5/4 · 200B |
+| 9 | Эмиссар Норн (Синапс) | `Эмиссар Норн (Синапс)` | Биокузня Левиафана | P66 200B / 10B | 4 · 250B |
+| 10 | Серпоносный Иеродул | `Серпоносный Иеродул` | Биокузня Левиафана → Серпоносный Иеродул | P66 240B / 12B | 4 · 300B |
 
 </details>
 
@@ -2188,32 +2188,32 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| Hormagaunt | 10×2 · 2 · 4 · 3 | 6/6 · 2 · 1 | ScythingTalons | InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| Termagant | 10×2 · 2 · 4 · 3 | 6/6 · 1 · 1 | Fleshborer·2 (1×1.5/0) | InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| Gargoyle | 8×2 · 2 · 4 · 4 | 6/6 · 1 · 1 | BlindingVenom, Fleshborer·2 (1×1.5/0) | InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| TyranidPrime | 1×24 · 8 · 12 · 3 | 6/6 · 6 · 2 | DeathspitterPrime·2 (6×2/2), Boneswords | SynapseCreature, ShadowInTheWarp, SubterraneanAssault, ScourgeOfTheBrood/3, AdaptiveBiology, AlphaWarrior, ExploitWeaknesses/3 |
-| Malanthrope | 1×16 · 4 · 12 · 3 | 6/6 · 2 · 2 | CloseCombatWeapon | foundCity, ClearTile/1, ConsumeTile, ToxicMiasma/5, GraspingTail/3, SynapseCreature, ShadowInTheWarp, SubterraneanAssault |
-| Tyrannocyte | 1×24 · 6 · 6 · 3 | 4/4 · 3 · 2 | 5×BarbedStrangler·2 (1×1.5/1) | auraOfFear, hammerOfWrath·T10/3, SubterraneanAssault |
-| Warrior | 3×8 · 6 · 12 · 3 | 6/6 · 3 · 1.5 | Devourer·2 (3×1.5/0), ScythingTalons | SynapseCreature, ShadowInTheWarp, SubterraneanAssault |
-| Genestealer | 6×3 · 4 · 10 · 3 | 6/6 · 2 · 1.5 | RendingClaws | SubterraneanAssault |
-| HiveGuard | 2×12 · 6 · 4 · 3 | 8/6 · 2 · 2 | ImpalerCannon·2 (2×6/4) | InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| Ravener | 3×9 · 4 · 4 · 4 | 6/6 · 2 · 1.5 | Deathspitter·2 (3×2/3), RendingClaws, ScythingTalons | InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| Venomthrope | 3×8 · 4 · 4 · 3 | 6/6 · 5 · 1 | LashWhips | ToxicMiasma/3, SporeCloud, InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| Biovore | 3×7 · 6 · 4 · 3 | 6/6 · 2 · 1.5 | SporeMineLauncher·3 (1×1.5/3) | SporeMine/2, InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| Lictor | 2×12 · 4 · 12 · 3 | 6/6 · 2.5 · 3 | ScythingTalons, RendingClaws | auraOfFear, scout/3, HuntersFromHyperspace/99, InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| Tervigon | 1×40 · 8 · 12 · 3 | 6/6 · 4 · 2 | CrushingClaws, DesiccatorLarvae·1 (1×0.5/0), 2×StingerSalvo·2 (4×2/2) | SynapseCreature, ShadowInTheWarp, auraOfFear, SubterraneanAssault, LivingIncubator/5–3, BroodmothersGuard/2, BroodProgenitor, MassIncubation/5 |
-| Zoanthrope | 2×9 · 4 · 12 · 3 | 6/8 · 1 · 1.5 | CloseCombatWeapon | SynapseCreature, ShadowInTheWarp, SubterraneanAssault, WarpBlastBurst/2, WarpBlastLance/2, Paroxysm/2 |
-| Carnifex | 1×40 · 6 · 6 · 3 | 6/6 · 2.5 · 8 | ScythingTalons, StranglethornCannon·2 (1.5×3/0) | auraOfFear, LivingBatteringRam/3, BioPlasma·уровень 9/1, InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| Haruspex | 1×28 · 8 · 6 · 3 | 6/6 · 3 · 3 | CrushingClaws, GraspingTongue·1 (1×3/6), ThresherScythe | auraOfFear, hammerOfWrath·T10/3, RapaciousHunger/3, InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| Exocrine | 1×35 · 6 · 6 · 3 | 6/6 · 2 · 3 | BioPlasmicCannon·2 (6×4/6), ScythingTalons, ThresherScythe | auraOfFear, hammerOfWrath·T10/3, InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| HiveCrone | 1×36 · 8 · 12 · 6 | 6/6 · 2 · 3 | DroolCannon·1 (1×3/2), ScythingTalons | auraOfFear, jink/3, hammerOfWrath·T10/3, InstinctiveBehaviourOverride/3, Tentaclids/3 |
-| HiveTyrant | 1×30 · 8 · 12 · 4 | 6/6 · 3 · 3 | DesiccatorLarvae·1 (1×0.5/0), HeavyVenomCannon·2 (2×8/5), PrehensilePincer, RendingClaws | SynapseCreature, ShadowInTheWarp, IndescribableHorror, auraOfFear, jink/3, SubterraneanAssault, OverlordsFury/4, PsychicScream/5–3, Onslaught/6–4, HiveCommander/10 |
-| Maleceptor | 1×36 · 6 · 12 · 3 | 6/6 · 2 · 3 | ScythingTalons | SynapseCreature, auraOfFear, ShadowInTheWarp, hammerOfWrath·T10/3, PsychicOverload/1, DiffusionField, SubterraneanAssault |
-| Harpy | 1×36 · 8 · 10 · 5 | 6/6 · 2 · 2 | TwinLinkedHeavyVenomCannon·2 (1×8/2), ScythingTalons | auraOfFear, jink/3, hammerOfWrath·T10/3, InstinctiveBehaviourOverride/3, SporeMineCysts/3, SporeMine/3 |
-| Trygon | 1×42 · 8 · 8 · 3 | 6/6 · 3 · 3 | BioElectricPulse·1 (6×2/1), 4×ScythingTalons | auraOfFear, hammerOfWrath·T10/3, ConstructTunnel/5, InstinctiveBehaviourOverride/3, SubterraneanAssault, BioPlasma·уровень 9/1 |
-| Tyrannofex | 1×42 · 10 · 8 · 3 | 6/6 · 2 · 3 | RuptureCannon·2 (4×10/6), StingerSalvo·2 (4×2/2) | auraOfFear, hammerOfWrath·T10/3, InstinctiveBehaviourOverride/3, SubterraneanAssault |
-| NornEmissary | 1×56 · 8 · 12 · 3 | 6/6 · 4 · 3 | ScythingTalons, RendingClaws | SynapseCreature, auraOfFear, ShadowInTheWarp, PsychicTendrilNeuroblast/2, PsychicTendrilNeurolance/2, SingularPurpose/10, SubterraneanAssault, hammerOfWrath·T10/3 |
-| ScythedHierodule | 1×100 · 8 · 12 · 3 | 6/6 · 2 · 10 | 2×ScythingTalons, BioAcidSpray·1 (1×3/4) | auraOfFear, Agile/3, stomp/1, hammerOfWrath·T10/3, InstinctiveBehaviourOverride/3, SubterraneanAssault |
+| Гормагаунты | 10×2 · 2 · 4 · 3 | 6/6 · 2 · 1 | Scything Talons | Instinctive Behaviour Override/3, Subterranean Assault |
+| Термаганты | 10×2 · 2 · 4 · 3 | 6/6 · 1 · 1 | Fleshborer·2 (1×1.5/0) | Instinctive Behaviour Override/3, Subterranean Assault |
+| Гаргульи | 8×2 · 2 · 4 · 4 | 6/6 · 1 · 1 | Blinding Venom, Fleshborer·2 (1×1.5/0) | Instinctive Behaviour Override/3, Subterranean Assault |
+| Тиранид-прайм (Синапс) | 1×24 · 8 · 12 · 3 | 6/6 · 6 · 2 | Смертеплюй·2 (6×2/2), Boneswords | Synapse Creature, Shadow In The Warp, Subterranean Assault, Бич для выводка/3, Адаптивная биология, Альфа-воин, Exploit Weaknesses/3 |
+| Малантроп (Синапс) | 1×16 · 4 · 12 · 3 | 6/6 · 2 · 2 | Close Combat Weapon | foundCity, Clear Tile/1, Consume Tile, Toxic Miasma/5, Grasping Tail/3, Synapse Creature, Shadow In The Warp, Subterranean Assault |
+| Тираноцит | 1×24 · 6 · 6 · 3 | 4/4 · 3 · 2 | 5×Barbed Strangler·2 (1×1.5/1) | auraOfFear, hammerOfWrath·T10/3, Subterranean Assault |
+| Воины-тираниды (Синапс) | 3×8 · 6 · 12 · 3 | 6/6 · 3 · 1.5 | Devourer·2 (3×1.5/0), Scything Talons | Synapse Creature, Shadow In The Warp, Subterranean Assault |
+| Генокрады | 6×3 · 4 · 10 · 3 | 6/6 · 2 · 1.5 | Rending Claws | Subterranean Assault |
+| Стражи Улья | 2×12 · 6 · 4 · 3 | 8/6 · 2 · 2 | Impaler Cannon·2 (2×6/4) | Instinctive Behaviour Override/3, Subterranean Assault |
+| Равенеры | 3×9 · 4 · 4 · 4 | 6/6 · 2 · 1.5 | Deathspitter·2 (3×2/3), Rending Claws, Scything Talons | Instinctive Behaviour Override/3, Subterranean Assault |
+| Веномтропы | 3×8 · 4 · 4 · 3 | 6/6 · 5 · 1 | Lash Whips | Toxic Miasma/3, Spore Cloud, Instinctive Behaviour Override/3, Subterranean Assault |
+| Биовор | 3×7 · 6 · 4 · 3 | 6/6 · 2 · 1.5 | Spore Mine Launcher·3 (1×1.5/3) | Споровые мины/2, Instinctive Behaviour Override/3, Subterranean Assault |
+| Ликторы | 2×12 · 4 · 12 · 3 | 6/6 · 2.5 · 3 | Scything Talons, Rending Claws | auraOfFear, scout/3, Глубокий удар/99, Instinctive Behaviour Override/3, Subterranean Assault |
+| Тервигон (Синапс) | 1×40 · 8 · 12 · 3 | 6/6 · 4 · 2 | Crushing Claws, Desiccator Larvae·1 (1×0.5/0), 2×Stinger Salvo·2 (4×2/2) | Synapse Creature, Shadow In The Warp, auraOfFear, Subterranean Assault, Living Incubator/5–3, Стража матки/2, Выводок-предшественник, Массовая инкубация/5 |
+| Зоантропы (Синапс) | 2×9 · 4 · 12 · 3 | 6/8 · 1 · 1.5 | Close Combat Weapon | Synapse Creature, Shadow In The Warp, Subterranean Assault, Warp Blast Burst/2, Warp Blast Lance/2, Paroxysm/2 |
+| Карнифекс | 1×40 · 6 · 6 · 3 | 6/6 · 2.5 · 8 | Scything Talons, Stranglethorn Cannon·2 (1.5×3/0) | auraOfFear, Living Battering Ram/3, Биоплазма Карнифексов·уровень 9/1, Instinctive Behaviour Override/3, Subterranean Assault |
+| Гаруспик | 1×28 · 8 · 6 · 3 | 6/6 · 3 · 3 | Crushing Claws, Grasping Tongue·1 (1×3/6), Thresher Scythe | auraOfFear, hammerOfWrath·T10/3, Rapacious Hunger/3, Instinctive Behaviour Override/3, Subterranean Assault |
+| Экзокрин | 1×35 · 6 · 6 · 3 | 6/6 · 2 · 3 | Bio Plasmic Cannon·2 (6×4/6), Scything Talons, Thresher Scythe | auraOfFear, hammerOfWrath·T10/3, Instinctive Behaviour Override/3, Subterranean Assault |
+| Карга | 1×36 · 8 · 12 · 6 | 6/6 · 2 · 3 | Drool Cannon·1 (1×3/2), Scything Talons | auraOfFear, jink/3, hammerOfWrath·T10/3, Instinctive Behaviour Override/3, Tentaclids/3 |
+| Тиран Улья (Синапс) | 1×30 · 8 · 12 · 4 | 6/6 · 3 · 3 | Desiccator Larvae·1 (1×0.5/0), Heavy Venom Cannon·2 (2×8/5), Prehensile Pincer, Rending Claws | Synapse Creature, Shadow In The Warp, Indescribable Horror, auraOfFear, jink/3, Subterranean Assault, Ярость повелителя/4, Psychic Scream/5–3, Onslaught/6–4, Hive Commander/10 |
+| Малецептор (Синапс) | 1×36 · 6 · 12 · 3 | 6/6 · 2 · 3 | Scything Talons | Synapse Creature, auraOfFear, Shadow In The Warp, hammerOfWrath·T10/3, Psychic Overload/1, Diffusion Field, Subterranean Assault |
+| Гарпия | 1×36 · 8 · 10 · 5 | 6/6 · 2 · 2 | Twin Linked Heavy Venom Cannon·2 (1×8/2), Scything Talons | auraOfFear, jink/3, hammerOfWrath·T10/3, Instinctive Behaviour Override/3, Spore Mine Cysts/3, Споровые мины/3 |
+| Тригон | 1×42 · 8 · 8 · 3 | 6/6 · 3 · 3 | Bio Electric Pulse·1 (6×2/1), 4×Scything Talons | auraOfFear, hammerOfWrath·T10/3, Construct Tunnel/5, Instinctive Behaviour Override/3, Subterranean Assault, Биоплазма Карнифексов·уровень 9/1 |
+| Тиранофекс | 1×42 · 10 · 8 · 3 | 6/6 · 2 · 3 | Rupture Cannon·2 (4×10/6), Stinger Salvo·2 (4×2/2) | auraOfFear, hammerOfWrath·T10/3, Instinctive Behaviour Override/3, Subterranean Assault |
+| Эмиссар Норн (Синапс) | 1×56 · 8 · 12 · 3 | 6/6 · 4 · 3 | Scything Talons, Rending Claws | Synapse Creature, auraOfFear, Shadow In The Warp, Psychic Tendril Neuroblast/2, Psychic Tendril Neurolance/2, Singular Purpose/10, Subterranean Assault, hammerOfWrath·T10/3 |
+| Серпоносный Иеродул | 1×100 · 8 · 12 · 3 | 6/6 · 2 · 10 | 2×Scything Talons, Bio Acid Spray·1 (1×3/4) | auraOfFear, Agile/3, stomp/1, hammerOfWrath·T10/3, Instinctive Behaviour Override/3, Subterranean Assault |
 
 </details>
 
@@ -2222,32 +2222,32 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| Hormagaunt | BoundingLeap, Fleet, InstinctiveBehaviour, MoveThroughCover, ExplodedSporeburstCarapace, BioAdaptations (0) |
-| Termagant | BioAdaptations (0), InstinctiveBehaviour, ExplodedSporeburstCarapace, MoveThroughCover |
-| Gargoyle | Bulky, машина на антигравитационной подушке, InstinctiveBehaviour, ExplodedSporeburstCarapace, BioAdaptations (0) |
-| TyranidPrime | Hero, VeryBulky, ExplodedSporeburstCarapace, BioAdaptations (1) |
-| Malanthrope | Poisoned (4), MoveThroughCover, PreyAdaptation, VeryBulky, ExplodedSporeburstCarapace, BioAdaptations (0) |
-| Tyrannocyte | Fearless, InstinctiveFire, монстр, MoveThroughCover, неутомимость, Transport, ExplodedSporeburstCarapace, BioAdaptations (0) |
-| Warrior | VeryBulky, ExplodedSporeburstCarapace, BioAdaptations (1) |
-| Genestealer | BioAdaptations (0), Fleet, Infiltrate, MoveThroughCover |
-| HiveGuard | InstinctiveBehaviour, VeryBulky, ExplodedSporeburstCarapace, BioAdaptations (1) |
-| Ravener | InstinctiveBehaviour, MoveThroughCover, VeryBulky, ExplodedSporeburstCarapace, BioAdaptations (1) |
-| Venomthrope | InstinctiveBehaviour, Poisoned (4), MoveThroughCover, VeryBulky, ExplodedSporeburstCarapace, BioAdaptations (1) |
-| Biovore | InstinctiveBehaviour, VeryBulky, ExplodedSporeburstCarapace, BioAdaptations (1) |
-| Lictor | HitAndRun, Infiltrate, MoveThroughCover, Stealth, VeryBulky, ExplodedSporeburstCarapace, BioAdaptations (1) |
-| Tervigon | MoveThroughCover, Hero, монстр, неутомимость, Smash, SynapticBacklash, ExplodedSporeburstCarapace, BioAdaptations (2) |
-| Zoanthrope | Psyker, MoveThroughCover, VeryBulky, WarpField, ExplodedSporeburstCarapace, BioAdaptations (1) |
-| Carnifex | Fearless, InstinctiveBehaviour, монстр, MoveThroughCover, неутомимость, Smash, ExplodedSporeburstCarapace, BioAdaptations (2) |
-| Haruspex | Fearless, InstinctiveBehaviour, монстр, MoveThroughCover, неутомимость, Smash, Strikedown, ExplodedSporeburstCarapace, BioAdaptationVampiricSymbiote, BioAdaptations (2) |
-| Exocrine | Fearless, InstinctiveBehaviour, монстр, MoveThroughCover, неутомимость, Smash, SymbioticTargeting, ExplodedSporeburstCarapace, BioAdaptations (2) |
-| HiveCrone | Fearless, летательный аппарат, InstinctiveBehaviour, монстр, RakingStrike, неутомимость, Smash, ExplodedSporeburstCarapace, BioAdaptations (2) |
-| HiveTyrant | летательный аппарат, Hero, монстр, Psyker, неутомимость, Smash, ExplodedSporeburstCarapace, BioAdaptations (2) |
-| Maleceptor | Psyker, Fearless, MoveThroughCover, монстр, Smash, PsychicBarrier, ExplodedSporeburstCarapace, BioAdaptations (2) |
-| Harpy | ExplodedSporeburstCarapace, BioAdaptations (2), Fearless, летательный аппарат, InstinctiveBehaviour, монстр, неутомимость, Smash |
-| Trygon | Fearless, Fleet, InstinctiveBehaviour, монстр, MoveThroughCover, неутомимость, Smash, ExplodedSporeburstCarapace, BioAdaptations (2) |
-| Tyrannofex | Fearless, InstinctiveBehaviour, монстр, MoveThroughCover, неутомимость, Smash, ExplodedSporeburstCarapace, BioAdaptations (2) |
-| NornEmissary | Fearless, MoveThroughCover, Smash, Psyker, UnnaturalResilience, монстр, ExplodedSporeburstCarapace, BioAdaptations (2) |
-| ScythedHierodule | InstinctiveBehaviour, Fearless, Gargantuan, монстр, MoveThroughCover, Smash, Strikedown, ExplodedSporeburstCarapace, BioAdaptations (2) |
+| Гормагаунты | Bounding Leap, Fleet, Instinctive Behaviour, Move Through Cover, Рядом взорванный споровзрывной панцирь, Биоадаптации (0) |
+| Термаганты | Биоадаптации (0), Instinctive Behaviour, Рядом взорванный споровзрывной панцирь, Move Through Cover |
+| Гаргульи | Bulky, машина на антигравитационной подушке, Instinctive Behaviour, Рядом взорванный споровзрывной панцирь, Биоадаптации (0) |
+| Тиранид-прайм (Синапс) | Hero, Very Bulky, Рядом взорванный споровзрывной панцирь, Биоадаптации (1) |
+| Малантроп (Синапс) | Poisoned (4), Move Through Cover, Prey Adaptation, Very Bulky, Рядом взорванный споровзрывной панцирь, Биоадаптации (0) |
+| Тираноцит | Fearless, Instinctive Fire, монстр, Move Through Cover, неутомимость, Transport, Рядом взорванный споровзрывной панцирь, Биоадаптации (0) |
+| Воины-тираниды (Синапс) | Very Bulky, Рядом взорванный споровзрывной панцирь, Биоадаптации (1) |
+| Генокрады | Биоадаптации (0), Fleet, Infiltrate, Move Through Cover |
+| Стражи Улья | Instinctive Behaviour, Very Bulky, Рядом взорванный споровзрывной панцирь, Биоадаптации (1) |
+| Равенеры | Instinctive Behaviour, Move Through Cover, Very Bulky, Рядом взорванный споровзрывной панцирь, Биоадаптации (1) |
+| Веномтропы | Instinctive Behaviour, Poisoned (4), Move Through Cover, Very Bulky, Рядом взорванный споровзрывной панцирь, Биоадаптации (1) |
+| Биовор | Instinctive Behaviour, Very Bulky, Рядом взорванный споровзрывной панцирь, Биоадаптации (1) |
+| Ликторы | Hit And Run, Infiltrate, Move Through Cover, Stealth, Very Bulky, Рядом взорванный споровзрывной панцирь, Биоадаптации (1) |
+| Тервигон (Синапс) | Move Through Cover, Hero, монстр, неутомимость, Smash, Synaptic Backlash, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
+| Зоантропы (Синапс) | Psyker, Move Through Cover, Very Bulky, Warp Field, Рядом взорванный споровзрывной панцирь, Биоадаптации (1) |
+| Карнифекс | Fearless, Instinctive Behaviour, монстр, Move Through Cover, неутомимость, Smash, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
+| Гаруспик | Fearless, Instinctive Behaviour, монстр, Move Through Cover, неутомимость, Smash, Strikedown, Рядом взорванный споровзрывной панцирь, Высшая биоадаптация: вампирический симбионт, Биоадаптации (2) |
+| Экзокрин | Fearless, Instinctive Behaviour, монстр, Move Through Cover, неутомимость, Smash, Symbiotic Targeting, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
+| Карга | Fearless, летательный аппарат, Instinctive Behaviour, монстр, Raking Strike, неутомимость, Smash, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
+| Тиран Улья (Синапс) | летательный аппарат, Hero, монстр, Psyker, неутомимость, Smash, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
+| Малецептор (Синапс) | Psyker, Fearless, Move Through Cover, монстр, Smash, Psychic Barrier, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
+| Гарпия | Рядом взорванный споровзрывной панцирь, Биоадаптации (2), Fearless, летательный аппарат, Instinctive Behaviour, монстр, неутомимость, Smash |
+| Тригон | Fearless, Fleet, Instinctive Behaviour, монстр, Move Through Cover, неутомимость, Smash, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
+| Тиранофекс | Fearless, Instinctive Behaviour, монстр, Move Through Cover, неутомимость, Smash, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
+| Эмиссар Норн (Синапс) | Fearless, Move Through Cover, Smash, Psyker, Unnatural Resilience, монстр, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
+| Серпоносный Иеродул | Instinctive Behaviour, Fearless, Gargantuan, монстр, Move Through Cover, Smash, Strikedown, Рядом взорванный споровзрывной панцирь, Биоадаптации (2) |
 
 </details>
 
@@ -2319,28 +2319,28 @@ StrongpointOfFaith от инженера на уровень 6 имеет 50 HP,
 
 ### Старт и стоимость расширения
 
-Be’lakor начинает с армией. В его профиле P60 и 4E содержания. Из базовых 6E штаба остаётся 2E до других статей. Одна очередь Cult потребляет эти 2E. В Cult сразу доступны и культист, и Marine. ChaosLord доступен через Heroes уровень 1. При недостатке энергии EnergyConversion уровень 1 позволяет обменять 25O или 25F на 20E без перезарядки. Обмен руды непосредственно задерживает строительство.
+Be’lakor начинает с армией. В его профиле P60 и 4E содержания. Из базовых 6E штаба остаётся 2E до других статей. Одна очередь Культ Хаоса потребляет эти 2E. В Культ Хаоса сразу доступны и культист, и Marine. Лорд Хаоса доступен через Покои Владыки уровень 1. При недостатке энергии Преобразование в варп-энергию уровень 1 позволяет обменять 25O или 25F на 20E без перезарядки. Обмен руды непосредственно задерживает строительство.
 
-**Культист.** База foundCity — 80O и 80I. Ссылка скидки −50% ведёт на Космодесант Хаоса/ChaosRising, поэтому не закладывайте её в обычное развитие мод Chaos Demons без подтверждения выдачи. Пять вариантов CultistSacrifice удаляют отряд и накладывают общую черту на десять ходов. Для штаба это +33% роста. Новый культист стоит P24, 10E и 10F. Сравните с потерей работника от городского обряда. На уровень 3 RiteOfChaosUndivided за единицу населения даёт на десять ходов +33% производства четырём зданиям богов и модификатор энергии +33%. При недоукомплектованном городе измеряйте чистый выход.
+**Культист.** База foundCity — 80O и 80I. Ссылка скидки −50% ведёт на Космодесант Хаоса/Chaos Rising, поэтому не закладывайте её в обычное развитие мод Chaos Demons без подтверждения выдачи. Пять вариантов Cultist Sacrifice удаляют отряд и накладывают общую черту на десять ходов. Для штаба это +33% роста. Новый культист стоит P24, 10E и 10F. Сравните с потерей работника от городского обряда. На уровень 3 Обряд Хаоса Неделимого за единицу населения даёт на десять ходов +33% производства четырём зданиям богов и модификатор энергии +33%. При недоукомплектованном городе измеряйте чистый выход.
 
-**Первый заказ уровень 2.** Каждое здание стоит P36, 50O и 2E за ход. Кхорн даёт P8, остальные P6. Без модификаторов кровавый вестник потребует пять тактов вместо шести у Plaguebearer, демонесса или PinkHorror. Тзинч даёт 3E при собственном содержании 2E. Один PinkHorror потребляет 2E и уже перекрывает этот чистый прирост. У Нургл дополнительная пища поддерживает Plaguebearer, у Слаанеш влияние конкурирует между демонесса, героем и порталом.
+**Первый заказ уровень 2.** Каждое здание стоит P36, 50O и 2E за ход. Кхорн даёт P8, остальные P6. Без модификаторов кровавый вестник потребует пять тактов вместо шести у Чумоноситель, демонесса или Розовый ужас. Тзинч даёт 3E при собственном содержании 2E. Один Розовый ужас потребляет 2E и уже перекрывает этот чистый прирост. У Нургл дополнительная пища поддерживает Чумоноситель, у Слаанеш влияние конкурирует между демонесса, героем и порталом.
 
 ### Метки, территория и соперники
 
-Действие метки требует affiliate и Undivided, исключает Be’lakor, GreaterDaemon и укрепление. Допустимая группа — Демоны Хаоса либо Космодесант Хаоса/культист Хаоса при выполнении остальных условий. Метка снимает Undivided. Базовые компромиссы четырёх меток аналогичны CSM, но здесь используются собственные черты. Отдельно проверяйте врождённую принадлежность демона и дополнительные эффекты действия метки.
+Действие метки требует affiliate и Слуга Нерасколотого Хаоса, исключает Be’lakor, Великий демон и укрепление. Допустимая группа — Демоны Хаоса либо Космодесант Хаоса/культист Хаоса при выполнении остальных условий. Метка снимает Слуга Нерасколотого Хаоса. Базовые компромиссы четырёх меток аналогичны CSM, но здесь используются собственные черты. Отдельно проверяйте врождённую принадлежность демона и дополнительные эффекты действия метки.
 
-**Как положить территорию.** У действий Create нужен соответствующий признак бога и мораль выше 1. Сам по себе Undivided не удовлетворяет этому условию. У Be’lakor нет этих четырёх действий. На примере CreateKhorne дальность выбора центра 1, перезарядка 1, расход действия и движения 0, длительность 3. Для Кхорн расходуется O, Нургл — F, Тзинч — E, Слаанеш — I.
+**Как положить территорию.** У действий Create нужен соответствующий признак бога и мораль выше 1. Сам по себе Слуга Нерасколотого Хаоса не удовлетворяет этому условию. У Be’lakor нет этих четырёх действий. На примере Создать: территория крови дальность выбора центра 1, перезарядка 1, расход действия и движения 0, длительность 3. Для Кхорн расходуется O, Нургл — F, Тзинч — E, Слаанеш — I.
 
 | Пример носителя | Цена | Область | Следствие |
 |---|---|---|---|
 | Отмеченный культист Хаоса, кровавый вестник | 2 | Только выбранная клетка | Дёшево усилить один участок |
-| Bloodmaster, ChaosLord с меткой | 7 | Радиус 1 | При полном покрытии до 7 клеток |
-| Bloodthirster | 14 | Радиус 2 | До 19 клеток, выгодно при плотном фронте |
-| LordOfSkulls, CreateKhorneHero | 2O | Радиус 2 | Исключение T10, проверить стоимость и площадь отдельно |
+| Повелитель крови, Лорд Хаоса с меткой | 7 | Радиус 1 | При полном покрытии до 7 клеток |
+| Кровавый жаждущий | 14 | Радиус 2 | До 19 клеток, выгодно при плотном фронте |
+| Владыка Черепов, Создать: территория крови | 2O | Радиус 2 | Исключение T10, проверить стоимость и площадь отдельно |
 
-Обычный CreateKhorne блокирует уже существующий обычный Кхорн и защищённые варианты Static, Renewed и City. Обычные поля других богов могут попадать под removeFeature. Запрет на выбор центра и фильтр каждой клетки области проверяются отдельно. На краю города полезная площадь будет меньше геометрической.
+Обычный Создать: территория крови блокирует уже существующий обычный Кхорн и защищённые варианты Static, Renewed и City. Обычные поля других богов могут попадать под removeFeature. Запрет на выбор центра и фильтр каждой клетки области проверяются отдельно. На краю города полезная площадь будет меньше геометрической.
 
-Штаб создаёт City соответствующего бога и CityInfluence на три хода. NoctilithCrown строится культистом с уровень 4 за 20E и 20O, создаёт Static и исключает клетки с City четырёх богов. Базовый радиус 1 дополняется кольцами 2 с WarpNexuses уровень 5 и 3 с WarpDominion уровень 8. **Тест** — обновление таймера, смена бога, пересечение двух источников и очистка после уничтожения.
+Штаб создаёт City соответствующего бога и City Influence на три хода. Ноктилитовая корона строится культистом с уровень 4 за 20E и 20O, создаёт Static и исключает клетки с City четырёх богов. Базовый радиус 1 дополняется кольцами 2 с Узлы варпа уровень 5 и 3 с Владычество варпа уровень 8. **Тест** — обновление таймера, смена бога, пересечение двух источников и очистка после уничтожения.
 
 | Поле | Бонус подходящему союзнику | Против врага | Соперник |
 |---|---|---|---|
@@ -2349,64 +2349,64 @@ Be’lakor начинает с армией. В его профиле P60 и 4E 
 | Тзинч | +0,17 защиты от стрельбы, +10% точности стрельбы | −17% точности, −0,17 защиты от стрельбы | Нургл |
 | Слаанеш | +0,17 защиты вблизи, +10% урона | −1 движения, −10% урона | Кхорн |
 
-**Три независимых фильтра.** В эффекты поля/Демоны Хаоса/WarpTerritory каждый тип поля подключает набор черт из черты/Демоны Хаоса/WarpTerritory.
+**Три независимых фильтра.** В эффекты поля/Демоны Хаоса/Warp Territory каждый тип поля подключает набор черт из черты/Демоны Хаоса/Warp Territory.
 
-1. Бонус требует allied и отсутствия осквернённое здание. В группе match="Any" есть соответствующая черта бога, тип Belakor, Undivided, фракции Демоны Хаоса и Космодесант Хаоса. Принадлежность к любой из этих двух фракций проходит эту группу даже при иной метке.
-2. Базовый вражеский эффект требует enemy. С DaemonicTerror уровень 5 у врага добавляется периодический weaponDamage. У Осквернение реального пространства уровень 6 иной фильтр — союзник без осквернённое здание. Снижение на 25% прописано для содержания O, F, E и I. Распространять его на R и B нельзя.
-3. В KhorneRival проверяется Слаанеш без условия enemy. Это +0,33 к потерям морали и −2 морали за ход. Аналогично для остальных пар. Союзная демонесса на поле Кхорн может одновременно получить прибавку атак и потерять мораль. Измерьте оба показателя. При падении морали до 1 прекращается доступ к созданию собственного поля.
+1. Бонус требует allied и отсутствия осквернённое здание. В группе match="Any" есть соответствующая черта бога, тип Бе'лакор, Слуга Нерасколотого Хаоса, фракции Демоны Хаоса и Космодесант Хаоса. Принадлежность к любой из этих двух фракций проходит эту группу даже при иной метке.
+2. Базовый вражеский эффект требует enemy. С Демонический ужас уровень 5 у врага добавляется периодический weaponDamage. У Осквернение реального пространства уровень 6 иной фильтр — союзник без осквернённое здание. Снижение на 25% прописано для содержания O, F, E и I. Распространять его на R и B нельзя.
+3. В Территория крови — чужая земля проверяется Слаанеш без условия enemy. Это +0,33 к потерям морали и −2 морали за ход. Аналогично для остальных пар. Союзная демонесса на поле Кхорн может одновременно получить прибавку атак и потерять мораль. Измерьте оба показателя. При падении морали до 1 прекращается доступ к созданию собственного поля.
 
 ### Школы и темп боя
 
-Все восемь Loci имеют базовую цену 6I с масштабированием и перезарядку 3. LocusOfDamnation T10 добавляет отдельное применение к Undivided и уменьшает перезарядку на 2. Большинство дают черту на ход. FoetidRegeneration непосредственно восстанавливает HP.
+Все восемь Loci имеют базовую цену 6I с масштабированием и перезарядку 3. Локус Проклятия T10 добавляет отдельное применение к Слуга Нерасколотого Хаоса и уменьшает перезарядку на 2. Большинство дают черту на ход. Foetid Regeneration непосредственно восстанавливает HP.
 
 | Школа | Последовательность | Ответ противника |
 |---|---|---|
-| Кхорн | Bloodcrusher открывает проход, кровавый вестник входит следом. DiabolicalPurpose уровень 5 даёт 0,2 вампиризма вблизи. UnstoppableFury уровень 8 даёт +50% атак вблизи против врага строго выше 50% HP | Отводить свежие цели от фронта, оставлять заслон ниже порога |
-| Нургл | PoxesUncounted уровень 3 добавляет 1 движения, FoetidRegeneration уровень 3 лечит на 6. Вводите Beast и PlagueDrone, пока линия Plaguebearer держит проход | Добивать выбранную группу до лечения, обходить медленный центр |
-| Слаанеш | После движения UnnaturalSwiftness уровень 4 даёт +17% точности, DelicateEvisceration уровень 6 добавляет 2 пробития. Seeker и демонесса заходят с двух направлений | Закрыть конечные клетки манёвра и вынудить бить по дешёвому заслону |
-| Тзинч | PinkHorror ведёт огонь, SplitHorrors создаёт призванный синий ужас. Transmogrification уровень 7 даёт 0,2 вампиризма с радиусом 1. Conjuration уровень 9 даёт +2 точности неподвижным | Вынуждать менять позицию и разрывать плотную группу |
+| Кхорн | Кровавый крушитель открывает проход, кровавый вестник входит следом. Diabolical Purpose уровень 5 даёт 0,2 вампиризма вблизи. Unstoppable Fury уровень 8 даёт +50% атак вблизи против врага строго выше 50% HP | Отводить свежие цели от фронта, оставлять заслон ниже порога |
+| Нургл | Poxes Uncounted уровень 3 добавляет 1 движения, Foetid Regeneration уровень 3 лечит на 6. Вводите Beast и Чумной трутень, пока линия Чумоноситель держит проход | Добивать выбранную группу до лечения, обходить медленный центр |
+| Слаанеш | После движения Unnatural Swiftness уровень 4 даёт +17% точности, Delicate Evisceration уровень 6 добавляет 2 пробития. Искатель и демонесса заходят с двух направлений | Закрыть конечные клетки манёвра и вынудить бить по дешёвому заслону |
+| Тзинч | Розовый ужас ведёт огонь, Расщепление создаёт призванный синий ужас. Transmogrification уровень 7 даёт 0,2 вампиризма с радиусом 1. Conjuration уровень 9 даёт +2 точности неподвижным | Вынуждать менять позицию и разрывать плотную группу |
 
-**Машины.** Для каждой из четырёх Skullcannon уровень 4 и четырёх SoulGrinder уровень 8 в produceUnit помимо общего исследования есть conditions/player/upgrade соответствующего бога. Одного общего исследования недостаточно. У SkullcannonKhorne дальность 4 против 3 у Тзинч со черта «Небесный огонь», Traktor и тяжёлое оружие. На дистанции 4 первый получает возможность безответного выстрела. У Plaguebombardment Нургла при малом прямом уроне есть Barrage, IgnoresCover, NoEscape, LargeBlast и Poisoned. Сравнивать надо также против многомодельной пехоты в укрытии. У SoulGrinderTzeentch Warpgaze пробивает 8 с трёх клеток, у Слаанеш на той же дистанции доступны Autocannon и Lascannon, при сближении добавляются два болтера. Для Нургл важны LargeBlast и Poisoned у PhlegmBombardment.
+**Машины.** Для каждой из четырёх Черепная пушка уровень 4 и четырёх Молотитель душ уровень 8 в produceUnit помимо общего исследования есть conditions/player/upgrade соответствующего бога. Одного общего исследования недостаточно. У Черепная пушка Кхорна дальность 4 против 3 у Тзинч со черта «Небесный огонь», Traktor и тяжёлое оружие. На дистанции 4 первый получает возможность безответного выстрела. У Чумная бомбардировка Нургла при малом прямом уроне есть Barrage, Ignores Cover, Отступление невозможно, Large Blast и Poisoned. Сравнивать надо также против многомодельной пехоты в укрытии. У Молотитель душ Тзинча Варп-взор пробивает 8 с трёх клеток, у Слаанеш на той же дистанции доступны Autocannon и Lascannon, при сближении добавляются два болтера. Для Нургл важны Large Blast и Poisoned у Флегматичная бомбардировка.
 
-**Переброска.** WarpRift уровень 7 стоит 60I, перезарядка 5, создаёт объект и выдаёт Summon на три хода. У Владыка перемен и кровавый вестник для WarpRiftTeleport нужны WarpRift и один из WarpTravelFromNexuses или WarpTravelFromRifts. Собственная перезарядка 5. WarpSurge уровень 9 обнуляет расход действия и движения, не снимая перезарядку. Перед планированием второго фронта проверьте доступность входов и выхода на последнем ходу портала.
+**Переброска.** Варп-разлом уровень 7 стоит 60I, перезарядка 5, создаёт объект и выдаёт Summon на три хода. У Владыка перемен и кровавый вестник для Путешествие по Варпу нужны Варп-разлом и один из Warp Travel From Nexuses или Warp Travel From Rifts. Собственная перезарядка 5. Варп-прилив уровень 9 обнуляет расход действия и движения, не снимая перезарядку. Перед планированием второго фронта проверьте доступность входов и выхода на последнем ходу портала.
 
 ### Be’lakor и великие демоны
 
-**Be’lakor.** База 24 HP, броня 6. MantleOfShadows задаёт минимум 0,25 в том же поле, где Daemon уже задаёт 0,33. DaemonicReinforcements выбирает одного из кровавый вестник, PinkHorror, демонесса и Plaguebearer, Summon действует три хода. ShadowPact лечит союзника на 6–10 в пределах двух клеток. Элитная ShadowLegion в радиусе 3 даёт союзникам мод Chaos Demons +1 текущего движения и на три хода +1 к максимуму с preventEnemyOverwatch. Это окно для совместного входа, перезарядка 10.
+**Be’lakor.** База 24 HP, броня 6. Покров теней задаёт минимум 0,25 в том же поле, где Daemon уже задаёт 0,33. Демоническое подкрепление выбирает одного из кровавый вестник, Розовый ужас, демонесса и Чумоноситель, Summon действует три хода. Теневая сделка лечит союзника на 6–10 в пределах двух клеток. Элитная Теневой легион в радиусе 3 даёт союзникам мод Chaos Demons +1 текущего движения и на три хода +1 к максимуму с preventEnemyOverwatch. Это окно для совместного входа, перезарядка 10.
 
-Шесть черт Belakor/Tier3, Tier4, Tier6, Tier7, Tier9, Tier10 срабатывают по спискам исследований match="Any". При выполнении всех шести условий суммарно +12 HP, +1 брони, +1 пробития вблизи и +1,5 урона вблизи. Отдельно BelakorAscension T10 добавляет 2 к броне, точности вблизи и обоим видам пробития. Получается 36 HP и броня 9 до уровня и предметов. Одна BelakorAscension сама по себе не входит в список Tier10.
+Шесть черт Бе'лакор/Tier3, Tier4, Tier6, Tier7, Tier9, Tier10 срабатывают по спискам исследований match="Any". При выполнении всех шести условий суммарно +12 HP, +1 брони, +1 пробития вблизи и +1,5 урона вблизи. Отдельно Возвышение Бе’лакора T10 добавляет 2 к броне, точности вблизи и обоим видам пробития. Получается 36 HP и броня 9 до уровня и предметов. Одна Возвышение Бе’лакора сама по себе не входит в список Tier10.
 
-**Кого брать на уровень 7.** Bloodthirster с 30 HP и бронёй 7 начинает контакт, GreatUncleanOne с 59 HP и бронёй 2 удерживает позицию, KeeperOfSecrets с движением 4 и ценой 300I выходит во фланг. Владыка перемен с 20 HP и бронёй 3 требует прикрытия. На уровень 9 у NurgleAscension2 +40% максимума и +4 HP за ход. Для трёх остальных усилений задано +20% strengthDamage и дополнительно у Кхорн +0,25 вампиризма, у Слаанеш +1 движения, у Тзинч минимум 1 защиты от witchfire. Не переносите strengthDamage на все профили стрельбы.
+**Кого брать на уровень 7.** Кровавый жаждущий с 30 HP и бронёй 7 начинает контакт, Великий нечистый с 59 HP и бронёй 2 удерживает позицию, Хранитель тайн с движением 4 и ценой 300I выходит во фланг. Владыка перемен с 20 HP и бронёй 3 требует прикрытия. На уровень 9 у Гнилой колосс +40% максимума и +4 HP за ход. Для трёх остальных усилений задано +20% strengthDamage и дополнительно у Кхорн +0,25 вампиризма, у Слаанеш +1 движения, у Тзинч минимум 1 защиты от witchfire. Не переносите strengthDamage на все профили стрельбы.
 
-**Разница с ИИ.** Десять типов мод Chaos Demons используют Reinforcements_MT/MeleeHero, RangeHero или SupportHero. В perTurnModifiers проверяются aiControlled, уровень и отсутствие нужной черты. Уже при уровне выше 0 есть выдача Items/ArmaplasBracers (+1 брони). Выше 2 идут AxeOfBlindFury, EntropicLocum или ScrollsOfMagnus в зависимости от ветки. У Владыка перемен это RangeHero и EntropicLocum (+1 пробития). Сверяйте реальные черты после перехода хода. Одинаковое содержимое инвентаря не гарантирует равные характеристики.
+**Разница с ИИ.** Десять типов мод Chaos Demons используют Reinforcements_MT/Melee Hero, Range Hero или Support Hero. В perTurnModifiers проверяются aiControlled, уровень и отсутствие нужной черты. Уже при уровне выше 0 есть выдача Items/Armaplas Bracers (+1 брони). Выше 2 идут Axe Of Blind Fury, Entropic Locum или Scrolls Of Magnus в зависимости от ветки. У Владыка перемен это Range Hero и Entropic Locum (+1 пробития). Сверяйте реальные черты после перехода хода. Одинаковое содержимое инвентаря не гарантирует равные характеристики.
 
-**Lord of Change.** Элитная пассивная ScintillatingLegion имеет rank −1, rankMax 0 и область Tile радиуса 5. Черта даёт +0,17 защиты от стрельбы союзному носителю Тзинч. Щит ближнего боя выдаёт отдельное пассивное действие quantumShielding с перезарядкой 3, условием ScintillatingLegion и проверкой damagedThisTurn. Оно добавляет себе ScintillatingLegionShield с meleeDamageReduction add 0.50. У PinkHorror и космодесантник Хаоса мод Chaos Demons такое действие есть, у кровавый вестник его нет. Отсутствие duration в addTrait не доказывает постоянство эффекта. Сравните первый удар, следующий удар в тот же ход и следующий ход после выхода из ауры.
+**Лорд of Change.** Элитная пассивная Мерцающий легион имеет rank −1, rankMax 0 и область Tile радиуса 5. Черта даёт +0,17 защиты от стрельбы союзному носителю Тзинч. Щит ближнего боя выдаёт отдельное пассивное действие quantumShielding с перезарядкой 3, условием Мерцающий легион и проверкой damagedThisTurn. Оно добавляет себе Мерцающий легион: Щит с meleeDamageReduction add 0.50. У Розовый ужас и космодесантник Хаоса мод Chaos Demons такое действие есть, у кровавый вестник его нет. Отсутствие duration в addTrait не доказывает постоянство эффекта. Сравните первый удар, следующий удар в тот же ход и следующий ход после выхода из ауры.
 
 ### Почему растёт содержание
 
-DaemonicRivalry и DaemonHeroRivalry в корне каталога черт служат маркерами. Пассивное действие отряда добавляет себе скрытую черту из одноимённого подкаталога. Группы считаются отдельно. У великих демонов нужны маркер и GreaterDaemon, у герольдов — свой маркер без Undivided. Фильтр allied и радиус 100 требуют проверки союзника другого игрока.
+Соперничество Великих Демонов и Соперничество героев-демонов в корне каталога черт служат маркерами. Пассивное действие отряда добавляет себе скрытую черту из одноимённого подкаталога. Группы считаются отдельно. У великих демонов нужны маркер и Великий демон, у герольдов — свой маркер без Слуга Нерасколотого Хаоса. Фильтр allied и радиус 100 требуют проверки союзника другого игрока.
 
 | Счётчик | Носители | По каким ресурсам идёт надбавка |
 |---|---|---|
-| DaemonicRivalry | Bloodthirster, GreatUncleanOne, KeeperOfSecrets, Владыка перемен | E+O, E+F, E+I, только E соответственно |
-| DaemonHeroRivalry | Bloodmaster, SloppityBilepiper, InfernalEnrapturess, Changecaster | Подфайлы руда, пища, влияние, энергия с теми же парами ресурсов |
+| Соперничество Великих Демонов | Кровавый жаждущий, Великий нечистый, Хранитель тайн, Владыка перемен | E+O, E+F, E+I, только E соответственно |
+| Соперничество героев-демонов | Повелитель крови, Сопливый желчедуд, Адская пленительница, Вестник перемен | Подфайлы руда, пища, влияние, энергия с теми же парами ресурсов |
 
-**Расчёт для проверки.** У Владыка перемен на порогах count 1/2/3 радиуса 100 добавляется 24/30/30E. Дополнительные блоки с проверкой радиуса 0 на порогах 1/2/4 дают −24/−6/+30E. Если пороги накопительные и сам носитель учитывается в обоих радиусах, прогноз на одного носителя следующий. Для Bloodthirster и Bloodmaster каждая из двух надбавок вдвое меньше энергетической у Владыка перемен.
+**Расчёт для проверки.** У Владыка перемен на порогах count 1/2/3 радиуса 100 добавляется 24/30/30E. Дополнительные блоки с проверкой радиуса 0 на порогах 1/2/4 дают −24/−6/+30E. Если пороги накопительные и сам носитель учитывается в обоих радиусах, прогноз на одного носителя следующий. Для Кровавый жаждущий и Повелитель крови каждая из двух надбавок вдвое меньше энергетической у Владыка перемен.
 
-| Число в своей группе | Владыка перемен | Bloodthirster | Changecaster | Bloodmaster |
+| Число в своей группе | Владыка перемен | Кровавый жаждущий | Вестник перемен | Повелитель крови |
 |---|---|---|---|---|
 | 1 | 6E | 3E + 3O | 3E | 1,5E + 1,5O |
 | 2 | 30E | 15E + 15O | 27E | 13,5E + 13,5O |
 | 3 | 60E | 30E + 30O | 57E | 28,5E + 28,5O |
 | 4 | 90E | 45E + 45O | 87E | 43,5E + 43,5O |
 
-Ключевой риск — одинаковая абсолютная надбавка при разной базе. У великих демонов модель даёт ×5, ×10, ×15, у герольдов ×9, ×19, ×29. Пара Владыка перемен и Bloodthirster по этой модели требует уже 45E и 15O за ход, до Осквернение реального пространства. Уберите одного и проверьте пересчёт оставшегося. До такого опыта безопаснее планировать одного великого демона и одного герольда разных счётчиков.
+Ключевой риск — одинаковая абсолютная надбавка при разной базе. У великих демонов модель даёт ×5, ×10, ×15, у герольдов ×9, ×19, ×29. Пара Владыка перемен и Кровавый жаждущий по этой модели требует уже 45E и 15O за ход, до Осквернение реального пространства. Уберите одного и проверьте пересчёт оставшегося. До такого опыта безопаснее планировать одного великого демона и одного герольда разных счётчиков.
 
-У WarpRift 16 HP и EternityGate. У NoctilithCrown 24 HP, дальность 2, осквернённое здание и WarpRiftReady. призванный синий ужас из SplitHorrors имеет собственное действие SummonedBlueHorrorDuration. Проверяйте срок существования этой версии отдельно от нанятого синий ужас.
+У Варп-разлом 16 HP и Eternity Gate. У Ноктилитовая корона 24 HP, дальность две клетки, осквернённое здание и Warp Rift Ready. призванный синий ужас из Расщепление имеет собственное действие Призванный ужас. Проверяйте срок существования этой версии отдельно от нанятого синий ужас.
 
 ### Город и производство
 
-**Старт** — 1 × культист Хаоса, 1 × космодесантник Хаоса, 1 × Belakor. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
+**Старт** — 1 × культист Хаоса, 1 × космодесантник Хаоса, 1 × Бе'лакор. Ресурсы — 25E 25F 50O 25I. Базовые бонусы штаба — 6E 6F 6O 6I 6 исслед. 17 лояльн. 6 лимита.
 
 | Здание | T | Цена | Содержание | Работники / слоты | Базовый выход |
 |---|---|---|---|---|---|
@@ -2415,26 +2415,26 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 | энергия | 0 | P24 30O | 1O | 1 / 1 | 6E |
 | исследование | 0 | P24 30O | 1E | 1 / 1 | 6 исслед. |
 | влияние | 0 | P24 30O | 1E | 1 / 1 | 6I |
-| Housing | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
-| Cult | 0 | P36 50O | 2E | 1 / 1 | P6 2 лояльн. 2 лимита |
-| Heroes | 1 | P36 50O | 2E | 1 / 1 | P6 2I 2 лояльн. |
-| Vehicles | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
+| Загоны для пленных | 0 | P30 40O | 2E | 0 / 1 | 6 лимита |
+| Культ Хаоса | 0 | P36 50O | 2E | 1 / 1 | P6 2 лояльн. 2 лимита |
+| Покои Владыки | 1 | P36 50O | 2E | 1 / 1 | P6 2I 2 лояльн. |
+| Адский конструктор | 1 | P36 50O | 2E | 1 / 1 | P6 2O 2I |
 | Кхорн | 2 | P36 50O | 2E | 1 / 1 | P8 3O 1I |
 | Слаанеш | 2 | P36 50O | 2E | 1 / 1 | P6 3I 1 лояльн. |
 | Нургл | 2 | P36 50O | 2E | 1 / 1 | P6 3F 1I |
 | Тзинч | 2 | P36 50O | 2E | 1 / 1 | P6 3E 1 исслед. |
 | лояльность | 3 | P48 90O | 4E | 1 / 2 | P6 10 лояльн. |
 | строительство | 4 | P48 80O | 3E | 1 / 1 | P6 4O 2I |
-| AdvancedVehicles | 7 | P48 80O | 4E | 2 / 2 | P12 4O 2I 2 исслед. |
+| Адская Кузница | 7 | P48 80O | 4E | 2 / 2 | P12 4O 2I 2 исслед. |
 
 ### Два варианта развития
 
 | Порог | Очереди и такты | Стройка · работники/слоты | Войска / за ход | Остаток за ход | Такты группы |
 |---|---|---|---|---|---|
-| уровень 2 | Cult → космодесантник Хаоса (6)<br>Кхорн → кровавый вестник (5), FleshHound (4) | P72 100O · 2/2 | P102 35E 20F 55O / 1.75E 2F 1.75O | -6.75E +1F +11.25O +9I | 9 |
-| уровень 4 | Тзинч → PinkHorror (6), PinkHorror (6)<br>Vehicles → черепная пушка Тзинча (7) | P72 100O · 2/2 | P114 100E 40O / 5E 2O | -7E +3F +10O +10I | 12 |
+| уровень 2 | Культ Хаоса → космодесантник Хаоса (6)<br>Кхорн → кровавый вестник (5), Гончие плоти (4) | P72 100O · 2/2 | P102 35E 20F 55O / 1.75E 2F 1.75O | -6.75E +1F +11.25O +9I | 9 |
+| уровень 4 | Тзинч → Розовый ужас (6), Розовый ужас (6)<br>Адский конструктор → черепная пушка Тзинча (7) | P72 100O · 2/2 | P114 100E 40O / 5E 2O | -7E +3F +10O +10I | 12 |
 
-**Порядок вложений.** При близком фронте готовьте Кхорн и резерв энергии, при дальнем — Тзинч и энергия до второго PinkHorror. С одной энергия в обеих сметах остаётся дефицит. Две энергия стоят ещё 60O и P48, после них второй состав даёт +5E и +8O. Если запаса на стройку нет, один обмен 25F в 20E покроет только два полных хода дефицита 7E.
+**Порядок вложений.** При близком фронте готовьте Кхорн и резерв энергии, при дальнем — Тзинч и энергия до второго Розовый ужас. С одной энергия в обеих сметах остаётся дефицит. Две энергия стоят ещё 60O и P48, после них второй состав даёт +5E и +8O. Если запаса на стройку нет, один обмен 25F в 20E покроет только два полных хода дефицита 7E.
 
 #### Выбор цели
 
@@ -2443,11 +2443,11 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 | космодесантник Хаоса · 2 | 9,2 | 5,8 | 4,2 | 2,5 | 5,8 | 2,5 | 2,6 | 4,9 |
 | кровавый вестник · Б | 10,7 | 7,1 | 5,3 | 3,6 | 7,1 | 3,6 | 3,7 | 6,2 |
 | демонесса · Б | 10,7 | 7,1 | 5,3 | 3,6 | 7,1 | 3,6 | 3,7 | 6,2 |
-| Plaguebearer · Б | 6,0 | 4,0 | 3,0 | 2,0 | 4,0 | 2,0 | 2,1 | 3,5 |
-| PinkHorror · 2 | 8,0 | 12,0 | 10,2 | 7,9 | 12,5 | 7,9 | 8,3 | 11,9 |
-| SkullcannonSlaanesh · 2 | 8,0 | 6,7 | 5,3 | 4,0 | 6,7 | 4,0 | 4,2 | 5,3 |
+| Чумоноситель · Б | 6,0 | 4,0 | 3,0 | 2,0 | 4,0 | 2,0 | 2,1 | 3,5 |
+| Розовый ужас · 2 | 8,0 | 12,0 | 10,2 | 7,9 | 12,5 | 7,9 | 8,3 | 11,9 |
+| Черепная пушка Слаанеш · 2 | 8,0 | 6,7 | 5,3 | 4,0 | 6,7 | 4,0 | 4,2 | 5,3 |
 
-**Конкуренция и баланс.** До черт у кровавый вестник и демонесса одинаковый индекс. При ×1,25 атак у первого выходит 6,7 по П8, броня падает до 3. У второй движение растёт на 1, от исходных 16 HP остаётся 12. У Plaguebearer от 28 HP получается 35 ценой единицы движения. Выбирайте по контакту и времени удержания. У PinkHorror сильный залп с дистанции 2. Считайте действия после SplitHorrors и полученный в ближнем бою урон отдельно. На уровень 7 повторите сравнение с великим демоном одной школы до покупки второго.
+**Конкуренция и баланс.** До черт у кровавый вестник и демонесса одинаковый индекс. При ×1,25 атак у первого выходит 6,7 по П8, броня падает до 3. У второй движение растёт на 1, от исходных 16 HP остаётся 12. У Чумоноситель от 28 HP получается 35 ценой единицы движения. Выбирайте по контакту и времени удержания. У Розовый ужас сильный залп с дистанции 2. Считайте действия после Расщепление и полученный в ближнем бою урон отдельно. На уровень 7 повторите сравнение с великим демоном одной школы до покупки второго.
 
 [Расчёт и ограничения](#семь-контрольных-целей) · [Карта решений](#1-карта-решений)
 
@@ -2458,54 +2458,54 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 
 | Уровень | Название в игре | Код отряда | Здание → исследование | Цена / содержание | Такты · расходы за пять ходов |
 |---|---|---|---|---|---|
-| 0 | Культисты Хаоса | `культист Хаоса` | Cult, лояльность (уровень 3) | P24 10E 10F / 1F | 4/4 · 10E 15F |
-| 0 | Космодесантники Хаоса | `космодесантник Хаоса` | Cult | P36 20F 20O / 2F | 6 · 30F 20O |
-| 1 | Бе'лакор | `Belakor` | Heroes | P60 / 4E | 10 · 20E |
-| 1 | Лорд Хаоса | `ChaosLord` | Heroes | P42 30F 30O 120I / 1.5F 1.5O | 7 · 37.5F 37.5O 120I |
-| 1 | Носорог Хаоса | `ChaosRhino` | Vehicles | P30 40O / 2O | 5 · 50O |
+| 0 | Культисты Хаоса | `культист Хаоса` | Культ Хаоса, лояльность (уровень 3) | P24 10E 10F / 1F | 4/4 · 10E 15F |
+| 0 | Космодесантники Хаоса | `космодесантник Хаоса` | Культ Хаоса | P36 20F 20O / 2F | 6 · 30F 20O |
+| 1 | Бе'лакор | `Бе'лакор` | Покои Владыки | P60 / 4E | 10 · 20E |
+| 1 | Лорд Хаоса | `Лорд Хаоса` | Покои Владыки | P42 30F 30O 120I / 1.5F 1.5O | 7 · 37.5F 37.5O 120I |
+| 1 | Носорог Хаоса | `Носорог Хаоса` | Адский конструктор | P30 40O / 2O | 5 · 50O |
 | 2 | Кровавый вестник | `кровавый вестник` | Кхорн | P36 20E 20O / 1E 1O | 5 · 25E 25O |
 | 2 | Синий ужас | `синий ужас` | Тзинч | P24 20E / 1E | 4 · 25E |
 | 2 | Демонесса | `демонесса` | Слаанеш | P36 20E 20I / 1E 1I | 6 · 25E 25I |
-| 2 | Темные последователи | `DarkDisciple` | Cult → DarkDisciple | P36 20E 20F / 0.75E 0.75F | 6 · 23.75E 23.75F |
-| 2 | Возвышенный чумной зомби | `ExaltedPoxwalker` | Нургл → ExaltedPoxwalker | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
-| 2 | Гончие плоти | `FleshHound` | Кхорн | P30 15E 15O / 0.75E 0.75O | 4 · 18.75E 18.75O |
-| 2 | Розовый ужас | `PinkHorror` | Тзинч | P36 40E / 2E | 6 · 50E |
-| 2 | Чумоноситель | `Plaguebearer` | Нургл | P36 20E 20F / 1E 1F | 6 · 25E 25F |
-| 2 | Варп-кузнец | `Warpsmith` | Heroes → Warpsmith | P42 30E 30O 120I / 1.5E 1.5O | 7 · 37.5E 37.5O 120I |
-| 3 | Повелитель крови | `Bloodmaster` | Кхорн → Heralds | P42 30E 30O 120I / 1.5E 1.5O | 6 · 37.5E 37.5O 120I |
-| 3 | Вестник перемен | `Changecaster` | Тзинч → Heralds | P42 60E 120I / 3E | 7 · 75E 120I |
-| 3 | Разорители | `разоритель` | Cult → разоритель | P42 30F 30O / 3F | 7 · 45F 30O |
-| 3 | Адская пленительница | `InfernalEnrapturess` | Слаанеш → Heralds | P42 30E 150I / 1.5E 1.5I | 7 · 37.5E 157.5I |
-| 3 | Магистр Одержимости | `MasterOfPossession` | Heroes → MasterOfPossession | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
-| 3 | Искатель | `Seeker` | Слаанеш → Seeker | P42 30E 30I / 1.5E 1.5I | 7 · 37.5E 37.5I |
-| 3 | Сопливый желчедуд | `SloppityBilepiper` | Нургл → Heralds | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
-| 4 | Кровавый крушитель | `Bloodcrusher` | Кхорн → Bloodcrusher | P42 30E 30O / 1.5E 1.5O | 6 · 37.5E 37.5O |
-| 4 | Черепная пушка Кхорна | `SkullcannonKhorne` | Vehicles → Skullcannon + Кхорн | P42 60O / 3O | 7 · 75O |
-| 4 | Черепная пушка Нургла | `SkullcannonNurgle` | Vehicles → Skullcannon + Нургл | P42 20F 40O / 1F 2O | 7 · 25F 50O |
-| 4 | Черепная пушка Слаанеш | `SkullcannonSlaanesh` | Vehicles → Skullcannon + Слаанеш | P42 40O 20I / 2O 1I | 7 · 50O 25I |
-| 4 | Черепная пушка Тзинча | `черепная пушка Тзинча` | Vehicles → Skullcannon + Тзинч | P42 20E 40O / 1E 2O | 7 · 25E 50O |
-| 5 | Пламетчик | `Flamer` | Тзинч → Flamer | P48 80E / 4E | 8 · 100E |
-| 5 | Бойцовый дьявол | `Maulerfiend` | Vehicles → Maulerfiend | P48 80O / 4O | 8 · 100O |
-| 5 | Чумной трутень | `PlagueDrone` | Нургл → PlagueDrone | P48 40E 40F / 2E 2F | 8 · 50E 50F |
-| 5 | Крикун | `Screamer` | Тзинч → Screamer | P48 80E / 4E | 8 · 100E |
-| 5 | Боевой пес-сталкер | `WarDogStalker` | Vehicles → WarDogStalker | P48 80O / 4O | 8 · 100O |
-| 6 | Зверь Нургла | `BeastOfNurgle` | Нургл → BeastOfNurgle | P48 40E 40F / 2E 2F | 8 · 50E 50F |
-| 6 | Горящая колесница | `BurningChariot` | Тзинч → BurningChariot | P54 100E / 5E | 9 · 125E |
-| 6 | Отродья Тзинча | `Mutant` | Тзинч → Mutant | P54 60E 40F / 3E 2F | 9 · 75E 50F |
-| 6 | Отродья Кхорна | `SpawnOfKhorne` | Кхорн → Mutant | P54 60E 40O / 3E 2O | 7 · 75E 50O |
-| 6 | Отродья Нургла | `SpawnOfNurgle` | Нургл → Mutant | P54 60E 40F / 3E 2F | 9 · 75E 50F |
-| 6 | Отродья Слаанеш | `SpawnOfSlaanesh` | Слаанеш → Mutant | P54 60E 40I / 3E 2I | 9 · 75E 50I |
-| 7 | Кровавый жаждущий | `Bloodthirster` | Кхорн → Bloodthirster | P54 60E 60O 240I / 3E 3O | 7 · 75E 75O 240I |
-| 7 | Великий нечистый | `GreatUncleanOne` | Нургл → GreatUncleanOne | P54 60E 60F 240I / 3E 3F | 9 · 75E 75F 240I |
-| 7 | Хель-драконы | `Heldrake` | AdvancedVehicles | P54 60E 60O / 3E 3O | 5 · 75E 75O |
-| 7 | Хранитель тайн | `KeeperOfSecrets` | Слаанеш → KeeperOfSecrets | P54 60E 300I / 3E 3I | 9 · 75E 315I |
+| 2 | Темные последователи | `Темные последователи` | Культ Хаоса → Темные последователи | P36 20E 20F / 0.75E 0.75F | 6 · 23.75E 23.75F |
+| 2 | Возвышенный чумной зомби | `Возвышенный чумной зомби` | Нургл → Возвышенный чумной зомби | P30 15E 15F / 0.75E 0.75F | 5 · 18.75E 18.75F |
+| 2 | Гончие плоти | `Гончие плоти` | Кхорн | P30 15E 15O / 0.75E 0.75O | 4 · 18.75E 18.75O |
+| 2 | Розовый ужас | `Розовый ужас` | Тзинч | P36 40E / 2E | 6 · 50E |
+| 2 | Чумоноситель | `Чумоноситель` | Нургл | P36 20E 20F / 1E 1F | 6 · 25E 25F |
+| 2 | Варп-кузнец | `Варп-кузнец` | Покои Владыки → Варп-кузнец | P42 30E 30O 120I / 1.5E 1.5O | 7 · 37.5E 37.5O 120I |
+| 3 | Повелитель крови | `Повелитель крови` | Кхорн → Вестники | P42 30E 30O 120I / 1.5E 1.5O | 6 · 37.5E 37.5O 120I |
+| 3 | Вестник перемен | `Вестник перемен` | Тзинч → Вестники | P42 60E 120I / 3E | 7 · 75E 120I |
+| 3 | Разорители | `разоритель` | Культ Хаоса → разоритель | P42 30F 30O / 3F | 7 · 45F 30O |
+| 3 | Адская пленительница | `Адская пленительница` | Слаанеш → Вестники | P42 30E 150I / 1.5E 1.5I | 7 · 37.5E 157.5I |
+| 3 | Магистр Одержимости | `Магистр Одержимости` | Покои Владыки → Магистр Одержимости | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
+| 3 | Искатель | `Искатель` | Слаанеш → Искатель | P42 30E 30I / 1.5E 1.5I | 7 · 37.5E 37.5I |
+| 3 | Сопливый желчедуд | `Сопливый желчедуд` | Нургл → Вестники | P42 30E 30F 120I / 1.5E 1.5F | 7 · 37.5E 37.5F 120I |
+| 4 | Кровавый крушитель | `Кровавый крушитель` | Кхорн → Кровавый крушитель | P42 30E 30O / 1.5E 1.5O | 6 · 37.5E 37.5O |
+| 4 | Черепная пушка Кхорна | `Черепная пушка Кхорна` | Адский конструктор → Черепная пушка + Кхорн | P42 60O / 3O | 7 · 75O |
+| 4 | Черепная пушка Нургла | `Черепная пушка Нургла` | Адский конструктор → Черепная пушка + Нургл | P42 20F 40O / 1F 2O | 7 · 25F 50O |
+| 4 | Черепная пушка Слаанеш | `Черепная пушка Слаанеш` | Адский конструктор → Черепная пушка + Слаанеш | P42 40O 20I / 2O 1I | 7 · 50O 25I |
+| 4 | Черепная пушка Тзинча | `черепная пушка Тзинча` | Адский конструктор → Черепная пушка + Тзинч | P42 20E 40O / 1E 2O | 7 · 25E 50O |
+| 5 | Пламетчик | `Пламетчик` | Тзинч → Пламетчик | P48 80E / 4E | 8 · 100E |
+| 5 | Бойцовый дьявол | `Бойцовый дьявол` | Адский конструктор → Бойцовый дьявол | P48 80O / 4O | 8 · 100O |
+| 5 | Чумной трутень | `Чумной трутень` | Нургл → Чумной трутень | P48 40E 40F / 2E 2F | 8 · 50E 50F |
+| 5 | Крикун | `Крикун` | Тзинч → Крикун | P48 80E / 4E | 8 · 100E |
+| 5 | Боевой пес-сталкер | `Боевой пес-сталкер` | Адский конструктор → Боевой пес-сталкер | P48 80O / 4O | 8 · 100O |
+| 6 | Зверь Нургла | `Зверь Нургла` | Нургл → Зверь Нургла | P48 40E 40F / 2E 2F | 8 · 50E 50F |
+| 6 | Горящая колесница | `Горящая колесница` | Тзинч → Горящая колесница | P54 100E / 5E | 9 · 125E |
+| 6 | Отродья Тзинча | `Отродья Тзинча` | Тзинч → Отродья Тзинча | P54 60E 40F / 3E 2F | 9 · 75E 50F |
+| 6 | Отродья Кхорна | `Отродья Кхорна` | Кхорн → Отродья Тзинча | P54 60E 40O / 3E 2O | 7 · 75E 50O |
+| 6 | Отродья Нургла | `Отродья Нургла` | Нургл → Отродья Тзинча | P54 60E 40F / 3E 2F | 9 · 75E 50F |
+| 6 | Отродья Слаанеш | `Отродья Слаанеш` | Слаанеш → Отродья Тзинча | P54 60E 40I / 3E 2I | 9 · 75E 50I |
+| 7 | Кровавый жаждущий | `Кровавый жаждущий` | Кхорн → Кровавый жаждущий | P54 60E 60O 240I / 3E 3O | 7 · 75E 75O 240I |
+| 7 | Великий нечистый | `Великий нечистый` | Нургл → Великий нечистый | P54 60E 60F 240I / 3E 3F | 9 · 75E 75F 240I |
+| 7 | Хель-драконы | `Хель-драконы` | Адская Кузница | P54 60E 60O / 3E 3O | 5 · 75E 75O |
+| 7 | Хранитель тайн | `Хранитель тайн` | Слаанеш → Хранитель тайн | P54 60E 300I / 3E 3I | 9 · 75E 315I |
 | 7 | Владыка перемен | `Владыка перемен` | Тзинч → Владыка перемен | P54 120E 240I / 6E | 9 · 150E 240I |
-| 8 | Ленд-рейдер Хаоса | `«Лэндрейдер»` | AdvancedVehicles → «Лэндрейдер» | P60 160O / 8O | 5 · 200O |
-| 8 | Молотитель душ Кхорна | `SoulGrinderKhorne` | AdvancedVehicles → SoulGrinder + Кхорн | P54 120O / 8O | 5 · 160O |
-| 8 | Молотитель душ Нургла | `SoulGrinderNurgle` | AdvancedVehicles → SoulGrinder + Нургл | P54 40F 80O / 2F 6O | 5 · 50F 110O |
-| 8 | Молотитель душ Слаанеш | `SoulGrinderSlaanesh` | AdvancedVehicles → SoulGrinder + Слаанеш | P54 80O 40I / 6O 2I | 5 · 110O 50I |
-| 8 | Молотитель душ Тзинча | `SoulGrinderTzeentch` | AdvancedVehicles → SoulGrinder + Тзинч | P54 40E 80O / 2E 6O | 5 · 50E 110O |
-| 10 | Владыка Черепов | `LordOfSkulls` | AdvancedVehicles → LordOfSkulls | P66 120E 120O / 6E 6O | 6 · 150E 150O |
+| 8 | Ленд-рейдер Хаоса | `«Лэндрейдер»` | Адская Кузница → «Лэндрейдер» | P60 160O / 8O | 5 · 200O |
+| 8 | Молотитель душ Кхорна | `Молотитель душ Кхорна` | Адская Кузница → Молотитель душ + Кхорн | P54 120O / 8O | 5 · 160O |
+| 8 | Молотитель душ Нургла | `Молотитель душ Нургла` | Адская Кузница → Молотитель душ + Нургл | P54 40F 80O / 2F 6O | 5 · 50F 110O |
+| 8 | Молотитель душ Слаанеш | `Молотитель душ Слаанеш` | Адская Кузница → Молотитель душ + Слаанеш | P54 80O 40I / 6O 2I | 5 · 110O 50I |
+| 8 | Молотитель душ Тзинча | `Молотитель душ Тзинча` | Адская Кузница → Молотитель душ + Тзинч | P54 40E 80O / 2E 6O | 5 · 50E 110O |
+| 10 | Владыка Черепов | `Владыка Черепов` | Адская Кузница → Владыка Черепов | P66 120E 120O / 6E 6O | 6 · 150E 150O |
 
 </details>
 
@@ -2514,54 +2514,54 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 
 | Юнит | Число × HP · броня · мораль · ход | Точность Б/Д · атаки Б · сила | Оружие · дальность (атаки × урон / пробитие) | Действия · T / перезарядка |
 |---|---|---|---|---|
-| культист Хаоса | 10×2 · 2 · 4 · 3 | 8/4 · 1 · 1 | Autopistol·1 (1×1/0), CloseCombatWeapon | foundCity, ClearTile/1, CultistSacrificeUndivided, CultistSacrificeKhorne, CultistSacrificeNurgle, CultistSacrificeTzeentch, CultistSacrificeSlaanesh, constructNoctilithCrown·уровень 4/10 |
-| космодесантник Хаоса | 5×3 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Boltgun·2 (2×1.5/1) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10 |
-| Belakor | 1×24 · 6 · 12 · 3 | 10/8 · 2 · 3 | BladeOfShadows | auraOfFear, jumpPack/3, AntiFlyer/1, HammerOfWrathUndivided·уровень 8/3, BetrayingShades/3, DaemonicReinforcements/5–3, ShadowPact/3, ShadowLegion/10 |
-| ChaosLord | 1×18 · 8 · 12 · 3 | 12/10 · 3 · 2 | ThunderHammer, PlasmaPistol·1 (1×4/6) | ThunderHammer/3, WorthyOffering, DarkGlory, DreadMarshal/10, FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10 |
-| ChaosRhino | 1×20 · 6 · 10 · 4 | 6/8 · 0 · – | CombiBolter·2 (1×1.5/1), HavocLauncher·3 (2×1.5/1) | SelfRepair/1, createSmokeScreen·уровень 9/10 |
-| кровавый вестник | 8×2 · 6 · 8 · 3 | 8/8 · 1 · 2 | Hellblade | HammerOfWrathKhorne·уровень 8/3 |
-| синий ужас | 8×2 · 1 · 6 · 3 | 6/8 · 1.5 · 0.7 | CloseCombatWeapon | flameBreath/3, BrimstoneHorrorsOnDeath |
-| демонесса | 8×2 · 4 · 8 · 3 | 8/8 · 2 · 1 | AlluringBlade | — |
-| DarkDisciple | 7×2 · 4 · 6 · 3 | 6/6 · 1 · 1 | CloseCombatWeapon | DeferredAbsolution, DarkSorcery/2, Martyrdom/1 |
-| ExaltedPoxwalker | 7×3.5 · 0 · 6 · 4 | 6/4 · 1.5 · 2 | CloseCombatWeapon | SkullsquirmBlight |
-| FleshHound | 6×2.66667 · 4 · 4 · 5 | 6/6 · 2 · 1.25 | CloseCombatWeapon | HammerOfWrathKhorne·уровень 8/3 |
-| PinkHorror | 4×2 · 3 · 8 · 3 | 6/8 · 1.5 · 0.666667 | CloseCombatWeapon, CoruscatingPinkFlames·2 (1.5×3.4/5) | SplitHorrors |
-| Plaguebearer | 8×3.5 · 1 · 8 · 3 | 6/8 · 1 · 1.5 | Plaguesword | SkullsquirmBlight |
-| Warpsmith | 1×18 · 10 · 12 · 3 | 8/12 · 4 · 1.5 | PowerAxe, BoltPistol·1 (1×1.5/1) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10, MasterOfMechanisms/3, ShatterDefences/3–1, Mechatendrils/2, InfernalIndustry |
-| Bloodmaster | 1×18 · 7 · 8 · 3 | 10/8 · 5 · 1.6 | BladeOfBlood | auraOfFear, HammerOfWrathKhorne·уровень 8/3, BloodDuel/5–3, AltarOfSlaughter/5–3, SkullsBegetBlood, TheBloodMustFlow/3 |
-| Changecaster | 1×16 · 5 · 8 · 3 | 8/8 · 3 · 1.5 | CloseCombatWeapon, ArcaneFireball·2 (4×3/1) | auraOfFear, moltenBeam/3, WeaponCurse/3, SummonPinkHorrors/5–3, InfernalGateway/5 |
-| разоритель | 3×4 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Autocannon·3 (2×4/2) | FragGrenade·уровень 2/10, KrakGrenade·уровень 2/10 |
-| InfernalEnrapturess | 1×12 · 5 · 8 · 3 | 8/8 · 3 · 1.5 | ScreamingMelody·2 (4×2/2) | auraOfFear, SpellShreddingSymphony, MaestrosOfDiscordance, PainChorus/4–2, CentreOfAttention/5–3, DiscordantResilience |
-| MasterOfPossession | 1×18 · 8 · 12 · 3 | 10/8 · 2 · 1.5 | MasterOfPossessionForceStave | auraOfFear, Sacrifice/1, WreathedInShades/5–3, Possession/5–1, Incursion/5, BindHorror/10 |
-| Seeker | 5×6.66667 · 5 · 8 · 4 | 8/8 · 2 · 1 | AlluringBlade, LashingTounge | — |
-| SloppityBilepiper | 1×16 · 3 · 8 · 3 | 8/8 · 1 · 1.5 | Marotter, VileLaugh·1 (1×1/0) | auraOfFear, RancidVisitations/5–3, RustFever/4–2, FleshyAbundanceHerald/3, GiftOfDisease |
-| Bloodcrusher | 3×10 · 8 · 8 · 3 | 8/8 · 2 · 2 | Hellblade, BladedHorn | HammerOfWrathKhorne·уровень 8/3 |
-| SkullcannonKhorne | 1×24 · 6 · 8 · 3 | 8/6 · 1 · 4 | BitingMaw, Skullcannon·4 (1.6×8/4) | HammerOfWrathKhorne·уровень 8/3, CursedRelicShotKhorne/1, CursedRelicShotTzeentch/1, CursedRelicShotSlaanesh/1, CursedRelicShotNurgle/1 |
-| SkullcannonNurgle | 1×24 · 5 · 8 · 3 | 8/8 · 1 · 3 | BitingMaw, Plaguebombardment·4 (2×2/4) | HammerOfWrathNurgle·уровень 8/3, CursedRelicShotKhorne/1, CursedRelicShotTzeentch/1, CursedRelicShotSlaanesh/1, CursedRelicShotNurgle/1 |
-| SkullcannonSlaanesh | 1×24 · 6 · 8 · 3 | 8/8 · 1 · 3 | BitingMaw, Warpbarrage·2 (6×2/4) | HammerOfWrathSlaanesh·уровень 8/3, CursedRelicShotKhorne/1, CursedRelicShotTzeentch/1, CursedRelicShotSlaanesh/1, CursedRelicShotNurgle/1 |
-| черепная пушка Тзинча | 1×24 · 6 · 8 · 3 | 6/8 · 1 · 3 | BitingMaw, молниевое орудие·3 (2×8/4) | HammerOfWrathTzeentch·уровень 8/3, CursedRelicShotKhorne/1, CursedRelicShotTzeentch/1, CursedRelicShotSlaanesh/1, CursedRelicShotNurgle/1 |
-| Flamer | 3×3 · 6 · 8 · 3 | 8/8 · 1 · 1.5 | FlickeringFlames·1 (2×2/2) | — |
-| Maulerfiend | 1×36 · 5 · 10 · 4 | 10/6 · 1 · 3 | 2×PowerFist | auraOfFear, HammerOfWrathUndivided·уровень 8/3, HammerOfWrathKhorne·уровень 8/3, HammerOfWrathTzeentch·уровень 8/3, HammerOfWrathSlaanesh·уровень 8/3, HammerOfWrathNurgle·уровень 8/3, LasherTendrils |
-| PlagueDrone | 3×12 · 2 · 8 · 3 | 8/8 · 1 · 1.5 | Plaguesword, CloseCombatWeapon, DeathsHead·1 (0×2/1) | — |
-| Screamer | 5×2 · 6 · 8 · 4 | 8/8 · 1 · 1.5 | ScreamerBite | — |
-| WarDogStalker | 1×48 · 8 · 10 · 3 | 8/8 · 1 · 4 | DaemonbreathSpear·2 (1×6/8), ReaperChaintalon, HeavyStubber·2 (3×1.5/0) | auraOfFear, HammerOfWrathUndivided·уровень 8/3, HammerOfWrathKhorne·уровень 8/3, HammerOfWrathTzeentch·уровень 8/3, HammerOfWrathSlaanesh·уровень 8/3, HammerOfWrathNurgle·уровень 8/3 |
-| BeastOfNurgle | 1×36 · 2 · 8 · 3 | 8/6 · 2 · 6 | CloseCombatWeapon, VileVomit·1 (1×2/1) | auraOfFear |
-| BurningChariot | 2×14 · 8 · 8 · 4 | 8/8 · 1 · 1.5 | 2×ScreamerBite, FireOfTzeentchBlue·2 (1×8/8) | AntiFlyer/1, cycleWeapon |
-| Mutant | 4×9 · 7 · 6 · 3 | 6/8 · 0 · – | CloseCombatWeapon | flameBreath/3, DeathWail/5 |
-| SpawnOfKhorne | 4×9 · 8 · 6 · 3 | 6/6 · 0 · – | CloseCombatWeapon | DeathWail/5, HammerOfWrathKhorne/3 |
-| SpawnOfNurgle | 4×9 · 7 · 6 · 3 | 6/6 · 0 · – | SpawnPoisonedCloseCombatWeapon | DeathWail/5, SpawnSelfHeal/3 |
-| SpawnOfSlaanesh | 4×9 · 7 · 6 · 3 | 6/6 · 0 · – | CloseCombatWeapon | DeathWail/5 |
-| Bloodthirster | 1×30 · 7 · 12 · 3 | 12/10 · 2 · 1.8 | 2×AxeOfKhorne, HellfireBreath·1 (1×2/2) | auraOfFear, jumpPack/3, AntiFlyer/1, AxeThrow/3, RageUnchained/5, GloryOfBattle, BloodTide, BloodLegion, hammerOfWrath/3 |
-| GreatUncleanOne | 1×59 · 2 · 12 · 3 | 10/6 · 3 · 4 | Bilesword, PutridVomit·1 (1×2/1) | auraOfFear, NurglesRot, ShrivellingPox/3, FleshyAbundance/3, CreepingBlight, PlagueLegion |
-| Heldrake | 1×36 · 8 · 10 · 6 | 6/6 · 0 · – | Baleflamer·1 (3×3/4), MeteoricDescent | auraOfFear, jink/3, HammerOfWrathUndivided·уровень 8/3, HammerOfWrathKhorne·уровень 8/3, HammerOfWrathTzeentch·уровень 8/3, HammerOfWrathSlaanesh·уровень 8/3, HammerOfWrathNurgle·уровень 8/3 |
-| KeeperOfSecrets | 1×40 · 3 · 12 · 4 | 12/12 · 2 · 1.5 | WitstealerSword, SnappingClaws | auraOfFear, DelightfulAgonies, CacophonicVoice/3, SoulGlutton, Phantasmagoria/3, LegionOfExcess |
-| Владыка перемен | 1×20 · 3 · 12 · 4 | 8/12 · 3 · 3 | StaffOfTzeentch | auraOfFear, ArchitectOfDeception, jumpPack/3, AntiFlyer/1, moltenBeam/3, psychicMaelstrom/3, BoonOfChange/4–2, TreasonOfTzeentch/3–1, WarpDetonation/18–10, ScintillatingLegion |
-| «Лэндрейдер» | 1×64 · 10 · 12 · 4 | 6/8 · 0 · – | 2×TwinLinkedLascannon·3 (1×8/6), TwinLinkedHeavyBolter·2 (3×2/2) | SmokeLauncherUndivided·уровень 9/10, SmokeLauncherKhorne·уровень 9/10, SmokeLauncherNurgle·уровень 9/10, SmokeLauncherSlaanesh·уровень 9/10, SmokeLauncherTzeentch·уровень 9/10, powerOfTheMachineSpirit/5 |
-| SoulGrinderKhorne | 1×53 · 7 · 10 · 3 | 6/6 · 1 · 4 | 2×IronClaw, Warpsword, HadesAutocannon·2 (4×6/2) | auraOfFear, HammerOfWrathKhorne·уровень 8/3 |
-| SoulGrinderNurgle | 1×53 · 6 · 10 · 3 | 6/6 · 1 · 4 | 2×IronClaw, PhlegmBombardment·3 (1×4/6) | auraOfFear, HammerOfWrathNurgle·уровень 8/3 |
-| SoulGrinderSlaanesh | 1×53 · 7 · 10 · 3 | 6/6 · 1 · 4 | 2×IronClaw, SoulGrinderBoltgun·2 (2×1.5/1), Autocannon·3 (2×4/2), SoulGrinderStormBolter·2 (2×1.5/1), Lascannon·3 (1×8/6) | auraOfFear, HammerOfWrathSlaanesh·уровень 8/3 |
-| SoulGrinderTzeentch | 1×53 · 7 · 10 · 3 | 6/6 · 1 · 4 | 2×IronClaw, Warpgaze·3 (1×12/8), Warpfire·1 (1×2/2), Warpfire·1 (1×2/2) | auraOfFear, HammerOfWrathTzeentch·уровень 8/3 |
-| LordOfSkulls | 1×120 · 9 · 10 · 3 | 8/6 · 2 · 4 | GreaterCleaverOfKhorne, GorestormCannon·1 (1×2/8), HadesGatlingCannon·2 (12×2/4) | auraOfFear, hammerOfWrath/3, stomp/1, warpIn, warpOut |
+| культист Хаоса | 10×2 · 2 · 4 · 3 | 8/4 · 1 · 1 | Autopistol·1 (1×1/0), Close Combat Weapon | foundCity, Clear Tile/1, Жертвование культистов, Жертвование культистов, Жертвование культистов, Жертвование культистов, Жертвование культистов, constructNoctilithCrown·уровень 4/10 |
+| космодесантник Хаоса | 5×3 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Boltgun·2 (2×1.5/1) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10 |
+| Бе'лакор | 1×24 · 6 · 12 · 3 | 10/8 · 2 · 3 | Клинок теней | auraOfFear, jumpPack/3, Воздушный бой/1, Hammer Of Wrath Undivided·уровень 8/3, Предательские тени/3, Демоническое подкрепление/5–3, Теневая сделка/3, Теневой легион/10 |
+| Лорд Хаоса | 1×18 · 8 · 12 · 3 | 12/10 · 3 · 2 | Thunder Hammer, Plasma Pistol·1 (1×4/6) | Thunder Hammer/3, Достойное подношение, Прорыв строя, Грозный маршал/10, Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10 |
+| Носорог Хаоса | 1×20 · 6 · 10 · 4 | 6/8 · 0 · – | Combi Bolter·2 (1×1.5/1), Havoc Launcher·3 (2×1.5/1) | Self Repair/1, createSmokeScreen·уровень 9/10 |
+| кровавый вестник | 8×2 · 6 · 8 · 3 | 8/8 · 1 · 2 | Адский клинок | Hammer Of Wrath Khorne·уровень 8/3 |
+| синий ужас | 8×2 · 1 · 6 · 3 | 6/8 · 1.5 · 0.7 | Close Combat Weapon | flameBreath/3, Серное расщепление |
+| демонесса | 8×2 · 4 · 8 · 3 | 8/8 · 2 · 1 | Очаровательный клинок | — |
+| Темные последователи | 7×2 · 4 · 6 · 3 | 6/6 · 1 · 1 | Close Combat Weapon | Deferred Absolution, Тёмное колдовство/2, Мученичество/1 |
+| Возвышенный чумной зомби | 7×3.5 · 0 · 6 · 4 | 6/4 · 1.5 · 2 | Close Combat Weapon | Черепная скверна |
+| Гончие плоти | 6×2.66667 · 4 · 4 · 5 | 6/6 · 2 · 1.25 | Close Combat Weapon | Hammer Of Wrath Khorne·уровень 8/3 |
+| Розовый ужас | 4×2 · 3 · 8 · 3 | 6/8 · 1.5 · 0.666667 | Close Combat Weapon, Мерцающие розовые языки пламени·2 (1.5×3.4/5) | Расщепление |
+| Чумоноситель | 8×3.5 · 1 · 8 · 3 | 6/8 · 1 · 1.5 | Чумной клинок | Черепная скверна |
+| Варп-кузнец | 1×18 · 10 · 12 · 3 | 8/12 · 4 · 1.5 | Power Axe, Bolt Pistol·1 (1×1.5/1) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10, Master Of Mechanisms/3, Расколотая защита/3–1, Mechatendrils/2, Адская индустрия |
+| Повелитель крови | 1×18 · 7 · 8 · 3 | 10/8 · 5 · 1.6 | Клинок крови | auraOfFear, Hammer Of Wrath Khorne·уровень 8/3, Кровавая дуэль/5–3, Алтарь резни/5–3, Черепа порождают кровь, Кровь должна литься/3 |
+| Вестник перемен | 1×16 · 5 · 8 · 3 | 8/8 · 3 · 1.5 | Close Combat Weapon, Мистический огненный шар·2 (4×3/1) | auraOfFear, moltenBeam/3, Проклятие оружия/3, Призыв розовых ужасов/5–3, Адские врата/5 |
+| разоритель | 3×4 · 8 · 8 · 3 | 8/8 · 1.5 · 1.5 | Autocannon·3 (2×4/2) | Осколочные и крак-гранаты·уровень 2/10, Крак-граната·уровень 2/10 |
+| Адская пленительница | 1×12 · 5 · 8 · 3 | 8/8 · 3 · 1.5 | Кричащая мелодия·2 (4×2/2) | auraOfFear, Симфония, разрушающая заклинания, Маэстро раздора, Хор боли/4–2, Центр внимания/5–3, Стойкость раздора |
+| Магистр Одержимости | 1×18 · 8 · 12 · 3 | 10/8 · 2 · 1.5 | Master Of Possession Force Stave | auraOfFear, Жертва/1, Завеса проклятых/5–3, Possession/5–1, Incursion/5, Подчинить Ужаса/10 |
+| Искатель | 5×6.66667 · 5 · 8 · 4 | 8/8 · 2 · 1 | Очаровательный клинок, Хлещущий язык | — |
+| Сопливый желчедуд | 1×16 · 3 · 8 · 3 | 8/8 · 1 · 1.5 | Гнилостная выдра, Гнусный смех·1 (1×1/0) | auraOfFear, Прогорклые посещения/5–3, Ржавая лихорадка/4–2, Мясистое изобилие/3, Дар болезни |
+| Кровавый крушитель | 3×10 · 8 · 8 · 3 | 8/8 · 2 · 2 | Адский клинок, Острый рог | Hammer Of Wrath Khorne·уровень 8/3 |
+| Черепная пушка Кхорна | 1×24 · 6 · 8 · 3 | 8/6 · 1 · 4 | Кусачая пасть, Черепная пушка·4 (1.6×8/4) | Hammer Of Wrath Khorne·уровень 8/3, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1 |
+| Черепная пушка Нургла | 1×24 · 5 · 8 · 3 | 8/8 · 1 · 3 | Кусачая пасть, Чумная бомбардировка·4 (2×2/4) | Hammer Of Wrath Nurgle·уровень 8/3, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1 |
+| Черепная пушка Слаанеш | 1×24 · 6 · 8 · 3 | 8/8 · 1 · 3 | Кусачая пасть, Варп-залп·2 (6×2/4) | Hammer Of Wrath Slaanesh·уровень 8/3, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1 |
+| черепная пушка Тзинча | 1×24 · 6 · 8 · 3 | 6/8 · 1 · 3 | Кусачая пасть, молниевое орудие·3 (2×8/4) | Hammer Of Wrath Tzeentch·уровень 8/3, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1, Выстрел проклятыми реликвиями/1 |
+| Пламетчик | 3×3 · 6 · 8 · 3 | 8/8 · 1 · 1.5 | Мерцающее пламя·1 (2×2/2) | — |
+| Бойцовый дьявол | 1×36 · 5 · 10 · 4 | 10/6 · 1 · 3 | 2×Power Fist | auraOfFear, Hammer Of Wrath Undivided·уровень 8/3, Hammer Of Wrath Khorne·уровень 8/3, Hammer Of Wrath Tzeentch·уровень 8/3, Hammer Of Wrath Slaanesh·уровень 8/3, Hammer Of Wrath Nurgle·уровень 8/3, Lasher Tendrils |
+| Чумной трутень | 3×12 · 2 · 8 · 3 | 8/8 · 1 · 1.5 | Чумной клинок, Close Combat Weapon, Голова смерти·1 (0×2/1) | — |
+| Крикун | 5×2 · 6 · 8 · 4 | 8/8 · 1 · 1.5 | Укус Визжащего | — |
+| Боевой пес-сталкер | 1×48 · 8 · 10 · 3 | 8/8 · 1 · 4 | Копьё демонического дыхания·2 (1×6/8), Коса-цепной коготь, Heavy Stubber·2 (3×1.5/0) | auraOfFear, Hammer Of Wrath Undivided·уровень 8/3, Hammer Of Wrath Khorne·уровень 8/3, Hammer Of Wrath Tzeentch·уровень 8/3, Hammer Of Wrath Slaanesh·уровень 8/3, Hammer Of Wrath Nurgle·уровень 8/3 |
+| Зверь Нургла | 1×36 · 2 · 8 · 3 | 8/6 · 2 · 6 | Close Combat Weapon, Гнусная рвота·1 (1×2/1) | auraOfFear |
+| Горящая колесница | 2×14 · 8 · 8 · 4 | 8/8 · 1 · 1.5 | 2×Укус Визжащего, Огонь Тзинча (Розовый)·2 (1×8/8) | Воздушный бой/1, cycleWeapon |
+| Отродья Тзинча | 4×9 · 7 · 6 · 3 | 6/8 · 0 · – | Close Combat Weapon | flameBreath/3, Смертельный Вой/5 |
+| Отродья Кхорна | 4×9 · 8 · 6 · 3 | 6/6 · 0 · – | Close Combat Weapon | Смертельный Вой/5, Hammer Of Wrath Khorne/3 |
+| Отродья Нургла | 4×9 · 7 · 6 · 3 | 6/6 · 0 · – | Отравленное оружие ближнего боя | Смертельный Вой/5, Самоисцеление/3 |
+| Отродья Слаанеш | 4×9 · 7 · 6 · 3 | 6/6 · 0 · – | Close Combat Weapon | Смертельный Вой/5 |
+| Кровавый жаждущий | 1×30 · 7 · 12 · 3 | 12/10 · 2 · 1.8 | 2×Топор Кхорна, Дыхание адского огня·1 (1×2/2) | auraOfFear, jumpPack/3, Воздушный бой/1, Топор Кхорна (Метание)/3, Необузданная ярость/5, Слава битвы, Кровавый прилив, Кровавый легион, hammerOfWrath/3 |
+| Великий нечистый | 1×59 · 2 · 12 · 3 | 10/6 · 3 · 4 | Гнойный меч, Гнилостная рвота·1 (1×2/1) | auraOfFear, Гниль Нургла, Сморщивающая оспа/3, Мясистое изобилие/3, Ползущая скверна, Чумной легион |
+| Хель-драконы | 1×36 · 8 · 10 · 6 | 6/6 · 0 · – | Baleflamer·1 (3×3/4), Meteoric Descent | auraOfFear, jink/3, Hammer Of Wrath Undivided·уровень 8/3, Hammer Of Wrath Khorne·уровень 8/3, Hammer Of Wrath Tzeentch·уровень 8/3, Hammer Of Wrath Slaanesh·уровень 8/3, Hammer Of Wrath Nurgle·уровень 8/3 |
+| Хранитель тайн | 1×40 · 3 · 12 · 4 | 12/12 · 2 · 1.5 | Клинок, похищающий разум, Щёлкающие когти | auraOfFear, Восхитительные агонии, Какофонический голос/3, Пожиратель душ, Фантасмагория/3, Легион избытка |
+| Владыка перемен | 1×20 · 3 · 12 · 4 | 8/12 · 3 · 3 | Посох Тзинча | auraOfFear, Архитектор обмана, jumpPack/3, Воздушный бой/1, moltenBeam/3, psychicMaelstrom/3, Дар перемен/4–2, Предательство Тзинча/3–1, Варп-детонация/18–10, Мерцающий легион |
+| «Лэндрейдер» | 1×64 · 10 · 12 · 4 | 6/8 · 0 · – | 2×Twin Linked Lascannon·3 (1×8/6), Twin Linked Heavy Bolter·2 (3×2/2) | Smoke Launcher Undivided·уровень 9/10, Smoke Launcher Khorne·уровень 9/10, Smoke Launcher Nurgle·уровень 9/10, Smoke Launcher Slaanesh·уровень 9/10, Smoke Launcher Tzeentch·уровень 9/10, powerOfTheMachineSpirit/5 |
+| Молотитель душ Кхорна | 1×53 · 7 · 10 · 3 | 6/6 · 1 · 4 | 2×Железная клешня, Варп-меч, Hades Autocannon·2 (4×6/2) | auraOfFear, Hammer Of Wrath Khorne·уровень 8/3 |
+| Молотитель душ Нургла | 1×53 · 6 · 10 · 3 | 6/6 · 1 · 4 | 2×Железная клешня, Флегматичная бомбардировка·3 (1×4/6) | auraOfFear, Hammer Of Wrath Nurgle·уровень 8/3 |
+| Молотитель душ Слаанеш | 1×53 · 7 · 10 · 3 | 6/6 · 1 · 4 | 2×Железная клешня, Soul Grinder Boltgun·2 (2×1.5/1), Autocannon·3 (2×4/2), Soul Grinder Storm Bolter·2 (2×1.5/1), Lascannon·3 (1×8/6) | auraOfFear, Hammer Of Wrath Slaanesh·уровень 8/3 |
+| Молотитель душ Тзинча | 1×53 · 7 · 10 · 3 | 6/6 · 1 · 4 | 2×Железная клешня, Варп-взор·3 (1×12/8), Варп-огонь·1 (1×2/2), Варп-огонь·1 (1×2/2) | auraOfFear, Hammer Of Wrath Tzeentch·уровень 8/3 |
+| Владыка Черепов | 1×120 · 9 · 10 · 3 | 8/6 · 2 · 4 | Greater Cleaver Of Khorne, Gorestorm Cannon·1 (1×2/8), Hades Gatling Cannon·2 (12×2/4) | auraOfFear, hammerOfWrath/3, stomp/1, warpIn, warpOut |
 
 </details>
 
@@ -2570,54 +2570,54 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 
 | Юнит | Черты без requiredUpgrade в списке traits |
 |---|---|
-| культист Хаоса | Undivided |
-| космодесантник Хаоса | LeaderOfChaos, Undivided |
-| Belakor | Daemon, MantleOfShadows, Undivided, Fearless, Hero, монстр, MoveThroughCover, Tier3, Tier4, Tier6, Tier7, Tier9, Tier10, Unique, AdjacentFlyer, WarpRift, Psyker |
-| ChaosLord | Fearless, Hero, UnholyHalo, Undivided, MeleeHero |
-| ChaosRhino | Tank, Transport, техника, Undivided |
-| кровавый вестник | Daemon, Кхорн, WarpRift, ContemptForSorcery |
-| синий ужас | Daemon, Тзинч, SoulBlaze, WarpRift, BrimstoneHorrorsOnDeath |
-| демонесса | MoveThroughCover, Daemon, Fleet, Слаанеш, HarbringerOfLust, WarpRift |
-| DarkDisciple | Тзинч, DarkDisciple, LeaderInRange, SoulBlaze |
-| ExaltedPoxwalker | UnendingHorde, LeaderInRange, Нургл, Regeneration |
-| FleshHound | Daemon, Кхорн, WarpRift, Infiltrate, MoveThroughCover, BrassCollars |
-| PinkHorror | Daemon, Тзинч, SoulBlaze, WarpRift, SplitHorrors |
-| Plaguebearer | Daemon, Нургл, Regeneration, WarpRift |
-| Warpsmith | Hero, Undivided, LeaderOfChaos |
-| Bloodmaster | DaemonHeroRivalry, Daemon, Hero, Кхорн, WarpRift, ContemptForSorcery, MeleeHero |
-| Changecaster | DaemonHeroRivalry, Daemon, Hero, Psyker, Тзинч, SoulBlaze, WarpRift, SupportHero |
-| разоритель | Undivided |
-| InfernalEnrapturess | MoveThroughCover, DaemonHeroRivalry, Daemon, Hero, Psyker, Слаанеш, HarbringerOfLust, WarpRift, RangeHero |
-| MasterOfPossession | Daemon, Hero, Psyker, Undivided, MeleeHero |
-| Seeker | MoveThroughCover, Daemon, Fleet, монстр, Слаанеш, HarbringerOfLust, WarpRift |
-| SloppityBilepiper | DaemonHeroRivalry, Daemon, Hero, Psyker, Нургл, Regeneration, WarpRift, SupportHero, GiftOfNurgle |
-| Bloodcrusher | Fleet, FuriousCharge, Daemon, монстр, Кхорн, WarpRift, ContemptForSorcery |
-| SkullcannonKhorne | Daemon, техника, OpenTopped, Кхорн, WarpRift, ContemptForSorcery |
-| SkullcannonNurgle | Daemon, техника, OpenTopped, Нургл, WarpRift, Regeneration |
-| SkullcannonSlaanesh | Daemon, техника, Fleet, OpenTopped, Слаанеш, WarpRift, HarbringerOfLust |
-| черепная пушка Тзинча | Daemon, техника, OpenTopped, Тзинч, WarpRift, SoulBlaze |
-| Flamer | Daemon, машина на антигравитационной подушке, Тзинч, SoulBlaze, WarpRift |
-| Maulerfiend | Daemon, Fleet, ItWillNotDie, MoveThroughCover, SiegeCrawler, техника, Walker, Undivided |
-| PlagueDrone | машина на антигравитационной подушке, Fleet, Daemon, монстр, Нургл, Regeneration, WarpRift |
-| Screamer | Daemon, летательный аппарат, Fleet, монстр, Тзинч, SoulBlaze, WarpRift |
-| WarDogStalker | техника, Walker, Undivided |
-| BeastOfNurgle | Daemon, монстр, MoveThroughCover, Smash, GrotesqueRegeneration, Нургл, Regeneration, WarpRift, GiftOfNurgle |
-| BurningChariot | Daemon, монстр, машина на антигравитационной подушке, Fleet, Тзинч, WarpRift, SoulBlaze |
-| Mutant | Daemon, VeryBulky, Тзинч, SoulBlaze, WarpRift |
-| SpawnOfKhorne | Daemon, VeryBulky, Кхорн, WarpRift |
-| SpawnOfNurgle | Daemon, VeryBulky, Regeneration, Нургл, WarpRift |
-| SpawnOfSlaanesh | Daemon, VeryBulky, MoveThroughCover, Слаанеш, WarpRift |
-| Bloodthirster | DaemonicRivalry, Daemon, GreaterDaemon, Fearless, Unique, монстр, MoveThroughCover, Smash, Hero, Fleet, ContemptForSorcery, Кхорн, WarpRift, AdjacentFlyer, MeleeHero |
-| GreatUncleanOne | DaemonicRivalry, Daemon, GreaterDaemon, Fearless, Unique, монстр, MoveThroughCover, Psyker, Smash, Hero, Нургл, Regeneration, WarpRift, MeleeHero |
-| Heldrake | Daemon, летательный аппарат, ItWillNotDie, техника, Undivided |
-| KeeperOfSecrets | DaemonicRivalry, Daemon, GreaterDaemon, Fearless, Unique, монстр, MoveThroughCover, Smash, Hero, Fleet, Слаанеш, HarbringerOfLust, WarpRift, MeleeHero |
-| Владыка перемен | DaemonicRivalry, Daemon, GreaterDaemon, Fearless, Unique, монстр, MoveThroughCover, Psyker, Smash, Hero, Тзинч, SoulBlaze, WarpRift, RangeHero, WitchfireWard |
-| «Лэндрейдер» | AssaultVehicle, Tank, Transport, техника, Undivided |
-| SoulGrinderKhorne | Daemon, Fearless, техника, Walker, MoveThroughCover, Smash, Кхорн, WarpRift, ContemptForSorcery |
-| SoulGrinderNurgle | Daemon, техника, Walker, MoveThroughCover, Нургл, WarpRift, Regeneration |
-| SoulGrinderSlaanesh | Daemon, техника, Walker, Слаанеш, WarpRift, HarbringerOfLust |
-| SoulGrinderTzeentch | Daemon, техника, Walker, MoveThroughCover, Psyker, Тзинч, WarpRift, SoulBlaze |
-| LordOfSkulls | Daemon, Unique, ItWillNotDie, MoveThroughCover, Rage, Strikedown, SuperHeavy, техника, Кхорн, ContemptForSorcery |
+| культист Хаоса | Слуга Нерасколотого Хаоса |
+| космодесантник Хаоса | Предводитель Хаоса, Слуга Нерасколотого Хаоса |
+| Бе'лакор | Daemon, Покров теней, Слуга Нерасколотого Хаоса, Fearless, Hero, монстр, Move Through Cover, Tier3, Tier4, Tier6, Tier7, Tier9, Tier10, Unique, Adjacent Flyer, Варп-разлом, Psyker |
+| Лорд Хаоса | Fearless, Hero, Нечестивый нимб, Слуга Нерасколотого Хаоса, Melee Hero |
+| Носорог Хаоса | Tank, Transport, техника, Слуга Нерасколотого Хаоса |
+| кровавый вестник | Daemon, Кхорн, Варп-разлом, Презрение к колдовству |
+| синий ужас | Daemon, Тзинч, Возгорание души, Варп-разлом, Серное расщепление |
+| демонесса | Move Through Cover, Daemon, Fleet, Слаанеш, Предвестник похоти, Варп-разлом |
+| Темные последователи | Тзинч, Темные последователи, Чемпион Хаоса поблизости, Возгорание души |
+| Возвышенный чумной зомби | Unending Horde, Чемпион Хаоса поблизости, Нургл, Regeneration |
+| Гончие плоти | Daemon, Кхорн, Варп-разлом, Infiltrate, Move Through Cover, Медные ошейники |
+| Розовый ужас | Daemon, Тзинч, Возгорание души, Варп-разлом, Расщепление |
+| Чумоноситель | Daemon, Нургл, Regeneration, Варп-разлом |
+| Варп-кузнец | Hero, Слуга Нерасколотого Хаоса, Предводитель Хаоса |
+| Повелитель крови | Соперничество героев-демонов, Daemon, Hero, Кхорн, Варп-разлом, Презрение к колдовству, Melee Hero |
+| Вестник перемен | Соперничество героев-демонов, Daemon, Hero, Psyker, Тзинч, Возгорание души, Варп-разлом, Support Hero |
+| разоритель | Слуга Нерасколотого Хаоса |
+| Адская пленительница | Move Through Cover, Соперничество героев-демонов, Daemon, Hero, Psyker, Слаанеш, Предвестник похоти, Варп-разлом, Range Hero |
+| Магистр Одержимости | Daemon, Hero, Psyker, Слуга Нерасколотого Хаоса, Melee Hero |
+| Искатель | Move Through Cover, Daemon, Fleet, монстр, Слаанеш, Предвестник похоти, Варп-разлом |
+| Сопливый желчедуд | Соперничество героев-демонов, Daemon, Hero, Psyker, Нургл, Regeneration, Варп-разлом, Support Hero, Дар Нургла |
+| Кровавый крушитель | Fleet, Furious Charge, Daemon, монстр, Кхорн, Варп-разлом, Презрение к колдовству |
+| Черепная пушка Кхорна | Daemon, техника, Open Topped, Кхорн, Варп-разлом, Презрение к колдовству |
+| Черепная пушка Нургла | Daemon, техника, Open Topped, Нургл, Варп-разлом, Regeneration |
+| Черепная пушка Слаанеш | Daemon, техника, Fleet, Open Topped, Слаанеш, Варп-разлом, Предвестник похоти |
+| черепная пушка Тзинча | Daemon, техника, Open Topped, Тзинч, Варп-разлом, Возгорание души |
+| Пламетчик | Daemon, машина на антигравитационной подушке, Тзинч, Возгорание души, Варп-разлом |
+| Бойцовый дьявол | Daemon, Fleet, It Will Not Die, Move Through Cover, Siege Crawler, техника, Walker, Слуга Нерасколотого Хаоса |
+| Чумной трутень | машина на антигравитационной подушке, Fleet, Daemon, монстр, Нургл, Regeneration, Варп-разлом |
+| Крикун | Daemon, летательный аппарат, Fleet, монстр, Тзинч, Возгорание души, Варп-разлом |
+| Боевой пес-сталкер | техника, Walker, Слуга Нерасколотого Хаоса |
+| Зверь Нургла | Daemon, монстр, Move Through Cover, Smash, Гротескная регенерация, Нургл, Regeneration, Варп-разлом, Дар Нургла |
+| Горящая колесница | Daemon, монстр, машина на антигравитационной подушке, Fleet, Тзинч, Варп-разлом, Возгорание души |
+| Отродья Тзинча | Daemon, Very Bulky, Тзинч, Возгорание души, Варп-разлом |
+| Отродья Кхорна | Daemon, Very Bulky, Кхорн, Варп-разлом |
+| Отродья Нургла | Daemon, Very Bulky, Regeneration, Нургл, Варп-разлом |
+| Отродья Слаанеш | Daemon, Very Bulky, Move Through Cover, Слаанеш, Варп-разлом |
+| Кровавый жаждущий | Соперничество Великих Демонов, Daemon, Великий демон, Fearless, Unique, монстр, Move Through Cover, Smash, Hero, Fleet, Презрение к колдовству, Кхорн, Варп-разлом, Adjacent Flyer, Melee Hero |
+| Великий нечистый | Соперничество Великих Демонов, Daemon, Великий демон, Fearless, Unique, монстр, Move Through Cover, Psyker, Smash, Hero, Нургл, Regeneration, Варп-разлом, Melee Hero |
+| Хель-драконы | Daemon, летательный аппарат, It Will Not Die, техника, Слуга Нерасколотого Хаоса |
+| Хранитель тайн | Соперничество Великих Демонов, Daemon, Великий демон, Fearless, Unique, монстр, Move Through Cover, Smash, Hero, Fleet, Слаанеш, Предвестник похоти, Варп-разлом, Melee Hero |
+| Владыка перемен | Соперничество Великих Демонов, Daemon, Великий демон, Fearless, Unique, монстр, Move Through Cover, Psyker, Smash, Hero, Тзинч, Возгорание души, Варп-разлом, Range Hero, Защита от колдовского огня |
+| «Лэндрейдер» | Assault Vehicle, Tank, Transport, техника, Слуга Нерасколотого Хаоса |
+| Молотитель душ Кхорна | Daemon, Fearless, техника, Walker, Move Through Cover, Smash, Кхорн, Варп-разлом, Презрение к колдовству |
+| Молотитель душ Нургла | Daemon, техника, Walker, Move Through Cover, Нургл, Варп-разлом, Regeneration |
+| Молотитель душ Слаанеш | Daemon, техника, Walker, Слаанеш, Варп-разлом, Предвестник похоти |
+| Молотитель душ Тзинча | Daemon, техника, Walker, Move Through Cover, Psyker, Тзинч, Варп-разлом, Возгорание души |
+| Владыка Черепов | Daemon, Unique, It Will Not Die, Move Through Cover, Rage, Strikedown, Super Heavy, техника, Кхорн, Презрение к колдовству |
 
 </details>
 
@@ -2761,14 +2761,14 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 - **уровень 0** означает отсутствие прямого требования исследования. T в таблице найма — минимальный по обычным маршрутам максимум двух позиций, для здания и для его действия найма. Это ориентир по дереву. Стартовый отряд может появиться раньше. Повторный найм уникального героя зависит от ограничения Unique. DLC, задания, зависимости исследований и настройки партии проверяются отдельно.
 - После стрелки дано исследование в действии найма. Совпадающее с требованием одноимённого здания имя не повторяется. В скобках у более позднего пути указан его T. В таблице зданий в скобках показан отличающийся ID исследования. строительство уровень 4 относится к постройке дополнительной очереди.
 - **P** — объём работы очереди в цене и базовая производительность в выходе здания. **R** — реквизиции, **E** — энергия, **F** — пища, **O** — руда, **I** — влияние, **B** — биомасса. В цене справа от косой черты стоит содержание за ход. Выход зданий валовой. Лимит населения не заполняет рабочие места автоматически.
-- В профиле **5×3 · 8 · 8 · 3** означает пять моделей по 3 HP, броню 8, мораль 8 и движение 3 до черт. Б/Д — точность ближнего и дальнего боя, далее базовые meleeAttacks и strengthDamage. **Boltgun·2 (2×1.5/1)** — дальность 2, две атаки по 1,5 с пробитием 1 из файла оружия. Это параметры одного экземпляра до точности, численности, эффектов и ограничений цели. Отсутствие цифр означает, что компактная запись неприменима или поля не заданы явно.
-- **CrackShot·уровень 4/4** — исследование на уровень 4, базовая перезарядка 4. Знак вопроса у требования означает отсутствие обычной позиции. В списке соседствуют активные, пассивные и ранговые действия. Часть зависит от конкретного режима, метки, уровня или слота. Прочерк означает отсутствие записи в выборке. Стоимости способностей приведены до масштабирования и скидок.
+- В профиле **5×3 · 8 · 8 · 3** означает пять моделей по 3 HP, броню 8, мораль 8 и движение 3 до черт. Б/Д — точность ближнего и дальнего боя, далее базовые meleeAttacks и strengthDamage. **Boltgun·2 (2×1.5/1)** — дальность две клетки, две атаки по 1,5 с пробитием 1 из файла оружия. Это параметры одного экземпляра до точности, численности, эффектов и ограничений цели. Отсутствие цифр означает, что компактная запись неприменима или поля не заданы явно.
+- **Раскалывающий удар·уровень 4/4** — исследование на уровень 4, базовая перезарядка 4. Знак вопроса у требования означает отсутствие обычной позиции. В списке соседствуют активные, пассивные и ранговые действия. Часть зависит от конкретного режима, метки, уровня или слота. Прочерк означает отсутствие записи в выборке. Стоимости способностей приведены до масштабирования и скидок.
 
 ## 3. Доходы, расходы и бой
 
 ### Когда расширяться
 
-У всех 11 штабов AIO лояльность выросла с +6 до +17. В мод Chaos Demons тоже +17. Исследования у штабов AIO остались +6. База штрафа в `шаблоны игры/настройки городов.xml` равна −6 за следующий город. По ванильной подсказке `Attributes/LoyaltyHint` положительный пункт даёт +1% выхода, отрицательный отнимает 2%, нижняя граница −50%.
+У всех 11 штабов AIO лояльность выросла с +6 до +17. В мод Chaos Demons тоже +17. Исследования у штабов AIO остались +6. База штрафа в `шаблоны игры/настройки городов.xml` равна −6 за следующий город. По ванильной подсказке `Attributes/Loyalty Hint` положительный пункт даёт +1% выхода, отрицательный отнимает 2%, нижняя граница −50%.
 
 | Городов | Только штаб и штраф в ванили | Только штаб и штраф в AIO | Изменение AIO при добавлении города |
 |---|---|---|---|
@@ -2788,15 +2788,15 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 | Фракция | Источник | Расходы | Что ограничивает экспансию |
 |---|---|---|---|
 | Space Marines | deployCity | Один заряд | Экономическая зона крепостей |
-| Astra Militarum | TechpriestEnginseer уровень 3 | 20F 20O 40I | Потеря ремонта и возможности ставить укрепления |
-| Adeptus Mechanicus | CyberneticaDatasmith уровень 5 | 15E 15F 15O 40I | Долгий путь к замене стартового инженера |
-| Chaos Space Marines | культист Хаоса уровень 0 | 40F 40O 80I | ChaosRising уровень 3 уменьшает три статьи на 50% |
-| Drukhari и Eldar | RaiderFortress и WebwayRedoubt | 30F 30O 60I | Свои WebwayGate удаляются при основании, включено costScalesWithCities |
-| Necrons | CanoptekSpyder или Reanimator уровень 3 | 15E 15O 30I | Обязательная клетка NecronTomb |
-| Orks | Mek уровень 2 | 15E 15F 15O 40I | Соперничество с содержанием армии за I |
-| Sisters of Battle | Hospitaller или TechpriestEnginseerSisterOfBattle уровень 3 | 20R 20E 40I | Выбор между лечением, ремонтом и ростом |
-| Тау | BuilderDrone уровень 3 | 15E 15F 15O 40I | Расход сразу четырёх ресурсов |
-| Tyranids | Malanthrope уровень 2 | 30B 30I | Восполнение носителя синапса |
+| Astra Militarum | Техножрец машиновидец уровень 3 | 20F 20O 40I | Потеря ремонта и возможности ставить укрепления |
+| Adeptus Mechanicus | Инфокузнец Кибернетика уровень 5 | 15E 15F 15O 40I | Долгий путь к замене стартового инженера |
+| Chaos Space Marines | культист Хаоса уровень 0 | 40F 40O 80I | Chaos Rising уровень 3 уменьшает три статьи на 50% |
+| Drukhari и Eldar | Raider Fortress и Webway Redoubt | 30F 30O 60I | Свои Врата Паутины удаляются при основании, включено costScalesWithCities |
+| Necrons | Каноптековые пауки или Reanimator уровень 3 | 15E 15O 30I | Обязательная клетка Necron Tomb |
+| Orks | Меки уровень 2 | 15E 15F 15O 40I | Соперничество с содержанием армии за I |
+| Sisters of Battle | Госпитальерки или Техножрец машиновидец уровень 3 | 20R 20E 40I | Выбор между лечением, ремонтом и ростом |
+| Тау | Дрон-строитель уровень 3 | 15E 15F 15O 40I | Расход сразу четырёх ресурсов |
+| Tyranids | Малантроп (Синапс) уровень 2 | 30B 30I | Восполнение носителя синапса |
 | Chaos Daemons | культист Хаоса уровень 0 | 80O 80I | Два здания богов вместе стоят 100O |
 
 ### Что меняет исход размена
@@ -2805,17 +2805,17 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 |---|---|---|
 | Hero | У AIO только `duplicateTypeCost mul="1.0"`. Ванильный блок `heroDamageReduction add="0.5"` отсутствует | Проверять личную защиту героя, стоимость второго экземпляра снимать в интерфейсе |
 | техника | При HP строго ниже 0,33 доли максимума `accuracy mul="-0.33"` | Перевести под порог до ответного огня. При ровно трети условие ещё ложно |
-| монстр | Ниже 0,5 HP `accuracy mul="-0.5"` | У Carnifex с базовыми 40 HP граница проходит между 20 и 19 HP |
-| техника | В этом файле только ограничение перевозки | У ParagonWarsuit нельзя выводить штраф техника из внешнего вида |
-| Daemon, Демоны Хаоса/GreaterDaemon | Нижние границы одного поля invulnerableDamageReduction равны 0,33 и 0,50 | При обеих чертах сильнейшая граница 0,50. Складывать их до 0,83 оснований нет |
+| монстр | Ниже 0,5 HP `accuracy mul="-0.5"` | У Карнифекс с базовыми 40 HP граница проходит между 20 и 19 HP |
+| техника | В этом файле только ограничение перевозки | У Шагоход «Парагон» нельзя выводить штраф техника из внешнего вида |
+| Daemon, Демоны Хаоса/Великий демон | Нижние границы одного поля invulnerableDamageReduction равны 0,33 и 0,50 | При обеих чертах сильнейшая граница 0,50. Складывать их до 0,83 оснований нет |
 
-По Attributes/AccuracyDescription один пункт точности соответствует примерно 8,3 процентного пункта попадания. Ниже 66% морали Shaken даёт −17% точности и +17% получаемого урона, ниже 33% Broken задаёт −33% и +33%. По LevelDescription каждый уровень после первого добавляет 5% HP и урона, 10% морали. Это отдельные причины уравнивать опыт и мораль контрольных групп.
+По Attributes/Accuracy Description один пункт точности соответствует примерно 8,3 процентного пункта попадания. Ниже 66% морали Shaken даёт −17% точности и +17% получаемого урона, ниже 33% Broken задаёт −33% и +33%. По Level Description каждый уровень после первого добавляет 5% HP и урона, 10% морали. Это отдельные причины уравнивать опыт и мораль контрольных групп.
 
-**Чувствительность к пробитию.** Для оценки только брони возьмём долю проходящего урона ≈ 1 − min(10, max(0, броня − пробитие)) / 12 по округлённым значениям подсказок. У терминатор 20 суммарных HP и броня 10. Условный запас до других защит равен 120 при пробитии 0, 40 при 4 и 24 при 8. У TerminatorArmour отдельно задан минимум 0,33 неуязвимости. Такая оценка не учитывает потери моделей, избыточный урон, укрытие, мораль и точность. Её нельзя превращать в рейтинг силы.
+**Чувствительность к пробитию.** Для оценки только брони возьмём долю проходящего урона ≈ 1 − min(10, max(0, броня − пробитие)) / 12 по округлённым значениям подсказок. У терминатор 20 суммарных HP и броня 10. Условный запас до других защит равен 120 при пробитии 0, 40 при 4 и 24 при 8. У Terminator Armour отдельно задан минимум 0,33 неуязвимости. Такая оценка не учитывает потери моделей, избыточный урон, укрытие, мораль и точность. Её нельзя превращать в рейтинг силы.
 
 ### Как сравнивать заказы
 
-В таблице найма **такты** — округлённое вверх отношение цены P к производству указанного здания, в порядке путей слева. **За 5 ходов** — цена отряда плюс пять списаний его содержания. Отсчёт с выпуска. Например, у Tactical получается 40R + 5 × 2R = 50R. Если до первой атаки пять ходов пути, этот бюджет уже потрачен. Для замеченного противника сравнивайте время его подхода с суммой ожидания технологии, стройки, найма и пути. Параллельные работы учитывайте по самой длинной ветке. Если ответ опаздывает, берите доступный заслон.
+В таблице найма **такты** — округлённое вверх отношение цены P к производству указанного здания, в порядке путей слева. **За 5 ходов** — цена отряда плюс пять списаний его содержания. Отсчёт с выпуска. Например, у Тактическое подразделение получается 40R + 5 × 2R = 50R. Если до первой атаки пять ходов пути, этот бюджет уже потрачен. Для замеченного противника сравнивайте время его подхода с суммой ожидания технологии, стройки, найма и пути. Параллельные работы учитывайте по самой длинной ветке. Если ответ опаздывает, берите доступный заслон.
 
 **Два состава в каждой главе** — независимые заказы сверх стартовых войск. В строке приведены минимальный общий T, последовательность внутри каждой очереди и такты в скобках. Время группы — максимум сумм по очередям при одновременном запуске готовых зданий. Стоимость каждой новой очереди учтена один раз. После цены стройки указаны работники и слоты дополнительных очередей. Пример для одного строительство P6 без запаса производства и без переноса остатка. Постройка P36 займёт 6 тактов. Если она открывает заказ P42 при P6, первая замена выйдет через 13 тактов, при готовом здании через 7.
 
@@ -2829,35 +2829,35 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 |---|---|---|---|---|---|---|
 | Рой 10×2 | Линия 5×3 | Тяжёлая пехота 5×4 | Элита 3×8 | техника 1×24 | Монстр 1×48 без техника | укрепление 1×96 |
 
-Расчёт для полного отряда без движения. Берём один профиль из таблицы вооружения, для Б — ближний бой, для цифры — стрельбу на указанной дальности. У боевой костюм «Кризис» взят MissilePod, у Tyrannofex только RuptureCannon, у остальных первый подходящий профиль. Множитель перед названием оружия в подробной таблице — XML count. Для ближнего боя в выборке взяты meleeAttacks и сила с прямой прибавкой оружия. Два одинаковых оружия посчитаны дважды как проверяемое допущение.
+Расчёт для полного отряда без движения. Берём один профиль из таблицы вооружения, для Б — ближний бой, для цифры — стрельбу на указанной дальности. У боевой костюм «Кризис» взят Missile Pod, у Тиранофекс только Rupture Cannon, у остальных первый подходящий профиль. Множитель перед названием оружия в подробной таблице — XML count. Для ближнего боя в выборке взяты meleeAttacks и сила с прямой прибавкой оружия. Два одинаковых оружия посчитаны дважды как проверяемое допущение.
 
 1. Расчётное число попаданий = число бойцов × count × атаки × min(1, точность / 12).
 2. На попадание берём меньшую из двух величин — HP одной свежей модели и урон с поправкой на броню из предыдущего раздела. Умножаем на число попаданий и ограничиваем общим запасом HP цели. **П8/P42** — оценка по П8 × 42 / P заказа до округления. Большая величина выгоднее по загрузке очереди при одинаковой скорости.
-3. Включены TwinLinked (+2 точности), Tesla (×1,5 атак), Haywire (+3 урона и минимум 100 пробития только для Т6 и У10). Остальные черты, метки богов, сменные режимы, ауры, защита кроме брони, площадь, ответный огонь и добивание повреждённых моделей исключены. Так отделяем профиль от способностей. В частности, проверьте нижнюю границу урона Gauss на толстых целях и фактическую обработку дробных атак Tesla.
-4. Пример для Retributor против П8 — 4 × 1 × 8/12 × min(4, 6) ≈ 10,7. У Heavy Bolter при той же цене 4 × 3 × 8/12 × 2 × (1 − 6/12) = 8. Против П2 у первого теряется четыре единицы на попадание. Результат меняется на 5,3 против 16.
+3. Включены Twin Linked (+2 точности), Tesla (×1,5 атак), Безумное (+3 урона и минимум 100 пробития только для Т6 и У10). Остальные черты, метки богов, сменные режимы, ауры, защита кроме брони, площадь, ответный огонь и добивание повреждённых моделей исключены. Так отделяем профиль от способностей. В частности, проверьте нижнюю границу урона Gauss на толстых целях и фактическую обработку дробных атак Tesla.
+4. Пример для Воздаятельницы против П8 — 4 × 1 × 8/12 × min(4, 6) ≈ 10,7. У Heavy Bolter при той же цене 4 × 3 × 8/12 × 2 × (1 − 6/12) = 8. Против П2 у первого теряется четыре единицы на попадание. Результат меняется на 5,3 против 16.
 
 **Граница вывода.** Это индекс для сопоставления, без вероятностного расчёта потерь. Если цель ещё вне дальности, вклад за ход равен нулю. тяжёлое оружие после движения даёт −50% точности при отсутствии летательный аппарат, укрепление, неутомимость, медленное, но уверенное наступление и техника. Например, при движении разоритель оценка по П8 падает с 8 до 4, у тёмный жнец есть медленное, но уверенное наступление. Для проверки реальной ценности повторите бой на три хода и отдельно отметьте моменты потери каждой модели.
 
 ## Сравнения и протокол тестов
 
-### Когда отложить последний заказ
+### Сравнение поздних отрядов
 
 Сравнение поздних заказов при **одной готовой очереди каждого указанного типа**. Такты для серии включают округление каждого заказа отдельно. HP здесь базовые, до черт и опыта. Для обоих вариантов в бюджет включены наём и пять ходов содержания каждого отряда. Сроки исследования в сравнение не входят. Если более ранний состав уже воюет, отдельно считайте его накопленные потери и захваченные ресурсы.
 
 | Фракция | Последний заказ против альтернативы | Такты | Вывод для партии |
 |---|---|---|---|
 | Space Marines | Thunderhawk против двух Stormraven, 200R 200E против 150R 150E за пять ходов | 7 против 10 | Две машины дают 72 HP против 40 и два маршрута. Первый Stormraven готов через 5. Проверяйте Thunderhawk там, где важен один плотный рейс и огонь с трёх клеток |
-| Astra Militarum | Baneblade против трёх Leman Russ, по 300O | 6 против 12 | 110 HP и броня 9 на одной клетке против 126 HP и брони 8 на трёх. Для удержания двух проходов начинайте выпуск Russ раньше. Для единственного пролома проверьте ремонт Baneblade до следующего залпа |
-| Adeptus Mechanicus | KnightCrusader против двух ArmigerHelverin, по 150E 150O | 6 против 10 | 72 HP против 112, броня 8 против 6. При высоком пробитии ценность разницы брони падает. Рыцаря проверяйте в узком проходе с выходом на stomp |
-| Chaos Space Marines | GreaterBrassScorpion против двух Forgefiend и Maulerfiend, по 300O | 6 против 12 | Первого Forgefiend можно поставить за 4 такта. Если заслон уже развалился, ждать единую машину опасно. Если проход узок, проверить, сколько ходов Scorpion совмещает огонь и давление в контакте |
-| Drukhari | Tantalus уровень 9 против двух Ravager, по 200O | 5 против 8 | 60 HP против 48. Для боя с двух клеток сравнить две PulseDisintegrator с шестью DisintegratorCannon. Повторить с грузом и на одной клетке дистанции, отдельно проверить десять SplinterRifleArray |
-| Eldar | Scorpion против трёх FirePrism, по 300O | 6 против 12 | 92 HP против 108. У Scorpion второй путь через AdvancedInfantry, который оставляет очередь техники свободной. У призм сравните LinkedFire с независимым огнём на разных участках |
-| Necrons | Seraptek против двух Obelisk, по 200E 200O | 6 против 10 | 72 HP против 128 при меньшей броне у Seraptek. Его преимущество проверяйте по тяжёлой цели с трёх клеток. Для пассивного занятия двух точек сначала испытайте пару без объединения |
-| Orks | GargantuanSquiggoth против трёх меганоб, 150F 100O 50I против 135F 90O 45I | 5 против 12 | Доплата за 120 HP вместо 72 и перевозку. Броня 6 вместо 10, есть порог монстра. Если невозможно подойти без потери половины HP, проверяйте разнесённые группы |
-| Sisters of Battle | CerastusKnightLancer против двух ParagonWarsuit, по 300R | 6 против 10 | Разные очереди. У рыцаря 72 HP и дальность 3 у копья. У пары 64 HP, броня 10 и четыре модели. Если AdvancedVehicles занята, две группы можно выпустить без остановки техники |
-| Тау | TigerShark против двух RVarnaBattlesuit, 240E 160O против 200E 200O | 6 против 10 | При равной цене найма за пять ходов авиация переносит 40 единиц расходов с руды на энергию. Берите её для переброски. В позиционном бою сравните 72 HP с 96 и проверьте ответное ПВО |
-| Tyranids | ScythedHierodule против трёх Carnifex, по 300B | 4 против 12 | Разные очереди. LateGameUnits даёт P18. При наличии 240B выгодно быстро занять одну клетку со 100 HP. При нехватке биомассы первый Carnifex за 80B готов за те же 4 такта |
-| Chaos Daemons | LordOfSkulls против двух Heldrake, по 150E 150O | 6 против 10 | 120 HP против 72 до черт. При разнесённых целях два летуна позволяют атаковать независимо. У LordOfSkulls отдельно проверить доступность warpIn и warpOut и защиту при подходе под огнём |
+| Astra Militarum | Гибельный клинок против трёх Leman Russ, по 300O | 6 против 12 | 110 HP и броня 9 на одной клетке против 126 HP и брони 8 на трёх. Для удержания двух проходов начинайте выпуск Russ раньше. Для единственного пролома проверьте ремонт Гибельный клинок до следующего залпа |
+| Adeptus Mechanicus | Рыцарь-крестоносец против двух Оруженосец «Хельверин», по 150E 150O | 6 против 10 | 72 HP против 112, броня 8 против 6. При высоком пробитии ценность разницы брони падает. Рыцаря проверяйте в узком проходе с выходом на stomp |
+| Chaos Space Marines | Greater Brass Scorpion против двух Стальной дьявол и Бойцовый дьявол, по 300O | 6 против 12 | Первого Стальной дьявол можно поставить за 4 такта. Если заслон уже развалился, ждать единую машину опасно. Если проход узок, проверить, сколько ходов Скорпион совмещает огонь и давление в контакте |
+| Drukhari | Тантал уровень 9 против двух Губитель, по 200O | 5 против 8 | 60 HP против 48. Для боя с двух клеток сравнить две Pulse Disintegrator с шестью Disintegrator Cannon. Повторить с грузом и на одной клетке дистанции, отдельно проверить десять Батарея осколочных винтовок |
+| Eldar | Скорпион против трёх Огненная призма, по 300O | 6 против 12 | 92 HP против 108. У Скорпион второй путь через Advanced Infantry, который оставляет очередь техники свободной. У призм сравните Linked Fire с независимым огнём на разных участках |
+| Necrons | Seraptek против двух Обелиск, по 200E 200O | 6 против 10 | 72 HP против 128 при меньшей броне у Seraptek. Его преимущество проверяйте по тяжёлой цели с трёх клеток. Для пассивного занятия двух точек сначала испытайте пару без объединения |
+| Orks | Гигантский Сквиггот против трёх меганоб, 150F 100O 50I против 135F 90O 45I | 5 против 12 | Доплата за 120 HP вместо 72 и перевозку. Броня 6 вместо 10, есть порог монстра. Если невозможно подойти без потери половины HP, проверяйте разнесённые группы |
+| Sisters of Battle | Рыцарь-копейщик «Церастус» против двух Шагоход «Парагон», по 300R | 6 против 10 | Разные очереди. У рыцаря 72 HP и дальность 3 у копья. У пары 64 HP, броня 10 и четыре модели. Если Advanced Vehicles занята, две группы можно выпустить без остановки техники |
+| Тау | Тигровая акула против двух БСК XV107 Р'Варна, 240E 160O против 200E 200O | 6 против 10 | При равной цене найма за пять ходов авиация переносит 40 единиц расходов с руды на энергию. Берите её для переброски. В позиционном бою сравните 72 HP с 96 и проверьте ответное ПВО |
+| Tyranids | Серпоносный Иеродул против трёх Карнифекс, по 300B | 4 против 12 | Разные очереди. Биокузня Левиафана даёт P18. При наличии 240B выгодно быстро занять одну клетку со 100 HP. При нехватке биомассы первый Карнифекс за 80B готов за те же 4 такта |
+| Chaos Daemons | Владыка Черепов против двух Хель-драконы, по 150E 150O | 6 против 10 | 120 HP против 72 до черт. При разнесённых целях два летуна позволяют атаковать независимо. У Владыка Черепов отдельно проверить доступность warpIn и warpOut и защиту при подходе под огнём |
 
 ### Какие решения проверять первыми
 
@@ -2866,28 +2866,28 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 | Выбор | Основание для подозрения | Контроль и условие пересмотра |
 |---|---|---|
 | боевой костюм «Кризис» уровень 4 против ранней пехоты | 24 HP, броня 8, ракеты с двух клеток, огнемёт в упор | Развести уровень 4 и уровень 5 с дронами. Если преимущество появляется только с дроном, сначала проверять его |
-| меганоб уровень 5 против FlashGitz | При той же цене найма и P42 получает броню 10, но меньше суммарных HP и дальность 1 | Считать ходы до контакта, потери на подходе и содержание транспорта. На открытой карте лишний залп FlashGitz может решить бой |
-| терминатор против повторного набора Tactical | При одинаковом расходе 40R нужны дополнительно 40E, ещё 12 единиц работы и поздняя очередь. У обоих базовая дальность 2 и сходная запись стрелкового оружия | Сравнить удержание точки против пробития 1 и 8, затем учесть стоимость десанта. Проверить вклад PowerFist отдельно |
-| Immortal против двух Warrior | Больше брони при том же расходе E. Меньше клеток для полного залпа | Сравнить в проходе и на открытой местности, учитывать лечение каждой группы |
-| Carnifex против Tyrannofex | Два тела по 40 HP против одного с бронёй 10 и RuptureCannon | Сравнить общий урон за три хода до контакта и после него. Отмечать время ниже половины HP |
-| ParagonWarsuit против трёх BattleSister | Одинаковые 120R и 6R за ход. P54 против P108. Две модели против пятнадцати | Проверить урон по броне и удержание трёх точек. Записать, сколько моделей теряется за один удар |
-| GreatUncleanOne уровень 9 против тяжёлой машины | 59 × 1,4 = 82,6 HP до округления, дополнительное восстановление 4 и минимум неуязвимости 0,50 | Сравнить фокус и распределённый урон. Проверить, нужен ли второй великий демон для удержания второй точки |
+| меганоб уровень 5 против Понторезы | При той же цене найма и P42 получает броню 10, но меньше суммарных HP и дальность 1 | Считать ходы до контакта, потери на подходе и содержание транспорта. На открытой карте лишний залп Понторезы может решить бой |
+| терминатор против повторного набора Тактическое подразделение | При одинаковом расходе 40R нужны дополнительно 40E, ещё 12 единиц работы и поздняя очередь. У обоих базовая дальность две клетки и сходная запись стрелкового оружия | Сравнить удержание точки против пробития 1 и 8, затем учесть стоимость десанта. Проверить вклад Power Fist отдельно |
+| Бессмертные против двух Warrior | Больше брони при том же расходе E. Меньше клеток для полного залпа | Сравнить в проходе и на открытой местности, учитывать лечение каждой группы |
+| Карнифекс против Тиранофекс | Два тела по 40 HP против одного с бронёй 10 и Rupture Cannon | Сравнить общий урон за три хода до контакта и после него. Отмечать время ниже половины HP |
+| Шагоход «Парагон» против трёх Сёстры Битвы | Одинаковые 120R и 6R за ход. P54 против P108. Две модели против пятнадцати | Проверить урон по броне и удержание трёх точек. Записать, сколько моделей теряется за один удар |
+| Великий нечистый уровень 9 против тяжёлой машины | 59 × 1,4 = 82,6 HP до округления, дополнительное восстановление 4 и минимум неуязвимости 0,50 | Сравнить фокус и распределённый урон. Проверить, нужен ли второй великий демон для удержания второй точки |
 
-**Узкие применения.** Дорогая лояльность у CSM и мод Chaos Demons занимает два слота и требует 4E за ход, зато даёт +10 лояльности и очередь культистов. При положительной лояльности сравните с ресурсным зданием. При отрицательной пересчитайте выгоду по всем работающим зданиям. Для орудийная установка «Тайдволл» измеряйте число выстрелов до ухода фронта. Для ранней специализации на ПВО отдельно фиксируйте, была ли у противника вообще доступна авиация. Нулевой результат в одной из этих ситуаций не доказывает бесполезность объекта.
+**Редкие ситуации.** Дорогая лояльность у CSM и мод Chaos Demons занимает два слота и требует 4E за ход, зато даёт +10 лояльности и очередь культистов. При положительной лояльности сравните с ресурсным зданием. При отрицательной пересчитайте выгоду по всем работающим зданиям. Для орудийная установка «Тайдволл» измеряйте число выстрелов до ухода фронта. Для ранней специализации на ПВО отдельно фиксируйте, была ли у противника вообще доступна авиация. Нулевой результат в одной из этих ситуаций не доказывает бесполезность объекта.
 
 ### Когда пересматривать баланс
 
-**Первая серия.** Приоритет внутри фракции у NoiseMarine против разоритель и Rubric, Trueborn против Ravager, Pathfinder против двух костюмов, FlashGitz против Tankbusta. Здесь есть риск, что дорогая специализация проиграет более универсальному заказу даже на своей целевой группе. Начните со спокойной позиции, затем повторите после движения, с одной потерянной моделью у многомодельных отрядов и с учётом цены первой очереди. Меняйте только один фактор за повтор.
+**Первая серия.** Приоритет внутри фракции у Шумодесантники против разоритель и Rubric, Trueborn против Губитель, Следопыты против двух костюмов, Понторезы против Танкобои. Здесь есть риск, что дорогая специализация проиграет более универсальному заказу даже на своей целевой группе. Начните со спокойной позиции, затем повторите после движения, с одной потерянной моделью у многомодельных отрядов и с учётом цены первой очереди. Меняйте только один фактор за повтор.
 
 **Правило отбора для следующей итерации.** Предлагаемый минимум для предварительного сигнала — три разных карты (открытая местность, проход, обход через укрытие), на каждой по две партии со сменой сторон. Сравнить контроль центральной точки за пять ходов после первого контакта, потерянные P и ресурсы по отдельности, ход прибытия замены. Сохранять и неистраченный остаток бюджета. Не приравнивать 1E к 1I. Внутри одной фракции дайте обоим вариантам одинаковый запас по каждому ресурсу, между фракциями фиксируйте одинаковые настройки и время развития.
 
 - Если кандидат в пяти из шести партий удерживает точку дольше при не большей потере P и успевает раньше штатного ответа, повторите серию на новых картах с заранее подготовленным ответом. Шесть партий годятся только для отбора гипотез.
 - Если преимущество исчезло при готовом ответе, проверяйте очереди, стоимость технологии и время доставки. Если оно осталось только под одной аурой или с дроном, изолируйте усиление. Если сохраняется без поддержки, сравните базовый профиль и цену найма.
-- Для подозрительно слабого заказа сначала создайте благоприятную задачу. Примеры — Scourge против техника у ворот, Breacher Тау у края прохода, FireDragon после доставки. Повторите с ближайшим конкурентом. Если выигрыш в своей задаче обходится дороже следующего пополнения и не меняет контроль точки, разберите стоимость и доступность этой роли.
+- Для подозрительно слабого заказа сначала создайте благоприятную задачу. Примеры — Бичеватели против техника у ворот, Breacher Тау у края прохода, Огненные Драконы после доставки. Повторите с ближайшим конкурентом. Если выигрыш в своей задаче обходится дороже следующего пополнения и не меняет контроль точки, разберите стоимость и доступность этой роли.
 
 ### Что нельзя установить по файлам
 
-Для проверки механики используйте сохранение до действия, одинаковые уровни и предметы, фиксированные технологии, мораль, укрытие, ориентацию фронта и состояние движения. Для сравнения стратегий берите одинаковые семена и меняйте стороны. Отключите посторонние моды, зафиксируйте DLC, скорость, сложность, задания, размер карты и плотность нейтралов. На разных сложностях в WorldParameters есть разные модификаторы лояльности и уровня.
+Для проверки механики используйте сохранение до действия, одинаковые уровни и предметы, фиксированные технологии, мораль, укрытие, ориентацию фронта и состояние движения. Для сравнения стратегий берите одинаковые семена и меняйте стороны. Отключите посторонние моды, зафиксируйте DLC, скорость, сложность, задания, размер карты и плотность нейтралов. На разных сложностях в World Parameters есть разные модификаторы лояльности и уровня.
 
 | Приоритет | Опыт | Что записать |
 |---|---|---|
@@ -2899,10 +2899,10 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 | P0 | Тау. Установите маскировку и трассирующие боеприпасы на боевой костюм «Кризис», затем добавьте улучшенное наведение. Повторите с одним маркерным маяком и двумя залпами подряд | Запишите занятые слоты, доступность повторного действия, свечение цели и метку после каждого попадания. Повторите опыт с сетевым маркерным маяком |
 | P1 | Сравнить техника, техника, монстр на соседних значениях HP у порога. Сравнить героя без предметов и с личной защитой | Точность, модели, броня, все виды защиты и урон. Разделить падение точности и потерю модели |
 | P1 | Space Marines и Astra. Высадка у маяка и вдали. Приказ до движения, после и на границе радиуса | Очки действия и движение, число получателей и фактическая цена при двух размерах армии |
-| P1 | AdMech и Eldar. PowerSurge на пустой клетке, штабе и двух работающих зданиях. Отдельно два FirePrism рядом и врозь | Производство и доход каждый ход, завершённые заказы, стоимость связанного выстрела в действиях и урон по двум типам целей |
-| P1 | CSM и Drukhari. Проверить метку, врождённую метку, Fearless, Infiltrate. Высадить стрелков и бойцов ближнего боя из Raider | Доступность каждой иконы, фактически полученная черта, сохранение движения, доступ к TwinLinked и срок |
+| P1 | Ad Mech и Eldar. Power Surge на пустой клетке, штабе и двух работающих зданиях. Отдельно два Огненная призма рядом и врозь | Производство и доход каждый ход, завершённые заказы, стоимость связанного выстрела в действиях и урон по двум типам целей |
+| P1 | CSM и Drukhari. Проверить метку, врождённую метку, Fearless, Infiltrate. Высадить стрелков и бойцов ближнего боя из Рейдер | Доступность каждой иконы, фактически полученная черта, сохранение движения, доступ к Twin Linked и срок |
 | P1 | Necrons и Orks. Ремонт до и после выстрела на уровень 2, уровень 7, уровень 9. У орков сравнить бой без убийства, добивание и три хода без боя | Очки действия, восстановленные модели, расходы I, доход I и O, ранг Waaagh, лояльность |
-| P1 | Tyranids. Переход через границу синапса с Override и без. Проверить доступ Trygon и Tyrannofex с профильной веткой на уровень 8 и после уровень 9 | Мораль, доступность действий, требуемые технологии, дальность до и после адаптации |
+| P1 | Tyranids. Переход через границу синапса с Override и без. Проверить доступ Тригон и Тиранофекс с профильной веткой на уровень 8 и после уровень 9 | Мораль, доступность действий, требуемые технологии, дальность до и после адаптации |
 | P2 | Три варианта расширения на одной карте. Повторить с ИИ на каждой стороне | Ход города, чистый прирост ресурсов, занятость, первый выход на фронт, применение доступных способностей ИИ |
 
 **Карточка партии.** Заполнять отдельно для каждой стороны. Для случайных эффектов хранить число наблюдений и разброс. Одинаковая последовательность из одного сохранения может воспроизводить один и тот же случайный исход.
@@ -2915,10 +2915,10 @@ DaemonicRivalry и DaemonHeroRivalry в корне каталога черт с�
 
 [Правила проекта](../Documentation/README.md) · [Загрузка слоёв и расширений](../Documentation/ENGINE.md). Пути ниже даны относительно World в базе и Data/World в модах. Полный файл старшего слоя заменяет младший. Расширения дополняют его. В выбранных каталогах World учтено наличие 34 файлов .xml.ext, патчей .xml.patch нет. Расширения касаются общих определений, включая оружие. В профилях приведены базовые числа, без симуляции десериализации движком.
 
-1. В Factions/&lt;ID&gt;.xml взять startingUnits и ресурсы. Для AIO внутреннее имя фракции берите из пути к XML, например SpaceMarines для Космодесанта или SistersOfBattle для Сестёр битвы. Для демонов использовать Демоны Хаоса. Проверить Cities/&lt;ID&gt;.xml и постройки/&lt;ID&gt;/штаб.xml.
-2. Из постройки/&lt;ID&gt;/строительство.xml пройти по constructBuilding к действиям produceUnit. Сопоставить requiredUpgrade с исследования/&lt;ID&gt; и position, проверить enabled, visible и дочерние условия. В сводке **160** записей строительства с обычной позицией или без требования, **347** путей найма, **329** пар «фракция и тип отряда». Сюда входят 281 позиция AIO и 48 мод Chaos Demons. Один тип может иметь несколько очередей. Для KastelanRobot нужен путь отряды/Neutral/KastelanRobot.xml.
+1. В Factions/&lt;ID&gt;.xml взять startingUnits и ресурсы. Для AIO внутреннее имя фракции берите из пути к XML, например Space Marines для Космодесанта или Sisters Of Battle для Сестёр битвы. Для демонов использовать Демоны Хаоса. Проверить Cities/&lt;ID&gt;.xml и постройки/&lt;ID&gt;/штаб.xml.
+2. Из постройки/&lt;ID&gt;/строительство.xml пройти по constructBuilding к действиям produceUnit. Сопоставить requiredUpgrade с исследования/&lt;ID&gt; и position, проверить enabled, visible и дочерние условия. В сводке **160** записей строительства с обычной позицией или без требования, **347** путей найма, **329** пар «фракция и тип отряда». Сюда входят 281 позиция AIO и 48 мод Chaos Demons. Один тип может иметь несколько очередей. Для Робот Кастелян нужен путь отряды/Neutral/Робот Кастелян.xml.
 3. В отряды искать group, безусловные базовые modifiers, weapons, actions и traits. Для отсутствующих полей использованы стандартные значения шаблоны игры/настройки типов отрядов.xml. В оружие сверять target, modifiers, traits и настройки экземпляра. Показаны слоты без явного enabled="0". В бою профили могут быть взаимоисключающими. Отключённые действия, обычное перемещение, базовая атака и часть общих действий не перечисляются. У мод Chaos Demons создание полей, перенос, щит и соперничество описаны в тексте.
-4. После действия идти по полному имени addTrait или addFeature. Например, у воин Огня это черты/Тау/отмеченная цель.xml, у Владыка перемен — черты/Демоны Хаоса/DaemonicRivalry/Владыка перемен.xml. Для поля Кхорн путь проходит через эффекты поля/Демоны Хаоса/WarpTerritory/Кхорн.xml к трём одноимённым и связанным чертам.
+4. После действия идти по полному имени addTrait или addFeature. Например, у воин Огня это черты/Тау/отмеченная цель.xml, у Владыка перемен — черты/Демоны Хаоса/Соперничество Великих Демонов/Владыка перемен.xml. Для поля Кхорн путь проходит через эффекты поля/Демоны Хаоса/Warp Territory/Кхорн.xml к трём одноимённым и связанным чертам.
 5. Для локализации проверять Core/Languages/English и Russian, включая вложенные ссылки. В мод Chaos Demons отряды.xml для каждого языка найдены целевые ключи 79 прямых ссылок вида отряды/… в строках Демоны Хаоса. В частности, «Лэндрейдер» ведёт к Космодесант Хаоса/«Лэндрейдер» Хаоса, а призванный синий ужас к Демоны Хаоса/синий ужас. Отображение в клиенте и полнота перевода остальных категорий требуют отдельной проверки.
 
-**Граница охвата.** Таблицы посвящены обычному найму. Отсутствие в них не означает удаление из игры. У TempestusAquilon, KnightDestrier, ChaosBiker, SwoopingHawk, OphydianDestroyer, Stompa, DeathCultAssassin и Neurolictor обычный маршрут из строительство в этом срезе не найден. Не включайте их в гарантированный план теста. Проверяйте отдельно задания, события и внешние пакеты. Суффикс 1 сам по себе ничего не говорит о доступности, что видно на Wyche1, KrootHound1 и CanoptekScarab1.
+**Граница охвата.** Таблицы посвящены обычному найму. Отсутствие в них не означает удаление из игры. У Аквилоны Темпестус, Рыцарь типа «Дестриэ», Мотоциклист Хаоса, Пикирующие Ястребы, Уничтожители-офидианы, Таптун, Ассасины культа смерти и Нейроликтор обычный маршрут из строительство в этом срезе не найден. Не включайте их в гарантированный план теста. Проверяйте отдельно задания, события и внешние пакеты. Суффикс 1 сам по себе ничего не говорит о доступности, что видно на Ведьмы, Обученные гончие круутов и Каноптековые скарабеи.
