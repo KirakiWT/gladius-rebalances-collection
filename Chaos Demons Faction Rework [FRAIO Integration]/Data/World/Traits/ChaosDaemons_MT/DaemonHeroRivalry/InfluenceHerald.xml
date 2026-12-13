@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visible="0">
+	<modifiers>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="100">
+						<allied/>
+						<noType name="ChaosDaemons_MT/InfernalEnrapturess"/>
+						<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
+						<noTrait name="ChaosDaemons_MT/Undivided"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="12"/>
+				<influenceUpkeep add="12"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="2" range="100">
+						<allied/>
+						<noType name="ChaosDaemons_MT/InfernalEnrapturess"/>
+						<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
+						<noTrait name="ChaosDaemons_MT/Undivided"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="15"/>
+				<influenceUpkeep add="15"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="3" range="100">
+						<allied/>
+						<noType name="ChaosDaemons_MT/InfernalEnrapturess"/>
+						<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
+						<noTrait name="ChaosDaemons_MT/Undivided"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="15"/>
+				<influenceUpkeep add="15"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="0">
+						<allied/>
+						<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
+						<noTrait name="ChaosDaemons_MT/Undivided"/>
+					</unitsInRange>
+					<unitsInRange count="1" range="100">
+						<allied/>
+						<noType name="ChaosDaemons_MT/InfernalEnrapturess"/>
+						<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
+						<noTrait name="ChaosDaemons_MT/Undivided"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="-12"/>
+				<influenceUpkeep add="-12"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="0">
+						<allied/>
+						<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
+						<noTrait name="ChaosDaemons_MT/Undivided"/>
+					</unitsInRange>
+					<unitsInRange count="2" range="100">
+						<allied/>
+						<noType name="ChaosDaemons_MT/InfernalEnrapturess"/>
+						<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
+						<noTrait name="ChaosDaemons_MT/Undivided"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="-3"/>
+				<influenceUpkeep add="-3"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="0">
+						<allied/>
+						<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
+						<noTrait name="ChaosDaemons_MT/Undivided"/>
+					</unitsInRange>
+					<unitsInRange count="4" range="100">
+						<allied/>
+						<noType name="ChaosDaemons_MT/InfernalEnrapturess"/>
+						<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
+						<noTrait name="ChaosDaemons_MT/Undivided"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="15"/>
+				<influenceUpkeep add="15"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
