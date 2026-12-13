@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" rankMax="2" icon="Traits/Tyranids/SingularPurpose">
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks mulMin="0.1" mulMax="0.3"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<trait name="Hero"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<armorPenetration addMin="1" addMax="3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
