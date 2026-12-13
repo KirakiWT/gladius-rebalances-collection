@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<simpleParticleSystem material="Effects/Smoke"
+		variationCount="2 2"
+		relativeParticles="0">
+	<updateQueues>
+		<updateQueue name="Parallel3"/>
+	</updateQueues>
+	<emitters>
+		<sphereEmitter emissionVolumeMin="-180 -90 0"
+				emissionVolumeMax="180 90 1.5"
+				flow="Directional"
+				flowDirection="0 0 1"
+				particleLifeTimeMin="0.55"
+				particleLifeTimeMax="0.9"
+				particleSizeMin="9 9"
+				particleSizeMax="14 14"
+				particleVelocityMin="4"
+				particleVelocityMax="9"
+				shots="-1"
+				spawns="1"
+				interval="0.18"/>
+	</emitters>
+	<affectors>
+		<colorAffector>
+			<colors>
+				<color value="0.045 0.04 0.05 0" progress="0.0"/>
+				<color value="0.065 0.055 0.07 0.36" progress="0.2"/>
+				<color value="0.12 0.11 0.13 0" progress="1.0"/>
+			</colors>
+		</colorAffector>
+		<scaleAffector>
+			<scales>
+				<scale value="0.65 0.65" progress="0.0"/>
+				<scale value="1.6 1.6" progress="1.0"/>
+			</scales>
+		</scaleAffector>
+	</affectors>
+</simpleParticleSystem>

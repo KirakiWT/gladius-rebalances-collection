@@ -9,7 +9,40 @@
 				idleContinuously="1"
 				normalWeight="0.1"
 				bloodBone="bip01 head"
-				walker="1"/>
+				walker="1">
+			<effects>
+				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
+						portraitRenderQueue="PortraitSimpleParticleSystems"
+						renderQueue="SimpleParticleSystems"
+						position="-0.46 0.80 3.45"
+						bone="bloodthirster_bone_3_wing_l"/>
+				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
+						portraitRenderQueue="PortraitSimpleParticleSystems"
+						renderQueue="SimpleParticleSystems"
+						position="-0.52 -0.82 3.38"
+						bone="bloodthirster_bone_3_wing_r"/>
+				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
+						portraitRenderQueue="PortraitSimpleParticleSystems"
+						renderQueue="SimpleParticleSystems"
+						position="-1.56 1.07 3.22"
+						bone="bloodthirster_bone_5_wing_l"/>
+				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
+						portraitRenderQueue="PortraitSimpleParticleSystems"
+						renderQueue="SimpleParticleSystems"
+						position="-1.56 -0.92 3.18"
+						bone="bloodthirster_bone_5_wing_r"/>
+				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
+						portraitRenderQueue="PortraitSimpleParticleSystems"
+						renderQueue="SimpleParticleSystems"
+						position="-1.48 1.59 4.05"
+						bone="bloodthirster_bone_7_wing_l"/>
+				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
+						portraitRenderQueue="PortraitSimpleParticleSystems"
+						renderQueue="SimpleParticleSystems"
+						position="-1.64 -1.61 3.94"
+						bone="bloodthirster_bone_7_wing_r"/>
+			</effects>
+		</unit>
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="100" memberDeltaY="80"/>
 	<weapons>
