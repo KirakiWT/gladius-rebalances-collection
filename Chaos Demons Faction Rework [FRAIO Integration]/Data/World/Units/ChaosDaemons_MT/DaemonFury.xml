@@ -3,42 +3,43 @@
 	<model>
 		<unit mesh="Units/ChaosDaemons_MT/DaemonFury"
 				material="Units/ChaosDaemons_MT/DaemonFury"
-				scale="19 19 19"
+				scale="1 1 1"
 				idleAnimation="Units/ChaosDaemons_MT/DaemonFury/DaemonFuryIdle"
 				idleAnimationCount="1"
 				idleContinuously="1"
 				normalWeight="0.1"
-				bloodBone="bip01 head">
+				bloodBone="bip01 head"
+				walker="1">
 			<effects>
 				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
 						portraitRenderQueue="PortraitSimpleParticleSystems"
 						renderQueue="SimpleParticleSystems"
-						position="-0.46 0.80 3.45"
+						position="-8.74 15.2 65.55"
 						bone="bloodthirster_bone_3_wing_l"/>
 				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
 						portraitRenderQueue="PortraitSimpleParticleSystems"
 						renderQueue="SimpleParticleSystems"
-						position="-0.52 -0.82 3.38"
+						position="-9.88 -15.58 64.22"
 						bone="bloodthirster_bone_3_wing_r"/>
 				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
 						portraitRenderQueue="PortraitSimpleParticleSystems"
 						renderQueue="SimpleParticleSystems"
-						position="-1.56 1.07 3.22"
+						position="-29.64 20.33 61.18"
 						bone="bloodthirster_bone_5_wing_l"/>
 				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
 						portraitRenderQueue="PortraitSimpleParticleSystems"
 						renderQueue="SimpleParticleSystems"
-						position="-1.56 -0.92 3.18"
+						position="-29.64 -17.48 60.42"
 						bone="bloodthirster_bone_5_wing_r"/>
 				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
 						portraitRenderQueue="PortraitSimpleParticleSystems"
 						renderQueue="SimpleParticleSystems"
-						position="-1.48 1.59 4.05"
+						position="-28.12 30.21 76.95"
 						bone="bloodthirster_bone_7_wing_l"/>
 				<effect blueprint="Effects/ChaosDaemons_MT/FuryWingSmoke"
 						portraitRenderQueue="PortraitSimpleParticleSystems"
 						renderQueue="SimpleParticleSystems"
-						position="-1.64 -1.61 3.94"
+						position="-31.16 -30.59 74.86"
 						bone="bloodthirster_bone_7_wing_r"/>
 			</effects>
 		</unit>
