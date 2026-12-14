@@ -14,7 +14,7 @@
 	</model>
 	<group size="5" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
 	<weapons>
-		<weapon name="HandFlamer" count="2">
+		<weapon name="SeraphimHandFlamer" count="2">
 			<model>
 				<flamerWeapon muzzleBone="Muzzle"
 						muzzleCount="2"/>
@@ -175,7 +175,7 @@
 		<trait name="SistersOfBattle/MartyrSpirit"/>
 		<trait name="SistersOfBattle/OathOfFaith"/>
 
-			<trait name="SistersOfBattle/VehicleUpgrade" requiredUpgrade="SistersOfBattle/VehicleUpgrade"/>
+			<trait name="SistersOfBattle/ExpandedRanks" requiredUpgrade="SistersOfBattle/VehicleUpgrade"/>
 
 
 		<trait name="SistersOfBattle/SisterSuperior" requiredUpgrade="SistersOfBattle/SisterSuperior"/>
