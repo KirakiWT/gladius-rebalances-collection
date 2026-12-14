@@ -142,13 +142,16 @@
 			</modifiers>
 		</jumpPack>
 		<infernalPower name="ChaosDaemons_MT/AntiFlyer" cooldown="1" consumedActionPoints="0" 
-				consumedMovement="0" icon="Traits/Flyer">
+				consumedMovement="1" requiredMovement="1" requiredActionPoints="0" icon="Traits/Flyer">
 			<model>
 				<action	sound="Actions/ChaosEliteBuff"/>
 			</model>	
 			<conditions>
 				<unit>
-					<trait name="ChaosDaemons_MT/AdjacentFlyer"/>
+					<unitsInRange count="1" range="1">
+						<enemy/>
+						<trait name="Flyer"/>
+					</unitsInRange>
 				</unit>
 			</conditions>
 			<beginTargets>
@@ -684,7 +687,6 @@
 		<trait name="ChaosDaemons_MT/WarpRift"/>
 		<trait name="ChaosDaemons_MT/WarpTravelFromNexuses" requiredUpgrade="ChaosDaemons_MT/WarpNexuses"/>
 		<trait name="ChaosDaemons_MT/WarpTravelFromRifts" requiredUpgrade="ChaosDaemons_MT/WarpRift"/>
-		<trait name="ChaosDaemons_MT/AdjacentFlyer"/>
 		<trait name="Reinforcements_MT/MeleeHero"/>
 		<trait name="ChaosDaemons_MT/DaemonicResilience" requiredUpgrade="ChaosDaemons_MT/ExtraInfantryArmour"/>
 	</traits>

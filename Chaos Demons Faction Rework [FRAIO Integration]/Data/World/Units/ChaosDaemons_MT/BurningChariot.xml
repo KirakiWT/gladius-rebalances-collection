@@ -41,7 +41,7 @@
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="1"/>
 				<strengthDamage base="1.5"/>
-				<moraleMax base="8"/>
+				<moraleMax base="10"/>
 				<movementMax base="4"/>
 				<productionCost base="54"/>
 				<energyCost base="100"/>
@@ -108,13 +108,16 @@
 			</model>
 		</move>
 		<infernalPower name="ChaosDaemons_MT/AntiFlyer" cooldown="1" consumedActionPoints="0" 
-				consumedMovement="0" icon="Traits/Flyer">
+				consumedMovement="1" requiredMovement="1" requiredActionPoints="0" icon="Traits/Flyer">
 			<model>
 				<action	sound="Actions/ChaosEliteBuff"/>
 			</model>	
 			<conditions>
 				<unit>
-					<trait name="ChaosDaemons_MT/AdjacentFlyer"/>
+					<unitsInRange count="1" range="1">
+						<enemy/>
+						<trait name="Flyer"/>
+					</unitsInRange>
 				</unit>
 			</conditions>
 			<beginTargets>

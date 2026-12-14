@@ -57,6 +57,7 @@
 			<model>
 				<action chargeAnimation="Units/Neutral/MutantMove"
 						meleeAnimation="Units/Neutral/MutantAttack"
+						meleeSound="Units/Neutral/AmbullAttack" meleeSoundCount="2"
 						meleeBeginSwing="0.0"
 						meleeEndSwing="1.0"
 						meleeDefenseAnimation="Units/Neutral/MutantAttack"
@@ -76,6 +77,7 @@
 		<move>
 			<model>
 				<action animation="Units/Neutral/MutantMove"
+						sound="Units/Neutral/AmbullMove" soundCount="2"
 						/>
 			</model>
 		</move>

@@ -9,7 +9,7 @@
 				</unit>
 			</conditions>
 			<effects>
-				<cityDamageReduction add="0.15"/>
+				<cityDamageReduction min="0.15"/>
 			</effects>
 		</modifier>
 		<modifier>
@@ -23,7 +23,7 @@
 				</unit>
 			</conditions>
 			<effects>
-				<rangedDamageReduction add="0.15"/>
+				<rangedDamageReduction min="0.15"/>
 			</effects>
 		</modifier>		
 			<modifier>

@@ -10,17 +10,8 @@
 				<action sound="Actions/PsyberHawk"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="9" sighted="0">
+				<target rangeMax="5" sighted="0">
 					<areas>
-						<area affects="Tile">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addFeature duration="3" name="PsyberHawk"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
 						<area affects="Tile" radius="1">
 							<modifiers>
 								<modifier>
@@ -34,7 +25,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait duration="3" name="Items/PsyberHawkInner"/>
+										<addTrait duration="1" name="Items/PsyberHawkInner"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -43,7 +34,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait duration="3" name="Items/PsyberHawkOuter"/>
+										<addTrait duration="1" name="Items/PsyberHawkOuter"/>
 									</effects>
 								</modifier>
 							</modifiers>

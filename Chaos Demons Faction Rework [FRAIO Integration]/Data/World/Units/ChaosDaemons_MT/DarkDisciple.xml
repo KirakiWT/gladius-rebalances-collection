@@ -165,7 +165,7 @@
 				</selfTarget>
 			</beginTargets>
 		</quantumShielding>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateKhorne" cooldown="1" consumedActionPoints="0" consumedMovement="0" icon="Actions/ChaosSpaceMarines/MarkOfKhorne" useConditionsForVisiblity="1">
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateKhorne" cooldown="1" requiredActionPoints="0" requiredMovement="0" consumedActionPoints="0" consumedMovement="0" icon="Actions/ChaosSpaceMarines/MarkOfKhorne" useConditionsForVisiblity="1">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
@@ -221,7 +221,7 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateTzeentch" cooldown="1" consumedActionPoints="0" consumedMovement="0" icon="Actions/ChaosSpaceMarines/MarkOfTzeentch" useConditionsForVisiblity="1">
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateTzeentch" cooldown="1" requiredActionPoints="0" requiredMovement="0" consumedActionPoints="0" consumedMovement="0" icon="Actions/ChaosSpaceMarines/MarkOfTzeentch">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
@@ -277,7 +277,7 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateSlaanesh" cooldown="1" consumedActionPoints="0" consumedMovement="0" icon="Actions/ChaosSpaceMarines/MarkOfSlaanesh" useConditionsForVisiblity="1">
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateSlaanesh" cooldown="1" requiredActionPoints="0" requiredMovement="0" consumedActionPoints="0" consumedMovement="0" icon="Actions/ChaosSpaceMarines/MarkOfSlaanesh" useConditionsForVisiblity="1">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
@@ -333,7 +333,7 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateNurgle" cooldown="1" consumedActionPoints="0" consumedMovement="0" icon="Actions/ChaosSpaceMarines/MarkOfNurgle" useConditionsForVisiblity="1">
+		<genericUnitAbility name="ChaosDaemons_MT/WarpTerritory/CreateNurgle" cooldown="1" requiredActionPoints="0" requiredMovement="0" consumedActionPoints="0" consumedMovement="0" icon="Actions/ChaosSpaceMarines/MarkOfNurgle" useConditionsForVisiblity="1">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>

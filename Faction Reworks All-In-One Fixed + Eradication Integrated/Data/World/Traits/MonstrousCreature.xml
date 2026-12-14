@@ -8,20 +8,15 @@
 		</modifier>
 
 		<modifier>
-		<conditions>
-
-		<unit>
-
-		<hitpointsFraction less="0.5"/>
-
-		</unit>
-				
-		</conditions>
-		
+			<conditions>
+				<unit match="Any">
+					<hitpointsFraction less="0.5"/>
+					<hitpointsFraction equal="0.5"/>
+				</unit>
+			</conditions>
 			<effects>
 				<accuracy mul="-0.5"/>
 			</effects>
-
 		</modifier>
 
 	</modifiers>

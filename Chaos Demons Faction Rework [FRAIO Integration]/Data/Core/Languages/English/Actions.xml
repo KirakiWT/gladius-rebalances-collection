@@ -3,7 +3,7 @@
 
 
 	<entry name="ChaosDaemons_MT/AntiFlyer" value="Aerial Combat"/>
-	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Gain the Flyer trait. Remove the Flyer trait on combat. Only usable while adjacent to an enemy flyer."/>
+	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Costs 1 movement point and no action points. While adjacent to an enemy flyer, gain Flyer for 1 turn or until the first attack."/>
 	<entry name="ChaosDaemons_MT/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/CentreOfAttention" value="Centre of Attention"/>
@@ -373,7 +373,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentch" value="<string name='Actions/ChaosDaemons_MT/Tzeentch'/> (Crown)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentchDescription" value="Changes the structure’s mark and creates or replaces Warp Territory around it. Activate again to renew the territory. The Crown skips tiles with city Warp Territory."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Shadow Bargain"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Restores hit points to a selected allied unit."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Be’lakor loses 4/5/6 hit points to restore 8/10/12 hit points to another allied unit. Cannot target vehicles."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Shadows serve those who know their price."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeath'/>"/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription'/>"/>
@@ -418,7 +418,7 @@
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasure" value="<string name='Actions/ChaosSpaceMarines/RiteOfUnholyPleasure'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasureDescription" value="Offers a sacrifice to Slaanesh to increase the city’s influence output and loyalty."/>
 	<entry name="ChaosDaemons_MT/DaemonFuryFlight" value="Flight"/>
-	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Flies over obstacles and gains 1 extra movement point."/>
+	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Flies over obstacles and gains 1 movement point. Once researched, Hammer of Wrath activates for 1 turn on landing according to the unit’s mark."/>
 	<entry name="ChaosDaemons_MT/ThirstForAgony" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgony'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyDescription" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyDescription'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyFlavor" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyFlavor'/>"/>
@@ -431,4 +431,6 @@
 	<entry name="ChaosDaemons_MT/FinalFlourish" value="Final Lunge"/>
 	<entry name="ChaosDaemons_MT/FinalFlourishDescription" value="Restores 1 action point when all action points have been spent."/>
 	<entry name="ChaosDaemons_MT/FinalFlourishFlavor" value="A courteous bow exposes the throat for one last strike."/>
+	<entry name="ChaosDaemons_MT/FocusedHunt" value="Focused Hunt"/>
+	<entry name="ChaosDaemons_MT/FocusedHuntDescription" value="Increases accuracy by 2 for 1 turn."/>
 </language>

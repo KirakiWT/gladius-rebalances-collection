@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <language>
 	<entry name="ChaosDaemons_MT/AntiFlyer" value="Воздушный бой"/>
-	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Дает способность «Летающий». Убирает способность «Летающий» после вступления в бой. Можно использовать только рядом с вражеским летающим отрядом."/>
+	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Расходует 1 очко движения без затрат действия. Рядом с вражеской авиацией даёт свойство «Летающий» на 1 ход или до первой атаки."/>
 	<entry name="ChaosDaemons_MT/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/CentreOfAttention" value="Центр внимания"/>
 	<entry name="ChaosDaemons_MT/CentreOfAttentionDescription" value="Наносит соседним противникам урон колдовским огнём и оглушает их."/>
@@ -302,7 +302,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentch" value="<string name='Actions/ChaosDaemons_MT/Tzeentch'/> (Корона)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentchDescription" value="Меняет метку сооружения и создаёт вокруг него варп-территорию, заменяя уже существующую. Повторное применение обновляет территорию. Корона пропускает клетки с варп-территорией города."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Теневая сделка"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Восстанавливает здоровье выбранного союзного отряда."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Бе’лакор теряет 4/5/6 здоровья и восстанавливает 8/10/12 здоровья другому союзному отряду. Не действует на технику."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Тени служат тому, кто знает их цену."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeath'/>"/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription'/>"/>
@@ -347,7 +347,7 @@
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasure" value="<string name='Actions/ChaosSpaceMarines/RiteOfUnholyPleasure'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasureDescription" value="Приносит жертву Слаанеш, чтобы увеличить выработку влияния и лояльность города."/>
 	<entry name="ChaosDaemons_MT/DaemonFuryFlight" value="Полёт"/>
-	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Перелетает через препятствия и получает 1 дополнительное очко движения."/>
+	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Перелетает через препятствия и получает 1 очко движения. После изучения «Молота гнева» перелёт даёт его эффект на 1 ход в зависимости от метки."/>
 	<entry name="ChaosDaemons_MT/ThirstForAgony" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgony'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyDescription" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyDescription'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyFlavor" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyFlavor'/>"/>
@@ -360,4 +360,6 @@
 	<entry name="ChaosDaemons_MT/FinalFlourish" value="Последний выпад"/>
 	<entry name="ChaosDaemons_MT/FinalFlourishDescription" value="Восстанавливает 1 очко действия, когда все очки действия израсходованы."/>
 	<entry name="ChaosDaemons_MT/FinalFlourishFlavor" value="Поклон открывает горло противника для последнего удара."/>
+	<entry name="ChaosDaemons_MT/FocusedHunt" value="Прицельная охота"/>
+	<entry name="ChaosDaemons_MT/FocusedHuntDescription" value="Повышает точность на 2 на 1 ход."/>
 </language>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" icon="Units/ChaosDaemons_MT/WarDogStalker">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="1">
+						<allied/>
+						<type name="ChaosDaemons_MT/WarDogStalker"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<accuracy add="2"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="0">
+						<allied/>
+						<type name="ChaosDaemons_MT/WarDogStalker"/>
+					</unitsInRange>
+					<unitsInRange count="1" range="1">
+						<allied/>
+						<type name="ChaosDaemons_MT/WarDogStalker"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<accuracy add="-2"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="0">
+						<allied/>
+						<type name="ChaosDaemons_MT/WarDogStalker"/>
+					</unitsInRange>
+					<unitsInRange count="2" range="1">
+						<allied/>
+						<type name="ChaosDaemons_MT/WarDogStalker"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<accuracy add="2"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

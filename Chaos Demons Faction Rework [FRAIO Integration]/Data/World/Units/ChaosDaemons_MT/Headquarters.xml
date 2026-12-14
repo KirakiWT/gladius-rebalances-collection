@@ -54,6 +54,11 @@
 						<area affects="Unit">
 							<modifiers>
 								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="ChaosDaemons_MT/WarpTerritory/MarkedStructure"/>
+										</unit>
+									</conditions>
 									<effects>
 										<removeTrait name="ChaosDaemons_MT/Undivided"/>
 										<removeTrait name="ChaosDaemons_MT/Khorne"/>
@@ -179,6 +184,11 @@
 						<area affects="Unit">
 							<modifiers>
 								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="ChaosDaemons_MT/WarpTerritory/MarkedStructure"/>
+										</unit>
+									</conditions>
 									<effects>
 										<removeTrait name="ChaosDaemons_MT/Undivided"/>
 										<removeTrait name="ChaosDaemons_MT/Khorne"/>
@@ -304,6 +314,11 @@
 						<area affects="Unit">
 							<modifiers>
 								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="ChaosDaemons_MT/WarpTerritory/MarkedStructure"/>
+										</unit>
+									</conditions>
 									<effects>
 										<removeTrait name="ChaosDaemons_MT/Undivided"/>
 										<removeTrait name="ChaosDaemons_MT/Khorne"/>
@@ -429,6 +444,11 @@
 						<area affects="Unit">
 							<modifiers>
 								<modifier visible="0">
+									<conditions>
+										<unit>
+											<trait name="ChaosDaemons_MT/WarpTerritory/MarkedStructure"/>
+										</unit>
+									</conditions>
 									<effects>
 										<removeTrait name="ChaosDaemons_MT/Undivided"/>
 										<removeTrait name="ChaosDaemons_MT/Khorne"/>

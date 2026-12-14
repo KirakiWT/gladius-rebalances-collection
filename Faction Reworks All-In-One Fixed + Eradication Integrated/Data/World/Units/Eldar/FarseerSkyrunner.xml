@@ -30,8 +30,8 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
-				<hitpointsMax base="18.0"/> <!-- %hitpointsMax base toughness=4 wounds=3 -->
-				<influenceCost base="120.0"/> <!-- %influenceCost base tier=7 factor=2 -->
+				<hitpointsMax base="12"/>
+				<influenceCost base="180"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->
@@ -40,12 +40,12 @@
 				<!-- <meleeInitiative base="5"/> -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
 				<movementMax base="5"/>
-				<productionCost base="42.0"/> <!-- %productionCost base tier=7 factor=1 -->
+				<productionCost base="48"/>
 				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
-				<foodUpkeep base="1.5"/> <!-- %energyUpkeep base tier=7 factor=1 -->
-				<oreUpkeep base="1.5"/> <!-- %energyUpkeep base tier=7 factor=1 -->
-				<oreCost base="30.0"/> <!-- %foodCost base tier=7 factor=0.5 -->
-				<foodCost base="30.0"/> <!-- %energyCost base tier=7 factor=0.5 -->
+				<energyUpkeep base="2"/>
+				<oreUpkeep base="2"/>
+				<oreCost base="40"/>
+				<energyCost base="40"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -211,8 +211,8 @@
 				</target>
 			</beginTargets>
 		</mindWar>
-		<doom cooldown="3"
-				name="Eldar/Doom"
+		<doom icon="Actions/Eldar/Doom" cooldown="3"
+				name="Eldar/Fortune"
 				rank="-1"
 				rankMax="2">
 			<model>
@@ -224,8 +224,8 @@
 				<target rangeMax="2">
 					<conditions>
 						<unit>
-							<enemy/>
-							<noTrait name="Eldar/Doom"/>
+							<allied/>
+							<noTrait name="Eldar/Fortune"/>
 						</unit>
 					</conditions>
 					<areas>
@@ -233,7 +233,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait duration="1" name="Eldar/Doom"/>
+										<addTrait duration="1" name="Eldar/Fortune"/>
 									</effects>
 								</modifier>
 							</modifiers>

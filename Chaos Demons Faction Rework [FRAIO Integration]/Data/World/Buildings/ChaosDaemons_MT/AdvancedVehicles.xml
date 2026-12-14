@@ -34,8 +34,7 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-		<produceUnit unit="ChaosDaemons_MT/Heldrake"/>
-		<produceUnit unit="ChaosDaemons_MT/LandRaider" requiredUpgrade="ChaosDaemons_MT/LandRaider"/>
+		<produceUnit unit="ChaosDaemons_MT/LandRaider"/>
 		<produceUnit unit="ChaosDaemons_MT/LordOfSkulls" requiredUpgrade="ChaosDaemons_MT/LordOfSkulls"/>
 		<produceUnit unit="ChaosDaemons_MT/SoulGrinderKhorne" requiredUpgrade="ChaosDaemons_MT/SoulGrinder" useConditionsForVisiblity="1">
 			<conditions>

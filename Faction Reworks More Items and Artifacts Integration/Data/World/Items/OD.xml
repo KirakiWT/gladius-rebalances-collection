@@ -10,7 +10,7 @@
 				<action sound="Actions/ChaosEliteDebuff"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="3">
+				<target rangeMax="2">
 					<areas>
 						<area affects="Tile" radius="1">
 							<modifiers>
@@ -44,7 +44,7 @@
 										</tile>
 									</conditions>
 									<effects>
-										<addFeature name="WireWeed" duration="5"/>
+										<addFeature name="WireWeed" duration="3"/>
 										<removeFeature name="OrkoidFungus"/>
 									</effects>
 								</modifier>

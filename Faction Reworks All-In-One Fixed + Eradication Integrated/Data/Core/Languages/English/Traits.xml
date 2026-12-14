@@ -12,11 +12,11 @@
 	<entry name="SkyfireFlavor" value="Skyfire weapons excel at shooting down enemy aircraft and skimmers."/>
 
 	<entry name="Vehicle" value="Vehicle"/>
-	<entry name="VehicleDescription" value="Negates the penalty for heavy and ordnance weapons. Increases the movement penalty in forests and imperial ruins. Vehicles deal 50%, reduced damage when they have less than 50% of their maximum hit points."/>
+	<entry name="VehicleDescription" value="Negates heavy and ordnance weapon penalties. Increases movement penalties in forests and imperial ruins. At half health or less, accuracy is halved."/>
 	<entry name="VehicleFlavor" value="War is not a trade solely for living soldiers, but also for mighty war engines and tanks."/>
 
 	<entry name="MonstrousCreature" value="Monstrous Creature"/>
-	<entry name="MonstrousCreatureDescription" value="Monsters deal 50%, reduced damage when they have less than 50% of their maximum hit points"/>
+	<entry name="MonstrousCreatureDescription" value="At half health or less, accuracy is halved."/>
 	<entry name="MonstrousCreatureFlavor" value="These are towering giants that are capable of crushing a tank–like the Tyranid Carnifex, a creature bioengineered and evolved to become a living battering ram."/>
 
 	<entry name="Sniper" value="Sniper"/>
@@ -704,11 +704,11 @@
 
 
 	<entry name="Vehicle" value="Vehicle"/>
-	<entry name="VehicleDescription" value="Negates the penalty for heavy and ordnance weapons. Increases the movement penalty in forests and imperial ruins. Vehicles deal 25%, 50%, 75% reduced damage when they have less than 75%, 50%, and 25% of their maximum hit points."/>
+	<entry name="VehicleDescription" value="Negates heavy and ordnance weapon penalties. Increases movement penalties in forests and imperial ruins. At half health or less, accuracy is halved."/>
 	<entry name="VehicleFlavor" value="War is not a trade solely for living soldiers, but also for mighty war engines and tanks."/>
 
 	<entry name="MonstrousCreature" value="Monstrous Creature"/>
-	<entry name="MonstrousCreatureDescription" value="Monsters deal 25%, 50%, 75% reduced damage when they have less than 75%, 50%, and 25% of their maximum hit points"/>
+	<entry name="MonstrousCreatureDescription" value="At half health or less, accuracy is halved."/>
 	<entry name="MonstrousCreatureFlavor" value="These are towering giants that are capable of crushing a tank–like the Tyranid Carnifex, a creature bioengineered and evolved to become a living battering ram."/>
 
 
@@ -831,11 +831,11 @@
 
 
 	<entry name="Vehicle" value="Vehicle"/>
-	<entry name="VehicleDescription" value="Negates the penalty for heavy and ordnance weapons. Increases the movement penalty in forests and imperial ruins. Vehicles deal 50%, reduced damage when they have less than 50% of their maximum hit points."/>
+	<entry name="VehicleDescription" value="Negates heavy and ordnance weapon penalties. Increases movement penalties in forests and imperial ruins. At half health or less, accuracy is halved."/>
 	<entry name="VehicleFlavor" value="War is not a trade solely for living soldiers, but also for mighty war engines and tanks."/>
 
 	<entry name="MonstrousCreature" value="Monstrous Creature"/>
-	<entry name="MonstrousCreatureDescription" value="Monsters deal 50%, reduced damage when they have less than 50% of their maximum hit points"/>
+	<entry name="MonstrousCreatureDescription" value="At half health or less, accuracy is halved."/>
 	<entry name="MonstrousCreatureFlavor" value="These are towering giants that are capable of crushing a tank–like the Tyranid Carnifex, a creature bioengineered and evolved to become a living battering ram."/>
 
 
@@ -944,11 +944,11 @@
 
 
 	<entry name="Vehicle" value="Vehicle"/>
-	<entry name="VehicleDescription" value="Negates the penalty for heavy and ordnance weapons. Increases the movement penalty in forests and imperial ruins. Vehicles deal 25%, 50%, 75% reduced damage when they have less than 75%, 50%, and 25% of their maximum hit points."/>
+	<entry name="VehicleDescription" value="Negates heavy and ordnance weapon penalties. Increases movement penalties in forests and imperial ruins. At half health or less, accuracy is halved."/>
 	<entry name="VehicleFlavor" value="War is not a trade solely for living soldiers, but also for mighty war engines and tanks."/>
 
 	<entry name="MonstrousCreature" value="Monstrous Creature"/>
-	<entry name="MonstrousCreatureDescription" value="Monsters deal 25%, 50%, 75% reduced damage when they have less than 75%, 50%, and 25% of their maximum hit points"/>
+	<entry name="MonstrousCreatureDescription" value="At half health or less, accuracy is halved."/>
 	<entry name="MonstrousCreatureFlavor" value="These are towering giants that are capable of crushing a tank–like the Tyranid Carnifex, a creature bioengineered and evolved to become a living battering ram."/>
 
 
@@ -1493,7 +1493,7 @@
 	<entry name="SistersOfBattle/WarmachinesWrathFlavor" value="&lt;string name='Actions/SistersOfBattle/WarmachinesWrathFlavor'/&gt;"/>
 
 	<entry name="Trench" value="Entrenched"/>
-	<entry name="TrenchDescription" value="Unit is entrenched and takes less damage."/>
+	<entry name="TrenchDescription" value="Provides protection against ranged attacks. Stronger cover takes precedence."/>
 	<entry name="TrenchFlavor" value="For seven terrible years the Siege regiments of the Imperial Guard carried out their onerous duty, manning the hundreds of miles of trenches and fortified positions that served to contain the arch-heretic’s forces. Success was measured in yards of ground gained, and every inch of that deadly ground was bought with the blood and lives of men. - From the official history of the Kaiserschlect Campaign, M41.745"/>
 	<entry name="Neutral/ContemptForSorcery" value="Contempt for Sorcery"/>
 	<entry name="Neutral/ContemptForSorceryDescription" value="Reduces witchfire damage."/>
@@ -1508,4 +1508,7 @@
 	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionDescription" value="Grants Sicarian Ruststalkers Move Through Cover and +1 melee armour penetration."/>
 	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionFlavor" value="Sicarian assassins tune their transonic blades to cut through reinforced armour."/>
 	<entry name="LastStandDescription" value="Increases melee and ranged accuracy, armour, and damage."/>
+	<entry name="Eldar/Fortune" value="Fortune"/>
+	<entry name="Eldar/FortuneDescription" value="Increases an allied unit’s invulnerable damage reduction by 10/20/30% for 1 turn."/>
+	<entry name="HallucinationDescription" value="Halves the number of attacks made by the enemy unit."/>
 </language>
