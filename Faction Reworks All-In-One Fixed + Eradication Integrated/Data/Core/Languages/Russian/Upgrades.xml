@@ -750,11 +750,11 @@
 	<entry name="Tau/AdvancedInfantry" value="Кризисный центр Хар'веса"/>
 	<entry name="Tau/AdvancedInfantryDescription" value="Здание производит пехоту и технику средней и поздней игры: командиров, боевые костюмы XV8 «Кризис», XV88 «Броадсайд», XV104 «Риптайд», бомбардировщики AX39 «Сан Шарк» и KV128 «Стормсёрдж».&lt;br/&gt;&lt;br/&gt;Подразделения здесь требуют пищу, руду и энергию. Для работы нужны 2 ячейки строительства и 2 единицы населения, но здание обладает повышенной производительностью."/>
 	<entry name="Tau/InfantryUpgrade" value="Улучшенная подготовка пехоты"/>
-	<entry name="Tau/InfantryUpgradeDescription" value="Все подразделения, произведённые в Казармах Shas’m, получают +10% к очкам здоровья и +5% к точности."/>
+	<entry name="Tau/InfantryUpgradeDescription" value="Все подразделения, произведённые в Казармах Shas’m, получают +1 к точности."/>
 	<entry name="Tau/AuxiliaryUpgrade" value="Улучшенная подготовка вспомогательных сил"/>
-	<entry name="Tau/AuxiliaryUpgradeDescription" value="Все подразделения, произведённые в Центре развёртывания вспомогательных сил, получают +10% к очкам здоровья, +5% к точности и +5% к снижению урона «Нечувствительность к боли»."/>
+	<entry name="Tau/AuxiliaryUpgradeDescription" value="Все подразделения, произведённые в Центре развёртывания вспомогательных сил, получают +1 к точности."/>
 	<entry name="Tau/VehicleUpgrade" value="Улучшенная подготовка техники"/>
-	<entry name="Tau/VehicleUpgradeDescription" value="Все подразделения, произведённые в Арсенале Fio’xar, а также строительные и боевые дроны получают +10% к очкам здоровья и +1 к броне."/>
+	<entry name="Tau/VehicleUpgradeDescription" value="Все подразделения, произведённые в Арсенале Fio’xar, а также строительные и боевые дроны получают +1 к точности."/>
 	<entry name="Tau/AllOffensivUpgrade2" value="Экспертная подготовка"/>
 	<entry name="Tau/AllOffensivUpgrade2Description" value="Все подразделения, произведённые в Казармах Shas’m, Центре развёртывания вспомогательных сил и Арсенале Fio’xar, получают +1 к точности."/>
 	<entry name="Tau/AllDefensivUpgrade2" value="Экспертное снаряжение"/>
@@ -868,7 +868,7 @@
 	<entry name="AstraMilitarum/AdvancedOffensivUpgrade" value="Улучшенная подготовка элиты"/>
 	<entry name="AstraMilitarum/AdvancedOffensivUpgradeDescription" value="Все подразделения, произведённые в Комплексе тяжёлой бронетехники и Литейной тяжёлой поддержки, получают +1 к броне и +20% к максимуму очков здоровья.&lt;br/&gt;&lt;br/&gt;Все подразделения, произведённые в Имперских казармах, Казармах ветеранов и Мануфакторуме, получают +1 к точности."/>
 	<entry name="AstraMilitarum/AdvancedDefensivUpgrade" value="Улучшенное элитное снаряжение"/>
-	<entry name="AstraMilitarum/AdvancedDefensivUpgradeDescription" value="Все подразделения, произведённые в Комплексе тяжёлой бронетехники и Литейной тяжёлой поддержки, получают +10% к максимуму очков здоровья и +1 к броне.&lt;br/&gt;&lt;br/&gt;Все подразделения, произведённые в Имперских казармах, Казармах ветеранов и Мануфакторуме, получают +20% к максимуму очков здоровья."/>
+	<entry name="AstraMilitarum/AdvancedDefensivUpgradeDescription" value="Все подразделения, произведённые в Комплексе тяжёлой бронетехники и Литейной тяжёлой поддержки, получают +1 к броне.&lt;br/&gt;&lt;br/&gt;Все подразделения, произведённые в Имперских казармах, Казармах ветеранов и Мануфакторуме, получают +20% к максимуму очков здоровья."/>
 	<entry name="AdeptusMechanicus/EnhancedDataTether" value="Улучшенная инфопривязь"/>
 	<entry name="AdeptusMechanicus/EnhancedDataTetherDescription" value="Даёт +2 морали Авангарду скитариев, Маршалам скитариев, Рейнджерам скитариев, Сербери-сульфурхундам, Рустсталкерам, Инфильтраторам и Стерилизорам."/>
 	<entry name="AdeptusMechanicus/EnhancedDataTetherFlavor" value="Будучи глашатаями техножрецов, которые, в свою очередь, являются пророками самого Бога Машин, тем, кто удостоился чести иметь улучшенную инфопривязь, без колебаний повинуются их благоговейные товарищи-скитарии."/>
@@ -1038,7 +1038,7 @@
 	<entry name="SpaceMarines/InfantryDefensivUpgrade2" value="Экспертное снаряжение космодесанта"/>
 	<entry name="SpaceMarines/InfantryDefensivUpgrade2Description" value="Вся пехота, произведённая в Апотекарионе, Реклюзиаме и на Штурмовых площадках, получает +1 к броне."/>
 	<entry name="SpaceMarines/VehicleOffensivUpgrade" value="Улучшенная подготовка техники"/>
-	<entry name="SpaceMarines/VehicleOffensivUpgradeDescription" value="Вся техника, произведённая в Оружейной и на Штурмовых площадках, получает +5% к урону и +5% к точности."/>
+	<entry name="SpaceMarines/VehicleOffensivUpgradeDescription" value="Вся техника, произведённая в Оружейной и на Штурмовых площадках, получает +1 к точности."/>
 	<entry name="SpaceMarines/VehicleDefensivUpgrade" value="Улучшенное снаряжение техники"/>
 	<entry name="SpaceMarines/VehicleDefensivUpgradeDescription" value="Вся техника, произведённая в Оружейной и на Штурмовых площадках, получает +1 к броне."/>
 	<entry name="SpaceMarines/VehicleOffensivUpgrade2" value="Экспертная подготовка техники"/>
