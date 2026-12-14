@@ -189,6 +189,36 @@
 						beginFire="1.46666666667"/>
 			</model>	
 		</throwGrenade>
+		<infernalPower name="Orks/AntiFlyer" cooldown="1" consumedActionPoints="0"
+				consumedMovement="1" requiredMovement="1" requiredActionPoints="0" icon="Traits/Flyer">
+			<model>
+				<action sound="Actions/ChargeUp"/>
+			</model>
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="1">
+						<enemy/>
+						<trait name="Flyer"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Flyer" duration="1"/>
+										<addTrait name="Orks/DeffkoptaAirCombat" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</infernalPower>
 	</actions>
 	<traits>
 
@@ -205,7 +235,7 @@
 		<trait name="Orks/CreateOrkoidFungusOnDeath"/>
 		<!-- <trait name="FuriousCharge"/> -->
 		<trait name="HitAndRun"/>
-		<trait name="Jetbike"/>
+		<trait name="Skimmer"/>
 		<trait name="Orks/MightMakesRight"/>
 		<trait name="MobRule"/>
 		<trait name="Relentless"/>
