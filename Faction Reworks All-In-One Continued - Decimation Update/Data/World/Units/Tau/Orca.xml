@@ -7,12 +7,12 @@
 				idleAnimationCount="2"
 				idleContinuously="1"
 				position="0 0 100"
-				scale="1.8 1.8 1.8"
+				scale="1.26 1.26 1.26"
 				explosionsBone="BloodBone"
 				uvAnimated="0"/>
 	</model>
 	<weapons>
-		<weapon name="MissilePod">
+		<weapon name="Tau/OrcaMissilePod">
 			<model>
 				<projectileWeapon muzzleBone=".Muzzle" 
 						missileScale="0.5"
@@ -27,7 +27,7 @@
 						fireInterval="1.33"/>
 			</model>
 		</weapon>
-		<weapon name="TwinLinkedBurstCannon">
+		<weapon name="Tau/OrcaTwinLinkedBurstCannon">
 			<model>
 				<projectileWeapon mesh="Weapons/Tau/OrcaWeapons"
 						material="Weapons/Tau/OrcaWeapons"
@@ -44,13 +44,13 @@
 				<energyUpkeep base="16.0"/> <!-- %energyUpkeep base tier=12 factor=1 -->
 				<energyCost base="160.0"/> <!-- %energyCost base tier=12 factor=0.5 -->
 				<cargoSlots base="12"/> <!-- %cargoSlots base capacity=12 -->
-				<hitpointsMax base="72.0"/> <!-- %hitpointsMax base armor=12/12/10 wounds=6 -->
+				<hitpointsMax base="12"/>
 				<cargoSlotsRequired base="0"/>
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="5"/>
 				<oreCost base="160.0"/> <!-- %oreCost base tier=12 factor=0.5 -->
 				<productionCost base="72.0"/> <!-- %productionCost base tier=12 factor=1 -->
-				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
+				<rangedAccuracy base="6"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -122,6 +122,8 @@
 		</jink>
 	</actions>
 	<traits>
+		<trait name="Tau/AdvancedOffensivUpgrade" requiredUpgrade="Tau/AdvancedOffensivUpgrade"/>
+		<trait name="Tau/AdvancedDefensivUpgrade" requiredUpgrade="Tau/AdvancedDefensivUpgrade"/>
 		<trait name="Flyer"/>
 		<trait name="SuperHeavy"/>
 		<trait name="Vehicle"/>
