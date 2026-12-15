@@ -40,20 +40,9 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-
-		
-
-		<produceUnit unit="SistersOfBattle/Zephyrim"/>
-
-		<produceUnit unit="SistersOfBattle/SaintCelestine" requiredUpgrade="SistersOfBattle/SaintCelestine"/>
-
-		<produceUnit unit="SistersOfBattle/LightningFighter" requiredUpgrade="SistersOfBattle/LightningFighter"/>
-
+		<produceUnit unit="SistersOfBattle/Dominion" requiredUpgrade="SistersOfBattle/Dominion"/>
+		<produceUnit unit="SistersOfBattle/SisterRepentia"/>
+		<produceUnit unit="SistersOfBattle/Zephyrim" requiredUpgrade="SistersOfBattle/Zephyrim"/>
 		<produceUnit unit="SistersOfBattle/CelestianSacresant" requiredUpgrade="SistersOfBattle/CelestianSacresant"/>
-
-		<produceUnit unit="SistersOfBattle/ParagonWarsuit" requiredUpgrade="SistersOfBattle/ParagonWarsuit"/>
-
-
-
 	</actions>
 </building>

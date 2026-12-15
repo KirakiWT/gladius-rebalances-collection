@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<building>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<productionCost base="60"/>
+				<oreCost base="90"/>
+				<populationRequired base="1"/>
+				<slotsRequired base="3"/>
+				<oreUpkeep add="4"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<effects>
+				<production add="12"/>
+				<energy add="14"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseHeroesProductionScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<produceUnit unit="ChaosDaemons_MT/Belakor"/>
+		<produceUnit unit="ChaosDaemons_MT/Bloodthirster" requiredUpgrade="ChaosDaemons_MT/Bloodthirster"/>
+		<produceUnit unit="ChaosDaemons_MT/GreatUncleanOne" requiredUpgrade="ChaosDaemons_MT/GreatUncleanOne"/>
+		<produceUnit unit="ChaosDaemons_MT/LordOfChange" requiredUpgrade="ChaosDaemons_MT/LordOfChange"/>
+		<produceUnit unit="ChaosDaemons_MT/KeeperOfSecrets" requiredUpgrade="ChaosDaemons_MT/KeeperOfSecrets"/>
+	</actions>
+</building>

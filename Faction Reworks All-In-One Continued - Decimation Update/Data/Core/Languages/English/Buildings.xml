@@ -114,7 +114,7 @@
 	<entry name="Eldar/AdvancedVehiclesDescription" value="Building that produces late-game Vehicles and Aircraft like: Wave Serpent, Fire Prism, Crimson Hunter, War Walkers and Scorpions. <br/><br/>Units here cost Ore. It offers higher production."/>
 
 	<entry name="Eldar/AdvancedInfantry" value="Spirit Forge"/>
-	<entry name="Eldar/AdvancedInfantryDescription" value="Building that produces Mid and late-game Infantry and Vehicles Units like: Wraithlords, Avatar of Khaine, Warlocks, Wraithknight, Hemlock Wraithfighter and Scorpion. <br/><br/>Units here cost Energy and Ore. It offers higher production."/>
+	<entry name="Eldar/AdvancedInfantryDescription" value="Building that produces Mid and late-game Infantry and Vehicles Units like: Wraithlords, Warlocks, Wraithknight, Hemlock Wraithfighter and Scorpion. <br/><br/>Units here cost Energy and Ore. It offers higher production."/>
 
 	<entry name="Eldar/Headquarters1" value="Webway Redoubt"/>
 	<entry name="Eldar/Headquarters1Description" value="Headquarters building that generates resources."/>
@@ -205,22 +205,22 @@
 	<entry name="SistersOfBattle/ConstructionFlavor" value="More primitive it might be than the great manufactora of the Adeptus Mechanicus and Adeptus Administratum, but what the workers of a Ministorum workshop lack in technical knowledge, they make up for in religious fervour and craftsmanship. The buildings they create are not merely functional—they are works of worship and art for the God-Emperor himself."/>
 	
 	<entry name="SistersOfBattle/Heroes" value="Legatines' Priory"/>
-	<entry name="SistersOfBattle/HeroesDescription" value="Building that produces heroes and Hospitallers as well as generates resources. Units here cost Requisitions and Energy."/>
+	<entry name="SistersOfBattle/HeroesDescription" value="The Ordo Hereticus Inquisitor is available immediately. Also recruits Imagifiers, a Dialogus, a Canoness, Hospitallers and a Tech-Priest Enginseer."/>
 	<entry name="SistersOfBattle/HeroesFlavor" value="The highest-ranking Sisters of an Order are a mix of warriors, healers and spiritual leaders—but not all of them have formal positions, despite the fervour and veneration they inspire in their peers. This priory serves a gathering point for these Legatines when away from their orders, with all the comforts of home—shrines, chapels, cells and places of ritual scourging."/>
 
 	<entry name="SistersOfBattle/Infantry" value="Battle Chapel"/>
-	<entry name="SistersOfBattle/InfantryDescription" value="Building that produces infantry like: Battle Sisters, Arco-Flagellants, Dominions, Retributors, Sisters Repentia, Celestian Insidiants and Death Cult Assassins, as well as generates resources. Units here cost Requisitions."/>
+	<entry name="SistersOfBattle/InfantryDescription" value="Battle Sisters are available immediately. Also trains Arco-flagellants, Seraphim, Death Cult Assassins, Celestian Insidiants, Retributors and Retributors with Heavy Bolters."/>
 	<entry name="SistersOfBattle/InfantryFlavor" value="The final stage of a novice’s career occurs in the Battle Chapel. Here, the cantus is trained in the use of her sacred weaponry—bolter, flamer, melta—and confirmed in her faith, proof against heresy. Normally, once trained, she would visit a primary Convent’s great hall for assignment to an Order—but on Gladius Prime, where no escape is possible, she enters straight into the ranks of her sistren, defending this world."/>
 
 	<entry name="SistersOfBattle/Vehicles" value="Anointed Hangar"/>
-	<entry name="SistersOfBattle/VehiclesDescription" value="Building that produces Seraphim, Immolators and Mortifier as well as generates resources. Units here cost Requisitions."/>
+	<entry name="SistersOfBattle/VehiclesDescription" value="The Lightning Fighter is available immediately. Research unlocks Paragon Warsuits, Avenger Strike Fighters and Cerastus Knight-Lancers."/>
 	<entry name="SistersOfBattle/VehiclesFlavor" value="The vehicles of the Adepta Sororitas are ancient—relic battle tanks of long-ago crusades. In this hangar, Exorcists, Castigators and Immolators have their machine spirits revived by the Ministorum technicians, are sprinkled with sacred oils, and sacred incantations handed down for thousands of years. To the T’au and Votann, this would be rank superstition—yet the machines work with a deadly efficiency."/>
 
 	<entry name="SistersOfBattle/AdvancedVehicles" value="Armory of the Faithful"/>
-	<entry name="SistersOfBattle/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Vehicles and Aircraft like: Castigator, Exorcist, Avenger Strike Fighter and Cerastus Knight-Lancer. It offers higher production."/>
+	<entry name="SistersOfBattle/AdvancedVehiclesDescription" value="The Immolator is available immediately. Research unlocks Mortifiers, Castigators and Exorcists."/>
 
 	<entry name="SistersOfBattle/AdvancedInfantry" value="Sanctum of the Martyred Saint"/>
-	<entry name="SistersOfBattle/AdvancedInfantryDescription" value="Building that produces Mid and late-game Infantry and Warmaschines like: Zephyrim, Saint Celestine, Lighning Fighter, Celestian Sacresants, Paragon Warsuits. It offers higher production."/>
+	<entry name="SistersOfBattle/AdvancedInfantryDescription" value="Trains Dominions, Sisters Repentia, Zephyrim and Celestian Sacresants. Sisters Repentia are available immediately."/>
 
 	<entry name="SistersOfBattle/HolySite" value="Crown Basilica of the Emperor"/>
 	<entry name="SistersOfBattle/HolySiteDescription" value="Unique Sororitas Building, that produces Requisitions, Research and Influence. Doubles its resource production if built on a Holy Site. <br/><br/>Clearing tiles on a Holy Site is prohibited, as doing so will cause the site to disappear. The Emperor demands that his holy ground remain untouched."/>
@@ -423,5 +423,9 @@
 	<entry name="Tyranids/Headquarters1" value="Brood Cyst"/>
 	<entry name="Tyranids/Headquarters1Description" value="Headquarters building that generates resources."/>
 	<entry name="Tyranids/Headquarters1Flavor" value="The organising organism of a Tyranid's hive, the Norn Cyst is always the first biostructure to be placed. The Malanthrope places the hive in a suitable location and tends its exponential growth as the hive manages and defends any connected biostructures. When the hive's use has passed, the Malanthrope strips the Cyst's living connections and carries to a new source of biomass. The remaining redundant structure sloughs itself back into the nearest reclamation pool. Soon, the hive is completely gone."/>
+	<entry name="SistersOfBattle/Temple" value="Temple of Saint Celestine"/>
+	<entry name="SistersOfBattle/TempleDescription" value="Recruits Saint Celestine. Requires 3 building slots and 1 population."/>
+	<entry name="Eldar/Temple" value="Temple of Khaine"/>
+	<entry name="Eldar/TempleDescription" value="Summons the Avatar of Khaine. Requires 3 building slots and 1 population."/>
 </language>
   

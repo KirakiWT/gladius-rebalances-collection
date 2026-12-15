@@ -39,14 +39,9 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-
-		<produceUnit unit="SistersOfBattle/Castigator"/>
-
+		<produceUnit unit="SistersOfBattle/Immolator"/>
+		<produceUnit unit="SistersOfBattle/Mortifier" requiredUpgrade="SistersOfBattle/Mortifier"/>
+		<produceUnit unit="SistersOfBattle/Castigator" requiredUpgrade="SistersOfBattle/Castigator"/>
 		<produceUnit unit="SistersOfBattle/Exorcist" requiredUpgrade="SistersOfBattle/Exorcist"/>
-		
-		<produceUnit unit="SistersOfBattle/AvengerStrikeFighter" requiredUpgrade="SistersOfBattle/AvengerStrikeFighter"/>
-
-		<produceUnit unit="SistersOfBattle/CerastusKnightLancer" requiredUpgrade="SistersOfBattle/CerastusKnightLancer"/>
-
 	</actions>
 </building>

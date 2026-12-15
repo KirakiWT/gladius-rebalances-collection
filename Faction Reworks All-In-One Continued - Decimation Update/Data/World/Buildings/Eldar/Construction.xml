@@ -78,6 +78,7 @@
 
 
 		<constructBuilding building="Eldar/Construction" requiredUpgrade="Eldar/Construction"/>
+		<constructBuilding building="Eldar/Temple" requiredUpgrade="Eldar/AvatarOfKhaine"/>
 	</actions>
 	<traits>
 		<trait name="Eldar/ConstructionBuildingBonus" requiredUpgrade="Eldar/ConstructionBuildingBonus"/>

@@ -36,19 +36,11 @@
 	</strategyModifiers>
 	<actions>
 		<produceUnit unit="SistersOfBattle/BattleSister"/>
-
 		<produceUnit unit="SistersOfBattle/ArcoFlagellant" requiredUpgrade="SistersOfBattle/ArcoFlagellant"/>
-		
-		<produceUnit unit="SistersOfBattle/Dominion" requiredUpgrade="SistersOfBattle/Dominion"/>
-
+		<produceUnit unit="SistersOfBattle/Seraphim" requiredUpgrade="SistersOfBattle/Seraphim"/>
+		<produceUnit unit="SistersOfBattle/DeathCultAssassin" requiredUpgrade="SistersOfBattle/DeathCultAssassin"/>
+		<produceUnit unit="SistersOfBattle/CelestianInsidiant" requiredUpgrade="SistersOfBattle/CelestianInsidiant"/>
 		<produceUnit unit="SistersOfBattle/Retributor" requiredUpgrade="SistersOfBattle/Retributor"/>
 		<produceUnit unit="SistersOfBattle/RetributorHeavyBolter" requiredUpgrade="SistersOfBattle/Retributor"/>
-		
-		<produceUnit unit="SistersOfBattle/SisterRepentia" requiredUpgrade="SistersOfBattle/SisterRepentia"/>
-
-		<produceUnit unit="SistersOfBattle/CelestianInsidiant" requiredUpgrade="SistersOfBattle/CelestianInsidiant"/>
-		<produceUnit unit="SistersOfBattle/DeathCultAssassin" requiredUpgrade="SistersOfBattle/DeathCultAssassin"/>
-		
-
 	</actions>
 </building>

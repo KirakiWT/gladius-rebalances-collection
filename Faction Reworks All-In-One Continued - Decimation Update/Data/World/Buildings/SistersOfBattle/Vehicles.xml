@@ -34,16 +34,9 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-
-		<produceUnit unit="SistersOfBattle/Seraphim"/>
-
-		<produceUnit unit="SistersOfBattle/Immolator" requiredUpgrade="SistersOfBattle/Immolator"/>
-
-		<produceUnit unit="SistersOfBattle/Mortifier" requiredUpgrade="SistersOfBattle/Mortifier"/>
-
-
-
-
-
+		<produceUnit unit="SistersOfBattle/LightningFighter"/>
+		<produceUnit unit="SistersOfBattle/ParagonWarsuit" requiredUpgrade="SistersOfBattle/ParagonWarsuit"/>
+		<produceUnit unit="SistersOfBattle/AvengerStrikeFighter" requiredUpgrade="SistersOfBattle/AvengerStrikeFighter"/>
+		<produceUnit unit="SistersOfBattle/CerastusKnightLancer" requiredUpgrade="SistersOfBattle/CerastusKnightLancer"/>
 	</actions>
 </building>

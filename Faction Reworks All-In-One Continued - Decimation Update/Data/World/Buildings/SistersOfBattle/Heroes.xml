@@ -38,13 +38,11 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-		<produceUnit unit="SistersOfBattle/Canoness" requiredUpgrade="SistersOfBattle/Canoness"/>
+		<produceUnit unit="SistersOfBattle/OrdoHereticusInquisitor"/>
 		<produceUnit unit="SistersOfBattle/Imagifier" requiredUpgrade="SistersOfBattle/Imagifier"/>
 		<produceUnit unit="SistersOfBattle/Dialogus" requiredUpgrade="SistersOfBattle/Dialogus"/>
-		<produceUnit unit="SistersOfBattle/OrdoHereticusInquisitor"/>
+		<produceUnit unit="SistersOfBattle/Canoness" requiredUpgrade="SistersOfBattle/Canoness"/>
 		<produceUnit unit="SistersOfBattle/Hospitaller" requiredUpgrade="SistersOfBattle/Hospitaller"/>
 		<produceUnit unit="SistersOfBattle/TechpriestEnginseerSisterOfBattle" requiredUpgrade="SistersOfBattle/TechpriestEnginseerSisterOfBattle"/>
-
-
 	</actions>
 </building>
