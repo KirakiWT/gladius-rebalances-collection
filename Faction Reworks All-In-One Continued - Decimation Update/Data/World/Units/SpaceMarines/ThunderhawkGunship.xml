@@ -56,15 +56,15 @@
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=12/12/10 -->
 				<cargoSlots base="9"/> <!-- %cargoSlots base capacity=30 -->
-				<energyUpkeep base="8"/>
-				<requisitionsUpkeep base="8"/>
-				<energyCost base="160"/>
+				<energyUpkeep base="6"/>
+				<requisitionsUpkeep base="6"/>
+				<energyCost base="120"/>
 				<hitpointsMax base="40.0"/>
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
 				<movementMax base="6"/>
-				<productionCost base="84"/>
+				<productionCost base="72"/>
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
-				<requisitionsCost base="160"/>
+				<requisitionsCost base="120"/>
 			</effects>
 		</modifier>
 	</modifiers>

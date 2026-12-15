@@ -74,8 +74,10 @@
 				<movementMax base="3"/>
 				<productionCost base="54.0"/> <!-- %productionCost base tier=9 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
-				<requisitionsUpkeep base="6.0"/> <!-- %requisitionsUpkeep base tier=9 factor=1 -->
-				<requisitionsCost base="120.0"/> <!-- %requisitionsCost base tier=9 factor=1 -->
+				<requisitionsUpkeep base="3"/>
+				<requisitionsCost base="60"/>
+				<energyUpkeep base="3"/>
+				<energyCost base="60"/>
 
 			</effects>
 		</modifier>

@@ -49,10 +49,8 @@
 				<movementMax base="3"/>
 				<productionCost base="42"/>
 				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
-				<energyUpkeep base="1.5"/>
-				<energyCost base="30"/>
-				<requisitionsUpkeep base="1.5"/>
-				<requisitionsCost base="30"/>
+				<requisitionsUpkeep base="3"/>
+				<requisitionsCost base="60"/>
 			</effects>
 		</modifier>
 	</modifiers>
