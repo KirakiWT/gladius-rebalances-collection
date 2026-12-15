@@ -40,8 +40,10 @@
 				<moraleMax base="8"/> <!-- %moraleMax base leadership=7 -->
 				<movementMax base="3"/>
 				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
-				<requisitionsUpkeep base="2.0"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
-				<requisitionsCost base="40.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
+				<requisitionsUpkeep base="1.0"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
+				<energyUpkeep base="1.0"/>
+				<requisitionsCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
+				<energyCost base="20.0"/>
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 			</effects>
 		</modifier>

@@ -24,13 +24,13 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="8"/>
-				<energyUpkeep base="1.0"/> <!-- %energyUpkeep base tier=6 factor=1 -->
-				<requisitionsUpkeep base="1.0"/> <!-- %energyUpkeep base tier=6 factor=1 -->
-				<energyCost base="20.0"/> <!-- %energyCost base tier=6 factor=0.5 -->
-				<requisitionsCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=0.5 -->
+				<energyUpkeep base="1.5"/> <!-- %energyUpkeep base tier=6 factor=1 -->
+				<requisitionsUpkeep base="1.5"/> <!-- %energyUpkeep base tier=6 factor=1 -->
+				<energyCost base="30.0"/> <!-- %energyCost base tier=6 factor=0.5 -->
+				<requisitionsCost base="30.0"/> <!-- %requisitionsCost base tier=6 factor=0.5 -->
 				<hitpointsMax base="14.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
 
-				<influenceCost base="80.0"/> <!-- %influenceCost base tier=6 factor=2 -->
+				<influenceCost base="120.0"/> <!-- %influenceCost base tier=6 factor=2 -->
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
@@ -38,7 +38,7 @@
 				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 --> 
+				<productionCost base="42.0"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
 			</effects>
 		</modifier>
@@ -298,28 +298,18 @@
 				</target>
 			</beginTargets>
 		</catechismOfRepugnance>
-		<genericUnitAbility cooldownMin="3"
-				cooldownMax="1"
-				consumedActionPoints="1"
-				requiredActionPoints="1"
-				consumedMovement="1"
+		<genericUnitAbility passive="1"
 				name="SistersOfBattle/StirringRhetoric"
 				rank="-1"
 				rankMax="2">
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit" radius="2">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier>
-									<conditions>
-										<unit>
-											<allied/>
-											<noTrait name="Vehicle"/>
-										</unit>
-									</conditions>
 									<effects>
-										<addTrait duration="1" name="SistersOfBattle/StirringRhetoric"/>
+										<addTrait name="SistersOfBattle/StirringRhetoric"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -335,14 +325,12 @@
 
 
 		<warHymn cooldown="3"
-				elite="1"
 				name="SistersOfBattle/WarHymn"
 				consumedMovement="0"
 				consumedActionPoints="1"
 				requiredActionPoints="1"
-				levelUpPriority="1"
 				rank="-1"
-				rankMax="0">
+				rankMax="2">
 			<model>
 				<action animation="Units/SistersOfBattle/DialogusAbility"
 						sound="Actions/WarHymn"/>

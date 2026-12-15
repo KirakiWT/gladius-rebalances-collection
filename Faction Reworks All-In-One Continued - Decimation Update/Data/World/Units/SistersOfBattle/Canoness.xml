@@ -40,7 +40,7 @@
 			<effects>
 				<armor base="9"/> <!-- %armor base armor=3+ -->
 				<hitpointsMax base="14.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
-				<influenceCost base="80.0"/> <!-- %influenceCost base tier=6 factor=2 -->
+				<influenceCost base="120.0"/> <!-- %influenceCost base tier=6 factor=2 -->
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->
@@ -49,12 +49,12 @@
 				<!-- <meleeInitiative base="4"/> -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
 				<movementMax base="3"/>
-				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<productionCost base="42.0"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
-				<requisitionsUpkeep base="1.0"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
-				<energyUpkeep base="1.0"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
-				<requisitionsCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
-				<energyCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
+				<requisitionsUpkeep base="1.5"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
+				<energyUpkeep base="1.5"/> <!-- %requisitionsUpkeep base tier=6 factor=1 -->
+				<requisitionsCost base="30.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
+				<energyCost base="30.0"/> <!-- %requisitionsCost base tier=6 factor=1 -->
 			</effects>
 		</modifier>
 	</modifiers>

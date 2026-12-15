@@ -28,12 +28,13 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=4+ -->
-				<foodUpkeep base="5"/>
-				<foodCost base="50"/>
+				<foodUpkeep base="3"/>
+				<oreUpkeep base="3"/>
+				<foodCost base="60"/>
 				<hitpointsMax base="7.5"/> <!-- %hitpointsMax base toughness=3 wounds=2 -->
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="1.5"/>
-				<oreCost base="50"/>
+				<oreCost base="60"/>
 				<strengthDamage base="1.5"/> <!-- %strengthDamage base strength=4 -->
 				<moraleMax base="6"/> <!-- %moraleMax base leadership=6 -->
 				<movementMax base="3"/>
