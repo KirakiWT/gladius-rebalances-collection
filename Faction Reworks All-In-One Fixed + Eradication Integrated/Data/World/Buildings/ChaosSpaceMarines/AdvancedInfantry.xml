@@ -42,7 +42,7 @@
 	
 	<produceUnit unit="ChaosSpaceMarines/RubricMarine"/>
 
-	<produceUnit unit="ChaosSpaceMarines/DaemonPrince"/>
+	<produceUnit unit="ChaosSpaceMarines/DaemonPrince" requiredUpgrade="ChaosSpaceMarines/DaemonPrince"/>
 
 	<produceUnit unit="ChaosSpaceMarines/WarpTalon" requiredUpgrade="ChaosSpaceMarines/WarpTalon"/>
 

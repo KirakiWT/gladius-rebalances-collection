@@ -1,2 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<upgrade visible="0" icon="Units/ChaosSpaceMarines/DaemonPrince"/>
+<upgrade position="5" icon="Units/ChaosSpaceMarines/DaemonPrince">
+	<requiredUpgrades>
+		<upgrade name="ChaosSpaceMarines/AdvancedInfantry"/>
+	</requiredUpgrades>
+</upgrade>
