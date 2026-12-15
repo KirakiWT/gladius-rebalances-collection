@@ -33,6 +33,7 @@ Source: shipped `Documents/English/Modding/ModdingGuide.md`, `ModdingReference.m
 - `Video/Textures`: DDS, PNG, texture XML, texture extensions. Match dimensions/alpha and usage. `Video/Materials` XML binds shaders, textures and render state; shared edits affect every user. Shaders use SPIR-V `.spv`, fonts TTF/OTF, clips MKV plus subtitles where needed. Audio uses `Audio/Sounds/Cached/*.wav` and `Audio/Sounds/Streamed/*.ogg`; provide requested numbered variants.
 - Export unit PNG textures (including Diffuse and SIC) as 8-bit RGBA (32 bits per pixel). Keep opaque alpha where unused and verify the saved PNG (IHDR color type 6). Gladius rejected 24-bit RGB `KrootShaperDiffuse` at `Texture.cpp:251` with `unsupported format (24 bits uncompressed)`.
 - `Video/Meshes` MSH/XML, `Video/Animations` ANM/XML. XML source conversion writes binary in place and deletes input. Use a staging copy; ship supported formats. Scene assets require matching bones, animation ranges, scales and references.
+- If a unit T-poses while idle, check `model/unit`. For a single clip, set `idleAnimationCount="1"` explicitly and point `idleAnimation` to the exact clip name without its extension (e.g. `Units/Tau/KrootShaperIdle`).
 - Portrait framing: smaller `portraitZoomModifier` gives more space, `portraitFocusHeightModifier` shifts focus. Frame still pose/Idle0 with weapons first. Model child `<portraitIdleZoom animation="…" modifier="…"/>` adjusts one clip, easing at the first/last eighth.
 
 ## Verify and publish
