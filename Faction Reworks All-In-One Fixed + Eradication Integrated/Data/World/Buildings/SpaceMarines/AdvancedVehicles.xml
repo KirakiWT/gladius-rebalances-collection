@@ -34,17 +34,11 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-	
+		<produceUnit unit="SpaceMarines/Dreadnought"/>
+		<produceUnit unit="SpaceMarines/Vindicator" requiredUpgrade="SpaceMarines/Vindicator"/>
 		<produceUnit unit="SpaceMarines/Predator" requiredUpgrade="SpaceMarines/Predator"/>
-
 		<produceUnit unit="SpaceMarines/RedemptorDreadnought" requiredUpgrade="SpaceMarines/RedemptorDreadnought"/>
-
 		<produceUnit unit="SpaceMarines/LandRaider" requiredUpgrade="SpaceMarines/LandRaider"/>
-
 		<produceUnit unit="SpaceMarines/PrimarisRepulsorExecutioner" requiredUpgrade="SpaceMarines/PrimarisRepulsorExecutioner"/>
-
-
-
-		<produceUnit unit="SpaceMarines/Vindicator"/>
 	</actions>
 </building>

@@ -35,25 +35,8 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-
-				
-				<produceUnit unit="SpaceMarines/LandSpeeder"/>
-				
-				<produceUnit unit="SpaceMarines/AssaultSpaceMarine" requiredUpgrade="SpaceMarines/AssaultSpaceMarine"/>
-	
-				<produceUnit unit="SpaceMarines/Dreadnought" requiredUpgrade="SpaceMarines/Dreadnought"/>
-
-				<produceUnit unit="SpaceMarines/StormSpeederThunderstrike" requiredUpgrade="SpaceMarines/StormSpeederThunderstrike"/>
-				
-				<produceUnit unit="SpaceMarines/PrimarisInceptor" requiredUpgrade="SpaceMarines/PrimarisInceptor"/>
-				
-
-
-
-
-	
-		
-
-
+		<produceUnit unit="SpaceMarines/StormtalonGunship"/>
+		<produceUnit unit="SpaceMarines/StormravenGunship" requiredUpgrade="SpaceMarines/StormravenGunship"/>
+		<produceUnit unit="SpaceMarines/ThunderhawkGunship" requiredUpgrade="SpaceMarines/ThunderhawkGunship"/>
 	</actions>
 </building>

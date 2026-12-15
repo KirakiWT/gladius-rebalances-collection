@@ -34,18 +34,12 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-	
-		<produceUnit unit="SpaceMarines/Terminator"/>
-
-		<produceUnit unit="SpaceMarines/StormtalonGunship"/>
-		
+		<produceUnit unit="SpaceMarines/PrimarisIntercessor"/>
+		<produceUnit unit="SpaceMarines/PrimarisAggressor" requiredUpgrade="SpaceMarines/PrimarisAggressor"/>
+		<produceUnit unit="SpaceMarines/PrimarisHellblaster" requiredUpgrade="SpaceMarines/PrimarisHellblaster"/>
+		<produceUnit unit="SpaceMarines/PrimarisInceptor" requiredUpgrade="SpaceMarines/PrimarisInceptor"/>
+		<produceUnit unit="SpaceMarines/Terminator" requiredUpgrade="SpaceMarines/Terminator"/>
 		<produceUnit unit="SpaceMarines/AssaultTerminator" requiredUpgrade="SpaceMarines/AssaultTerminator"/>
-
 		<produceUnit unit="SpaceMarines/DevastatorCenturion" requiredUpgrade="SpaceMarines/DevastatorCenturion"/>
-
-		<produceUnit unit="SpaceMarines/StormravenGunship" requiredUpgrade="SpaceMarines/StormravenGunship"/>
-
-		<produceUnit unit="SpaceMarines/ThunderhawkGunship" requiredUpgrade="SpaceMarines/ThunderhawkGunship"/>
-
 	</actions>
 </building>
