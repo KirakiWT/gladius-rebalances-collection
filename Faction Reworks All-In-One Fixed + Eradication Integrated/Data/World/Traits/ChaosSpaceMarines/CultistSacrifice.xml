@@ -11,16 +11,6 @@
 				<growth mul="0.35"/>
 			</effects>
 		</modifier>
-		<modifier requiredUpgrade="ChaosSpaceMarines/OurLivesForTheGods">
-			<conditions>
-				<building>
-					<type name="ChaosSpaceMarines/Headquarters"/>
-				</building>
-			</conditions>
-			<effects>
-				<growth mul="0.25"/>
-			</effects>
-		</modifier>
 		<modifier visible="0">
 			<conditions>
 				<building>
@@ -29,16 +19,6 @@
 			</conditions>
 			<effects>
 				<growth mul="0.35"/>
-			</effects>
-		</modifier>
-		<modifier visible="0" requiredUpgrade="ChaosSpaceMarines/OurLivesForTheGods">
-			<conditions>
-				<building>
-					<type name="ChaosSpaceMarines/Headquarters1"/>
-				</building>
-			</conditions>
-			<effects>
-				<growth mul="0.25"/>
 			</effects>
 		</modifier>
 	</modifiers>
