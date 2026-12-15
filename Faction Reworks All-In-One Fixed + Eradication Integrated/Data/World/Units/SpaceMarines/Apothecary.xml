@@ -37,7 +37,7 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
-				<energyCost base="20.0"/> <!-- %energyCost base tier=6 factor=0.5 -->
+				<energyCost base="15"/> <!-- %energyCost base tier=6 factor=0.5 -->
 				<hitpointsMax base="3.0"/> <!-- %hitpointsMax base toughness=4 wounds=1 -->
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="2"/>
@@ -45,11 +45,10 @@
 				<!-- <meleeInitiative base="4"/> -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<productionCost base="30"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
-				<energyCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=0.5 -->
 				<energyUpkeep base="0.75"/>
-				<requisitionsCost base="20.0"/> <!-- %requisitionsCost base tier=6 factor=0.5 -->
+				<requisitionsCost base="15"/> <!-- %requisitionsCost base tier=6 factor=0.5 -->
 				<requisitionsUpkeep base="0.75"/>
 			</effects>
 		</modifier>
