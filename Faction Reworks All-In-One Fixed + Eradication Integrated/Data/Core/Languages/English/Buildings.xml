@@ -21,7 +21,7 @@
 	<entry name="Orks/VehiclesDescription" value="This building produces Basic Vehicles as well as generates resources. Units produced here typically cost ore."/>
 
 	<entry name="Orks/Infantry" value="Pile O' Dakka"/>
-	<entry name="Orks/InfantryDescription" value="Building that produces Basic infantry and Heroes as well as generates resources. Units produced here typically cost food and ore."/>
+	<entry name="Orks/InfantryDescription" value="Building that produces basic infantry, heroes and Stompas as well as generates resources. Units produced here typically cost food and ore."/>
 
 	<entry name="Orks/Colonizers" value="Mek Bitz Yard"/>
 	<entry name="Orks/ColonizersDescription" value="Building that produces Meks, Killa Kans, Mek Gunz and Deffkoptas as well as generates resources. Units produced here typically cost energy and ore/food."/>
@@ -67,7 +67,7 @@
 
 
 	<entry name="Tyranids/Infantry" value="Predator Lair"/>
-	<entry name="Tyranids/InfantryDescription" value="Building that produces infantry and beasts with a melee focus like Hormagaunts, Tyranid Warriors, Tyranid Prime and Raveners as well as generates resources."/>
+	<entry name="Tyranids/InfantryDescription" value="Building that produces infantry and beasts with a melee focus like Hormagaunts, Tyranid Warriors, Tyranid Prime, Raveners and Neurolictors as well as generates resources."/>
 	<entry name="Tyranids/InfantryFlavor" value="The Predator Lair pulses with feral intent. Here, the Hive Mind forges its most aggressive hunters, unleashing relentless bioforms driven by instinct, speed, and an insatiable urge to kill."/>
 
 
@@ -95,7 +95,7 @@
 	<entry name="Eldar/HeroesDescription" value="Building that produces Rangers, Spiritseer, Heavy Weapon Platforms and Wraithblades as well as generates resources. <br/><br/>Units trained here require Energy and Ore/Food as part of their cost."/>
 
 	<entry name="Eldar/Infantry" value="Asuryan's Crucible"/>
-	<entry name="Eldar/InfantryDescription" value="Building that produces basic infantry like: Guardians, Autarchs, Howling Banshees, Dark Reapers, Fire Dragons and Warp Spiders, as well as generates resources.  <br/><br/>Units trained here require Food and Ore as part of their cost."/>
+	<entry name="Eldar/InfantryDescription" value="Building that produces basic infantry like: Guardians, Autarchs, Howling Banshees, Dark Reapers, Fire Dragons, Warp Spiders and Swooping Hawks, as well as generates resources.  <br/><br/>Units trained here require Food and Ore as part of their cost."/>
 	<entry name="Eldar/InfantryFlavor" value="Asuryan, the Phoenix King, was the chief of the Aeldari Gods and the last to be consumed by Slaanesh during the fall of the Aeldari. He has long been an inspiration to the Craftworld Aeldari, who often refer to themselves as ‘Asuryani’. At this muster ground, new arrivals to Gladius are equipped and assigned to squads before being tested in the field."/>
 
 	<entry name="Eldar/Construction" value="Bonesingers Chantry"/>
@@ -177,7 +177,7 @@
 	<entry name="ChaosSpaceMarines/AircraftFlavor" value="10,000 years ago the Heldrakes were fighter craft, piloted by the cream of the Adeptus Astartes. Now, they are hideous amalgams of man and machine, formed by millennia of war into dragon-like creatures that live to fight. This artificial eyrie allows the Warpsmiths and Master of Possession to monitor the Heldrakes and even attempt to replicate their age-old creation."/>
 
 	<entry name="ChaosSpaceMarines/Vehicles" value="Infernal Fabricator"/>
-	<entry name="ChaosSpaceMarines/VehiclesDescription" value="Building that produces Basic ground vehicles like Rhinos, Venomcrawlers, Helbrute and Warpsmiths as well as generates resources. Units trained here require Ore as part of their cost."/>
+	<entry name="ChaosSpaceMarines/VehiclesDescription" value="Building that produces Basic ground vehicles like Rhinos, Venomcrawlers, Helbrutes, Warpsmiths and Chaos Bikers as well as generates resources. Units trained here require Ore as part of their cost."/>
 	<entry name="ChaosSpaceMarines/VehiclesFlavor" value="Normally confined to the Soul Forges of the Warp, these incomprehensible mechanoid structures are responsible for the creation of all Daemon vehicles. Here, Mechatendril-wreathed Warpsmiths oversee the breaking and corruption of Machine Spirits of captured Imperial vehicles, as well as the forcible incorporation of Lesser Daemons, machinery and tortured flesh into Daemon Engines."/>
 
 
@@ -209,7 +209,7 @@
 	<entry name="SistersOfBattle/HeroesFlavor" value="The highest-ranking Sisters of an Order are a mix of warriors, healers and spiritual leaders—but not all of them have formal positions, despite the fervour and veneration they inspire in their peers. This priory serves a gathering point for these Legatines when away from their orders, with all the comforts of home—shrines, chapels, cells and places of ritual scourging."/>
 
 	<entry name="SistersOfBattle/Infantry" value="Battle Chapel"/>
-	<entry name="SistersOfBattle/InfantryDescription" value="Building that produces infantry like: Battle Sisters, Arco-Flagellants, Dominions, Retributors, Sisters Repentia and Celestian Insidiants, as well as generates resources. Units here cost Requisitions."/>
+	<entry name="SistersOfBattle/InfantryDescription" value="Building that produces infantry like: Battle Sisters, Arco-Flagellants, Dominions, Retributors, Sisters Repentia, Celestian Insidiants and Death Cult Assassins, as well as generates resources. Units here cost Requisitions."/>
 	<entry name="SistersOfBattle/InfantryFlavor" value="The final stage of a novice’s career occurs in the Battle Chapel. Here, the cantus is trained in the use of her sacred weaponry—bolter, flamer, melta—and confirmed in her faith, proof against heresy. Normally, once trained, she would visit a primary Convent’s great hall for assignment to an Order—but on Gladius Prime, where no escape is possible, she enters straight into the ranks of her sistren, defending this world."/>
 
 	<entry name="SistersOfBattle/Vehicles" value="Anointed Hangar"/>
@@ -277,7 +277,7 @@
 	<entry name="AstraMilitarum/ConstructionFlavor" value="Whilst the Administratum runs the entire Empire of Man, the Departmento Munitorum is tasked solely with supplying the manpower and supplies for the Astra Militarum. Among their many tasks is the construction of large facilities, such as airfields or orbital stations. The poor grunts who have to do the work are the Labour Corps, indentured or penal workers and mind-wiped servitors."/>
 
 	<entry name="AstraMilitarum/Infantry" value="Imperial Barracks"/>
-	<entry name="AstraMilitarum/InfantryDescription" value="Building that produces basic infantry, Primaris Psyker and Tech-Priest Enginseers as well as generates resources. Units trained here require Food and Ore/Energy as part of their cost."/>
+	<entry name="AstraMilitarum/InfantryDescription" value="Building that produces basic infantry, Tempestus Aquilons, Primaris Psyker and Tech-Priest Enginseers as well as generates resources. Units trained here require Food and Ore/Energy as part of their cost."/>
 	<entry name="AstraMilitarum/InfantryFlavor" value="Whilst the training of recruits to the Imperial Guard has none of the harrowing horrors suffered by Astartes initiates, the Munitorum still has to drill the strictures of the Empire into the tithed men and women that make up most Guard regiments. Here, at the Barracks, a planet's unpromising conscripts are turned into the true Astra Militarum—by giving them uniforms, guns and perhaps even some training."/>
 	
 	<entry name="AstraMilitarum/Vehicles" value="Manufactorum"/>
@@ -315,7 +315,7 @@
 	<entry name="AdeptusMechanicus/InfantryFlavor" value="To say that the Astra Militarum training academies ‘produce’ soldiers would offend any Tech-Priest’s logic centres. Even the lowliest acolyte knows that humans are just one raw material in the production of effective soldiers, with circuits, bio-plastic and metal comprising a larger proportion of most Skitarii. After all, “flesh is fallible”!"/>
 
 	<entry name="AdeptusMechanicus/Vehicles" value="Manufactorum Cybernetica"/>
-	<entry name="AdeptusMechanicus/VehiclesDescription" value="Produces ground vehicles like: Ironstrider Ballistarii, Sydonian Dragoons, Skorpius Duneriders, Cinderfangs and Onager Dunecrawlers. Units trained here require Ore as part of their cost."/>
+	<entry name="AdeptusMechanicus/VehiclesDescription" value="Produces ground vehicles like: Ironstrider Ballistarii, Sydonian Dragoons, Skorpius Duneriders, Cinderfangs, Onager Dunecrawlers and Knight Destriers. Units trained here require Ore as part of their cost."/>
 	<entry name="AdeptusMechanicus/VehiclesFlavor" value="A Tech-Priest manufactorum is leagues ahead of its standard Imperial equivalent. Not technologically, of course—the Cult Mechanicus considers it more important to safeguard the technology they have and improving it is a Xenarite heresy that only Cawl himself might consider. Instead this building has superior rituals, unguents, chants, libations and so forth."/>
 
 	<entry name="AdeptusMechanicus/Aircraft" value="Basilikon Archaeoptera"/>
@@ -383,7 +383,7 @@
 	<entry name="Necrons/HeroesFlavor" value="The tomb of the Phaeron, Overlord or Lord and his court, this is where all the most loyal and important retainers retreated to sleep away the centuries until the universe was ready again. Even now, great heroes still lie sleeping in its core, awaiting their Lords' call."/>
 
 	<entry name="Necrons/Infantry" value="Summoning Core"/>
-	<entry name="Necrons/InfantryDescription" value="Produces infantry like: Warriors, Flayed Ones, Deathmarks, Heavy Destroyers and Triarch Praetorians, as well as the Lord hero. Units trained here require Energy as part of their cost."/>
+	<entry name="Necrons/InfantryDescription" value="Produces infantry like: Warriors, Flayed Ones, Deathmarks, Heavy Destroyers, Triarch Praetorians and Ophydian Destroyers, as well as the Lord hero. Units trained here require Energy as part of their cost."/>
 	<entry name="Necrons/InfantryFlavor" value="Awakening the long-deactivated troops of a Necron dynasty is slow work, as is repairing those who fall in the field. The Canopteks and Crypteks of the Summoning Core diligently save those who recall to the city—and dismantle the rest for their rare Necrodermis."/>
 
 	<entry name="Necrons/Vehicles" value="Hypostyle Temple"/>

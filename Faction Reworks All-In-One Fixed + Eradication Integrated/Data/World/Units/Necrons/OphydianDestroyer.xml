@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement19">
+	<model>
+		<unit mesh="Units/Necrons/OphydianDestroyer"
+				material="Units/Necrons/OphydianDestroyer"
+				idleAnimation="Units/Necrons/OphydianDestroyerIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				portraitFocusHeightModifier="82"
+				portraitZoomModifier="1.23"
+				scale="1 1 1"
+				explosionsBone="Chest"/>
+	</model>
+	<group size="3" rowSize="2" memberDeltaX="70" memberDeltaY="80"/>
+	<weapons>
+		<weapon name="OphydianHyperphaseWeapons">
+			<model>
+				<weapon fireInterval="10"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="6"/> <!-- %armor base armor=4+ -->
+				<energyCost base="40.0"/> <!-- %energyCost base tier=6 factor=1 -->
+				<hitpointsMax base="8.0"/> <!-- %hitpointsMax base toughness=5 wounds=2 -->
+				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
+				<meleeAttacks base="3"/>
+				<strengthDamage base="1.5"/> <!-- %strengthDamage base strength=4 -->
+				<moraleMax base="12"/> <!-- %moraleMax base leadership=10 -->
+				<movementMax base="3"/>
+				<oreUpkeep base="2.0"/> <!-- %oreUpkeep base tier=6 factor=1 -->
+				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action chargeAnimation="Units/Necrons/OphydianDestroyerCharge"
+						meleeAnimation="Units/Necrons/OphydianDestroyerMelee"
+						meleeBeginSwing="0.033"
+						meleeEndSwing="0.27"/>
+			</model>		
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Necrons/OphydianDestroyerDie"
+						animationCount="2"
+						sound="Units/MediumVehicleDie"
+						soundCount="3"
+						soundDelay="0.9"
+						voiceSound="Units/Necrons/Die"
+						voiceSoundCount="7"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="1.0"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Necrons/OphydianDestroyerMove"
+						sound="Units/Necrons/CanoptekSpyderMove"
+						soundCount="3"/>
+			</model>
+		</move>
+		<necrodermisRepair consumedActionPoints="0" consumedMovement="0"
+				cooldown="1"
+				name="Necrons/NecrodermisRepair"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Heal"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="60"/>
+					</effects>
+				</modifier>
+				<modifier requiredUpgrade="Necrons/NecrodermisRepair3">
+					<effects>
+						<cooldown max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<conditions>
+				<unit>
+					<damaged/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<hitpoints add="6"/>
+									</effects>
+								</modifier>
+								<modifier requiredUpgrade="Necrons/NecrodermisRepair2">
+									<effects>
+										<hitpoints add="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</necrodermisRepair>
+		<huntersFromHyperspace cooldown="10"
+				consumedActionPoints="0"
+				consumedMovement="10"
+				requiredMovement="1"
+				name="Necrons/TunnelingHorrors"
+				requiredActionPoints="1">
+			<conditions>
+				<unit>
+					<unitsInRange count="0" range="1">
+						<enemy/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<model>
+				<action scaleTeleportEffectToUnit="0"
+						sound="Actions/HuntersFromHyperspace"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="20"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<endTargets>
+				<target>
+					<areas>
+						<area affects="Tile" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<tile>
+											<noEnemyUnit/>
+										</tile>
+									</conditions>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</endTargets>
+		</huntersFromHyperspace>
+		<plasmacyte consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="3"
+				name="Necrons/Plasmacyte"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/ChargeUp"
+						soundFirstActingMemberOnly="1"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Rending"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</plasmacyte>
+	</actions>
+	<traits>
+		<trait name="Necrons/AttackCityBonus" requiredUpgrade="Necrons/AttackCityBonus"/>
+		<trait name="Bulky"/>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="Necrons/ExtraInfantryArmour"/>
+		<trait name="Fleet"/>
+		<trait name="Necrons/ReanimationProtocols"/>
+	</traits>
+</unit>
