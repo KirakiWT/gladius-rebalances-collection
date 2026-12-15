@@ -371,54 +371,6 @@
 
 
 		
-		<ironWill beginOnDisappear="1"
-				cooldown="10" passive="1">
-			<model>
-				<action sound="Actions/MysticBuff"
-						soundDelay="0.5"/>
-			</model>
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<conditions>
-										<unit>
-											<unitsInRange count="1" range="1">
-												<allied/>
-												<type name="AstraMilitarum/PrimarisPsyker"/>
-												<trait name="IronWill"/>
-											</unitsInRange>
-										</unit>
-									</conditions>
-									<effects>
-										<addTrait name="IronWill"/>
-									</effects>
-								</modifier>
-							</modifiers>
-							<modifiers>
-								<modifier>
-									<conditions>
-										<unit>
-											<destroyed/>
-											<unitsInRange count="1" range="1">
-												<allied/>
-												<type name="AstraMilitarum/PrimarisPsyker"/>
-												<trait name="IronWill"/>
-											</unitsInRange>
-										</unit>
-									</conditions>
-									<effects>
-										<hitpointsFactorFromMax add="1.0"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</ironWill>
 		<levelUp/>
 		<shop/>
 	</actions>

@@ -255,11 +255,9 @@
 
 
 
-<ironWill beginOnDisappear="1"
-				cooldown="10"
+<ironWill cooldown="10"
 				elite="1"
 				levelUpPriority="1"
-				passive="1"
 				rank="-1"
 				rankMax="0">
 			<model>
@@ -267,31 +265,24 @@
 						soundDelay="0.5"/>
 			</model>
 			<beginTargets>
-				<selfTarget>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+					</conditions>
 					<areas>
 						<area affects="Unit">
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait name="IronWill"/>
-									</effects>
-								</modifier>
-							</modifiers>
-							<modifiers>
-								<modifier>
-									<conditions>
-										<unit>
-											<destroyed/>
-										</unit>
-									</conditions>
-									<effects>
-										<hitpointsFactorFromMax add="1.0"/>
+										<addTrait duration="1" name="IronWill"/>
 									</effects>
 								</modifier>
 							</modifiers>
 						</area>
 					</areas>
-				</selfTarget>
+				</target>
 			</beginTargets>
 		</ironWill>
 
