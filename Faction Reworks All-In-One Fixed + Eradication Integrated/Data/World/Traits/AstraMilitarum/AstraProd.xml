@@ -3,34 +3,16 @@
 	<modifiers>
 		<modifier>
 			<conditions>
-					<building match="Any">
-
-					<type name="AstraMilitarum/Infantry"/>
-
-					<type name="AstraMilitarum/Vehicles"/>
-
-					<type name="AstraMilitarum/AdvancedInfantry"/>
-
-				</building>
-			</conditions>
-			<effects>
-				<production mul="0.25"/>
-			</effects>
-		</modifier>
-
-				<modifier>
-			<conditions>
 				<building match="Any">
-					<type name="AstraMilitarum/Construction"/>
-
-
+					<type name="AstraMilitarum/Infantry"/>
+					<type name="AstraMilitarum/Heroes"/>
+					<type name="AstraMilitarum/AdvancedInfantry"/>
+					<type name="AstraMilitarum/Vehicles"/>
 				</building>
 			</conditions>
 			<effects>
-				<production mul="0.10"/>
+				<production mul="0.33"/>
 			</effects>
 		</modifier>
-
-		
 	</modifiers>
 </trait>

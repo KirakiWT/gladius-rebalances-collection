@@ -3,58 +3,35 @@
 	<modifiers>
 		<modifier>
 			<conditions>
-					<building match="Any">
-			
-					<type name="AstraMilitarum/Infantry"/>
-
-					<type name="AstraMilitarum/Vehicles"/>
-				
-					<type name="AstraMilitarum/Construction"/>
-
-					<type name="AstraMilitarum/AdvancedInfantry"/>
-
-					<type name="AstraMilitarum/AdvancedVehicles"/>
-
-					<type name="AstraMilitarum/AdvancedVehicles2"/>
-
-				</building>
-			</conditions>
-			<effects>
-				<production mul="0.05"/>
-			</effects>
-		</modifier>
-		<modifier>
-			<conditions>
 				<building match="Any">
-					
-					<type name="AstraMilitarum/Infantry"/>
-
-					<type name="AstraMilitarum/Vehicles"/>
-					
-					<type name="AstraMilitarum/Ore"/>
-					<type name="AstraMilitarum/Food"/>
-					<type name="AstraMilitarum/Energy"/>
-					<type name="AstraMilitarum/Influence"/>
-					<type name="AstraMilitarum/Research"/>
-					<type name="AstraMilitarum/Construction"/>
-					<type name="AstraMilitarum/Headquarters"/>
-
 					<type name="AstraMilitarum/AdvancedInfantry"/>
 					<type name="AstraMilitarum/AdvancedVehicles"/>
 					<type name="AstraMilitarum/AdvancedVehicles2"/>
-
-
+					<type name="AstraMilitarum/Aircraft"/>
+					<type name="AstraMilitarum/Construction"/>
+					<type name="AstraMilitarum/Energy"/>
+					<type name="AstraMilitarum/Food"/>
+					<type name="AstraMilitarum/Headquarters"/>
+					<type name="AstraMilitarum/Headquarters1"/>
+					<type name="AstraMilitarum/Heroes"/>
+					<type name="AstraMilitarum/Housing"/>
+					<type name="AstraMilitarum/Infantry"/>
+					<type name="AstraMilitarum/Influence"/>
+					<type name="AstraMilitarum/Loyalty"/>
+					<type name="AstraMilitarum/Ore"/>
+					<type name="AstraMilitarum/Psykers"/>
+					<type name="AstraMilitarum/Research"/>
+					<type name="AstraMilitarum/Upgrades"/>
+					<type name="AstraMilitarum/Vehicles"/>
 				</building>
 			</conditions>
 			<effects>
-				<energy mul="0.05"/>
-				<ore mul="0.05"/>
-				<food mul="0.05"/>
+				<energy mul="0.10"/>
+				<ore mul="0.10"/>
 				<influence mul="0.10"/>
-				<research mul="0.05"/>
-
+				<food mul="0.10"/>
+				<research mul="0.10"/>
 			</effects>
 		</modifier>
-		
 	</modifiers>
 </trait>

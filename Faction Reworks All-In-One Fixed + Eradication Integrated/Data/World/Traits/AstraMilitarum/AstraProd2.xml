@@ -3,18 +3,14 @@
 	<modifiers>
 		<modifier>
 			<conditions>
-					<building match="Any">
-
+				<building match="Any">
 					<type name="AstraMilitarum/AdvancedVehicles"/>
-
 					<type name="AstraMilitarum/AdvancedVehicles2"/>
-
 				</building>
 			</conditions>
 			<effects>
-				<production mul="0.20"/>
+				<production mul="0.33"/>
 			</effects>
 		</modifier>
-
 	</modifiers>
 </trait>

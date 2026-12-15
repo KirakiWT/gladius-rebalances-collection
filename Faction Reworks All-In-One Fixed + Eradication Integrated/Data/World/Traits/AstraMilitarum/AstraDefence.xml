@@ -1,53 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <trait category="Buff" visibilityCategory="Building" icon="Traits/AstraMilitarum/AstraDefence">
 	<modifiers>
-
-		<modifier>
-			<conditions>
-					<building match="Any">
-				
-					<type name="AstraMilitarum/Infantry"/>
-		
-
-				</building>
-			</conditions>
-			<effects>
-				<production mul="0.25"/>
-			</effects>
-		</modifier>
-
 		<modifier>
 			<conditions>
 				<building match="Any">
-
-
-
 					<type name="AstraMilitarum/AdvancedInfantry"/>
 					<type name="AstraMilitarum/AdvancedVehicles"/>
 					<type name="AstraMilitarum/AdvancedVehicles2"/>
-
-
-					<type name="AstraMilitarum/Infantry"/>
-					<type name="AstraMilitarum/Vehicles"/>
-
-					<type name="AstraMilitarum/Ore"/>
-					<type name="AstraMilitarum/Food"/>
-					<type name="AstraMilitarum/Energy"/>
-					<type name="AstraMilitarum/Influence"/>
-					<type name="AstraMilitarum/Research"/>
+					<type name="AstraMilitarum/Aircraft"/>
 					<type name="AstraMilitarum/Construction"/>
+					<type name="AstraMilitarum/Energy"/>
+					<type name="AstraMilitarum/Food"/>
 					<type name="AstraMilitarum/Headquarters"/>
-
+					<type name="AstraMilitarum/Headquarters1"/>
+					<type name="AstraMilitarum/Heroes"/>
+					<type name="AstraMilitarum/Housing"/>
+					<type name="AstraMilitarum/Infantry"/>
+					<type name="AstraMilitarum/Influence"/>
+					<type name="AstraMilitarum/Loyalty"/>
+					<type name="AstraMilitarum/Ore"/>
+					<type name="AstraMilitarum/Psykers"/>
+					<type name="AstraMilitarum/Research"/>
+					<type name="AstraMilitarum/Upgrades"/>
+					<type name="AstraMilitarum/Vehicles"/>
 				</building>
 			</conditions>
 			<effects>
-				
-				<influence mul="0.15"/>
-
-
-
+				<influence mul="0.33"/>
+				<loyalty mul="0.33"/>
 			</effects>
 		</modifier>
-		
 	</modifiers>
 </trait>
