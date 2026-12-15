@@ -43,7 +43,7 @@
 				<armor base="8"/> <!-- %armor base armor=12/12/10 -->
 				<energyUpkeep base="16.0"/> <!-- %energyUpkeep base tier=12 factor=1 -->
 				<energyCost base="160.0"/> <!-- %energyCost base tier=12 factor=0.5 -->
-				<cargoSlots base="12"/> <!-- %cargoSlots base capacity=12 -->
+				<cargoSlots base="6"/>
 				<hitpointsMax base="12"/>
 				<cargoSlotsRequired base="0"/>
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
@@ -51,6 +51,11 @@
 				<oreCost base="160.0"/> <!-- %oreCost base tier=12 factor=0.5 -->
 				<productionCost base="72.0"/> <!-- %productionCost base tier=12 factor=1 -->
 				<rangedAccuracy base="6"/>
+			</effects>
+		</modifier>
+		<modifier requiredUpgrade="Tau/AdvancedDefensivUpgrade">
+			<effects>
+				<cargoSlots add="6"/>
 			</effects>
 		</modifier>
 	</modifiers>
