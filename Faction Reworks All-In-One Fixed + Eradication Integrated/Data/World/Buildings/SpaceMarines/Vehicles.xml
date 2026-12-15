@@ -3,10 +3,10 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<productionCost base="72"/>
+				<productionCost base="36"/>
 				<requisitionsCost base="50"/>
-				<populationRequired base="2"/>
-				<slotsRequired base="2"/>
+				<populationRequired base="1"/>
+				<slotsRequired base="1"/>
 				<energyUpkeep add="2"/>
 			</effects>
 		</modifier>
@@ -15,7 +15,7 @@
 				<requisitions add="1"/>
 				<influence add="1"/>
 				<populationLimit add="1"/>
-				<production add="12"/>
+				<production add="6"/>
 			</effects>
 		</modifier>
 	</modifiers>
