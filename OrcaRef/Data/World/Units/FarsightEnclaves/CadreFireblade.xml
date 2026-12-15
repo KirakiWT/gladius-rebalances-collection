@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement5">
+	<model>
+		<unit mesh="Units/Tau/CadreFireblade"
+				material="Units/FarsightEnclaves/CadreFireblade"
+				idleAnimation="Units/Tau/CadreFirebladeIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				scale="0.75 0.75 0.75"
+				bloodBone="BloodBone"
+				walker="1"/>
+	</model>
+	<weapons>
+		<weapon name="PulseRifle" slotName="PulseRifle">
+			<model>
+				<projectileWeapon muzzleBone=".Muzzle"/>
+			</model>
+		</weapon>
+		<weapon name="PhotonGrenade" slotName="PhotonGrenade" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone=".Muzzle"/>
+			</model>		
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="6"/> <!-- %armor base armor=4+ -->
+				<foodUpkeep base="1.5"/> <!-- %foodUpkeep base tier=5 factor=1 -->
+				<foodCost base="15.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
+				<hitpointsMax base="6.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
+				<influenceUpkeep base="3.0"/> <!-- %influenceUpkeep base tier=5 factor=2 -->
+				<influenceCost base="60.0"/> <!-- %influenceCost base tier=5 factor=2 -->
+				<itemSlots base="6"/>
+				<levelMax base="9"/>
+				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
+				<meleeAttacks base="2"/>
+				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
+				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
+				<movementMax base="3"/>
+				<oreCost base="15.0"/> <!-- %oreCost base tier=5 factor=0.5 -->
+				<productionCost base="30.0"/> <!-- %productionCost base tier=5 factor=1 -->
+				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseHeroesScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/Tau/CadreFirebladeAttack"
+						beginFire="0.7"
+						endFire="2.0"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Tau/CadreFirebladeDie0"
+						sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="1.0"
+						voiceSound="Units/Tau/CadreFirebladeDie"
+						voiceSoundCount="1"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="1.0"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Tau/CadreFirebladeMove"
+						sound="Units/AstraMilitarum/InfantryMove"
+						soundCount="4"/>
+			</model>
+		</move>
+		<throwGrenade weaponSlotName="PhotonGrenade" cooldown="10"
+				requiredUpgrade="FarsightEnclaves/PhotonGrenade">
+			<model>
+				<action animation=""
+						beginFire="0.9"/>
+			</model>				
+		</throwGrenade>
+		<markerlight cooldown="1"
+				name="Tau/Markerlight">
+			<model>
+				<action animation=""
+						sound="Actions/Markerlight"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2" lineOfSight="1">
+					<conditions>
+						<unit>
+							<enemy/>
+							<noTrait name="FarsightEnclaves/TargetAcquired"/>
+							<noTrait name="Fortification"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="FarsightEnclaves/TargetAcquired"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</markerlight>
+		<deployGunDrone cooldown="10"
+				name="FarsightEnclaves/DeployDrone"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredUpgrade="FarsightEnclaves/GunDrone"
+				unitType="FarsightEnclaves/GunDrone">
+			<model>
+				<action animation=""
+						sound="Actions/DeployDrone"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<unit>
+							<trait name="FarsightEnclaves/DroneController"/>
+						</unit>
+					</conditions>
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>	
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="FarsightEnclaves/GunDrone" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addTrait duration="3" name="FarsightEnclaves/DroneSummon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+			<sharedCooldowns>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/ShieldDrone"/>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/MarkerDrone"/>
+			</sharedCooldowns>
+		</deployGunDrone>
+		<deployShieldDrone cooldown="10"
+				name="FarsightEnclaves/DeployDrone"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredUpgrade="FarsightEnclaves/ShieldDrone"
+				unitType="FarsightEnclaves/ShieldDrone">
+			<model>
+				<action animation=""
+						sound="Actions/DeployDrone"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<unit>
+							<trait name="FarsightEnclaves/DroneController"/>
+						</unit>
+					</conditions>
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>	
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="FarsightEnclaves/ShieldDrone" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addTrait duration="3" name="FarsightEnclaves/DroneSummon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+			<sharedCooldowns>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/GunDrone"/>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/MarkerDrone"/>
+			</sharedCooldowns>
+		</deployShieldDrone>
+		<deployMarkerDrone cooldown="10"
+				name="FarsightEnclaves/DeployDrone"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredUpgrade="FarsightEnclaves/MarkerDrone"
+				unitType="FarsightEnclaves/MarkerDrone">
+			<model>
+				<action animation=""
+						sound="Actions/DeployDrone"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<unit>
+							<trait name="FarsightEnclaves/DroneController"/>
+						</unit>
+					</conditions>
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>	
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="FarsightEnclaves/MarkerDrone" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addTrait duration="3" name="FarsightEnclaves/DroneSummon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+			<sharedCooldowns>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/GunDrone"/>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/ShieldDrone"/>
+			</sharedCooldowns>
+		</deployMarkerDrone>
+	<!--Devastating Counter Strike--><genericUnitAbility passive="1"
+				icon="Actions/FarsightEnclaves/DevastatingCounterStrike"
+				levelUpPriority="0.3"
+				name="FarsightEnclaves/DevastatingCounterStrike"
+				rank="-1"
+				rankMax="2">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="FarsightEnclaves/DevastatingCounterStrike"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<breakComposure cooldown="3"
+				levelUpPriority="0.1"
+				rank="-1"
+				rankMax="2"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				name="Tau/BreakComposure">
+			<model>
+				<action animation=""
+						bone="ChestBone"
+						sound="Actions/ForTheGreaterGood"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<noTrait name="Fortification"/>
+											<noTrait name="MonstrousCreature"/>
+											<noTrait name="Vehicle"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="FarsightEnclaves/BreakComposure"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</breakComposure>
+	<!--Martial Might--><genericUnitAbility passive="1"
+				icon="Actions/FarsightEnclaves/MartialMight"
+				name="FarsightEnclaves/MartialMight"
+				levelUpPriority="0.8"
+				passive="1"
+				rank="-1"
+				rankMax="2">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radiusMin="1" radiusMax="3">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="FarsightEnclaves/MartialMight"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<preciseShot cooldown="3" 
+				elite="1"
+				icon="Actions/Tau/PreciseShot"
+				rank="-1"
+				rankMax="0"
+				weaponSlotName="PulseRifle"
+				name="Tau/PreciseShot">
+			<model>
+				<action animation="Units/Tau/CadreFirebladeAttack"
+						beginFire="0.7"
+						endFire="2.0"
+						sound="Actions/PreciseShot"/>
+			</model>
+			<modifiers>
+				<modifier>
+					<effects>
+						<accuracy mul="1.5"/>
+						<damage mul="1.5"/>
+						<rangeMax mul="1.5"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</preciseShot>
+		<levelUp/>
+		<shop/>
+	</actions>
+	<traits>
+		<trait name="Hero"/>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="FarsightEnclaves/ExtraInfantryArmour"/>
+		<trait name="FarsightEnclaves/AggressiveFooting"/>
+		<trait name="FarsightEnclaves/CounterStrikeCadre" requiredUpgrade="FarsightEnclaves/CounterStrikeCadre"/>
+	</traits>
+</unit>

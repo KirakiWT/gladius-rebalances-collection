@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon>
+	<model>
+		<powerWeapon fireSound="Weapons/WailingDoomMelee"
+				fireSoundCount="1"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeArmorPenetration add="4"/> <!-- %meleeArmorPenetration add armorPiercing=1 -->
+				<strengthDamage mul="2.0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Melee"/>
+	</traits>
+</weapon>

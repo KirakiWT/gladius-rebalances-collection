@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon>
+	<modifiers>
+		<modifier>
+			<effects>
+				<rangedDamage add="2"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="FarsightEnclaves/BlastDamage" requiredUpgrade="FarsightEnclaves/BlastDamage"/>
+	</traits>
+</weapon>

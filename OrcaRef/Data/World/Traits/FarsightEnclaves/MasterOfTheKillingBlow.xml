@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visible="0" icon="Actions/FarsightEnclaves/MasterOfTheKillingBlow">
+	<onEnemyKilledSelfModifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="FarsightEnclaves/MasterOfTheKillingBlowActive"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addTrait duration="1" name="FarsightEnclaves/MasterOfTheKillingBlowActive"/>
+			</effects>
+		</modifier>
+	</onEnemyKilledSelfModifiers>
+</trait>

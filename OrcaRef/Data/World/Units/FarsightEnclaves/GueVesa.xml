@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement9">
+	<model>
+		<unit mesh="Units/FarsightEnclaves/GueVesa"
+				material="Units/FarsightEnclaves/GueVesa"
+				idleAnimation="Units/AdeptusMechanicus/SkitariiVanguardIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				scale="0.78 0.78 0.78"
+				bloodBone="Chest"
+				walker="1"/>
+	</model>
+	<group size="9" rowSize="5" memberDeltaX="70" memberDeltaY="50"/>
+	<weapons>
+		<weapon name="PulseCarbine">
+			<model>
+				<projectileWeapon muzzleBone="Muzzle"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="4"/> <!-- %armor base armor=5+ -->
+				<foodUpkeep base="2.0"/> <!-- %foodUpkeep base tier=4 factor=1 -->
+				<foodCost base="20.0"/> <!-- %foodCost base tier=4 factor=0.5 -->
+				<hitpointsMax base="2.0"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
+				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
+				<meleeAttacks base="1"/>
+				<!-- <meleeInitiative base="3"/> -->
+				<oreCost base="20.0"/> <!-- %oreCost base tier=4 factor=0.5 -->
+				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
+				<moraleMax base="6"/> <!-- %moraleMax base leadership=6 -->
+				<movementMax base="3"/>
+				<productionCost base="36.0"/> <!-- %productionCost base tier=4 factor=1 -->
+				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/AdeptusMechanicus/SkitariiVanguardAttack"
+						beginFire="1.0" endFire="1.9"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/AdeptusMechanicus/SkitariiVanguardDie"
+						animationCount="2"
+						sound="Units/MediumArmoredDie"
+						soundCount="4"
+						soundDelay="0.4"
+						voiceSound="Units/AdeptusMechanicus/InfantryVoiceDie"
+						voiceSoundCount="5"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/AdeptusMechanicus/SkitariiVanguardMove"
+						sound="Units/AdeptusMechanicus/InfantryMove"
+						soundCount="3"/>
+			</model>
+		</move>
+		<bolsterDefences icon="Actions/FarsightEnclaves/Assimilation"
+						name="FarsightEnclaves/Assimilation">
+			<model>
+				<action bone="Chest"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<allied/>
+							<type name="FarsightEnclaves/Headquarters"/>
+							<noTrait name="FarsightEnclaves/Assimilation"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="City">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="FarsightEnclaves/Assimilation" duration="10"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+			<endTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<removeUnit/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</endTargets>
+		</bolsterDefences>
+	</actions>
+	<traits>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="FarsightEnclaves/ExtraInfantryArmour"/>
+		<trait name="Bulky"/>
+	</traits>
+</unit>

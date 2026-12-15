@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Actions/FarsightEnclaves/RepulsorImpactField">
+	<onCombatOpponentModifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<attacking/>
+						<firingMeleeWeapons/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<weaponDamage weapon="RepulsorImpactField"/>
+			</effects>
+		</modifier>
+	</onCombatOpponentModifiers>
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeDamageReduction add="0.17"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

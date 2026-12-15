@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visible="0" icon="Traits/Headquarters">
+	<onUnitDisappeared>
+		<area affects="Tile" radius="3">
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<removeFeature name="EnergyDistrictArctic"/>
+						<removeFeature name="EnergyDistrictDesert"/>
+						<removeFeature name="EnergyDistrictGrassland"/>
+						<removeFeature name="EnergyDistrictSavanna"/>
+						<removeFeature name="EnergyDistrictTundra"/>
+						<removeFeature name="EnergyDistrictVolcanic"/>
+						<removeFeature name="FoodDistrictArctic"/>
+						<removeFeature name="FoodDistrictDesert"/>
+						<removeFeature name="FoodDistrictGrassland"/>
+						<removeFeature name="FoodDistrictSavanna"/>
+						<removeFeature name="FoodDistrictTundra"/>
+						<removeFeature name="FoodDistrictVolcanic"/>
+						<removeFeature name="ResearchDistrictArctic"/>
+						<removeFeature name="ResearchDistrictDesert"/>
+						<removeFeature name="ResearchDistrictGrassland"/>
+						<removeFeature name="ResearchDistrictSavanna"/>
+						<removeFeature name="ResearchDistrictTundra"/>
+						<removeFeature name="ResearchDistrictVolcanic"/>
+						<removeFeature name="OreDistrictArctic"/>
+						<removeFeature name="OreDistrictDesert"/>
+						<removeFeature name="OreDistrictGrassland"/>
+						<removeFeature name="OreDistrictSavanna"/>
+						<removeFeature name="OreDistrictTundra"/>
+						<removeFeature name="OreDistrictVolcanic"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</area>
+	</onUnitDisappeared>
+</trait>

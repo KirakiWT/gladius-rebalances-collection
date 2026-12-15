@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" icon="Traits/FarsightEnclaves/FieldAmplifierRelays">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="1">
+						<allied/>
+					</unitsInRange>
+				</unit>
+				<unit match="Any">
+					<unitsInRange count="1" range="1" >
+						<type name="FarsightEnclaves/ShieldDrone"/>
+					</unitsInRange>
+					<unitsInRange count="1" range="1" >
+						<type name="Tau/ShieldDrone"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<armor add="1"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="1">
+						<allied/>
+						<type name="Tau/ShieldDrone"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<armor add="1"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

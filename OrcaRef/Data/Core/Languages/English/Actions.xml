@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language>	
+	<entry name="FarsightEnclaves/AdvancedTargetingSystem" value="Install <string name='Traits/FarsightEnclaves/AdvancedTargetingSystem'/>"/>
+	<entry name="FarsightEnclaves/AdvancedTargetingSystemDescription" value="Installs support system that increases the ranged accuracy."/>
+	<entry name="FarsightEnclaves/AdvancedTargetingSystemFlavor" value="An advanced targeting system assists the vehicle's gunner by identifying targets of particular value or danger and plotting fire plans to counter them."/>
+	<entry name="FarsightEnclaves/BondingKnifeRitual" value="Bonding Knife Ritual"/>
+	<entry name="FarsightEnclaves/BondingKnifeRitualDescription" value="Restores the morale."/>
+	<entry name="FarsightEnclaves/BondingKnifeRitualFlavor" value="Many T'au groupings undergo the solemn and bloody ceremony known as the ta'lissera. Those teams that share this bond swear to support one another at all costs for the rest of their lives."/>
+	<entry name="FarsightEnclaves/BreakComposure" value="Break Composure"/>
+	<entry name="FarsightEnclaves/BreakComposureDescription" value="Adjacent allied infantry units cause attacked units to lose morale."/>
+	<entry name="FarsightEnclaves/BreakComposureFlavor" value="Though not physically impressive, the T’au can inculcate fear in their enemies through subtler means—by harrying them so that they can’t focus, by surrounding them, by forcing them down tactical paths that only lead to repeated failure. Sometimes you don’t need to even touch an enemy to defeat them."/>
+	<entry name="FarsightEnclaves/ConvertWildlife" value="Convert Auxiliary"/>
+	<entry name="FarsightEnclaves/ConvertWildlifeDescription" value="Converts a unit of Kroot Hounds or Vespid Stingwings to your side. Enslaved units cannot be converted. Cost scales with target strength."/>
+	<entry name="FarsightEnclaves/ConvertWildlifeFlavor" value="The Damocles Gulf region occupied by Farsight Enclaves consist of many worlds, hosting varying species. While they have forsaken Ethereal leadership, the spirit of cooperation and coexistence that is the Greater Good continues to be a key tenant of Enclave society."/>
+	<entry name="FarsightEnclaves/DeployDrone" value="Deploy %1%"/>
+	<entry name="FarsightEnclaves/DeployDroneDescription" value="Deploys temporary %1%. Shares cooldown with other drone deployment abilities.<br/><br/>%2%"/>
+	<entry name="FarsightEnclaves/DroneController" value="Install <string name='Traits/FarsightEnclaves/DroneController'/>"/>
+	<entry name="FarsightEnclaves/DroneControllerDescription" value="Installs support system that decreases cooldown of deploy drones and increases the accuracy of adjacent drones."/>
+	<entry name="FarsightEnclaves/DroneControllerFlavor" value="A Drone controller acts as an interface between a Fire caste operator and the AI battle programs of nearby drones."/>
+	<entry name="FarsightEnclaves/GravityWaveProjector" value="Gravity Wave Projector"/>
+	<entry name="FarsightEnclaves/GravityWaveProjectorDescription" value="Prevents unit movement on target tile."/>
+	<entry name="FarsightEnclaves/GravityWaveProjectorFlavor" value="This projector emits a high-powered graviton wave that repulses nearby enemies, slowing their advance to a crawl."/>
+	<entry name="FarsightEnclaves/HolophotonCountermeasures" value="Holophoton Countermeasures"/>
+	<entry name="FarsightEnclaves/HolophotonCountermeasuresDescription" value="Decreases the ranged accuracy of target enemy unit."/>
+	<entry name="FarsightEnclaves/HolophotonCountermeasuresFlavor" value="Triggered by AI-assisted threat-warning protocols, holophoton countermeasures take the form of a targeted barrage of holo-decoys, friendly target simulacra and stroboscopic blasts. Enemy weapons are confounded, safety-switches engaging and machine spirits rebelling while their operators are left bewildered and blinded by the overwhelming sensory overload."/>
+	<entry name="FarsightEnclaves/Markerlight" value="Markerlight"/>
+	<entry name="FarsightEnclaves/MarkerlightDescription" value="Increases the ranged accuracy of T'au against the target enemy non-fortification unit. Reduces the ranged damage reduction of the target enemy non-fortification unit against T'au. Ends after the target enemy unit is attacked by T'au."/>
+	<entry name="FarsightEnclaves/MarkerlightFlavor" value="A markerlight is a hand-held device that projects a simple beam onto a target which then transmits a torrent of targeting data to other T'au units, allowing them to engage the target with unerring accuracy."/>
+	<entry name="FarsightEnclaves/NovaBoost" value="Nova Boost"/>
+	<entry name="FarsightEnclaves/NovaBoostDescription" value="Sacrifices hitpoints to increase the movement."/>
+	<entry name="FarsightEnclaves/NovaBoostFlavor" value="Though slightly unstable, the nova reactor is a dark-matter power source with an output akin to that of a small star."/>
+	<entry name="FarsightEnclaves/NovaFire" value="Nova Fire"/>
+	<entry name="FarsightEnclaves/NovaFireDescription" value="Sacrifices hitpoints to increase the attacks."/>
+	<entry name="FarsightEnclaves/NovaFireFlavor" value="<string name='Actions/FarsightEnclaves/NovaBoostFlavor'/>"/>
+	<entry name="FarsightEnclaves/NovaShield" value="Nova Shield"/>
+	<entry name="FarsightEnclaves/NovaShieldDescription" value="Sacrifices hitpoints to increase the damage reduction."/>
+	<entry name="FarsightEnclaves/NovaShieldFlavor" value="<string name='Actions/FarsightEnclaves/NovaBoostFlavor'/>"/>
+	<entry name="FarsightEnclaves/PulseAccelerator" value="Pulse Accelerator"/>
+	<entry name="FarsightEnclaves/PulseAcceleratorDescription" value="Increases the range of pulse weapons of adjacent stationary allied units."/>
+	<entry name="FarsightEnclaves/PulseAcceleratorFlavor" value="This device emits a powerful induction field that accelerates the charges of pulse weapons, increasing their range."/>
+	<entry name="FarsightEnclaves/ProjectShield" value="Project Shield"/>
+	<entry name="FarsightEnclaves/ProjectShieldDescription" value="Increases the damage reduction of adjacent allied infantry units."/>
+	<entry name="FarsightEnclaves/ProjectShieldFlavor" value="<string name='Units/FarsightEnclaves/ShieldDroneFlavor'/>"/>
+	<entry name="FarsightEnclaves/ShieldGenerator" value="Install <string name='Traits/FarsightEnclaves/ShieldGenerator'/>"/>
+	<entry name="FarsightEnclaves/ShieldGeneratorDescription" value="Installs support system that increases the damage reduction."/>
+	<entry name="FarsightEnclaves/ShieldGeneratorFlavor" value="This generator projects a choesive energy field capable of protecting the bearer from heavy ordnance and anti-tank weapons fire."/>
+	<entry name="FarsightEnclaves/StealthField" value="Stealth Field"/>
+	<entry name="FarsightEnclaves/StealthFieldDescription" value="Increases the ranged damage reduction of adjacent allied units."/>
+	<entry name="FarsightEnclaves/StealthFieldFlavor" value="<string name='Units/FarsightEnclaves/StealthDroneFlavor'/>"/>
+	<entry name="FarsightEnclaves/StimulantInjector" value="Install <string name='Traits/FarsightEnclaves/StimulantInjector'/>"/>
+	<entry name="FarsightEnclaves/StimulantInjectorDescription" value="Installs support system that increases the damage reduction."/>
+	<entry name="FarsightEnclaves/StimulantInjectorFlavor" value="The battlesuit is fitted with an advanced life-support system that is able to flood the warrior's system with analgesic drugs and life-sustaining stimulants should he become wounded."/>
+	<entry name="FarsightEnclaves/VectoredRetroThrusters" value="Install <string name='Traits/FarsightEnclaves/VectoredRetroThrusters'/>"/>
+	<entry name="FarsightEnclaves/VectoredRetroThrustersDescription" value="Installs support system that increases the movement and allows the unit to ignore enemy zone of control."/>
+	<entry name="FarsightEnclaves/VectoredRetroThrustersFlavor" value="The warrior's battlesuit is equipped with supplemental thruster nozzles, allowing him a degree of additional manoeuvrability."/>
+	<entry name="FarsightEnclaves/VelocityTracker" value="Install <string name='Traits/FarsightEnclaves/VelocityTracker'/>"/>
+	<entry name="FarsightEnclaves/VelocityTrackerDescription" value="Installs support system that increases the ranged accuracy against flyers."/>
+	<entry name="FarsightEnclaves/VelocityTrackerFlavor" value="These advanced motion-detecting and heat-seeking sensor systems allow pilots to track the movements of airborne targets."/>
+	
+<!-- NEW -->
+	<entry name="FarsightEnclaves/ExtractorProtocols" value="Extractor Protocols"/>
+	<entry name="FarsightEnclaves/ExtractorProtocolsDescription" value="Target adjacent special resource feature to harvest it's resource ouput bonus for the Farsight Enclaves city. Unit becomes immobile."/>
+	<entry name="FarsightEnclaves/ExtractorProtocolsFlavor" value="Extractor drones are utilized by the earth caste to gather necessary resources for production and repair of everything from munitions to orbital installations.  Their great size allows for expanded cargo hoppers and powerful grav-field generators that disperse or compact entire fields of materials."/>
+	<entry name="FarsightEnclaves/ProspectorProtocols" value="Prospector Protocols"/>
+	<entry name="FarsightEnclaves/ProspectorProtocolsDescription" value="Stop havesting resource. Unit becomes mobile."/>
+	<entry name="FarsightEnclaves/ProspectorProtocolsFlavor" value="Powerful engines and anti-gravitic generators of the DX77 allow it to easily traverse in atmosphere or the void in search of new materials."/>
+	<entry name="FarsightEnclaves/FuriousAssault" value="Furious Assault"/>
+	<entry name="FarsightEnclaves/FuriousAssaultDescription" value="Flyer trait to adjacent allied Farsight Enclaves Jetpack units until they make an attack."/>
+	<entry name="FarsightEnclaves/FuriousAssaultFlavor" value="Using the powerful thrusters of their huge battlesuits, Farsight’s warriors slam into the fray."/>
+	<entry name="FarsightEnclaves/DropZoneClear" value="Drop Zone Clear"/>
+	<entry name="FarsightEnclaves/DropZoneClearDescription" value="Additional damage to enemy unit in target area from Farsight Enclaves Flyer and Jet Pack units."/>
+	<entry name="FarsightEnclaves/DropZoneClearFlavor" value="O’Shovah’s warriors have mastered the art of the drop-zone assault. There are few more imposing sights than a cadre of battlesuits raining from low orbit, jump-jets blazing and cannons spitting death at the helpless foe."/>
+	<entry name="FarsightEnclaves/DevastatingCounterStrike" value="Devastating Counter Strike"/>
+	<entry name="FarsightEnclaves/DevastatingCounterStrikeDescription" value="Increases the damage of adjacent ground infantry units that moved this turn."/>
+	<entry name="FarsightEnclaves/DevastatingCounterStrikeFlavor" value="O’Shovah’s mastery of Mont’ka has bled into the martial culture of the Farsight Enclaves. Its warriors are experts in the deadly art of engaging the enemy in close confines."/>
+	<entry name="FarsightEnclaves/MartialMight" value="Martial Might"/>
+	<entry name="FarsightEnclaves/MartialMightDescription" value="Grants influence when killing an enemy to nearby allied Farsight Enclaves units."/>
+	<entry name="FarsightEnclaves/MartialMightFlavor" value="“United, our will is greater than other force. We shall inherit the stars, even if we must first cleanse them in blood.”<br/>  — Attributed to Commander Farsight"/>
+	<entry name="FarsightEnclaves/SaviorProtocols" value="Savior Protocols"/>
+	<entry name="FarsightEnclaves/SaviorProtocolsDescription" value="Additional armor to adjacent allied T'au infantry and monstrous creature units."/>
+	<entry name="FarsightEnclaves/SaviorProtocolsFlavor" value="Drones will dive into the path of incoming fire without a second thought if it means protecting T’au lives."/>
+	<entry name="FarsightEnclaves/SwornProtectors" value="Sworn Protectors"/>
+	<entry name="FarsightEnclaves/SwornProtectorsDescription" value="Increases the feel no pain damage reduction of  adjacent allied Farsight Enclaves heroes."/>
+	<entry name="FarsightEnclaves/SwornProtectorsFlavor" value=" It is customary for many T'au Commanders to choose the most experienced warriors from amongst the XV8 Crisis Teams to become their bodyguards. Only those veteran Fire Warriors with impeccable battle records and have reached the rank of Shas'vre are considered worthy enough to serve their Commander in such a capacity."/>
+	<entry name="FarsightEnclaves/StrikeTeam" value="Form Strike Team"/>
+	<entry name="FarsightEnclaves/StrikeTeamDescription" value="Increases the unit size."/>
+	<entry name="FarsightEnclaves/StrikeTeamFlavor" value=""/>
+	<entry name="FarsightEnclaves/Montka" value="Mont'ka (The Killing Blow)"/>
+	<entry name="FarsightEnclaves/MontkaDescription" value="Metastrategy that increases the damage of allied T'au units in the area against enemy units below 50% hitpoints. Shares cooldown with other metastrategies."/>
+	<entry name="FarsightEnclaves/MontkaFlavor" value="This Commander knows that cutting the head from the snake is a sound battlefield tactic in any war, and they pursue enemy commanders and warlords relentlessly. Once they are successful in their hunt, their enemies’ forces collapse into disarray and are easy prey."/>
+	<entry name="FarsightEnclaves/DeployDrone2" value="Deploy %1%"/>
+	<entry name="FarsightEnclaves/DeployDrone2Description" value="Deploys temporary %1%. Shares cooldown with other drone deployment abilities.<br/><br/>%2%"/>
+	<entry name="FarsightEnclaves/BranchedNovaBoost" value="Branched Nova Boost"/>
+	<entry name="FarsightEnclaves/BranchedNovaBoostDescription" value="<string name='Actions/FarsightEnclaves/NovaBoostDescription'/>"/>
+	<entry name="FarsightEnclaves/BranchedNovaBoostFlavor" value="<string name='Actions/FarsightEnclaves/NovaBoostFlavor'/>"/>
+	<entry name="FarsightEnclaves/BranchedNovaFire" value="Branched Nova Fire"/>
+	<entry name="FarsightEnclaves/BranchedNovaFireDescription" value="<string name='Actions/FarsightEnclavesNovaFireDescription'/>"/>
+	<entry name="FarsightEnclaves/BranchedNovaFireFlavor" value="<string name='Actions/FarsightEnclaves/NovaBoostFlavor'/>"/>
+	<entry name="FarsightEnclaves/BranchedNovaShield" value="Branched Nova Shield"/>
+	<entry name="FarsightEnclaves/BranchedNovaShieldDescription" value="<string name='Actions/FarsightEnclaves/NovaShieldDescription'/>"/>
+	<entry name="FarsightEnclaves/BranchedNovaShieldFlavor" value="<string name='Actions/FarsightEnclaves/NovaBoostFlavor'/>"/>
+	<entry name="FarsightEnclaves/HeroOfTheEnclaves" value="Hero of the Enclaves"/>
+	<entry name="FarsightEnclaves/HeroOfTheEnclavesDescription" value="Additional loyalty to Farsight Enclaves city."/>
+	<entry name="FarsightEnclaves/HeroOfTheEnclavesFlavor" value="“Each must find their own way. If those in our heartland had witnessed the savageries of the void as have we they would know this. The hand of each of the starfarers is turned against the other; none will join their strength together just to see their ancient enemies prosper. Neither should we.”<br/>  — O’Shovah"/>
+	<entry name="FarsightEnclaves/MobileDroneFactory" value="Mobile Drone Factory"/>
+	<entry name="FarsightEnclaves/MobileDroneFactoryDescription" value="Restores hitpoints and increases unit size of of adjacent T'au drone units."/>
+	<entry name="FarsightEnclaves/MobileDroneFactoryFlavor" value="Most of the space within the Drone Harbinger is taken up by production and storage facilities for its drones. The vehicle is able to produce, repair and supply drones in the midst of combat operations."/>
+	<entry name="FarsightEnclaves/RepulsorImpactField" value="Repulsor Impact Field"/>
+	<entry name="FarsightEnclaves/RepulsorImpactFieldDescription" value="Increases the melee damage reduction and causes damage against melee attackers."/>
+	<entry name="FarsightEnclaves/RepulsorImpactFieldFlavor" value="Detecting an incoming enemy assault, the pilot’s battlesuit unleashes a hammer-pulse of kinetic energy strong enough to shatter bone."/>
+	<entry name="FarsightEnclaves/StrikeAndFade" value="Strike and Fade"/>
+	<entry name="FarsightEnclaves/StrikeAndFadeDescription" value="Actions do not consume movement to adjacent allied T'au Flyer and Jet Pack units."/>
+	<entry name="FarsightEnclaves/StrikeAndFadeFlavor" value="T’au are experts at harrying and outmanoeuvring their foes, bleeding them with accurate bursts of fire before fading away into the shadows."/>
+	<entry name="FarsightEnclaves/WayOfTheShortBlade" value="Way of the Short Blade"/>
+	<entry name="FarsightEnclaves/WayOfTheShortBladeDescription" value="Increases the ranged attacks against adjacent enemies of target allied unit."/>
+	<entry name="FarsightEnclaves/WayOfTheShortBladeFlavor" value="“To strike! That is the distillation of purpose into a single perfect movement. Be the first to strike.”<br/>  — O'Shovah"/>
+	<entry name="FarsightEnclaves/BattlesuitSpearhead" value="Battlesuit Spearhead"/>
+	<entry name="FarsightEnclaves/BattlesuitSpearheadDescription" value="Additional feel no pain damage reduction to adjacent T'au battlesuit units that moved this turn."/>
+	<entry name="FarsightEnclaves/BattlesuitSpearheadFlavor" value="Commander Farsight favours courageous, some would say reckless, tactics that mass battlesuit formations close swiftly on the foe and eliminate them through violent and decisive action. Enemies fall before their thunderbolt offensive, barely realising they are under attack before they have been slain."/>
+	<entry name="FarsightEnclaves/MasterOfTheKillingBlow" value="Master of the Killing Blow"/>
+	<entry name="FarsightEnclaves/MasterOfTheKillingBlowDescription" value="Additional action to Commander Farsight upon destorying an enemy."/>
+	<entry name="FarsightEnclaves/MasterOfTheKillingBlowFlavor" value="No T'au commander embodies the strategic and tactical precepts of the Mont’ka as O'Shovah. Leading and fighting through formulation of swift and decisive battle-plans and leading his cadres from the front in aggressive strikes that send the enemies of the Enclaves reeling."/>
+	<entry name="FarsightEnclaves/Assimilation" value="Assimilation"/>
+	<entry name="FarsightEnclaves/AssimilationDescription" value="Disband unit to improve population growth of Farsight Enclaves city."/>
+	<entry name="FarsightEnclaves/AssimilationFlavor" value="Among the Enclaves is the world of Gue'vesa'rio in the same star system as Salash'hei. As its name implies, it is home to the Gue'vesa population of the Enclaves, those Humans who for various reasons have turned their back upon the Imperium and pledged themselves to the service of the Greater Good."/>
+	
+	<entry name="FarsightEnclaves/" value=""/>
+	<entry name="FarsightEnclaves/Description" value=""/>
+	<entry name="FarsightEnclaves/Flavor" value=""/>
+	
+	<!-- Unused Ideas-->
+	<entry name="FarsightEnclaves/Kenrai" value="Ken'rai (Cut Off The Head)"/>
+	<entry name="FarsightEnclaves/KenraiDescription" value="Incrased experience and morale loss upon target hero death."/>
+	<entry name="FarsightEnclaves/KenraiFlavor" value="Commanders who follow the Mont'ka philosophy of war know that cutting the head from the snake is a sound battlefield tactic in any war, and they pursue enemy commanders and warlords relentlessly. Once they are successful in their hunt, their enemies’ forces collapse into disarray and are easy prey."/>
+	<entry name="FarsightEnclaves/HighAltitudeManeuvers" value="High-altitude Maneuvers"/>
+	<entry name="FarsightEnclaves/HighAltitudeManeuversDescription" value="Commander obtains fly and ranged damage reduction but reduces the accuracy. Cannot be used if the unit has attacked this turn."/>
+	<entry name="FarsightEnclaves/HighAltitudeManeuversFlavor" value="The XV86 Coldstar Battlesuit, is a rare mark of XV8 Crisis Battlesuit that carries many wholly unique support and weapon systems. Designed for operation in a void environment, each XV86 is streamlined and fitted powerful thrusters for increased manuverability and super-fast movement across the theatre of war."/>
+	
+
+	</language>

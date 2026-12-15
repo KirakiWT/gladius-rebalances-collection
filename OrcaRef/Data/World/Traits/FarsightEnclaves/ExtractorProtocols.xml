@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" icon="Traits/BlastDamage">
+	<onUnitDisappeared>
+		<area affects="Tile" radius="1">
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<removeFeature name="Extraction"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</area>
+	</onUnitDisappeared>
+</trait>

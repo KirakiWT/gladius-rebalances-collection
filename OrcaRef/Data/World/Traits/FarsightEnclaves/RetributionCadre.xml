@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait icon="Traits/FarsightEnclaves/RetributionCadre">
+	<modifiers>
+		<modifier requiredUpgrade="FarsightEnclaves/CrisisBattlesuit">
+			<conditions>
+				<unit>
+					<type name="FarsightEnclaves/CrisisBattlesuit"/>
+				</unit>
+			</conditions>
+			<effects>
+				<groupSizeMax add="1"/>
+			</effects>
+		</modifier>
+		<modifier requiredUpgrade="FarsightEnclaves/CrisisBodyguard">
+			<conditions>
+				<unit>
+					<type name="FarsightEnclaves/CrisisBodyguard"/>
+				</unit>
+			</conditions>
+			<effects>
+				<groupSizeMax add="1"/>
+			</effects>
+		</modifier>
+		<modifier requiredUpgrade="FarsightEnclaves/StealthBattlesuit">
+			<conditions>
+				<unit>
+					<type name="FarsightEnclaves/StealthBattlesuit"/>
+				</unit>
+			</conditions>
+			<effects>
+				<groupSizeMax add="2"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

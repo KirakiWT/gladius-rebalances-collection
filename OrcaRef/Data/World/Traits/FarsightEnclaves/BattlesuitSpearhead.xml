@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff" rankMax="2" icon="Actions/FarsightEnclaves/BattlesuitSpearhead">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<allied/>
+					<movedThisTurn/>
+				</unit>
+				<unit match="Any">
+					<trait name="FarsightEnclaves/SupportSystems"/>
+					<trait name="Tau/SupportSystems"/>
+				</unit>
+			</conditions>
+			<effects>
+				<feelNoPainDamageReduction addMin="0.083" addMax="0.25"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<allied/>
+					<movedThisTurn/>
+					<type name="FarsightEnclaves/CommanderFarsight"/>
+				</unit>	
+			</conditions>
+			<effects>
+				<feelNoPainDamageReduction addMin="0.083" addMax="0.25"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

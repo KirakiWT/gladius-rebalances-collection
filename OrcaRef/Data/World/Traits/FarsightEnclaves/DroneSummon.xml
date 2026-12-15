@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait icon="Traits/Summon">
+	<modifiers>
+		<modifier>
+			<effects>
+				<foodUpkeep max="0"/>
+				<oreUpkeep max="0"/>
+				<energyUpkeep max="0"/>
+				<influenceUpkeep max="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<onTraitRemovedModifiers>
+		<modifier visible="0">
+			<effects>
+				<removeUnit/>
+			</effects>
+		</modifier>
+	</onTraitRemovedModifiers>
+</trait>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<upgrade position="4" icon="Actions/Tau/DroneController">
+	<requiredUpgrades>
+		<upgrade name="FarsightEnclaves/Commander"/>
+		<upgrade name="FarsightEnclaves/CrisisBattlesuit"/>
+		<upgrade name="FarsightEnclaves/CrisisBodyguard"/>
+		<upgrade name="FarsightEnclaves/MonstrousCreatures"/>
+		<upgrade name="FarsightEnclaves/StealthBattlesuit"/>
+		<upgrade name="FarsightEnclaves/BroadsideBattlesuit"/>
+	</requiredUpgrades>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+				<increaseColonizersScore base="1.0"/>
+				<increaseSupportScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+</upgrade>

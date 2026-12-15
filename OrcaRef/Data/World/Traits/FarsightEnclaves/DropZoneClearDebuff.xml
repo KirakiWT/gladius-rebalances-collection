@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" alwaysVisible="1" rankMax="2" icon="Actions/FarsightEnclaves/DropZoneClear">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent>
+						<attacking/>
+					</opponent>
+					<opponent match="Any">
+						<trait name="Flyer"/>
+						<trait name="JetPack"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<damageTaken mulMin="0.17" mulMax="0.50"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

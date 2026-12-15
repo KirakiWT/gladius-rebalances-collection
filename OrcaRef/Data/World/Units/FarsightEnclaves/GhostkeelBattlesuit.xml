@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement5">
+	<model>
+		<unit mesh="Units/Tau/GhostkeelBattlesuit"
+				material="Units/FarsightEnclaves/GhostkeelBattlesuit"
+				idleAnimation="Units/Tau/GhostkeelBattlesuitIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				scale="1.7 1.7 1.7"
+				explosionsBone="BloodBone"
+				walker="1"/>
+	</model>
+	<weapons>
+		<weapon name="CyclicIonRakerStandard"
+				slotName="CyclicIonRakerStandard">
+			<model>
+				<beamWeapon muzzleBone=".CyclicIonRaker" fireInterval="0.45"/>
+			</model>
+		</weapon>
+		<weapon name="CyclicIonRakerOvercharged"
+				slotName="CyclicIonRakerOvercharged"
+				enabled="0">
+			<model>
+				<beamWeapon muzzleBone=".CyclicIonRaker" fireInterval="0.45"/>
+			</model>
+		</weapon>
+		<weapon name="FusionBlaster" count="2">
+			<model>
+				<beamWeapon muzzleBone=".FusionBlaster" muzzleCount="2"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="8"/> <!-- %armor base armor=3+ -->
+				<hitpointsMax base="16.0"/> <!-- %hitpointsMax base toughness=5 wounds=4 -->
+				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->
+				<meleeAttacks base="2"/>
+				<strengthDamage base="3"/> <!-- %strengthDamage base strength=6 -->
+				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
+				<movementMax base="3"/>
+				<oreCost base="80.0"/> <!-- %oreCost base tier=8 factor=0.5 -->
+				<oreUpkeep base="4.0"/> <!-- %oreUpkeep base tier=8 factor=1 -->
+				<productionCost base="42.0"/> <!-- %productionCost base tier=8 factor=1 -->
+				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseColonizersScore base="1.0"/>
+				<increaseSupportScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action	animation="Units/Tau/GhostkeelBattlesuitAttack"
+						beginFire="1.1"
+						endFire="2.1"/>
+			</model>		
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Tau/GhostkeelBattlesuitDie0"
+						sound="Units/LargeArmoredDie"
+						soundCount="4"
+						soundDelay="1.0"
+						voiceSound="Units/Tau/MonstrousWalkerDie"
+						voiceSoundCount="1"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="1.0"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Tau/GhostkeelBattlesuitMove"
+						sound="Units/Tau/JetPackMove"
+						soundCount="1"/>
+			</model>
+		</move>
+		<auraOfFear passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" excludeRadius="0" radius="1">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Fear"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</auraOfFear>
+		<cycleWeapon interfaceSound="Interface/CycleWeapon" 
+				weaponSlotNames="CyclicIonRakerStandard CyclicIonRakerOvercharged"/>		
+		<bondingKnifeRitual cooldown="10"
+		 		consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				name="Tau/BondingKnifeRitual" 
+				requiredUpgrade="FarsightEnclaves/BondingKnifeRitual">
+			<model>
+				<action bone="ChestBone"
+						sound="Actions/BondingKnifeRitual"/>
+			</model>
+			<conditions>
+					<unit match="Any">
+						<trait name="Broken"/>
+						<trait name="Shaken"/>
+					</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<morale add="100"/>
+									</effects>
+								</modifier>
+								<modifier requiredUpgrade="FarsightEnclaves/BloodedThroughWar">
+									<effects>
+										<addTrait duration="3" name="Fearless"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</bondingKnifeRitual>
+		<holophotonCountermeasures cooldown="5"
+		 		consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				name="Tau/HolophotonCountermeasures">
+			<model>
+				<action bone="ChestBone"
+						sound="Actions/HolophotonCountermeasures"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<enemy/>
+							<noTrait name="Tau/HolophotonCountermeasures"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Tau/HolophotonCountermeasures" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</holophotonCountermeasures>
+		<deployStealthDrone cooldown="10"
+				name="FarsightEnclaves/DeployDrone"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				unitType="FarsightEnclaves/StealthDrone">
+			<model>
+				<action animation=""
+						sound="Actions/DeployDrone"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<unit>
+							<trait name="FarsightEnclaves/DroneController"/>
+						</unit>
+					</conditions>
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>	
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="FarsightEnclaves/StealthDrone" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addTrait duration="3" name="FarsightEnclaves/DroneSummon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</deployStealthDrone>
+		<hammerOfWrath consumedActionPoints="0" consumedMovement="0"
+				cooldown="3"
+				requiredUpgrade="FarsightEnclaves/HammerOfWrath">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="HammerOfWrath" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</hammerOfWrath>
+	</actions>
+	<traits>
+		<trait name="FarsightEnclaves/BlacksunFilter" requiredUpgrade="FarsightEnclaves/BlacksunFilter"/>
+		<trait name="FarsightEnclaves/FireTeam"/>
+		<trait name="FarsightEnclaves/GhostkeelElectrowarfareSuite"/>
+		<trait name="JetPack"/>
+		
+		<trait name="FarsightEnclaves/MantaStrike" requiredUpgrade="FarsightEnclaves/MantaStrike"/>
+		<trait name="FarsightEnclaves/BlacksunFilter" requiredUpgrade="FarsightEnclaves/BlacksunFilter"/>
+		<trait name="MonstrousCreature"/>
+		<trait name="MoveThroughCover"/>
+		<trait name="Relentless"/>
+		<!-- <trait name="Smash"/> -->
+		<trait name="Shrouded"/>
+		<trait name="FarsightEnclaves/SupportSystems" rank="1"/>
+		<trait name="FarsightEnclaves/AggressiveFooting"/>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="FarsightEnclaves/ExtraInfantryArmour"/>
+	</traits>
+</unit>

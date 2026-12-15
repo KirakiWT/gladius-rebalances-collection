@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement5">
+	<model>
+		<unit mesh="Units/FarsightEnclaves/Commander"
+				material="Units/FarsightEnclaves/Commander"
+				idleAnimation="Units/FarsightEnclaves/CommanderIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				position="0 0 32"
+				scale="1.3 1.3 1.3"
+				explosionsBone="BloodBone"/>
+	</model>
+	<weapons>
+		<weapon name="MissilePod">
+			<model>
+				<missileWeapon muzzleBone=".MissileMuzzle" fireInterval="0.3"
+						missileScale="0.33"/>
+			</model>
+		</weapon>
+		<weapon name="CyclicIonBlasterStandard"
+				slotName="CyclicIonBlasterStandard">
+			<model>
+				<beamWeapon muzzleBone=".Muzzle" fireInterval="0.33"/>
+			</model>
+		</weapon>
+		<weapon name="CyclicIonBlasterOvercharged"
+				slotName="CyclicIonBlasterOvercharged"
+				enabled="0">
+			<model>
+				<beamWeapon muzzleBone=".Muzzle" fireInterval="10.0"/>
+			</model>
+		</weapon>
+		<weapon name="MissilePod" requiredUpgrade="FarsightEnclaves/AdditionalCrisisWeapon">
+			<model>
+				<weapon mesh="Weapons/FarsightEnclaves/CommanderMissilePod"
+						material="Weapons/FarsightEnclaves/CommanderMissilePod"
+						bone="BloodBone"
+						muzzleBone=".MissilePodMuzzle"
+						fireInterval="0.3"
+						missileScale="0.33"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="8"/> <!-- %armor base armor=3+ -->
+				<foodCost base="30.0"/> <!-- %foodCost base tier=7 factor=0.5 -->
+				<foodUpkeep base="3.0"/> <!-- %foodUpkeep base tier=7 factor=1 -->
+				<hitpointsMax base="12.0"/> <!-- %hitpointsMax base toughness=4 wounds=4 -->
+				<influenceUpkeep base="6.0"/> <!-- %influenceUpkeep base tier=7 factor=2 -->
+				<influenceCost base="120.0"/> <!-- %influenceCost base tier=7 factor=2 -->
+				<itemSlots base="6"/>
+				<levelMax base="9"/>
+				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
+				<meleeAttacks base="3"/>
+				<strengthDamage base="2"/> <!-- %strengthDamage base strength=5 -->
+				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
+				<movementMax base="3"/>
+				<oreCost base="30.0"/> <!-- %oreCost base tier=7 factor=0.5 -->
+				<productionCost base="36.0"/> <!-- %productionCost base tier=7 factor=1 -->
+				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseHeroesScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action	animation="Units/Tau/CommanderAttack"
+						beginFire="1"
+						endFire="2.17"/>
+			</model>				
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Tau/CommanderDie0"
+						sound="Units/LargeArmoredDie"
+						soundCount="4"
+						soundDelay="1.0"
+						voiceSound="Units/Tau/WalkerDie"
+						voiceSoundCount="1"/>
+			</model>		
+		</die>
+		<move>
+			<model>
+				<action animation="Units/Tau/CommanderMove"
+						sound="Units/Tau/JetPackMove"
+						soundCount="1"/>
+			</model>
+		</move>
+		<cycleWeapon interfaceSound="Interface/CycleWeapon" 
+				weaponSlotNames="CyclicIonBlasterStandard CyclicIonBlasterOvercharged"/>
+		<deployGunDrone cooldown="10"
+				name="FarsightEnclaves/DeployDrone"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredUpgrade="FarsightEnclaves/GunDrone"
+				unitType="FarsightEnclaves/GunDrone">
+			<model>
+				<action animation=""
+						sound="Actions/DeployDrone"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<unit>
+							<trait name="FarsightEnclaves/DroneController"/>
+						</unit>
+					</conditions>
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>	
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="FarsightEnclaves/GunDrone" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addTrait duration="3" name="FarsightEnclaves/DroneSummon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+			<sharedCooldowns>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/ShieldDrone"/>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/MarkerDrone"/>
+			</sharedCooldowns>
+		</deployGunDrone>
+		<deployShieldDrone cooldown="10"
+				name="FarsightEnclaves/DeployDrone"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredUpgrade="FarsightEnclaves/ShieldDrone"
+				unitType="FarsightEnclaves/ShieldDrone">
+			<model>
+				<action animation=""
+						sound="Actions/DeployDrone"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<unit>
+							<trait name="FarsightEnclaves/DroneController"/>
+						</unit>
+					</conditions>
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>	
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="FarsightEnclaves/ShieldDrone" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addTrait duration="3" name="FarsightEnclaves/DroneSummon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+			<sharedCooldowns>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/GunDrone"/>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/MarkerDrone"/>
+			</sharedCooldowns>
+		</deployShieldDrone>
+		<deployMarkerDrone cooldown="10"
+				name="FarsightEnclaves/DeployDrone"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredUpgrade="FarsightEnclaves/MarkerDrone"
+				unitType="FarsightEnclaves/MarkerDrone">
+			<model>
+				<action animation=""
+						sound="Actions/DeployDrone"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<conditions>
+						<unit>
+							<trait name="FarsightEnclaves/DroneController"/>
+						</unit>
+					</conditions>
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>	
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="FarsightEnclaves/MarkerDrone" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addTrait duration="3" name="FarsightEnclaves/DroneSummon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+			<sharedCooldowns>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/GunDrone"/>
+				<action name="FarsightEnclaves/DeployDrone/FarsightEnclaves/ShieldDrone"/>
+			</sharedCooldowns>
+		</deployMarkerDrone>
+	<!--Furious Assault--><zephyrsGrace cooldownMin="3" cooldownMax="1"
+				levelUpPriority="0.6"
+				rank="-1"
+				rankMax="2"
+				requiredActionPoints="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				name="FarsightEnclaves/FuriousAssault">
+			<model>
+				<action animation="Units/Tau/CommanderAbility"
+						sound="Actions/ZephyrsGrace"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<faction name="FarsightEnclaves"/>
+											<trait name="JetPack"/>
+											<noTrait name="FarsightEnclave/MantaStrike"/>
+											<notAttackedThisTurn/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="FarsightEnclaves/FuriousAssault"/>
+										<addTrait duration="1" name="Flyer"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</zephyrsGrace>
+	<!--Drop Zone Clear--><gravityWaveProjector cooldown="3"
+				levelUpPriority="0.4"
+				requiredActionPoints="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				rank="-1"
+				rankMax="2"
+				name="FarsightEnclaves/DropZoneClear"
+				icon="Actions/FarsightEnclaves/DropZoneClear">
+			
+			<model>
+				<action animation="Units/Tau/CommanderIdle1"
+						bone="ChestBone"
+						sound="Actions/MindWar"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="3">
+					<conditions>
+						<unit>
+							<enemy/>
+							<noTrait name="Fortification"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addFeature duration="1" name="DropZoneClearEffect"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+											<noTrait name="Fortification"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="FarsightEnclaves/DropZoneClearDebuff"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</gravityWaveProjector>
+	<!--Hero of the Enclaves--><dynasty name="FarsightEnclaves/HeroOfTheEnclaves"
+				icon="Actions/FarsightEnclaves/HeroOfTheEnclaves"
+				levelUpPriority="1.0"
+				passive="1" 
+				rank="-1"
+				rankMax="2">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="FarsightEnclaves/HeroOfTheEnclaves"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</dynasty>
+	<!--Strike and Fade--><genericUnitAbility passive="1"
+				elite="1"
+				icon="Actions/FarsightEnclaves/StrikeAndFade"
+				name="FarsightEnclaves/StrikeAndFade"
+				levelUpPriority="1"
+				rank="-1"
+				rankMax="0">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="FarsightEnclaves/StrikeAndFade"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	<!--Not Visible--><genericUnitAbility passive="1" visible="0">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier requiredUpgrade="FarsightEnclaves/AdditionalCrisisWeapon">
+									<effects>
+										<addTrait name="FarsightEnclaves/AdditionalCrisisWeapon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<levelUp/>
+		<shop/>
+	</actions>
+	<traits>
+		<trait name="Hero"/>
+		<trait name="JetPack"/>
+		<trait name="FarsightEnclaves/BlacksunFilter" requiredUpgrade="FarsightEnclaves/BlacksunFilter"/>
+		<trait name="Flyer" requiredUpgrade="FarsightEnclaves/MantaStrike"/>
+		<trait name="FarsightEnclaves/MantaStrike" requiredUpgrade="FarsightEnclaves/MantaStrike"/>
+		<trait name="Relentless"/>
+		<trait name="FarsightEnclaves/SupportSystems" rank="1"/>
+		<trait name="FarsightEnclaves/AggressiveFooting"/>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="FarsightEnclaves/ExtraInfantryArmour"/>
+		<trait name="VeryBulky"/>
+	</traits>
+</unit>
