@@ -18,7 +18,11 @@
 				<projectileWeapon muzzleBone="Muzzle"/>
 			</model>
 		</weapon>
-
+		<weapon name="PlasmaIncineratorSupercharged" slotName="PlasmaIncineratorSupercharged" enabled="0">
+			<model>
+				<projectileWeapon muzzleBone="Muzzle"/>
+			</model>
+		</weapon>
 	</weapons>
 	<modifiers>
 		<modifier visible="0">
@@ -76,7 +80,8 @@
 						soundCount="4"/>
 			</model>		
 		</move>
-
+		<cycleWeapon interfaceSound="Interface/CycleWeapon"
+				weaponSlotNames="PlasmaIncineratorStandard PlasmaIncineratorSupercharged"/>
 		<orbitalDeployment>
 			<model>
 				<action sound="Actions/DropPod"/>

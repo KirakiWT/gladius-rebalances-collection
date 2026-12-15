@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Traits/GetsHot">
+	<onCombatSelfModifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<self>
+						<attacking/>
+					</self>
+				</encounter>
+			</conditions>
+			<effects>
+				<hitpointsFactorFromMax add="-0.2"/>
+			</effects>
+		</modifier>
+	</onCombatSelfModifiers>
+</trait>
