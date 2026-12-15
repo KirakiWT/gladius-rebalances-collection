@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit faction="Tau">
+	<model>
+		<unit mesh="Units/Tau/KrootWarrior" material="Units/Tau/KrootWarrior" idleAnimation="Units/Tau/KrootWarriorIdle" idleContinuously="1" normalWeight="0.1" scale="1.1 1.1 1.1" bloodBone="bip01 spine2" walker="1"/>
+	</model>
+	<group size="8" rowSize="4" memberDeltaX="54" memberDeltaY="50"/>
+	<weapons>
+		<weapon name="KrootRifle">
+			<model>
+				<projectileWeapon muzzleBone="Muzzle" fireInterval="0.5"/>
+			</model>
+		</weapon>
+		<weapon name="KrootBayonet">
+			<model>
+				<weapon fireInterval="10"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="2"/>
+				<foodUpkeep base="1"/>
+				<energyUpkeep base="1"/>
+				<foodCost base="20"/>
+				<energyCost base="20"/>
+				<hitpointsMax base="3"/>
+				<meleeAccuracy base="6"/>
+				<meleeAttacks base="1"/>
+				<strengthDamage base="1"/>
+				<moraleMax base="6"/>
+				<movementMax base="4"/>
+				<productionCost base="36"/>
+				<rangedAccuracy base="6"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/Tau/KrootWarriorFire" beginFire="0.4" endFire="0.55" chargeAnimation="Units/Tau/KrootWarriorCharge" chargeBeginFire="0.3" chargeEndFire="0.55" meleeAnimation="Units/Tau/KrootWarriorMelee" meleeBeginSwing="0.4" meleeEndSwing="0.85"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Tau/KrootWarriorDie" sound="Units/MediumUnarmoredDie" soundCount="4" soundDelay="1.0"/>
+			</model>
+		</die>
+		<idle>
+			<model>
+				<action/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Tau/KrootWarriorMove" sound="Units/AstraMilitarum/InfantryMove" soundCount="4"/>
+			</model>
+		</move>
+		<genericUnitAbility name="Tau/KrootSurge" cooldown="5" requiredActionPoints="0" consumedActionPoints="0" consumedMovement="0">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<conditions>
+				<unit>
+					<actionPoints equal="0"/>
+					<movement equal="0"/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<actionPoints add="1"/>
+										<movement add="2"/>
+										<addTrait name="HitAndRun" duration="1"/>
+										<addTrait name="Tau/KrootSurge" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<traits>
+		<trait name="Tau/AuxiliaryUpgrade" requiredUpgrade="Tau/AuxiliaryUpgrade"/>
+		<trait name="Tau/AllOffensivUpgrade2" requiredUpgrade="Tau/AdvancedOffensivUpgrade"/>
+		<trait name="Tau/AllDefensivUpgrade2" requiredUpgrade="Tau/AdvancedDefensivUpgrade"/>
+		<trait name="Infiltrate"/>
+		<trait name="Tau/NanitesInRange"/>
+		<trait name="MoveThroughCover"/>
+		<trait name="Tau/ForestStalker"/>
+		<trait name="Tau/RuinStalker"/>
+	</traits>
+</unit>
