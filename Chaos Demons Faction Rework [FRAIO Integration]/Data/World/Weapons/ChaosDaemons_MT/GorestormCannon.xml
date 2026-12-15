@@ -9,7 +9,7 @@
 		<modifier>
 			<effects>
 				<attacks add="1"/>
-				<rangedArmorPenetration add="8"/> <!-- %rangedArmorPenetration add armorPiercing=1 -->
+				<rangedArmorPenetration add="2"/> <!-- PrimaryWeapon adds 2, for a total of 4. -->
 				<rangedDamage add="2"/>
 				<strengthDamage base="0"/>
 			</effects>
