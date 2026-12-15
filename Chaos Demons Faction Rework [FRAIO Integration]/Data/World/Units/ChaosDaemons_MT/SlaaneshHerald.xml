@@ -132,7 +132,7 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<psychicScream cooldownMin="4"
+		<genericUnitAbility cooldownMin="4"
 				cooldownMax="2"
 				name="ChaosDaemons_MT/SirenShriek"
 				icon="Actions/ChaosSpaceMarines/RiteOfUnholyPleasure"
@@ -161,7 +161,7 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
-		</psychicScream>
+		</genericUnitAbility>
 		<splinteredGenius cooldown="3"
 				icon="Actions/Eldar/MindWar"
 				consumedActionPoints="0"
