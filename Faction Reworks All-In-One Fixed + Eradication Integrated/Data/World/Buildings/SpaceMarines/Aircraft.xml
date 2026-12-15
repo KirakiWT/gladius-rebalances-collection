@@ -4,18 +4,16 @@
 		<modifier visible="0">
 			<effects>
 				<productionCost base="48"/>
-				<requisitionsCost base="50"/>
+				<requisitionsCost base="80"/>
 				<populationRequired base="2"/>
 				<slotsRequired base="2"/>
-				<requisitionsUpkeep add="2"/>
+				<energyUpkeep add="4"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
-				<energy add="1"/>
-				<influence add="1"/>
-
-				<populationLimit add="1"/>
+				<requisitions add="4"/>
+				<influence add="4"/>
 				<production add="12"/>
 			</effects>
 		</modifier>
