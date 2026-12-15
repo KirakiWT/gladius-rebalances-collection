@@ -13,7 +13,7 @@
 		<modifier>
 			<effects>
 				<influence add="2"/>
-				<energy add="2"/>
+				<research add="2"/>
 				<requisitions add="2"/>
 				<production add="6"/>
 			</effects>
@@ -78,8 +78,6 @@
 
 		<constructBuilding building="SistersOfBattle/Auxiliaries" requiredUpgrade="SistersOfBattle/Auxiliaries"/>
 		<constructBuilding building="SistersOfBattle/Construction" requiredUpgrade="SistersOfBattle/Construction"/>
-		<produceUnit unit="SistersOfBattle/Hospitaller" requiredUpgrade="SistersOfBattle/Hospitaller"/>
-		<produceUnit unit="SistersOfBattle/TechpriestEnginseerSisterOfBattle" requiredUpgrade="SistersOfBattle/TechpriestEnginseerSisterOfBattle"/>
 		<constructBuilding building="SistersOfBattle/Temple" requiredUpgrade="SistersOfBattle/SaintCelestine"/>
 	</actions>
 </building>
