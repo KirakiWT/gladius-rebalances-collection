@@ -36,16 +36,11 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-	
 		<produceUnit unit="Tau/Piranha"/>
-
 		<produceUnit unit="Tau/Devilfish" requiredUpgrade="Tau/Devilfish"/>
-
-		<produceUnit unit="Tau/TidewallGunrig" visible="0" enabled="0"/>
-
 		<produceUnit unit="Tau/SkyRayGunship" requiredUpgrade="Tau/SkyRayGunship"/>
-
+		<produceUnit unit="Tau/HammerheadGunship" requiredUpgrade="Tau/HammerheadGunship"/>
+		<produceUnit unit="Tau/TidewallGunrig" visible="0" enabled="0"/>
 		<produceUnit unit="Tau/BuilderDrone" requiredUpgrade="Tau/BuilderDrone"/>
-
 	</actions>
 </building>

@@ -87,7 +87,7 @@
 						soundCount="4"/>
 			</model>		
 		</move>
-		<flameBreath cooldown="1"
+		<flameBreath cooldown="3"
 				psychicPower="1"
 				weaponSlotName="FlameBreath">
 			<model>
@@ -115,7 +115,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait duration="2" name="Weakened"/>
+										<addTrait duration="1" name="Weakened"/>
 									</effects>
 								</modifier>
 							</modifiers>

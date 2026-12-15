@@ -35,11 +35,11 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=4+ -->
-				<foodUpkeep base="1.0"/> <!-- %foodUpkeep base tier=6 factor=1 -->
-				<energyUpkeep base="1.0"/>
-				<foodCost base="20.0"/> <!-- %foodCost base tier=6 factor=0.5 -->
+				<foodUpkeep base="1.5"/> <!-- %foodUpkeep base tier=6 factor=1 -->
+				<oreUpkeep base="1.5"/>
+				<foodCost base="30"/> <!-- %foodCost base tier=6 factor=0.5 -->
 				<hitpointsMax base="14.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
-				<influenceCost base="80.0"/> <!-- %influenceCost base tier=6 factor=2 -->
+				<influenceCost base="120"/> <!-- %influenceCost base tier=6 factor=2 -->
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->
@@ -48,7 +48,7 @@
 				<!-- <meleeInitiative base="3"/> -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
 				<movementMax base="3"/>
-				<energyCost base="20.0"/> <!-- %oreCost base tier=6 factor=0.5 -->
+				<oreCost base="30"/> <!-- %oreCost base tier=6 factor=0.5 -->
 				<productionCost base="42.0"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
 			</effects>
@@ -371,6 +371,54 @@
 
 
 		
+		<ironWill beginOnDisappear="1"
+				cooldown="10" passive="1">
+			<model>
+				<action sound="Actions/MysticBuff"
+						soundDelay="0.5"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<type name="AstraMilitarum/PrimarisPsyker"/>
+												<trait name="IronWill"/>
+											</unitsInRange>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="IronWill"/>
+									</effects>
+								</modifier>
+							</modifiers>
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<destroyed/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<type name="AstraMilitarum/PrimarisPsyker"/>
+												<trait name="IronWill"/>
+											</unitsInRange>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="1.0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ironWill>
 		<levelUp/>
 		<shop/>
 	</actions>

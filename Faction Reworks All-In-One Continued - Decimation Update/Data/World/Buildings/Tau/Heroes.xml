@@ -32,19 +32,11 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-
-	<produceUnit unit="Tau/KrootHound1"/>
-
-	<produceUnit unit="Tau/VespidStingwing1"/>
-
-	<produceUnit unit="Tau/KrootoxRider" requiredUpgrade="Tau/KrootoxRider"/>
-
-	<produceUnit unit="Tau/KrootoxRampager" requiredUpgrade="Tau/KrootoxRampager"/>
-
-	<produceUnit unit="Tau/Ethereal" requiredUpgrade="Tau/Ethereal"/>
-
-	<produceUnit unit="Tau/BuilderDrone" requiredUpgrade="Tau/BuilderDrone"/>
-
+		<produceUnit unit="Tau/KrootHound1" requiredUpgrade="Tau/KrootHound1"/>
+		<produceUnit unit="Tau/VespidStingwing1" requiredUpgrade="Tau/VespidStingwing1"/>
+		<produceUnit unit="Tau/KrootoxRider" requiredUpgrade="Tau/KrootoxRider"/>
+		<produceUnit unit="Tau/KrootoxRampager" requiredUpgrade="Tau/KrootoxRampager"/>
+		<produceUnit unit="Tau/BuilderDrone" requiredUpgrade="Tau/BuilderDrone"/>
 	</actions>
 	
 </building>

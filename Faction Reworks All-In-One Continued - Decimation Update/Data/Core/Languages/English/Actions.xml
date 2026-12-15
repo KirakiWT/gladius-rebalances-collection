@@ -600,7 +600,7 @@
 	<entry name="AstraMilitarum/PsyonicGiftFlavor" value="Touched by the warp but not consumed, the psyker's body adapts to the strain. Veins hum with raw energy, flesh hardens under invisible pressure — a mind strengthened, a vessel transformed."/>
 
 	<entry name="AstraMilitarum/Sacrifice" value="Sacrifice"/>
-	<entry name="AstraMilitarum/SacrificeDescription" value="Lose hitpoints to restore the hitpoints of the target allied unit."/>
+	<entry name="AstraMilitarum/SacrificeDescription" value="Restores 6/12/18 hit points to an ally. The Biomancer loses 2/4/6 hit points."/>
 	<entry name="AstraMilitarum/SacrificeFlavor" value="With a whispered chant and a trembling hand, the psyker channels life not from the warp — but from his own fading strength. Pain shared, wounds mended, at a cost only he must bear."/>
 
 	<entry name="AstraMilitarum/Bullgrynreinforcements" value="Bullgryn Reinforcements"/>
@@ -906,4 +906,7 @@
 	<entry name="Tyranids/NeuralStaticDescription" value="Reduces an enemy unit’s accuracy by 1/2/3 for 2 turns."/>
 	<entry name="Tyranids/SynapticCollapse" value="Synaptic Collapse"/>
 	<entry name="Tyranids/SynapticCollapseDescription" value="Reduces damage dealt by the target and enemies within 1 tile of it by 50% for 2 turns."/>
+	<entry name="IronWillDescription" value="Revives the Biomancer and allied Lord Commissars and Tank Commanders within 1 tile upon death. Each hero has a separate cooldown."/>
+	<entry name="AstraMilitarum/CallMarauder" value="Call Marauder Bomber"/>
+	<entry name="AstraMilitarum/CallMarauderDescription" value="Summons a Marauder Bomber on an adjacent empty tile for 1 turn."/>
 </language>

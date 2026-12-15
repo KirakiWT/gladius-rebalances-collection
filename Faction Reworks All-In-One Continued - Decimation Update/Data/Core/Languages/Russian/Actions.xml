@@ -408,7 +408,7 @@
 	<entry name="AstraMilitarum/PsyonicGiftDescription" value="Этот дар биомантии повышает очки здоровья псайкера."/>
 	<entry name="AstraMilitarum/PsyonicGiftFlavor" value="Коснувшийся Варпа, но не поглощённый им, псайкер приспосабливается к напряжению. Вены гудят от сырой энергии, плоть твердеет под невидимым давлением — разум укрепляется, сосуд преображается."/>
 	<entry name="AstraMilitarum/Sacrifice" value="Жертва"/>
-	<entry name="AstraMilitarum/SacrificeDescription" value="Тратит очки здоровья, чтобы восстановить очки здоровья выбранного союзного подразделения."/>
+	<entry name="AstraMilitarum/SacrificeDescription" value="Восстанавливает союзнику 6/12/18 ОЗ. Биомант теряет 2/4/6 ОЗ."/>
 	<entry name="AstraMilitarum/SacrificeFlavor" value="Тихо шепча литанию дрожащими губами, псайкер черпает жизнь не из Варпа, а из собственных угасающих сил. Боль разделена, раны затягиваются — цену платит лишь он."/>
 	<entry name="AstraMilitarum/Bullgrynreinforcements" value="Подкрепления буллгринами"/>
 	<entry name="AstraMilitarum/BullgrynreinforcementsDescription" value="Разворачивает подразделение буллгринов."/>
@@ -624,4 +624,7 @@
 	<entry name="Tyranids/NeuralStaticDescription" value="На 2 хода снижает точность противника на 1/2/3."/>
 	<entry name="Tyranids/SynapticCollapse" value="Синаптический коллапс"/>
 	<entry name="Tyranids/SynapticCollapseDescription" value="На 2 хода снижает урон цели и врагов в радиусе 1 клетки от неё на 50%."/>
+	<entry name="IronWillDescription" value="Воскрешает биоманта и союзных лордов-комиссаров и танковых командиров в радиусе 1 клетки при их гибели. Перезарядка у каждого героя отдельная."/>
+	<entry name="AstraMilitarum/CallMarauder" value="Вызов «Мародёра»"/>
+	<entry name="AstraMilitarum/CallMarauderDescription" value="Вызывает бомбардировщик «Мародёр» на соседнюю свободную клетку на 1 ход."/>
 </language>

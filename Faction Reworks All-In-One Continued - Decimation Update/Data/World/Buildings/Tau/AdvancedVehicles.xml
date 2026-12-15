@@ -39,22 +39,8 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-
-
-
-		<produceUnit unit="Tau/Commander"/>
-
-		<produceUnit unit="Tau/GhostkeelBattlesuit" />
-
-		<produceUnit unit="Tau/HammerheadGunship" requiredUpgrade="Tau/HammerheadGunship"/>
-
 		<produceUnit unit="Tau/RazorsharkStrikeFighter" requiredUpgrade="Tau/RazorsharkStrikeFighter"/>
-		
-		<produceUnit unit="Tau/RVarnaBattlesuit" requiredUpgrade="Tau/RVarnaBattlesuit"/>
-
+		<produceUnit unit="Tau/SunSharkBomber" requiredUpgrade="Tau/SunSharkBomber"/>
 		<produceUnit unit="Tau/TigerShark" requiredUpgrade="Tau/TigerShark"/>
-
-		
-		
 	</actions>
 </building>

@@ -58,7 +58,7 @@
 				<!-- <meleeInitiative base="3"/> -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<oreUpkeep base="8"/>
+				<oreUpkeep base="4"/>
 				<oreCost base="80"/>
 				<productionCost base="48"/>
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
@@ -124,7 +124,7 @@
 				<action beginFire="0.1" endFire="1.0"/>
 			</model>
 		</useWeapon>
-		<fullThrottle cooldown="4"
+		<fullThrottle cooldown="3"
 				rank="-1"
 				rankMax="2"
 				requiredActionPoints="0"
@@ -194,6 +194,8 @@
 			</beginTargets>
 		</gunnersKillOnSight>
 		<rollOverThem cooldown="3"
+				requiredMovement="1" consumedMovement="1"
+				requiredActionPoints="0" consumedActionPoints="0"
 				levelUpPriority="0.1"
 				rank="-1"
 				rankMax="2"
@@ -207,39 +209,93 @@
 			<modifiers>
 				<modifier>
 					<effects>
+						<strengthDamage mul="-0.5"/>
 						<damage mulMin="0.0" mulMax="1.0"/>
 					</effects>
 				</modifier>
 			</modifiers>
 		</rollOverThem>
-		<strikeAndShroud cooldownMin="5"
-				cooldownMax="5"
-				elite="1"
-				levelUpPriority="1"
-				rank="-1"
-				rankMax="0"
-				requiredActionPoints="0"
-				consumedActionPoints="0" consumedMovement="0"
-				shoutString="Actions/StrikeAndShroud">
+		<genericUnitAbility name="AstraMilitarum/CallMarauder"
+				icon="Units/AstraMilitarum/MarauderBomber"
+				cooldown="10"
+				elite="1" levelUpPriority="1" rank="-1" rankMax="0"
+				requiredActionPoints="0" consumedActionPoints="0" consumedMovement="0">
 			<model>
 				<action animation="Units/AstraMilitarum/TankCommanderAbility"
 						bone="Bone016"
 						sound="Actions/AstraMilitarumBuff"/>
 			</model>
 			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="AstraMilitarum/MarauderBomber" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Summon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<ironWill beginOnDisappear="1"
+				cooldown="10" passive="1">
+			<model>
+				<action sound="Actions/MysticBuff"
+						soundDelay="0.5"/>
+			</model>
+			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Unit">
 							<modifiers>
 								<modifier>
 									<conditions>
 										<unit>
-											<allied/>
-											<trait name="Tank"/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<type name="AstraMilitarum/PrimarisPsyker"/>
+												<trait name="IronWill"/>
+											</unitsInRange>
 										</unit>
 									</conditions>
 									<effects>
-										<addFeature duration="3" name="SmokeScreen"/>
+										<addTrait name="IronWill"/>
+									</effects>
+								</modifier>
+							</modifiers>
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<destroyed/>
+											<unitsInRange count="1" range="1">
+												<allied/>
+												<type name="AstraMilitarum/PrimarisPsyker"/>
+												<trait name="IronWill"/>
+											</unitsInRange>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="1.0"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -247,7 +303,7 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
-		</strikeAndShroud>
+		</ironWill>
 		<levelUp/>
 		<shop/>
 	</actions>

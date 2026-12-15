@@ -34,9 +34,8 @@
 	</strategyModifiers>
 	<actions>
 
-		<produceUnit unit="AstraMilitarum/LordCommissar"/>
-
 		<produceUnit unit="AstraMilitarum/TempestusScion"/>
+		<produceUnit unit="AstraMilitarum/TempestusAquilon" requiredUpgrade="AstraMilitarum/TempestusAquilon"/>
 
 		<produceUnit unit="AstraMilitarum/WyrdvanePsyker"/>
 

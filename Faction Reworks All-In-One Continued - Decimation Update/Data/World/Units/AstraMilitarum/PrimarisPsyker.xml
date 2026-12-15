@@ -50,12 +50,12 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="4"/> <!-- %armor base armor=5+ -->
-				<energyUpkeep base="1"/> <!-- %energyUpkeep base tier=5 factor=1 -->
-				<energyCost base="20.0"/> <!-- %energyCost base tier=5 factor=0.5 -->
-				<foodCost base="20.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
-				<foodUpkeep base="1"/> 
+				<energyUpkeep base="1.5"/> <!-- %energyUpkeep base tier=5 factor=1 -->
+				<energyCost base="30"/> <!-- %energyCost base tier=5 factor=0.5 -->
+				<foodCost base="30"/> <!-- %foodCost base tier=5 factor=0.5 -->
+				<foodUpkeep base="1.5"/> 
 				<hitpointsMax base="12.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
-				<influenceCost base="80.0"/> <!-- %influenceCost base tier=5 factor=2 -->
+				<influenceCost base="120"/> <!-- %influenceCost base tier=5 factor=2 -->
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
@@ -162,7 +162,7 @@
 
 
 
-<genericUnitAbility cooldown="2"
+<genericUnitAbility cooldown="3"
 				name="AstraMilitarum/Sacrifice"
 				rank="-1"
 				rankMax="2"
@@ -199,7 +199,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<hitpoints add="-2"/>
+										<hitpoints addMin="-2" addMax="-6"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -211,7 +211,7 @@
 
 
 
-		<lifeLeech cooldown="2"
+		<lifeLeech cooldown="3"
 				levelUpPriority="0.1"
 				psychicPower="1"
 				rank="-1"

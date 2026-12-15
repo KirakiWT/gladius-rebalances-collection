@@ -1113,10 +1113,10 @@
 	<entry name="Tau/RazorsharkStrikeFighterFlavor" value="As the Razorshark begins its attack run, some foes spray fire into the skies in the hope of driving off their attacker. Others dash for cover, praying to their primitive deities for help that will not come. Neither course of action will save them. Hurtling down from the clouds, the lethal strike fighter rakes the enemy with a punishing salvo. Burst cannon rounds chew lines of carnage through the foe, bodies twitching and dancing as they are struck again and again. Seeker missiles scream down to punch through tank turrets and turn armoured transports into blazing pyres. Yet it is the rain of fire from the Razorshark's quad ion turret that is truly terrifying, the stream of high energy shots chopping the foe into glowing chunks or blasting them apart in a single, massive explosion of energy."/>
 
 	<entry name="Tau/AdvancedVehicles" value="Kor'vattra Support Complex"/>
-	<entry name="Tau/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Vehicles and Aircraft like: Commanders, XV95 Ghostkeel Battlesuits, TX7 Hammerhead Gunship, AX3 Razorshark Strike Fighter, XV107 R'Varna Battlesuit and Tiger Shark. <br/><br/>Units here cost Ore and Energy. Requires 2 build slots and 2 population to operate, but offers higher production."/>
+	<entry name="Tau/AdvancedVehiclesDescription" value="Produces Razorshark Strike Fighters, Sun Shark Bombers and Tiger Sharks. <br/><br/>Units here cost Ore and Energy. Requires 2 build slots and 2 population to operate, but offers higher production."/>
 
 	<entry name="Tau/AdvancedInfantry" value="Xar'vesa Crisis Centre"/>
-	<entry name="Tau/AdvancedInfantryDescription" value="Building that produces Mid and late-game Infantry and Vehicles Units like: Commanders, XV8 Crisis Battlesuits, XV88 BroadSide Battlesuits, XV104 Riptide Battlesuits, AX39 Sun Shark Bomber and KV128 Stormsurge. <br/><br/>Units here cost Food, Ore and Energy. Requires 2 build slots and 2 population to operate, but offers higher production."/>
+	<entry name="Tau/AdvancedInfantryDescription" value="Recruits Commanders and battlesuit units. <br/><br/>Units here cost Food, Ore and Energy. Requires 2 build slots and 2 population to operate, but offers higher production."/>
 
 
 
@@ -1224,7 +1224,7 @@
 	<entry name="AstraMilitarum/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Vehicles and Aircraft like: Tank Commander, Leman Russ Tank, Deathstrike, Thunderbolt, Marauder Bomber and Baneblade. <br/><br/>Units here cost Ore and Energy. Requires 2 build slots and 2 population to operate, but offers higher production."/>
 
 	<entry name="AstraMilitarum/AdvancedInfantry" value="Veteran Barracks"/>
-	<entry name="AstraMilitarum/AdvancedInfantryDescription" value="Building that produces Mid-game Infantry Units like: Lord Commissar, Tempestus Scions, Wyrdvane Psykers, Anti-Tank Guns and Attilan Rough Riders as well as generates resources. <br/><br/>Units trained here require Food and Ore/Energy as part of their cost. Offers slightly higher production."/>
+	<entry name="AstraMilitarum/AdvancedInfantryDescription" value="Building that produces Mid-game Infantry Units like: Tempestus Scions, Tempestus Aquilons, Wyrdvane Psykers, Anti-Tank Guns and Attilan Rough Riders as well as generates resources. <br/><br/>Units trained here require Food and Ore/Energy as part of their cost. Offers slightly higher production."/>
 
 	<entry name="AstraMilitarum/AdvancedVehicles2" value="Heavy Support Foundry"/>
 	<entry name="AstraMilitarum/AdvancedVehicles2Description" value="Building that produces Mid and late-game Units like: Tank Commander, Basilisk, Bullgryns, Valkyrie, Rogal Dorn Tank and Baneblade. <br/><br/>Units here cost Ore, Energy or Food. Requires 2 build slots and 2 population to operate, but offers higher production."/>
@@ -1234,7 +1234,7 @@
 
 
 	<entry name="AstraMilitarum/Heroes" value="Veteran Barracks"/>
-	<entry name="AstraMilitarum/HeroesDescription" value="Building that produces Mid-game Infantry Units like: Lord Commissar, Tempestus Scions, Wyrdvane Psykers, Anti-Tank Guns and Attilan Rough Riders as well as generates resources. <br/><br/>Units trained here require Food and Ore/Energy as part of their cost. Offers slightly higher production."/>
+	<entry name="AstraMilitarum/HeroesDescription" value="Building that produces Mid-game Infantry Units like: Tempestus Scions, Tempestus Aquilons, Wyrdvane Psykers, Anti-Tank Guns and Attilan Rough Riders as well as generates resources. <br/><br/>Units trained here require Food and Ore/Energy as part of their cost. Offers slightly higher production."/>
 	<entry name="AstraMilitarum/HeroesFlavor" value="Sanctified by duty and blood, these barracks train proven warriors of the Astra Militarum. Each soldier who departs does so in the Emperor’s name, ready to pay the price of war once more."/>
 
 
@@ -1317,10 +1317,10 @@
 
 	
 	<entry name="AstraMilitarum/AdvancedOffensivUpgrade" value="Improved Elite Training"/>
-	<entry name="AstraMilitarum/AdvancedOffensivUpgradeDescription" value="All units produced in the Heavy Armour Complex and Heavy Support Foundry gain +1 armour and +20% maximum hit points.&lt;br/&gt;&lt;br/&gt;All Units produced in Imperial Barracks, Veteran Barracks and Manufactorum gain +1 accuracy."/>
+	<entry name="AstraMilitarum/AdvancedOffensivUpgradeDescription" value="All units produced in the Heavy Armour Complex and Heavy Support Foundry gain +1 armour and +10% maximum hit points.&lt;br/&gt;&lt;br/&gt;All Units produced in Imperial Barracks, Veteran Barracks and Manufactorum gain +1 accuracy."/>
 
 	<entry name="AstraMilitarum/AdvancedDefensivUpgrade" value="Improved Elite Equipment"/>
-	<entry name="AstraMilitarum/AdvancedDefensivUpgradeDescription" value="Units produced in the Heavy Armour Complex and Heavy Support Foundry gain +1 armour.&lt;br/&gt;&lt;br/&gt;Units produced in the Imperial Barracks, Veteran Barracks and Manufactorum gain +10% maximum hit points."/>
+	<entry name="AstraMilitarum/AdvancedDefensivUpgradeDescription" value="Units produced in the Heavy Armour Complex and Heavy Support Foundry gain +1 accuracy and +10% damage.&lt;br/&gt;&lt;br/&gt;Units produced in the Imperial Barracks, Veteran Barracks and Manufactorum gain +10% maximum hit points."/>
 
 
 
@@ -1626,4 +1626,10 @@
 	<entry name="Eldar/AvatarOfKhaine" value="Temple of Khaine"/>
 	<entry name="Eldar/AvatarOfKhaineDescription" value="Unlocks construction of the temple. Summons the Avatar of Khaine. Requires 3 building slots and 3 population."/>
 	<entry name="SistersOfBattle/Vehicles" value="Armory of the Faithful"/>
+	<entry name="Tau/KrootHound1" value="&lt;string name='Units/Tau/KrootHound1'/&gt;"/>
+	<entry name="Tau/KrootHound1Description" value="&lt;string name='Units/Tau/KrootHound1Description'/&gt;"/>
+	<entry name="Tau/KrootHound1Flavor" value="&lt;string name='Units/Tau/KrootHound1Flavor'/&gt;"/>
+	<entry name="Tau/GhostkeelBattlesuit" value="&lt;string name='Units/Tau/GhostkeelBattlesuit'/&gt;"/>
+	<entry name="Tau/GhostkeelBattlesuitDescription" value="&lt;string name='Units/Tau/GhostkeelBattlesuitDescription'/&gt;"/>
+	<entry name="Tau/GhostkeelBattlesuitFlavor" value="&lt;string name='Units/Tau/GhostkeelBattlesuitFlavor'/&gt;"/>
 </language>

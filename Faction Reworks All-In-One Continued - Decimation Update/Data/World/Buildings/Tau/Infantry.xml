@@ -34,18 +34,11 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-	
 		<produceUnit unit="Tau/FireWarrior"/>
-
 		<produceUnit unit="Tau/FireWarriorBreacher" requiredUpgrade="Tau/FireWarriorBreacher"/>
-
 		<produceUnit unit="Tau/CadreFireblade" requiredUpgrade="Tau/CadreFireblade"/>
-
+		<produceUnit unit="Tau/Ethereal" requiredUpgrade="Tau/Ethereal"/>
 		<produceUnit unit="Tau/Pathfinder" requiredUpgrade="Tau/Pathfinder"/>
-
-		<produceUnit unit="Tau/StealthBattlesuit" requiredUpgrade="Tau/StealthBattlesuit"/>
-
 		<produceUnit unit="Tau/BuilderDrone" requiredUpgrade="Tau/BuilderDrone"/>
-
 	</actions>
 </building>
