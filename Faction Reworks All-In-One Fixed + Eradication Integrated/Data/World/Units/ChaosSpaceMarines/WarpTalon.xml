@@ -38,9 +38,9 @@
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<hitpointsMax base="3.0"/> <!-- %hitpointsMax base toughness=4 wounds=1 -->
-				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
+				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="1.5"/>
-				<strengthDamage base="1.5"/> <!-- %strengthDamage base strength=4 -->
+				<strengthDamage base="0.7481203"/> <!-- Shred: (1.5 * 1.33 - 1) / 1.33 -->
 				<!-- <meleeInitiative base="4"/> -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
