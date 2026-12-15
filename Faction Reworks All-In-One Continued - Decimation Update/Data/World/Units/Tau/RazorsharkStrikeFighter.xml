@@ -120,6 +120,27 @@
 				<action beginFire="1" endFire="2.2"/>
 			</model>				
 		</useWeapon>
+		<supersonic consumedMovement="0"
+				cooldown="3">
+			<model>
+				<action sound="Actions/ChargeUp"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Supersonic"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</supersonic>
 	</actions>
 	<traits>
 

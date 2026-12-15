@@ -44,7 +44,7 @@
 				<energyUpkeep base="16.0"/> <!-- %energyUpkeep base tier=12 factor=1 -->
 				<energyCost base="160.0"/> <!-- %energyCost base tier=12 factor=0.5 -->
 				<cargoSlots base="6"/>
-				<hitpointsMax base="12"/>
+				<hitpointsMax base="10"/>
 				<cargoSlotsRequired base="0"/>
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="5"/>
@@ -125,6 +125,27 @@
 				</selfTarget>
 			</beginTargets>
 		</jink>
+		<supersonic consumedMovement="0"
+				cooldown="3">
+			<model>
+				<action sound="Actions/ChargeUp"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Supersonic"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</supersonic>
 	</actions>
 	<traits>
 		<trait name="Tau/AdvancedOffensivUpgrade" requiredUpgrade="Tau/AdvancedOffensivUpgrade"/>
