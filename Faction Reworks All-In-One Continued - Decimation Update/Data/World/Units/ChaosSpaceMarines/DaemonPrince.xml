@@ -31,10 +31,11 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
+				<armorPenetration add="3"/>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<hitpointsMax base="25.0"/>
 				
-				<influenceCost base="240.0"/> <!-- %influenceCost base tier=7 factor=1.5 -->
+				<influenceCost base="160"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="12"/> <!-- %meleeAccuracy base weaponSkill=9 -->
@@ -43,12 +44,12 @@
 				<!-- <meleeInitiative base="8"/> -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=10 -->
 				<movementMax base="3"/>
-				<productionCost base="54.0"/> <!-- %productionCost base tier=7 factor=1 -->
+				<productionCost base="48"/>
 				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
-				<energyUpkeep base="3.0"/> <!-- %energyUpkeep base tier=7 factor=1 -->
-				<oreUpkeep base="3.0"/> <!-- %energyUpkeep base tier=7 factor=1 -->
-				<energyCost base="60.0"/> <!-- %energyCost base tier=7 factor=0.5 -->
-				<oreCost base="60.0"/> <!-- %foodCost base tier=7 factor=0.5 -->
+				<energyUpkeep base="2"/>
+				<oreUpkeep base="2"/>
+				<energyCost base="40"/>
+				<oreCost base="40"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -137,6 +138,12 @@
 						<area affects="Tile" radius="1">
 							<modifiers>
 								<modifier>
+								<conditions>
+									<unit>
+										<allied/>
+										<faction name="ChaosSpaceMarines"/>
+									</unit>
+								</conditions>
 									<effects>
 										<addTrait name="ChaosSpaceMarines/PrinceOfChaos"/>
 									</effects>
@@ -147,17 +154,11 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<boonOfMutation cooldownMin="4"
-				cooldownMax="2"
-
-				consumedActionPoints="0" 
+		<boonOfMutation cooldown="4"
+				consumedActionPoints="0"
 				consumedMovement="0"
 				requiredActionPoints="0"
-
-
-				name="ChaosSpaceMarines/BoonOfMutation"
-				rank="-1"
-				rankMax="2">
+				name="ChaosSpaceMarines/BoonOfMutation">
 
 
 			<model>
@@ -165,7 +166,7 @@
 						sound="Actions/ChaosBuff"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="1">
+				<target rangeMin="0" rangeMax="1">
 					<conditions>
 						<unit>
 							<allied/>
@@ -207,6 +208,7 @@
 						<unit>
 							<enemy/>
 							<noTrait name="Blighted"/>
+							<noTrait name="ChaosSpaceMarines/BlightedDaemon"/>
 							<noTrait name="Fortification"/>
 							<noTrait name="Vehicle"/>
 						</unit>
@@ -281,22 +283,11 @@ cooldownMin="5"
 
 
 
-		<hiveCommander consumedActionPoints="0" 
-				consumedMovement="0"
-				cooldown="10"
-				elite="1"
-				name="ChaosSpaceMarines/GodChosenWarlord"
-				rank="-1"
-				rankMax="0"
-				requiredActionPoints="0">
-			<model>
-				<action	animation="Units/ChaosSpaceMarines/DaemonPrinceAbility"
-						sound="Actions/ChaosDebuff"/>
-			</model>			
+		<genericUnitAbility name="ChaosSpaceMarines/GodChosenWarlord" passive="1" rank="-1" rankMax="2">
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit" radius="2">
+						<area affects="Tile" radiusMin="1" radiusMax="3">
 							<modifiers>
 								<modifier>
 									<conditions>
@@ -306,7 +297,7 @@ cooldownMin="5"
 										</unit>
 									</conditions>
 									<effects>
-										<addTrait name="ChaosSpaceMarines/GodChosenWarlord" duration="3"/>
+										<addTrait name="ChaosSpaceMarines/GodChosenWarlord"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -314,7 +305,49 @@ cooldownMin="5"
 					</areas>
 				</selfTarget>
 			</beginTargets>
-		</hiveCommander>
+		</genericUnitAbility>
+		<genericUnitAbility icon="Units/ChaosSpaceMarines/Mutant" cooldown="8"
+				elite="1"
+				levelUpPriority="1"
+				name="ChaosSpaceMarines/SummonMutant"
+				rank="-1"
+				rankMax="0">
+			<model>
+				<action	animation="Units/ChaosSpaceMarines/DaemonPrinceAbility"
+						sound="Actions/ChaosEliteDebuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<land/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="ChaosSpaceMarines/Mutant" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="Summon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 
 
 		<levelUp/>
@@ -328,6 +361,7 @@ cooldownMin="5"
 
 
 
+		<trait name="ChaosSpaceMarines/ChampionOfChaos"/>
 		<trait name="Daemon"/>
 
 		<trait name="Fearless"/>

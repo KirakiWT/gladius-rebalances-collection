@@ -353,7 +353,7 @@
 	<entry name="ChaosSpaceMarines/SensoryOverloadFlavor" value="The Daemon Prince's presence overwhelms mortal senses with visions of impossible beauty and unspeakable horror. Minds fracture as reality itself becomes too much to bear, leaving victims stumbling blind through their own shattered perceptions."/> <!-- Hellbrute Crazed result. -->
 
 	<entry name="ChaosSpaceMarines/GiftOfContagion" value="Gift of Contagion"/>
-	<entry name="ChaosSpaceMarines/GiftOfContagionDescription" value="Applies a damage over time effect which also summons an Exalted Poxwalker unit when the cursed unit dies."/>
+	<entry name="ChaosSpaceMarines/GiftOfContagionDescription" value="Deals damage over time. If the target dies while affected, summons Exalted Poxwalkers at level 1, 2 or 3 based on the ability rank."/>
 	<entry name="ChaosSpaceMarines/GiftOfContagionFlavor" value="The psyker gathers clouds of contagion and rot-flies about his enemies, granting them Father Nurgle's blessing."/>
 
 	<entry name="ChaosSpaceMarines/InfernalIndustry" value="Infernal Industry"/>
@@ -361,7 +361,7 @@
 	<entry name="ChaosSpaceMarines/InfernalIndustryFlavor" value="A Warpsmith is an unparalleled master of technology, without the ethical or historical constraints of their erstwhile peers in the Mechanicum. If they can increase a facility’s functioning at the cost of a few hundred lives, they will."/> <!-- Warpsmith levelable ability. -->
 
 	<entry name="ChaosSpaceMarines/GodChosenWarlord" value="God-Chosen Warlord"/>
-	<entry name="ChaosSpaceMarines/GodChosenWarlordDescription" value="Increases attacks and damage reduction of nearby units."/>
+	<entry name="ChaosSpaceMarines/GodChosenWarlordDescription" value="Passively increases attacks and damage reduction for allied Chaos Space Marines within 1, 2 or 3 tiles based on rank."/>
 	<entry name="ChaosSpaceMarines/GodChosenWarlordFlavor" value="Chosen above all others, the warlord’s presence bends reality itself, shielding his followers and filling them with murderous strength."/>
 
 	<entry name="ChaosSpaceMarines/Martyrdom" value="Martyrdom"/>
@@ -369,7 +369,7 @@
 	<entry name="ChaosSpaceMarines/MartyrdomFlavor" value="Each wound they suffer is an offering to the Dark Gods. Their pain is transmuted into strength, their death a gift that sustains the faithful."/>
 
 	<entry name="ChaosSpaceMarines/ShatterDefences" value="Shatter Defences"/>
-	<entry name="ChaosSpaceMarines/ShatterDefencesDescription" value="Increases the damage received of the target tile."/>
+	<entry name="ChaosSpaceMarines/ShatterDefencesDescription" value="Increases damage taken by units on the target tile by 11%, 22% or 33% for 1 turn."/>
 	<entry name="ChaosSpaceMarines/ShatterDefencesFlavor" value="Whatever cover the enemy cowers behind, a Warpsmith can draw upon millennia of siege experience to advise on the best way to bypass or to destroy them."/> <!-- Warpsmith levelable ability. -->
 
 
@@ -909,4 +909,8 @@
 	<entry name="IronWillDescription" value="Revives the Biomancer and allied Lord Commissars and Tank Commanders within 1 tile upon death. Each hero has a separate cooldown."/>
 	<entry name="AstraMilitarum/CallMarauder" value="Call Marauder Bomber"/>
 	<entry name="AstraMilitarum/CallMarauderDescription" value="Summons a Marauder Bomber on an adjacent empty tile for 1 turn."/>
+	<entry name="ChaosSpaceMarines/SummonMutant" value="Summon Mutants"/>
+	<entry name="ChaosSpaceMarines/SummonMutantDescription" value="Summons a Mutant unit on an adjacent empty tile for 3 turns."/>
+	<entry name="ChaosSpaceMarines/PrinceOfChaosDescription" value="Grants the Daemon Prince and adjacent allied Chaos Space Marines +2 accuracy."/>
+	<entry name="ChaosSpaceMarines/BoonOfMutationDescription" value="Grants the Daemon Prince or an adjacent allied Champion of Chaos a missing, unlocked Boon of Chaos."/>
 </language>

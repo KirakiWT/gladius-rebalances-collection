@@ -241,19 +241,19 @@
 	<entry name="ChaosSpaceMarines/SensoryOverloadDescription" value="Наносит урон всем окружающим врагам и ослепляет их. После применения способности подразделение может перемещаться."/>
 	<entry name="ChaosSpaceMarines/SensoryOverloadFlavor" value="Присутствие Демон-принца переполняет чувства смертных видениями невозможной красоты и невыразимого ужаса. Разумы ломаются, когда сама реальность становится невыносимой, и жертвы слепо бредут среди осколков собственного восприятия."/>
 	<entry name="ChaosSpaceMarines/GiftOfContagion" value="Дар заражения"/>
-	<entry name="ChaosSpaceMarines/GiftOfContagionDescription" value="Накладывает периодический урон; если проклятое подразделение погибает под его действием, призывает подразделение Возвышенных чумных зомби."/>
+	<entry name="ChaosSpaceMarines/GiftOfContagionDescription" value="Наносит периодический урон. Если цель погибает под действием эффекта, призывает Возвышенных чумных зомби 1-го, 2-го или 3-го уровня в зависимости от ранга навыка."/>
 	<entry name="ChaosSpaceMarines/GiftOfContagionFlavor" value="Псайкер собирает облака заразы и гнили вокруг своих врагов, давая им благословение Отца Нургла."/>
 	<entry name="ChaosSpaceMarines/InfernalIndustry" value="Адская индустрия"/>
 	<entry name="ChaosSpaceMarines/InfernalIndustryDescription" value="Повышает броню всех ближайших подразделений на 2."/>
 	<entry name="ChaosSpaceMarines/InfernalIndustryFlavor" value="Варп-кузнецы — бесподобные мастера технологий, без этических или исторических ограничений своих бывших лордов в Механикуме. Если они смогут увеличить функционирование объекта ценой нескольких сотен жизней-они это сделают."/>
 	<entry name="ChaosSpaceMarines/GodChosenWarlord" value="Избранный богами военачальник"/>
-	<entry name="ChaosSpaceMarines/GodChosenWarlordDescription" value="Повышает число атак и снижение урона ближайших подразделений."/>
+	<entry name="ChaosSpaceMarines/GodChosenWarlordDescription" value="Пассивно повышает число атак и сопротивление урону союзных отрядов Космодесанта Хаоса в радиусе 1, 2 или 3 клеток в зависимости от ранга."/>
 	<entry name="ChaosSpaceMarines/GodChosenWarlordFlavor" value="Избранный превыше всех, военачальник одним своим присутствием искривляет реальность, защищая последователей и наполняя их убийственной силой."/>
 	<entry name="ChaosSpaceMarines/Martyrdom" value="Мученичество"/>
 	<entry name="ChaosSpaceMarines/MartyrdomDescription" value="Это подразделение может жертвовать собственным здоровьем, чтобы лечить другие пехотные подразделения."/>
 	<entry name="ChaosSpaceMarines/MartyrdomFlavor" value="Каждая их рана — подношение Тёмным Богам. Боль превращается в силу, а смерть становится даром, поддерживающим верных."/>
 	<entry name="ChaosSpaceMarines/ShatterDefences" value="Расколотая защита"/>
-	<entry name="ChaosSpaceMarines/ShatterDefencesDescription" value="Повышает урон, получаемый подразделением на выбранной клетке."/>
+	<entry name="ChaosSpaceMarines/ShatterDefencesDescription" value="Увеличивает урон, получаемый подразделением на выбранной клетке, на 11%, 22% или 33% на 1 ход."/>
 	<entry name="ChaosSpaceMarines/ShatterDefencesFlavor" value="Что бы ни скрывали вражеские коллеги за спиной, Варп-кузнец может использовать тысячелетний опыт войн, чтобы посоветовать лучший способ обойти или уничтожить врагов."/>
 	<entry name="Necrons/NanoscarabReanimationBeam" value="Реанимационный поток наноскарабеев"/>
 	<entry name="Necrons/NanoscarabReanimationBeamDescription" value="Восстанавливает очки здоровья соседней союзной пехоте некронов."/>
@@ -627,4 +627,8 @@
 	<entry name="IronWillDescription" value="Воскрешает биоманта и союзных лордов-комиссаров и танковых командиров в радиусе 1 клетки при их гибели. Перезарядка у каждого героя отдельная."/>
 	<entry name="AstraMilitarum/CallMarauder" value="Вызов «Мародёра»"/>
 	<entry name="AstraMilitarum/CallMarauderDescription" value="Вызывает бомбардировщик «Мародёр» на соседнюю свободную клетку на 1 ход."/>
+	<entry name="ChaosSpaceMarines/SummonMutant" value="Призыв мутантов"/>
+	<entry name="ChaosSpaceMarines/SummonMutantDescription" value="Призывает отряд мутантов на соседнюю свободную клетку на 3 хода."/>
+	<entry name="ChaosSpaceMarines/PrinceOfChaosDescription" value="Даёт Демону-Принцу и соседним союзным отрядам Космодесанта Хаоса +2 к точности."/>
+	<entry name="ChaosSpaceMarines/BoonOfMutationDescription" value="Демону-Принцу или соседнему союзному чемпиону Хаоса даётся одно из изученных благословений, которого у него ещё нет."/>
 </language>

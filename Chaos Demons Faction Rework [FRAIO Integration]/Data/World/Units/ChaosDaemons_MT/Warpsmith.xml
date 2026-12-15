@@ -133,7 +133,7 @@
 				</target>
 			</beginTargets>
 		</masterOfMechanisms>
-		<shatterDefences cooldownMin="3" cooldownMax="1" name="ChaosSpaceMarines/ShatterDefences" rank="-1" rankMax="2">
+		<shatterDefences cooldown="3" name="ChaosSpaceMarines/ShatterDefences" rank="-1" rankMax="2">
 			<model>
 				<action animation="Units/ChaosSpaceMarines/WarpsmithAbility" sound="Actions/ChaosDebuff"/>
 			</model>
@@ -144,7 +144,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addFeature name="ShatterDefences" duration="3"/>
+										<addFeature name="ShatterDefences" duration="1"/>
 									</effects>
 								</modifier>
 							</modifiers>

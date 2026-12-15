@@ -382,7 +382,7 @@
 	<entry name="ChaosSpaceMarines/Shattering" value="Сокрушение"/>
 	<entry name="ChaosSpaceMarines/ShatteringDescription" value="Атаки этим оружием снижают броню цели на 3."/>
 	<entry name="ChaosSpaceMarines/ShatterDefences" value="&lt;string name='Actions/ChaosSpaceMarines/ShatterDefences'/&gt;"/>
-	<entry name="ChaosSpaceMarines/ShatterDefencesDescription" value="Повышает получаемый урон."/>
+	<entry name="ChaosSpaceMarines/ShatterDefencesDescription" value="Повышает получаемый урон на 11%, 22% или 33% в зависимости от ранга навыка."/>
 	<entry name="ChaosSpaceMarines/ShatterDefencesFlavor" value="&lt;string name='Actions/ChaosSpaceMarines/ShatterDefencesFlavor'/&gt;"/>
 	<entry name="ChaosSpaceMarines/InfantryUpgrade" value="Улучшенное снаряжение космодесантников"/>
 	<entry name="ChaosSpaceMarines/InfantryUpgradeDescription" value="Все подразделения, произведённые в Генолаборатории абоминаторов, получают +1 к броне."/>
@@ -968,4 +968,6 @@
 	<entry name="Tyranids/SynapticCollapseDescription" value="На 2 хода снижает урон цели и врагов в радиусе 1 клетки от неё на 50%."/>
 	<entry name="Necrons/PlasmacyteRending" value="Разорвать"/>
 	<entry name="Necrons/PlasmacyteRendingDescription" value="Повышает бронебойность на 2 и урон на 50%."/>
+	<entry name="ChaosSpaceMarines/PrinceOfChaos" value="Князь Хаоса"/>
+	<entry name="ChaosSpaceMarines/PrinceOfChaosDescription" value="Повышает точность на 2."/>
 </language>

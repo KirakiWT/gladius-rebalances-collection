@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait category="Debuff">
+<trait category="Debuff" rankMax="2">
 	<perTurnModifiers endure="0">
 		<modifier>
 			<effects>
@@ -10,7 +10,7 @@
 <onUnitDisappearedModifiers>
 		<modifier>
 			<effects>
-				<addUnit name="ChaosSpaceMarines/ExaltedPoxwalker"/>
+				<addUnit name="ChaosSpaceMarines/ExaltedPoxwalker" levelMin="0" levelMax="2"/>
 			</effects>
 		</modifier>
 	</onUnitDisappearedModifiers>

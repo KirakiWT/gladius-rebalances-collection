@@ -600,7 +600,7 @@
 	<entry name="ChaosSpaceMarines/ShatteringDescription" value="Attacks made with this weapon reduce the target’s armor by 3."/>
 
 	<entry name="ChaosSpaceMarines/ShatterDefences" value="<string name='Actions/ChaosSpaceMarines/ShatterDefences'/>"/>
-	<entry name="ChaosSpaceMarines/ShatterDefencesDescription" value="Increases damage received."/>
+	<entry name="ChaosSpaceMarines/ShatterDefencesDescription" value="Increases damage taken by 11%, 22% or 33% based on ability rank."/>
 	<entry name="ChaosSpaceMarines/ShatterDefencesFlavor" value="<string name='Actions/ChaosSpaceMarines/ShatterDefencesFlavor'/>"/>
 
 
@@ -1523,4 +1523,6 @@
 	<entry name="Tyranids/SynapticCollapseDescription" value="Reduces damage dealt by the target and enemies within 1 tile of it by 50% for 2 turns."/>
 	<entry name="Necrons/PlasmacyteRending" value="Rending"/>
 	<entry name="Necrons/PlasmacyteRendingDescription" value="Increases armour penetration by 2 and damage by 50%."/>
+	<entry name="ChaosSpaceMarines/PrinceOfChaos" value="Prince of Chaos"/>
+	<entry name="ChaosSpaceMarines/PrinceOfChaosDescription" value="Increases accuracy by 2."/>
 </language>
