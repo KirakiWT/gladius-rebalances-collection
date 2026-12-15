@@ -47,7 +47,7 @@
 
 
 	<entry name="Tyranids/Aircraft" value="Capillary Tower"/>
-	<entry name="Tyranids/AircraftDescription" value="Building that produces flying monstrous creatures, Tervigon and Hive Tyrant as well as generates resources."/>
+	<entry name="Tyranids/AircraftDescription" value="Building that produces flying monstrous creatures and Tervigons as well as generates resources."/>
 	<entry name="Tyranids/AircraftFlavor" value="Tall as a human Hive City, Capillary Towers are the backbone of Tyranid conquest. Here, the resources of the planet are siphoned from Reclamation Pools and fed up through the troposphere to meet the umbilical tongues of orbiting Hive ships. On Gladius, the Towers have no Hive Ships to feed. Instead, Gargoyles and Hive Crones crawl from birthing sacs on the Tower's sides and wait for their newborn wings to stiffen so they can join the war."/>
 
 
@@ -79,11 +79,11 @@
 
 
 	<entry name="Tyranids/AdvancedInfantry" value="Maleceptorium"/>
-	<entry name="Tyranids/AdvancedInfantryDescription" value="Building that produces Mid and late-game Monsters like: Hive-Tyrant, Biovore, Haruspex, Maleceptor and Tyrannofex. It offers higher production."/>
+	<entry name="Tyranids/AdvancedInfantryDescription" value="Building that produces Mid and late-game Monsters like: Biovore, Haruspex, Maleceptor and Tyrannofex. It offers higher production."/>
 
 
 	<entry name="Tyranids/AdvancedVehicles" value="Behemoth Gestation Pit"/>
-	<entry name="Tyranids/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Monsters like: Hive-Tyrant, Carnifex, Exocrine, Hivecrone, Trygon and Harpy. It offers higher production."/>
+	<entry name="Tyranids/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Monsters like: Carnifex, Exocrine, Hivecrone, Trygon and Harpy. It offers higher production."/>
 
 
 	<entry name="Tyranids/LateGameUnits" value="Leviathan Bio-Forge"/>
@@ -425,8 +425,10 @@
 	<entry name="Tyranids/Headquarters1Description" value="Headquarters building that generates resources."/>
 	<entry name="Tyranids/Headquarters1Flavor" value="The organising organism of a Tyranid's hive, the Norn Cyst is always the first biostructure to be placed. The Malanthrope places the hive in a suitable location and tends its exponential growth as the hive manages and defends any connected biostructures. When the hive's use has passed, the Malanthrope strips the Cyst's living connections and carries to a new source of biomass. The remaining redundant structure sloughs itself back into the nearest reclamation pool. Soon, the hive is completely gone."/>
 	<entry name="SistersOfBattle/Temple" value="Temple of Saint Celestine"/>
-	<entry name="SistersOfBattle/TempleDescription" value="Recruits Saint Celestine. Requires 3 building slots and 1 population."/>
+	<entry name="SistersOfBattle/TempleDescription" value="Recruits Saint Celestine. Requires 3 building slots and 3 population."/>
 	<entry name="Eldar/Temple" value="Temple of Khaine"/>
-	<entry name="Eldar/TempleDescription" value="Summons the Avatar of Khaine. Requires 3 building slots and 1 population."/>
+	<entry name="Eldar/TempleDescription" value="Summons the Avatar of Khaine. Requires 3 building slots and 3 population."/>
+	<entry name="Tyranids/Temple" value="Temple of the Hive Mind"/>
+	<entry name="Tyranids/TempleDescription" value="Spawns the Hive Tyrant. Requires 3 building slots and 3 population."/>
 </language>
   

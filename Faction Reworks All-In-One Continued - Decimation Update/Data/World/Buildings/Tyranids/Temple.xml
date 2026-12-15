@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<building>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<productionCost base="60"/>
+				<biomassCost base="90"/>
+				<populationRequired base="3"/>
+				<slotsRequired base="3"/>
+				<influenceUpkeep add="4"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<effects>
+				<production add="12"/>
+				<biomass add="14"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseHeroesProductionScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<reclaimUnit cooldown="1"
+				name="Tyranids/ReclaimUnit"
+				interfaceSound="Interface/ReclaimUnit">
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost add="10"/>
+					</effects>
+				</modifier>
+				<modifier requiredUpgrade="Tyranids/Reclamation2">
+					<effects>
+						<influenceCost mul="-0.5"/>
+					</effects>
+				</modifier>
+				<modifier requiredUpgrade="Tyranids/CityGrowth">
+					<effects>
+						<cooldown max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</reclaimUnit>
+		<produceUnit unit="Tyranids/HiveTyrant"/>
+	</actions>
+</building>

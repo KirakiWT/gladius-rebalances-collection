@@ -185,10 +185,10 @@
 	<entry name="Tyranids/GenestealerFlavor" value="Encountered long before the Tyranids, Genestealer infestations have been a thorn in the Imperium’s side for millenia. In battle, this xenos is a swift and powerful predator with lightning-fast reflexes and serrated claws that can tear through even the thickest of armour. Genestealers also have large, highly adaptive brains and possess a form of brood telepathy that allows them to function with full independence from the Hive Mind. This autonomy allows them to destroy through stealth and guile that which cannot be defeated through numbers alone."/>
 
 	<entry name="Tyranids/AdvancedInfantry" value="Maleceptorium"/>
-	<entry name="Tyranids/AdvancedInfantryDescription" value="Building that produces Mid and late-game Monsters like: Hive-Tyrant, Biovore, Haruspex, Maleceptor and Tyrannofex. <br/><br/>Requires 2 build slots and 2 population to operate, but offers higher production."/>
+	<entry name="Tyranids/AdvancedInfantryDescription" value="Building that produces Mid and late-game Monsters like: Biovore, Haruspex, Maleceptor and Tyrannofex. <br/><br/>Requires 2 build slots and 2 population to operate, but offers higher production."/>
 
 	<entry name="Tyranids/AdvancedVehicles" value="Behemoth Gestation Pit"/>
-	<entry name="Tyranids/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Monsters like: Hive-Tyrant, Carnifex, Exocrine, Hivecrone, Trygon and Harpy. <br/><br/>Requires 2 build slots and 2 population to operate, but offers higher production."/>
+	<entry name="Tyranids/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Monsters like: Carnifex, Exocrine, Hivecrone, Trygon and Harpy. <br/><br/>Requires 2 build slots and 2 population to operate, but offers higher production."/>
 
 	
 	<entry name="Tyranids/CityPopulationLimit" value="Accelerated Brood Cycle"/>
@@ -224,11 +224,11 @@
 	
 
 	<entry name="Tyranids/AdvancedInfantry" value="Maleceptorium"/>
-	<entry name="Tyranids/AdvancedInfantryDescription" value="Building that produces Mid and late-game Monsters like: Hive-Tyrant, Biovore, Haruspex, Maleceptor and Tyrannofex. <br/><br/>Requires 2 build slots and 2 population to operate, but offers higher production."/>
+	<entry name="Tyranids/AdvancedInfantryDescription" value="Building that produces Mid and late-game Monsters like: Biovore, Haruspex, Maleceptor and Tyrannofex. <br/><br/>Requires 2 build slots and 2 population to operate, but offers higher production."/>
 
 
 	<entry name="Tyranids/AdvancedVehicles" value="Behemoth Gestation Pit"/>
-	<entry name="Tyranids/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Monsters like: Hive-Tyrant, Carnifex, Exocrine, Hivecrone and Trygon. <br/><br/>Requires 2 build slots and 2 population to operate, but offers higher production."/>
+	<entry name="Tyranids/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Monsters like: Carnifex, Exocrine, Hivecrone and Trygon. <br/><br/>Requires 2 build slots and 2 population to operate, but offers higher production."/>
 
 
 	<entry name="Tyranids/LateGameUnits" value="Leviathan Bio-Forge"/>
@@ -264,8 +264,8 @@
 	<entry name="Tyranids/Haruspex" value="<string name='Units/Tyranids/Haruspex'/>"/>
 	<entry name="Tyranids/HaruspexDescription" value="<string name='Units/Tyranids/HaruspexDescription'/>"/>
 	<entry name="Tyranids/HaruspexFlavor" value="<string name='Units/Tyranids/HaruspexFlavor'/>"/>
-	<entry name="Tyranids/HiveTyrant" value="<string name='Units/Tyranids/HiveTyrant'/>"/>
-	<entry name="Tyranids/HiveTyrantDescription" value="<string name='Units/Tyranids/HiveTyrantDescription'/>"/>
+	<entry name="Tyranids/HiveTyrant" value="Temple of the Hive Mind"/>
+	<entry name="Tyranids/HiveTyrantDescription" value="Unlocks construction of the temple. Spawns the Hive Tyrant. Requires 3 building slots and 3 population."/>
 	<entry name="Tyranids/HiveTyrantFlavor" value="<string name='Units/Tyranids/HiveTyrantFlavor'/>"/>
 	<entry name="Tyranids/HiveGuard" value="<string name='Units/Tyranids/HiveGuard'/>"/>
 	<entry name="Tyranids/HiveGuardDescription" value="<string name='Units/Tyranids/HiveGuardDescription'/> <br/><br/>This Unit can be build in the Brood Nexus" />
@@ -1622,8 +1622,8 @@
 	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionDescription" value="Grants Sicarian Ruststalkers Move Through Cover and +1 melee armour penetration."/>
 	<entry name="AdeptusMechanicus/SicarianRuststalkerPrecisionFlavor" value="Sicarian assassins tune their transonic blades to cut through reinforced armour."/>
 	<entry name="SistersOfBattle/SaintCelestine" value="Temple of Saint Celestine"/>
-	<entry name="SistersOfBattle/SaintCelestineDescription" value="Unlocks construction of the temple. Recruits Saint Celestine. Requires 3 building slots and 1 population."/>
+	<entry name="SistersOfBattle/SaintCelestineDescription" value="Unlocks construction of the temple. Recruits Saint Celestine. Requires 3 building slots and 3 population."/>
 	<entry name="Eldar/AvatarOfKhaine" value="Temple of Khaine"/>
-	<entry name="Eldar/AvatarOfKhaineDescription" value="Unlocks construction of the temple. Summons the Avatar of Khaine. Requires 3 building slots and 1 population."/>
+	<entry name="Eldar/AvatarOfKhaineDescription" value="Unlocks construction of the temple. Summons the Avatar of Khaine. Requires 3 building slots and 3 population."/>
 	<entry name="SistersOfBattle/Vehicles" value="Armory of the Faithful"/>
 </language>
