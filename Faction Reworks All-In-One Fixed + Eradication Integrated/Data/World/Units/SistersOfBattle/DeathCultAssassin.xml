@@ -85,9 +85,39 @@
 						soundCount="3"/>
 			</model>
 		</move>
+		<scout consumedActionPoints="0" consumedMovement="0"
+				cooldown="3"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Scan"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="4">
+							<modifiers>
+								<modifier>
+									<effects>
+										<reveal/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</scout>
 	</actions>
 	<traits>
 		<trait name="ExtraInfantryArmour" requiredUpgrade="SistersOfBattle/ExtraInfantryArmour"/>
 		<trait name="SistersOfBattle/UncannyReflexes"/>
+		<trait name="Infiltrate"/>
+		<trait name="Fleet"/>
+		<trait name="MoveThroughCover"/>
+		<trait name="Fearless"/>
+		<trait name="SistersOfBattle/MartyrSpirit"/>
+		<trait name="SistersOfBattle/ExpandedRanks1" requiredUpgrade="SistersOfBattle/ExpandedRanks1"/>
+		<trait name="SistersOfBattle/SisterSuperior" requiredUpgrade="SistersOfBattle/SisterSuperior"/>
+		<trait name="SistersOfBattle/SisterSuperior2" requiredUpgrade="SistersOfBattle/SisterSuperior2"/>
 	</traits>
 </unit>

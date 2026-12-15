@@ -177,7 +177,10 @@
 		</throwGrenade>
 	</actions>
 	<traits>
-		<trait name="Eldar/AncientDoom"/>
+		<trait name="Eldar/InfantryDefensivUpgrade" requiredUpgrade="Eldar/InfantryDefensivUpgrade"/>
+		<trait name="Eldar/InfantryOffensivUpgrade" requiredUpgrade="Eldar/InfantryOffensivUpgrade"/>
+		<trait name="Eldar/InfantryDefensivUpgrade2" requiredUpgrade="Eldar/AdvancedDefensivUpgrade"/>
+		<trait name="Eldar/InfantryOffensivUpgrade2" requiredUpgrade="Eldar/AdvancedOffensivUpgrade"/>
 		<trait name="Eldar/BattleFocus"/>
 		<trait name="Bulky"/>
 		<trait name="ExtraInfantryArmour" requiredUpgrade="Eldar/ExtraInfantryArmour"/>

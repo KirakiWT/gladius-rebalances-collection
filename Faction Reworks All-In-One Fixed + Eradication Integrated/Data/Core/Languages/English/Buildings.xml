@@ -21,7 +21,7 @@
 	<entry name="Orks/VehiclesDescription" value="This building produces Basic Vehicles as well as generates resources. Units produced here typically cost ore."/>
 
 	<entry name="Orks/Infantry" value="Pile O' Dakka"/>
-	<entry name="Orks/InfantryDescription" value="Building that produces basic infantry, heroes and Stompas as well as generates resources. Units produced here typically cost food and ore."/>
+	<entry name="Orks/InfantryDescription" value="Building that produces basic infantry and heroes as well as generates resources. Units produced here typically cost food and ore."/>
 
 	<entry name="Orks/Colonizers" value="Mek Bitz Yard"/>
 	<entry name="Orks/ColonizersDescription" value="Building that produces Meks, Killa Kans, Mek Gunz and Deffkoptas as well as generates resources. Units produced here typically cost energy and ore/food."/>
@@ -31,7 +31,7 @@
 	<entry name="Orks/ConstructionFlavor" value="Ork buildings are inelegant constructions of waste materials and any scrap that the Meks don't need. The Grotz aren't known to be good architects, but the Orks don't care so long as they get a good fight."/>
 
 	<entry name="Orks/AdvancedVehicles" value="Da Dread Forge"/>
-	<entry name="Orks/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Vehicles and Aircraft like: Deff Dreads, Kill Burstas, Big Meks, Burna-Bommers, Gorkanauts and Wazbom Blastajets. <br/><br/>Units here cost Ore, Food and Energy. It offers higher production."/>
+	<entry name="Orks/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Vehicles and Aircraft like: Deff Dreads, Kill Burstas, Big Meks, Burna-Bommers, Gorkanauts, Stompas and Wazbom Blastajets. <br/><br/>Units here cost Ore, Food and Energy. It offers higher production."/>
 
 	<entry name="Orks/AdvancedInfantry" value="Da Boss Pit"/>
 	<entry name="Orks/AdvancedInfantryDescription" value="Building that produces Mid and late-game Infantry and Aircraft Units like: Warbosses, Flash Gitz, Meganobz, Squighog Boyz, Dakkajets and Gargantuan Squiggoth. <br/><br/>Units here cost Food and Ore. It offers higher production."/>
@@ -315,7 +315,7 @@
 	<entry name="AdeptusMechanicus/InfantryFlavor" value="To say that the Astra Militarum training academies ‘produce’ soldiers would offend any Tech-Priest’s logic centres. Even the lowliest acolyte knows that humans are just one raw material in the production of effective soldiers, with circuits, bio-plastic and metal comprising a larger proportion of most Skitarii. After all, “flesh is fallible”!"/>
 
 	<entry name="AdeptusMechanicus/Vehicles" value="Manufactorum Cybernetica"/>
-	<entry name="AdeptusMechanicus/VehiclesDescription" value="Produces ground vehicles like: Ironstrider Ballistarii, Sydonian Dragoons, Skorpius Duneriders, Cinderfangs, Onager Dunecrawlers and Knight Destriers. Units trained here require Ore as part of their cost."/>
+	<entry name="AdeptusMechanicus/VehiclesDescription" value="Produces ground vehicles like: Ironstrider Ballistarii, Sydonian Dragoons, Skorpius Duneriders, Cinderfangs and Onager Dunecrawlers. Units trained here require Ore as part of their cost."/>
 	<entry name="AdeptusMechanicus/VehiclesFlavor" value="A Tech-Priest manufactorum is leagues ahead of its standard Imperial equivalent. Not technologically, of course—the Cult Mechanicus considers it more important to safeguard the technology they have and improving it is a Xenarite heresy that only Cawl himself might consider. Instead this building has superior rituals, unguents, chants, libations and so forth."/>
 
 	<entry name="AdeptusMechanicus/Aircraft" value="Basilikon Archaeoptera"/>
@@ -330,7 +330,7 @@
 	<entry name="AdeptusMechanicus/AdvancedDescription" value="Building that produces late-game infantry, tanks, and aircraft. Requires 2 build slots and 2 population to operate, but offers higher production."/>
 
 	<entry name="AdeptusMechanicus/AdvancedVehicles" value="Macro-Manufactorum"/>
-	<entry name="AdeptusMechanicus/AdvancedVehiclesDescription" value="Building that produces late-game Vehicles and Aircraft like: Kastellan Robots, Archaeopter Transvector, Armiger Helverin, Archaeopter Stratoraptor and KnightCrusader. <br/><br/>Units here cost Requisitions and Energy. It offers higher production."/>
+	<entry name="AdeptusMechanicus/AdvancedVehiclesDescription" value="Building that produces late-game Vehicles and Aircraft like: Kastellan Robots, Archaeopter Transvector, Armiger Helverin, Archaeopter Stratoraptor, Knight Destriers and Knight Crusaders. <br/><br/>Units here cost Requisitions and Energy. It offers higher production."/>
 
 	<entry name="AdeptusMechanicus/AdvancedInfantry" value="Legio Cybernetica Nexus"/>
 	<entry name="AdeptusMechanicus/AdvancedInfantryDescription" value="Building that produces Mid and late-game Infantry and Vehicles Units like: Kataphron Breacher, Sicarian Ruststalker, Kataphron Destroyer and Skorpius Disintegrator. <br/><br/>Units here cost Food and Ore. It offers higher production."/>
@@ -383,7 +383,7 @@
 	<entry name="Necrons/HeroesFlavor" value="The tomb of the Phaeron, Overlord or Lord and his court, this is where all the most loyal and important retainers retreated to sleep away the centuries until the universe was ready again. Even now, great heroes still lie sleeping in its core, awaiting their Lords' call."/>
 
 	<entry name="Necrons/Infantry" value="Summoning Core"/>
-	<entry name="Necrons/InfantryDescription" value="Produces infantry like: Warriors, Flayed Ones, Deathmarks, Heavy Destroyers, Triarch Praetorians and Ophydian Destroyers, as well as the Lord hero. Units trained here require Energy as part of their cost."/>
+	<entry name="Necrons/InfantryDescription" value="Produces infantry like: Warriors, Flayed Ones, Deathmarks, Heavy Destroyers and Triarch Praetorians, as well as the Lord hero. Units trained here require Energy as part of their cost."/>
 	<entry name="Necrons/InfantryFlavor" value="Awakening the long-deactivated troops of a Necron dynasty is slow work, as is repairing those who fall in the field. The Canopteks and Crypteks of the Summoning Core diligently save those who recall to the city—and dismantle the rest for their rare Necrodermis."/>
 
 	<entry name="Necrons/Vehicles" value="Hypostyle Temple"/>
@@ -402,7 +402,7 @@
 	<entry name="Necrons/EnergyOreDescription" value="Building that produces Ore and Energy aswell a small population limit increase. It offers higher production."/>
 	
 	<entry name="Necrons/AdvancedVehicles" value="Hyperphase Nexus"/>
-	<entry name="Necrons/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Vehicles and Monsters like: Hexmark Destroyer, Canoptek Wraiths, Doomsday Ark, Doom Scythe, Obilisk and Seraptek Heavy Construct <br/><br/>Units here cost Ore and Energy. It offers higher production."/>
+	<entry name="Necrons/AdvancedVehiclesDescription" value="Building that produces Mid and late-game Vehicles and Monsters like: Hexmark Destroyer, Canoptek Wraiths, Ophydian Destroyers, Doomsday Ark, Doom Scythe, Obilisk and Seraptek Heavy Construct <br/><br/>Units here cost Ore and Energy. It offers higher production."/>
 
 	<entry name="Necrons/AdvancedInfantry" value="Immortal Necropolis"/>
 	<entry name="Necrons/AdvancedInfantryDescription" value="Building that produces Mid and late-game Infantry and Vehicles Units like: Immortals, Transcendent C´Tan, Night Scythe, Skorpekh Destoryers and Monoliths. <br/><br/>Units here cost Ore and Energy. It offers higher production."/>

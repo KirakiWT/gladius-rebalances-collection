@@ -149,24 +149,6 @@
 
 
 
-		<huntersFromHyperspace cooldown="99"
-				consumedMovement="1"
-				consumedActionPoints="1"
-				name="Necrons/DimensionalTranslocation"
-				requiredActionPoints="1">
-			<model>
-				<action sound="Actions/HuntersFromHyperspace"/>
-			</model>
-			<modifiers>
-				<modifier visible="0">
-					<effects>
-						<influenceCost base="20"/>
-					</effects>
-				</modifier>
-
-
-			</modifiers>
-		</huntersFromHyperspace>
 
 
 

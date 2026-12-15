@@ -30,6 +30,8 @@
 				<biomassUpkeep base="2.0"/> <!-- %biomassUpkeep base tier=6 factor=1 -->
 				<biomassCost base="40.0"/> <!-- %biomassCost base tier=6 factor=1 -->
 				<hitpointsMax base="16.0"/> <!-- %hitpointsMax base toughness=5 wounds=4 -->
+				<itemSlots base="6"/>
+				<levelMax base="9"/>
 				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->
 				<meleeAttacks base="3"/>
 				<strengthDamage base="3"/> <!-- %strengthDamage base strength=6 -->
@@ -43,7 +45,8 @@
 	<strategyModifiers>
 		<modifier>
 			<effects>
-				<increaseInfantryScore base="1.0"/>
+				<increaseSupportScore base="1.0"/>
+				<increaseHeroesScore base="1.0"/>
 			</effects>
 		</modifier>
 	</strategyModifiers>
@@ -148,6 +151,127 @@
 			</beginTargets>
 		</genericUnitAbility>
 		<subterraneanAssault name="Tyranids/SubterraneanAssault"/>
+		<levelUp/>
+		<shop/>
+		<genericUnitAbility icon="Actions/Tyranids/AdaptiveBiology" name="Tyranids/SynapticVeil"
+				passive="1"
+				rank="-1"
+				rankMax="2">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="1">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Tyranids/SynapticVeil"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility icon="Actions/Tyranids/ScourgeOfTheBrood" consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="3"
+				name="Tyranids/PredatoryImpulse"
+				rank="-1"
+				rankMax="2"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/HiveMindEliteDebuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Tyranids/PredatoryImpulse" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility icon="Actions/Tyranids/Paroxysm" consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="3"
+				name="Tyranids/NeuralStatic"
+				rank="-1"
+				rankMax="2"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/HiveMindEliteDebuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<enemy/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Tyranids/NeuralStatic" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility icon="Actions/Tyranids/ExploitWeaknesses" consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="6"
+				elite="1"
+				name="Tyranids/SynapticCollapse"
+				rank="-1"
+				rankMax="0"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/HiveMindEliteDebuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<enemy/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit" radius="1">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait name="Tyranids/SynapticCollapse" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 	</actions>
 	<traits>
 		<trait name="ExtraInfantryArmour" requiredUpgrade="Tyranids/ExtraInfantryArmour"/>
@@ -157,5 +281,6 @@
 		<trait name="Tyranids/NeurolictorInvulnerableSave"/>
 		<trait name="Stealth"/>
 		<trait name="VeryBulky"/>
+		<trait name="Hero"/>
 	</traits>
 </unit>

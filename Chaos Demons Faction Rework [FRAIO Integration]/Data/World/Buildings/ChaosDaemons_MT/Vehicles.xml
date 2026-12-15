@@ -35,6 +35,7 @@
 	<actions>
 		<produceUnit unit="ChaosDaemons_MT/WarDogStalker" requiredUpgrade="ChaosDaemons_MT/WarDogStalker"/>
 		<produceUnit unit="ChaosDaemons_MT/ChaosRhino"/>
+		<produceUnit unit="ChaosDaemons_MT/ChaosBiker" requiredUpgrade="ChaosDaemons_MT/ChaosBiker"/>
 		<produceUnit unit="ChaosDaemons_MT/SkullcannonKhorne" requiredUpgrade="ChaosDaemons_MT/Skullcannon" useConditionsForVisiblity="1">
 			<conditions>
 				<player>
