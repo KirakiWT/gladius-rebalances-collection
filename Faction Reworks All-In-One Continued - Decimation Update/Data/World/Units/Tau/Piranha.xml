@@ -41,7 +41,8 @@
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=11/10/10 -->
 				<energyCost base="20.0"/> <!-- %energyCost base tier=5 factor=0.5 -->
-				<oreUpkeep base="1.5"/> <!-- %oreUpkeep base tier=5 factor=1 -->
+				<oreUpkeep base="0.75"/> <!-- %oreUpkeep base tier=5 factor=1 -->
+				<energyUpkeep base="0.75"/>
 				<oreCost base="20.0"/> <!-- %oreCost base tier=5 factor=0.5 -->
 				<hitpointsMax base="16.0"/> <!-- %hitpointsMax base armor=11/10/10 wounds=2 -->
 				<moraleMax base="10"/>

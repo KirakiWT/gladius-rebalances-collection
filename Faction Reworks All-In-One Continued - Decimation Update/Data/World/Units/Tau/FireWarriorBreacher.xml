@@ -33,7 +33,8 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=4+ -->
-				<foodUpkeep base="1.5"/> <!-- %foodUpkeep base tier=5 factor=1 -->
+				<foodUpkeep base="0.75"/> <!-- %foodUpkeep base tier=5 factor=1 -->
+				<energyUpkeep base="0.75"/>
 				<foodCost base="15.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
 				<hitpointsMax base="2.5"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
 				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->

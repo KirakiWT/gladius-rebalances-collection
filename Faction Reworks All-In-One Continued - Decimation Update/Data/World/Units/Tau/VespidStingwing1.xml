@@ -40,11 +40,8 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="5"/> <!-- %armor base armor=4+ -->
-				<foodCost base="20.0"/> <!-- %foodCost base tier=4 factor=0.5 -->
-				<foodUpkeep base="1.0"/> <!-- %foodUpkeep base tier=4 factor=1 -->
-
-				<energyCost base="20.0"/> <!-- %foodCost base tier=4 factor=0.5 -->
-				<energyUpkeep base="1.0"/> <!-- %foodUpkeep base tier=4 factor=1 -->
+				<foodCost base="40.0"/> <!-- %foodCost base tier=4 factor=0.5 -->
+				<foodUpkeep base="2.0"/> <!-- %foodUpkeep base tier=4 factor=1 -->
 
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 

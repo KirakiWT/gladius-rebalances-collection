@@ -22,12 +22,12 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="0"/> <!-- %armor base armor=- -->
+				<armor base="3"/> <!-- %armor base armor=- -->
 				<foodUpkeep base="1"/> <!-- %energyUpkeep base tier=5 factor=1 -->
 				<energyUpkeep base="1"/> <!-- %energyUpkeep base tier=5 factor=1 -->
 				<energyCost base="20.0"/> <!-- %energyCost base tier=5 factor=0.5 -->
 				<foodCost base="20.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
-				<hitpointsMax base="16.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
+				<hitpointsMax base="20.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
 				<influenceCost base="80.0"/> <!-- %influenceCost base tier=5 factor=2 -->
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
@@ -399,7 +399,9 @@ cooldownMin="8"
 
 		<trait name="Hero"/>
 		<trait name="Stubborn"/>
+		<trait name="Fearless"/>
 		<trait name="Tau/BlacksunFilter" requiredUpgrade="Tau/BlacksunFilter"/>
+		<trait name="Tau/EtherealWill"/>
 		<trait name="Tau/NanitesInRange"/>
 
 	</traits>

@@ -7,18 +7,14 @@
 				<oreCost base="80"/>
 				<populationRequired base="2"/>
 				<slotsRequired base="2"/>
-				<energyUpkeep add="4"/>
+				<oreUpkeep add="4"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
-
-				<food add="4"/>
-
-				<ore add="2"/>
-
+				<food add="3"/>
+				<energy add="3"/>
 				<influence add="2"/>
-
 				<production add="12"/>
 				
 			</effects>

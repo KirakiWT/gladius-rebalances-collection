@@ -17,16 +17,17 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=4+ -->
-				<energyCost base="20.0"/> <!-- %energyCost base tier=6 factor=0.5 -->
+				<energyUpkeep base="1.5"/>
+				<energyCost base="15.0"/> <!-- %energyCost base tier=6 factor=0.5 -->
 				<hitpointsMax base="2.0"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
 				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->
 				<meleeAttacks base="1"/>
 				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
 				<moraleMax base="6"/> <!-- %moraleMax base leadership=6 -->
 				<movementMax base="3"/>
-				<oreCost base="20.0"/> <!-- %oreCost base tier=6 factor=0.5 -->
-				<oreUpkeep base="2.0"/> <!-- %oreUpkeep base tier=6 factor=1 -->
-				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<oreCost base="15.0"/> <!-- %oreCost base tier=6 factor=0.5 -->
+				<oreUpkeep base="1.5"/> <!-- %oreUpkeep base tier=6 factor=1 -->
+				<productionCost base="30.0"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="4"/> <!-- %rangedAccuracy base ballisticSkill=2 -->
 			</effects>
 		</modifier>

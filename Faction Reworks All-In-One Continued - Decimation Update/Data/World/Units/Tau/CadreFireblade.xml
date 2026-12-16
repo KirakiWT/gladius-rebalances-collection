@@ -34,9 +34,9 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="6"/> <!-- %armor base armor=4+ -->
+				<armor base="7"/> <!-- %armor base armor=4+ -->
 				<foodUpkeep base="1"/> <!-- %foodUpkeep base tier=5 factor=1 -->
-				<oreUpkeep base="1"/> <!-- %foodUpkeep base tier=5 factor=1 -->
+				<energyUpkeep base="1"/>
 				<foodCost base="20.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
 				<hitpointsMax base="14.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
 				<influenceCost base="80.0"/> <!-- %influenceCost base tier=5 factor=2 -->
