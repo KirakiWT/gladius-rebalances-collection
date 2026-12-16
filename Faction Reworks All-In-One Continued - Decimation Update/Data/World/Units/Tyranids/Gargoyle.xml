@@ -11,7 +11,7 @@
 				normalWeight="0.0"
 				bloodBone="BloodBone"/>
 	</model>
-	<group size="8" rowSize="4" memberDeltaX="80" memberDeltaY="60"/>
+	<group size="16" rowSize="6" memberDeltaX="65" memberDeltaY="50"/>
 	<weapons>
 		<weapon name="BlindingVenom">
 			<model>
@@ -33,6 +33,7 @@
 			<effects>
 				<armor base="2"/> <!-- %armor base armor=6+ -->
 				<biomassUpkeep base="1.0"/> <!-- %biomassUpkeep base tier=5 factor=1 -->
+				<groupSizeMax base="8"/>
 				<biomassCost base="20.0"/> <!-- %biomassCost base tier=5 factor=1 -->
 				<hitpointsMax base="2.0"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
@@ -158,6 +159,61 @@
 
 			</modifiers>
 </subterraneanAssault>
+		<genericUnitAbility name="Tyranids/EndlessSwarmMergeGargoyle"
+				icon="Upgrades/Tyranids/EndlessSwarm"
+				cooldown="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				requiredUpgrade="Tyranids/EndlessSwarmMerge">
+			<model>
+				<action sound="Actions/HiveMindBuff"/>
+			</model>
+			<conditions>
+				<unit>
+					<noTrait name="Tyranids/EndlessSwarmTrait"/>
+					<hitpointsFraction equal="1"/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<target rangeMin="1" rangeMax="-1">
+					<conditions>
+						<unit>
+							<allied/>
+							<type name="Tyranids/Gargoyle"/>
+							<noTrait name="Tyranids/EndlessSwarmTrait"/>
+							<hitpointsFraction equal="1"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Tyranids/EndlessSwarmTrait"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+			<endTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<removeUnit/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</endTargets>
+		</genericUnitAbility>
 	</actions>
 	<traits>
 		<trait name="Bulky"/>

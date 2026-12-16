@@ -1,0 +1,250 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "moss_image_sft_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+      "type": "moss_image"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "Flat monochrome game unit icon for a dark fantasy strategy game, square 1:1. A bold pure white silhouette close-up bust of a plague doctor in right-facing profile: long curved bird-beak mask, one round glass goggle lens cut out in black, wide-brimmed flat hat, high collar and hooded cloak, shoulders cropped by the tile edge. White cut-paper stencil shapes with large black negative-space cuts separating the parts. The subject fills the square tile and is tightly cropped by the edges like a classic Gladius strategy game ability icon, hand-inked organic contours, thick solid masses, strictly two-tone pure white on pure near-black. No grey, no shading, no gradients, no thin outlines, no texture, no frame, no text."
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "colour, grey, midtones, gradients, shading, 3d render, photorealism, painting, realistic anatomy, thin lines, line art, sketch, hatching, tiny details, noise, grunge texture, frame, border, circle badge, medallion, margin, small centred figure, full body, text, letters, watermark, blurry, multiple creatures, human, medieval, cute, cartoon mascot"
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "100": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 34001,
+      "steps": 26,
+      "cfg": 3.2,
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "denoise": 1
+    }
+  },
+  "101": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 34002,
+      "steps": 26,
+      "cfg": 3.2,
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "denoise": 1
+    }
+  },
+  "102": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 34003,
+      "steps": 26,
+      "cfg": 3.2,
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "denoise": 1
+    }
+  },
+  "103": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 34004,
+      "steps": 26,
+      "cfg": 3.2,
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "denoise": 1
+    }
+  },
+  "200": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "100",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "201": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "101",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "202": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "102",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "203": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "103",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "300": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "200",
+        0
+      ],
+      "filename_prefix": "iconstest/t2i_plague_doctor_s1"
+    }
+  },
+  "301": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "201",
+        0
+      ],
+      "filename_prefix": "iconstest/t2i_plague_doctor_s2"
+    }
+  },
+  "302": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "202",
+        0
+      ],
+      "filename_prefix": "iconstest/t2i_plague_doctor_s3"
+    }
+  },
+  "303": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "203",
+        0
+      ],
+      "filename_prefix": "iconstest/t2i_plague_doctor_s4"
+    }
+  }
+}

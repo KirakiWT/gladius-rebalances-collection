@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Upgrades/Tyranids/EndlessSwarm">
+	<modifiers>
+		<modifier>
+			<effects>
+				<groupSizeMax mul="1.0"/>
+				<meleeAccuracy mul="-0.33"/>
+				<rangedAccuracy mul="-0.33"/>
+				<biomassUpkeep mul="1.0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

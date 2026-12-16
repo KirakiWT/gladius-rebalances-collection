@@ -1,0 +1,273 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "moss_image_sft_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "lora_name": "moss_image_color_depth_control.safetensors",
+      "strength_model": 1
+    }
+  },
+  "3": {
+    "class_type": "TemporalScoreRescaling",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "tsr_k": 0.95,
+      "tsr_sigma": 1
+    }
+  },
+  "4": {
+    "class_type": "ModelSamplingAuraFlow",
+    "inputs": {
+      "model": [
+        "3",
+        0
+      ],
+      "shift": 5,
+      "sampling": "flow"
+    }
+  },
+  "5": {
+    "class_type": "SkipLayerGuidanceDiTSimple",
+    "inputs": {
+      "model": [
+        "4",
+        0
+      ],
+      "double_layers": "",
+      "single_layers": "24",
+      "start_percent": 0,
+      "end_percent": 1
+    }
+  },
+  "6": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+      "type": "moss_image",
+      "device": "default"
+    }
+  },
+  "7": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "8": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "6",
+        0
+      ],
+      "text": "Flat monochrome game unit icon, square 1:1. A bold pure white silhouette of a Tyranid Termagant alien creature in right-facing profile on a solid near-black background, strictly following the exact layout, silhouette, proportions and black cut-out lines of the guide maps. Every filled region of the maps becomes solid flat pure white; all cut lines, gaps and the background stay black. The rounded dome-and-hook-shaped regions at upper right become a white armoured smooth beaked skull head with a small black slanted eye slit, a black curved beak split line and a small white lower jaw, topped by overlapping chitin crest plates, with NO teeth. The long tapering spike-shaped regions fanning toward the upper left become white bony quills sweeping back from the skull. The large rounded region at upper left-center becomes a white rounded shoulder pauldron with bold black curved cut lines; beside it the hunched body becomes a white chest, ribbed torso and banded forearm guard with bold black cut lines. Across the lower half, a long white insectoid rifle with a round chamber points right into a white clawed hand; from the hand a dark clamp and a white curved bone blade hang down at lower right; a thick white weapon haft extends to the lower-left corner. Legs are cropped by the bottom edge. Bold hand-inked stencil pictogram in the style of classic Gladius strategy game unit icons, thick solid white masses, simplified shapes, strictly two-tone pure white on pure near-black, no grey, no shading, no gradients, no texture, no outline strokes, no frame, no text. Fills the square tile and is cropped by the edges. Legible at 32x32 px."
+    }
+  },
+  "9": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "6",
+        0
+      ],
+      "text": "colour, coloured, red, pink, magenta, yellow, green, blue, cyan, purple, orange, neon, inverted, white background, light background, gradient, shading, grey, midtones, 3d render, photorealism, painting, texture, scales, tiny details, noise, grunge, frame, border, circle badge, glow, drop shadow, background scenery, multiple creatures, human, robot, text, letters, numbers, watermark, blurry, low contrast, sketch, thin outlines, emblem, margin"
+    }
+  },
+  "11": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "er_sde"
+    }
+  },
+  "12": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "model": [
+        "5",
+        0
+      ],
+      "scheduler": "simple",
+      "steps": 25,
+      "denoise": 1
+    }
+  },
+  "20": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "iconstest/iconstest_model01_simple_color.png"
+    }
+  },
+  "21": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "iconstest/iconstest_model01_simple_mask.png"
+    }
+  },
+  "22": {
+    "class_type": "MOSSImageControl",
+    "inputs": {
+      "positive": [
+        "8",
+        0
+      ],
+      "negative": [
+        "9",
+        0
+      ],
+      "vae": [
+        "7",
+        0
+      ],
+      "color_map": [
+        "20",
+        0
+      ],
+      "depth_map": [
+        "21",
+        0
+      ],
+      "strength": 1,
+      "start_percent": 0,
+      "end_percent": 0.85
+    }
+  },
+  "30": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    }
+  },
+  "31": {
+    "class_type": "SamplerCustom",
+    "inputs": {
+      "model": [
+        "5",
+        0
+      ],
+      "add_noise": true,
+      "noise_seed": 55001,
+      "cfg": 3,
+      "positive": [
+        "22",
+        0
+      ],
+      "negative": [
+        "22",
+        1
+      ],
+      "sampler": [
+        "11",
+        0
+      ],
+      "sigmas": [
+        "12",
+        0
+      ],
+      "latent_image": [
+        "30",
+        0
+      ]
+    }
+  },
+  "32": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "31",
+        0
+      ],
+      "vae": [
+        "7",
+        0
+      ]
+    }
+  },
+  "33": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "32",
+        0
+      ],
+      "filename_prefix": "iconstest/ctl_simple_m01_s_s1"
+    }
+  },
+  "40": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    }
+  },
+  "41": {
+    "class_type": "SamplerCustom",
+    "inputs": {
+      "model": [
+        "5",
+        0
+      ],
+      "add_noise": true,
+      "noise_seed": 55002,
+      "cfg": 3,
+      "positive": [
+        "22",
+        0
+      ],
+      "negative": [
+        "22",
+        1
+      ],
+      "sampler": [
+        "11",
+        0
+      ],
+      "sigmas": [
+        "12",
+        0
+      ],
+      "latent_image": [
+        "40",
+        0
+      ]
+    }
+  },
+  "42": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "41",
+        0
+      ],
+      "vae": [
+        "7",
+        0
+      ]
+    }
+  },
+  "43": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "42",
+        0
+      ],
+      "filename_prefix": "iconstest/ctl_simple_m01_s_s2"
+    }
+  }
+}

@@ -41,15 +41,15 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=12/12/10 -->
-				<energyUpkeep base="16.0"/> <!-- %energyUpkeep base tier=12 factor=1 -->
-				<energyCost base="160.0"/> <!-- %energyCost base tier=12 factor=0.5 -->
+				<energyUpkeep base="3.0"/> <!-- %energyUpkeep base tier=12 factor=1 -->
+				<energyCost base="30.0"/> <!-- %energyCost base tier=12 factor=0.5 -->
 				<cargoSlots base="6"/>
-				<hitpointsMax base="10"/>
+				<hitpointsMax base="15"/>
 				<cargoSlotsRequired base="0"/>
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="5"/>
-				<oreCost base="160.0"/> <!-- %oreCost base tier=12 factor=0.5 -->
-				<productionCost base="72.0"/> <!-- %productionCost base tier=12 factor=1 -->
+				<oreCost base="30.0"/> <!-- %oreCost base tier=12 factor=0.5 -->
+				<productionCost base="42.0"/> <!-- %productionCost base tier=12 factor=1 -->
 				<rangedAccuracy base="6"/>
 			</effects>
 		</modifier>
@@ -160,5 +160,6 @@
 		<trait name="Tau/BlacksunFilter" requiredUpgrade="Tau/BlacksunFilter"/>
 		<trait name="Tau/DisruptionPod" requiredUpgrade="Tau/DisruptionPod"/>
 		<trait name="Tau/FlechetteDischarger" requiredUpgrade="Tau/FlechetteDischarger"/>
+		<trait name="Tau/SupportSystems" rank="2"/>
 	</traits>
 </unit>

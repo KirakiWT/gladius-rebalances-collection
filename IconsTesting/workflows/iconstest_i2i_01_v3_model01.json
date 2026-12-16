@@ -1,0 +1,161 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "moss_image_sft_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+      "type": "moss_image"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "Flat monochrome game unit icon, square 1:1. A bold pure white silhouette of a Tyranid Termagant alien creature in right-facing profile on a solid near-black background, redrawn from the guide image as a clean finished icon with the same silhouette and layout. The rounded dome-and-hook-shaped head becomes a smooth beaked chitin skull with a short closed hooked beak, sealed lipless mouth seam, NO teeth, NO fangs, one small black almond eye slit and curved plate ridges on the crown. Long tapered quills sweep back from the skull. A large rounded shoulder pauldron, hunched ribbed torso and banded forearm guard follow. Across the lower half a long insectoid rifle with a round chamber points right into a clawed hand, with a curved bone blade hanging below and a thick weapon haft to the lower-left. Bold hand-inked stencil pictogram in the style of classic Gladius strategy game unit icons, large flat white masses separated by clean black cut-out lines, thick solid shapes, high contrast, no fine detail. Strictly two-tone pure white on pure near-black, no grey, no shading, no gradients, no texture, no frame, no text. Fills the tile and is cropped by the edges. Legible at 32x32 px."
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "teeth, fangs, open mouth, open jaw, dragon, dinosaur, reptile, skull, skeleton, painting, illustration, 3d render, photorealism, colour, grey, midtones, soft shading, gradients, fine detail, tiny details, noise, grunge, frame, border, circle badge, banner, drop shadow, glow, background scenery, multiple creatures, watermark, signature, blurry, low contrast, sketch, text, letters, numbers"
+    }
+  },
+  "6": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "iconstest/iconstest_model01_v3_mask.png"
+    }
+  },
+  "7": {
+    "class_type": "VAEEncode",
+    "inputs": {
+      "pixels": [
+        "6",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "20": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 58001,
+      "steps": 26,
+      "cfg": 3.2,
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "7",
+        0
+      ],
+      "denoise": 0.55
+    }
+  },
+  "21": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 58002,
+      "steps": 26,
+      "cfg": 3.2,
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "7",
+        0
+      ],
+      "denoise": 0.55
+    }
+  },
+  "30": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "20",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "31": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "21",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "40": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "30",
+        0
+      ],
+      "filename_prefix": "iconstest/i2i_v3_m01_s1"
+    }
+  },
+  "41": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "31",
+        0
+      ],
+      "filename_prefix": "iconstest/i2i_v3_m01_s2"
+    }
+  }
+}
