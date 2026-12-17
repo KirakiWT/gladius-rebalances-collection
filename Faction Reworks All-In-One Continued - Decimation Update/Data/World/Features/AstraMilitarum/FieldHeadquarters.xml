@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feature category="ImperialRuins"
+		visible="1"
+		icon="Buildings/AstraMilitarum/Headquarters">
+	<model>
+		<simpleModel mesh="Features/JokaeroTraderEncampment"
+				material="Features/JokaeroTraderEncampment"
+				groundMaterial="Features/JokaeroTraderEncampmentGround"/>
+	</model>
+	<traits>
+		<trait name="AstraMilitarum/FieldHeadquarters"/>
+	</traits>
+</feature>

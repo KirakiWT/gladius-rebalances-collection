@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Oeil">
+	<actions>
+		<genericUnitAbility cooldown="3"
+				requiredActionPoints="1"
+				consumedActionPoints="1"
+				icon="Items/Oeil">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<enemy/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<weaponDamage weapon="EyeOfTzeentch"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="400"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Relic"/>
+	</traits>
+</item>

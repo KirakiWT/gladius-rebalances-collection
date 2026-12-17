@@ -560,11 +560,13 @@
 	<entry name="Tau/ArmourHunter" value="Охотник на броню"/>
 	<entry name="Tau/ArmourHunterDescription" value="Это подразделение наносит на 75% больше урона технике и монструозным существам."/>
 	<entry name="Tau/TheGreaterGood" value="Для Высшего Блага"/>
-	<entry name="Tau/TheGreaterGoodDescription" value="Воодушевлённые Эфирным, войска Тау получают 17% снижения урона «Нечувствительность к боли»."/>
+	<entry name="Tau/TheGreaterGoodDescription" value="Воодушевлённые Эфирным, войска Тау в радиусе 2 клеток получают 17% неснижаемого сокращения дистанционного урона."/>
 	<entry name="Tau/TheGreaterGoodFlavor" value="Присутствие Эфирного закаляет дух Касты Огня. Боль отбрасывается прочь: терпеть молча — значит служить Тау’ва."/>
 	<entry name="Tau/EtherealWill" value="Воля Эфирного"/>
-	<entry name="Tau/EtherealWillDescription" value="Даёт +60% к снижению дистанционного урона."/>
+	<entry name="Tau/EtherealWillDescription" value="Даёт +50% к неснижаемому сокращению урона."/>
 	<entry name="Tau/EtherealWillFlavor" value="Непоколебимая воля Эфирного отводит шквал вражеского огня."/>
+	<entry name="Tau/MontkaDescription" value="Повышает урон против подразделений, которые не атакуют."/>
+	<entry name="Tau/RinyonDescription" value="Повышает передвижение подразделения на 1."/>
 	<entry name="Haywire2" value="Сенсорные гранаты"/>
 	<entry name="Haywire2Description" value="Это оружие наносит 1,5 урона, игнорируя броню техники и укреплений."/>
 	<entry name="Haywire2Flavor" value="Безумное оружие посылает мощные электромагнитные импульсы."/>
@@ -658,7 +660,7 @@
 	<entry name="AstraMilitarum/AstraBasic" value="Эдикт базового производства"/>
 	<entry name="AstraMilitarum/AstraBasicDescription" value="Повышает производство энергии, руды, влияния, пищи и исследований на 10%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
 	<entry name="AstraMilitarum/AstraDefence" value="Эдикт мобилизации гарнизона"/>
-	<entry name="AstraMilitarum/AstraDefenceDescription" value="Даёт +2 к броне союзных подразделений на городских клетках и повышает производство влияния и лояльности на 33%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
+	<entry name="AstraMilitarum/AstraDefenceDescription" value="Даёт +2 к броне и +1 к дальности стрельбы союзных подразделений на городских клетках и повышает производство влияния и лояльности на 33%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
 	<entry name="AstraMilitarum/AstraProd" value="Эдикт производства сухопутных войск"/>
 	<entry name="AstraMilitarum/AstraProdDescription" value="Повышает производство в Имперских казармах, Казармах ветеранов и Мануфакторуме на 33%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
 	<entry name="AstraMilitarum/AstraProd2" value="Эдикт производства тяжёлой техники"/>
@@ -982,5 +984,14 @@
 	<entry name="Tau/KrootMarch" value="На охоте"/>
 	<entry name="Tau/KrootMarchDescription" value="Запас движения увеличен до конца хода."/>
 	<entry name="Tyranids/EndlessSwarmTrait" value="Бесконечный рой"/>
-	<entry name="Tyranids/EndlessSwarmTraitDescription" value="Размер отряда увеличен вдвое. Точность снижена на 33%. Содержание взимается в полном размере вместо его отсутствия."/>
+	<entry name="Tyranids/EndlessSwarmTraitDescription" value="Размер отряда увеличен вдвое. Точность снижена на 17%. Содержание взимается в полном размере вместо его отсутствия."/>
+	<entry name="SistersOfBattle/EmperorsDome" value="Купол Императора"/>
+	<entry name="SistersOfBattle/EmperorsDomeDescription" value="Повышает сокращение дистанционного урона."/>
+	<entry name="SistersOfBattle/EmperorsDomeFlavor" value="Свет Императора сгущается в мерцающий барьер вокруг Его Живой Святой, отводя огонь еретиков."/>
+	<entry name="AstraMilitarum/Fortifications" value="В укреплениях"/>
+	<entry name="AstraMilitarum/FortificationsDescription" value="Даёт защиту от атак. Если другое укрытие сильнее, применяется его защита."/>
+	<entry name="AstraMilitarum/FortificationsFlavor" value="Окопавшиеся позиции, усиленные мешками с песком и сталью, превращают открытый участок земли в поле смерти."/>
+	<entry name="AstraMilitarum/FieldHeadquarters" value="Полевой штаб"/>
+	<entry name="AstraMilitarum/FieldHeadquartersDescription" value="Даёт союзным подразделениям на клетке +1 к дальности стрельбы и +100% к скорости восстановления."/>
+	<entry name="AstraMilitarum/FieldHeadquartersFlavor" value="Присутствие комиссара укрепляет линию, а хорошо размещённый штаб гарантирует, что каждый приказ дойдёт до фронта."/>
 </language>

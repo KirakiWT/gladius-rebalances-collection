@@ -158,7 +158,8 @@
 			</beginTargets>
 		</mediPack>
 
-		<genericUnitAbility name="DigTrenches" icon="Actions/Trench" cooldown="5">
+		<genericUnitAbility name="DigTrenches" icon="Actions/Trench" cooldown="5"
+				requiredUpgrade="AstraMilitarum/DigTrenches">
 			<model>
 				<action animation="Units/AstraMilitarum/GuardsmanIdle"
 						sound="Actions/Construct"/>
@@ -176,9 +177,11 @@
 						<tile>
 							<noFeatureCategory name="Resource"/>
 							<noFeatureCategory name="WireWeed"/>
+							<noFeatureCategory name="Building"/>
 							<land/>
 							<noFeature name="Outpost"/>
 							<noFeature name="Trench"/>
+							<noFeature name="AstraMilitarum/Fortifications"/>
 							<noFeature name="GravityWaves"/>
 						</tile>
 					</conditions>
@@ -188,6 +191,47 @@
 								<modifier>
 									<effects>
 										<addFeature name="Trench"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="BuildFortifications" icon="Features/Trench" cooldown="10"
+				requiredUpgrade="AstraMilitarum/BuildFortifications">
+			<model>
+				<action animation="Units/AstraMilitarum/GuardsmanIdle"
+						sound="Actions/Construct"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<oreCost base="30"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="0">
+					<conditions>
+						<tile>
+							<noFeatureCategory name="Resource"/>
+							<noFeatureCategory name="WireWeed"/>
+							<noFeatureCategory name="Building"/>
+							<land/>
+							<noFeature name="Outpost"/>
+							<noFeature name="AstraMilitarum/Fortifications"/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<removeFeature name="Trench"/>
+										<addFeature name="AstraMilitarum/Fortifications"/>
 									</effects>
 								</modifier>
 							</modifiers>

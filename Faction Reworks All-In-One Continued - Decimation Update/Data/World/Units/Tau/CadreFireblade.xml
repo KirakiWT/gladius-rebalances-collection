@@ -35,9 +35,10 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="7"/> <!-- %armor base armor=4+ -->
-				<foodUpkeep base="1"/> <!-- %foodUpkeep base tier=5 factor=1 -->
-				<energyUpkeep base="1"/>
-				<foodCost base="20.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
+				<foodUpkeep base="1.5"/> <!-- %foodUpkeep base tier=5 factor=1 -->
+				<energyUpkeep base="1.5"/>
+				<foodCost base="30.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
+				<energyCost base="30.0"/> <!-- %energyCost base tier=5 factor=0.5 -->
 				<hitpointsMax base="14.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
 				<influenceCost base="80.0"/> <!-- %influenceCost base tier=5 factor=2 -->
 				<itemSlots base="6"/>
@@ -47,8 +48,7 @@
 				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<oreCost base="20.0"/> <!-- %oreCost base tier=5 factor=0.5 -->
-				<productionCost base="36.0"/> <!-- %productionCost base tier=5 factor=1 -->
+				<productionCost base="42.0"/> <!-- %productionCost base tier=5 factor=1 -->
 				<rangedAccuracy base="12"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
 			</effects>
 		</modifier>
@@ -154,6 +154,13 @@
 				<action animation=""
 						sound="Actions/DeployDrone"/>
 			</model>
+			<modifiers>
+				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<effects>
+						<cooldown mul="-0.5"/>
+					</effects>
+				</modifier>
+			</modifiers>
 			<beginTargets>
 				<target rangeMax="1">
 					<conditions>
@@ -200,6 +207,13 @@
 				<action animation=""
 						sound="Actions/DeployDrone"/>
 			</model>
+			<modifiers>
+				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<effects>
+						<cooldown mul="-0.5"/>
+					</effects>
+				</modifier>
+			</modifiers>
 			<beginTargets>
 				<target rangeMax="1">
 					<conditions>
@@ -247,6 +261,13 @@
 						bone="ChestBone"
 						sound="Actions/ForTheGreaterGood"/>
 			</model>
+			<modifiers>
+				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<effects>
+						<cooldown mul="-0.5"/>
+					</effects>
+				</modifier>
+			</modifiers>
 			<beginTargets>
 				<target rangeMax="1">
 					<conditions>
@@ -323,7 +344,7 @@
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="3">
 							<modifiers>
 								<modifier>
 									<effects>
@@ -358,7 +379,6 @@
 				<modifier>
 					<effects>
 			
-						<damage mulMin="0.33" mulMax="1"/>
 						<rangedArmorPenetration addMin="2" addMax="6"/>
 						<rangeMax add="1"/>
 						
@@ -448,6 +468,8 @@
 
 
 		<trait name="Hero"/>
+
+		<trait name="Tau/SupportSystems" rank="1"/>
 
 		<trait name="Tau/NanitesInRange"/>
 

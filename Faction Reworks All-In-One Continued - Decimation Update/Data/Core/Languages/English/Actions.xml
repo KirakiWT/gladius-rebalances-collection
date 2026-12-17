@@ -256,7 +256,7 @@
 	<entry name="Drukhari/HonorGuardFlavor" value="The Archon's will is absolute. At their command, the finest killers in Commorragh emerge from the shadows, blades thirsting for blood."/>
 
 	<entry name="Drukhari/CrucibleOfMalediction" value="Crucible of Malediction"/>
-	<entry name="Drukhari/CrucibleOfMaledictionDescription" value="Special long-range attack with high penetration. Good vs Vehicles, Fortifications and Monstrous Creatures"/>
+	<entry name="Drukhari/CrucibleOfMaledictionDescription" value="Special long-range attack with high penetration. Good vs Vehicles, Fortifications and Monstrous Creatures. Deals 1, 2 or 3 morale damage depending on rank."/>
 	<entry name="Drukhari/CrucibleOfMaledictionFlavor" value="Haemonculi refer to this extraordinary weapon as ‘the kin-gift’, for it is especially dangerous to their psychically attuned craftworld cousins. Each crucible contains the essence of psykers tortured to death. When released, their spirits hurtle across the battlefield, shrieking in a cacophony that drives nearby enemies insane."/>
 
 	<entry name="Drukhari/SplinteredGenius" value="Splintered Genius"/>
@@ -538,6 +538,11 @@
 	<entry name="Tau/BreakComposureDescription" value=" adjacent allied infantry units cause attacked units to lose morale."/>
 	<entry name="Tau/BreakComposureFlavor" value="Though not physically impressive, the T’au can inculcate fear in their enemies through subtler means—by harrying them so that they can’t focus, by surrounding them, by forcing them down tactical paths that only lead to repeated failure. Sometimes you don’t need to even touch an enemy to defeat them."/>
 
+	<entry name="Tau/MontkaDescription" value="Metastrategy that increases the damage of allied T'au units in the area against enemy units that are not attacking. Shares cooldown with other metastrategies."/>
+	<entry name="Tau/RinyonDescription" value="Metastrategy that increases the movement of allied T'au units in the area by 1 for 1 turn. Shares cooldown with other metastrategies."/>
+	<entry name="Tau/PreciseShotDescription" value="Performs an uncompromising Pulse Rifle attack with increased accuracy, armour penetration and range."/>
+	<entry name="Tau/RipykaDescription" value="Summons a temporary unit of XV8 Crisis Battlesuits on an adjacent empty land tile for 3 turns. They can act immediately."/>
+
 	<entry name="Tau/DroneFlood" value="Drone Flood"/>
 	<entry name="Tau/DroneFloodDescription" value="Instantly resets the cooldown of all drone abilities on a single unit."/>
 	
@@ -573,8 +578,11 @@
 	<entry name="Tau/EtheralCommandFlavor" value="To hear the voice of an Ethereal is to feel the weight of the Greater Good itself. Even in exhaustion, no warrior dares falter beneath such guidance."/>
 
 	<entry name="Tau/TheGreaterGood" value="For the greater Good!"/>
-	<entry name="Tau/TheGreaterGoodDescription" value="Inspired by the Etheral, Tau Troops gain 17% Feel no Pain damage redcution"/>
+	<entry name="Tau/TheGreaterGoodDescription" value="Passive: inspired by the Ethereal, Tau troops within 2 tiles gain 17% ranged invulnerable damage reduction."/>
 	<entry name="Tau/TheGreaterGoodFlavor" value="The presence of an Ethereal steels the spirit of the Fire Caste. Pain is cast aside, for to suffer in silence is to serve the T’au’va."/>
+	<entry name="Tau/WillOfTheGreaterGood" value="Will of the Greater Good"/>
+	<entry name="Tau/WillOfTheGreaterGoodDescription" value="Takes control of a target enemy weak-minded unit within range 1 until the Ethereal dies."/>
+	<entry name="Tau/WillOfTheGreaterGoodFlavor" value="The words of an Ethereal are not a command but a revelation. Before the will of the Greater Good even the fiercest minds fall silent, and an enemy ready to kill a moment ago bows to the T’au’va."/>
 
 	<entry name="Tau/TracerRounds" value="Tracer Rounds System"/>
 	<entry name="Tau/TracerRoundsDescription" value="Support system that applies the Illuminated status to targets it hits, reducing their ranged damage reduction."/>
@@ -643,7 +651,7 @@
 	<entry name="AstraMilitarum/AstraBasicDescription" value="Increases Energy, Ore, Influence, Food and Research output by 10%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraDefence" value="Garrison Mobilisation Edict"/>
-	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
+	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and +1 range, and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraProd" value="Ground Forces Production Edict"/>
 	<entry name="AstraMilitarum/AstraProdDescription" value="Increases production in the Imperial Barracks, Veteran Barracks and Manufactorum by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
@@ -924,9 +932,23 @@
 	<entry name="Tau/KrootCallRiders" value="Call Krootox Riders"/>
 	<entry name="Tau/KrootCallRidersDescription" value="Summons Krootox Riders on an adjacent empty land tile for 3 turns. They can act immediately."/>
 	<entry name="Tyranids/EndlessSwarmMergeTermagant" value="Swarm Merge"/>
-	<entry name="Tyranids/EndlessSwarmMergeTermagantDescription" value="Merges this squad into a selected allied squad of the same type: the selected squad doubles in size and gains the Endless Swarm trait (-33% accuracy, full upkeep), while this squad is destroyed. Both squads must be at full health. Cannot target a squad that already has the Endless Swarm trait."/>
+	<entry name="Tyranids/EndlessSwarmMergeTermagantDescription" value="Merges this squad into a selected allied squad of the same type: the selected squad doubles in size and gains the Endless Swarm trait (-17% accuracy, full upkeep), while this squad is destroyed. Both squads must be at full health. Cannot target a squad that already has the Endless Swarm trait."/>
 	<entry name="Tyranids/EndlessSwarmMergeHormagaunt" value="Swarm Merge"/>
-	<entry name="Tyranids/EndlessSwarmMergeHormagauntDescription" value="Merges this squad into a selected allied squad of the same type: the selected squad doubles in size and gains the Endless Swarm trait (-33% accuracy, full upkeep), while this squad is destroyed. Both squads must be at full health. Cannot target a squad that already has the Endless Swarm trait."/>
+	<entry name="Tyranids/EndlessSwarmMergeHormagauntDescription" value="Merges this squad into a selected allied squad of the same type: the selected squad doubles in size and gains the Endless Swarm trait (-17% accuracy, full upkeep), while this squad is destroyed. Both squads must be at full health. Cannot target a squad that already has the Endless Swarm trait."/>
 	<entry name="Tyranids/EndlessSwarmMergeGargoyle" value="Swarm Merge"/>
-	<entry name="Tyranids/EndlessSwarmMergeGargoyleDescription" value="Merges this squad into a selected allied squad of the same type: the selected squad doubles in size and gains the Endless Swarm trait (-33% accuracy, full upkeep), while this squad is destroyed. Both squads must be at full health. Cannot target a squad that already has the Endless Swarm trait."/>
+	<entry name="Tyranids/EndlessSwarmMergeGargoyleDescription" value="Merges this squad into a selected allied squad of the same type: the selected squad doubles in size and gains the Endless Swarm trait (-17% accuracy, full upkeep), while this squad is destroyed. Both squads must be at full health. Cannot target a squad that already has the Endless Swarm trait."/>
+	<entry name="AerialRecon" value="Airborne Reconnaissance"/>
+	<entry name="AerialReconDescription" value="Reveals all tiles in the area (radius 5)."/>
+	<entry name="Tyranids/AntiFlyer" value="Aerial Combat"/>
+	<entry name="Tyranids/AntiFlyerDescription" value="Costs 1 movement point and no action points. While adjacent to an enemy flyer, gain Flyer for 1 turn or until the first attack."/>
+	<entry name="Tyranids/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
+	<entry name="SistersOfBattle/EmperorsDome" value="Emperor's Dome"/>
+	<entry name="SistersOfBattle/EmperorsDomeDescription" value="Creates a barrier on the tile of Saint Celestine and adjacent tiles that increases the ranged damage reduction."/>
+	<entry name="SistersOfBattle/EmperorsDomeFlavor" value="The Emperor's light solidifies into a shimmering barrier around His Living Saint, turning aside the fire of the heretic."/>
+	<entry name="BuildFortifications" value="Build Fortifications"/>
+	<entry name="BuildFortificationsDescription" value="Fortifies the Guardsman's tile with fortifications. Replaces an existing trench. Stronger cover takes precedence."/>
+	<entry name="BuildFortificationsFlavor" value="A well-prepared position is worth ten times its weight in guardsmen."/>
+	<entry name="BuildFieldHeadquarters" value="Build Field Headquarters"/>
+	<entry name="BuildFieldHeadquartersDescription" value="Builds a field headquarters on the Lord Commissar's tile. Allied units on the tile gain +1 range and +100% healing rate. Guardsmen can dig trenches and build fortifications on this tile."/>
+	<entry name="BuildFieldHeadquartersFlavor" value="A commissar's presence steadies the line—and a well-placed headquarters ensures every order reaches the front."/>
 </language>

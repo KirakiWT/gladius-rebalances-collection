@@ -37,7 +37,7 @@
 				<armor base="8"/> <!-- %armor base armor=11/10/10 -->
 				<energyUpkeep base="4.0"/> <!-- %energyUpkeep base tier=8 factor=1 -->
 				<energyCost base="40.0"/> <!-- %energyCost base tier=8 factor=0.5 -->
-				<hitpointsMax base="32.0"/> <!-- %hitpointsMax base armor=11/10/10 wounds=3 -->
+				<hitpointsMax base="26.0"/> <!-- %hitpointsMax base armor=11/10/10 wounds=3 -->
 				<cargoSlotsRequired base="0"/>
 				<moraleMax base="6"/> <!-- %moraleMax base leadership=6 -->
 				<movementMax base="5"/>
@@ -125,6 +125,13 @@
 				<action animation=""
 						sound="Actions/DeployDrone"/>
 			</model>
+			<modifiers>
+				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<effects>
+						<cooldown mul="-0.5"/>
+					</effects>
+				</modifier>
+			</modifiers>
 			<beginTargets>
 				<target rangeMax="1">
 					<conditions>

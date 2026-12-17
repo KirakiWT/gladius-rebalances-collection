@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Honourifica">
+	<actions>
+		<genericUnitAbility charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Honourifica"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/AstraMilitarumBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMin="1" rangeMax="1">
+					<conditions>
+						<unit>
+							<allied/>
+							<noTrait name="Hero"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<itemSlots add="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

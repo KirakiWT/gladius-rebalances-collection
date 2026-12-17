@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Actions/Trench">
+	<actions>
+		<genericUnitAbility name="Items/FieldKit"
+				icon="Actions/Trench"
+				cooldown="5">
+			<model>
+				<action sound="Actions/Construct"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<oreCost base="10"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noFeatureCategory name="Resource"/>
+							<noFeatureCategory name="WireWeed"/>
+							<noFeatureCategory name="Building"/>
+							<land/>
+							<noFeature name="Outpost"/>
+							<noFeature name="Trench"/>
+							<noFeature name="AstraMilitarum/Fortifications"/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addFeature name="Trench"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="40"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Weapons/Saignement"
+		stacking="1">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<effects>
+				<weaponDamage weapon="SaignementC"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>

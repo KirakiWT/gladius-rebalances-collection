@@ -175,7 +175,13 @@
 			</model>
 			<modifiers>
 		
-</modifiers>
+
+				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<effects>
+						<cooldown mul="-0.5"/>
+					</effects>
+				</modifier>
+			</modifiers>
 
 
 

@@ -718,12 +718,6 @@
 	<entry name="Tau/PhotonandEMPGrenades" value="Фотонные и ЭМИ-гранаты"/>
 	<entry name="Tau/PhotonandEMPGrenadesDescription" value="Даёт Воинам Огня, Командам прорыва Воинов Огня, Следопытам и Кадровым Огненным клинкам возможность бросать ослепляющие и ЭМИ-гранаты."/>
 	<entry name="Tau/PhotonandEMPGrenadesFlavor" value="&lt;string name='Weapons/PhotonGrenadeFlavor'/&gt;"/>
-	<entry name="Tau/ForTheGreaterGood" value="Для Высшего Блага"/>
-	<entry name="Tau/ForTheGreaterGoodDescription" value="Открывает фракционную способность, снижающую мораль выбранного вражеского подразделения. Стоимость растёт вместе с силой цели."/>
-	<entry name="Tau/ForTheGreaterGoodFlavor" value="“Есть два вида поведения, которые Эфирные не одобряют. Первый-это неспособность размышлять о том, что служит на благо расы Т'ау. Второй-это сознательный отказ следовать по пути Высшего Блага, когда ясно, каким он должен быть.”&lt;br/&gt; — Пор'уи Дал'ыз Укос, Посланник касты Воды"/>
-	<entry name="Tau/ForTheGreaterGoodBonus" value="Споровые послы Харпактин"/>
-	<entry name="Tau/ForTheGreaterGoodBonusDescription" value="Снижает стоимость «Во имя Высшего Блага» во влиянии на 50% и сокращает перезарядку на 1 ход."/>
-	<entry name="Tau/ForTheGreaterGoodBonusFlavor" value="Когда наши дипломаты из касты Воды находятся на поле боя, они иногда находят полезным взять с собой наших грибовидных союзников Харпактинов, чьи стробирующие ультрафиолетовые сообщения оказывают успокаивающее, почти гипнотическое воздействие почти на все расы."/>
 	<entry name="Tau/VespidStingwing1" value="Веспид-жалокрыл"/>
 	<entry name="Tau/VespidStingwing1Description" value="Крылатая пехота дальнего боя с небольшим уроном, но высокой бронебойностью, эффективная в руинах и лесах."/>
 	<entry name="Tau/VespidStingwing1Flavor" value="Веспиды-жалокрылы вступают в бой с пугающим проворством, свойственным насекомым. Тонкое жужжание их крыльев, которое звучит словно бы со всех сторон, отражаясь эхом от развалин и обломков, вызывает отвращение на подсознательном уровне. Атакуют веспиды с молниеносной быстротой, обрушиваясь с небес, а их нейтронные бластеры изрыгают дрожащие сгустки прозрачного огня. Каждый из них с лёгкостью проходит через броню неприятеля, опаляет его тело огромными дозами радиации и заживо сжигает изнутри."/>
@@ -762,7 +756,13 @@
 	<entry name="Tau/AdvancedOffensivUpgrade" value="Улучшенная подготовка элиты"/>
 	<entry name="Tau/AdvancedOffensivUpgradeDescription" value="Все подразделения, произведённые в Центре кризисных костюмов Xar’vesa и Комплексе поддержки Кор’ваттра, получают +1 к точности.&lt;br/&gt;&lt;br/&gt;Все подразделения, произведённые в Казармах Shas’m, Центре развёртывания вспомогательных сил и Арсенале Fio’xar, получают +10% к урону."/>
 	<entry name="Tau/AdvancedDefensivUpgrade" value="Улучшенное элитное снаряжение"/>
-	<entry name="Tau/AdvancedDefensivUpgradeDescription" value="Все подразделения, произведённые в Центре кризисных костюмов Xar’vesa и Комплексе поддержки Кор’ваттра, получают +1 к броне.&lt;br/&gt;&lt;br/&gt;Все подразделения, произведённые в Казармах Shas’m, Центре развёртывания вспомогательных сил и Арсенале Fio’xar, получают +10% к максимуму очков здоровья.&lt;br/&gt;&lt;br/&gt;«Касатка» получает +6 к вместимости транспорта."/>
+	<entry name="Tau/AdvancedDefensivUpgradeDescription" value="Все подразделения, произведённые в Центре кризисных костюмов Xar’vesa и Комплексе поддержки Кор’ваттра, получают +1 к броне.&lt;br/&gt;&lt;br/&gt;Все подразделения, произведённые в Казармах Shas’m, Центре развёртывания вспомогательных сил и Арсенале Fio’xar, получают +10% к максимуму очков здоровья."/>
+
+	<entry name="Tau/OrcaTransport" value="Усиленный транспорт «Касатки»"/>
+	<entry name="Tau/OrcaTransportDescription" value="«Касатка» получает +6 к вместимости транспорта."/>
+
+	<entry name="Tau/MassiveDroneSupport" value="Массивная поддержка дронами"/>
+	<entry name="Tau/MassiveDroneSupportDescription" value="Сокращает перезарядку всех способностей дронов на 50%."/>
 	<entry name="AstraMilitarum/WyrdvanePsyker" value="Псайкеры-вюрдоплёты"/>
 	<entry name="AstraMilitarum/WyrdvanePsykerDescription" value="Псайкеры, которые специализируется на снижение возможностей врагов."/>
 	<entry name="AstraMilitarum/WyrdvanePsykerFlavor" value="Псайкеры-вюрдоплёты превращают вой сил Варпа в смертельное оружие Имперского господства. Они сформированы из новобранцев Схоластика Псайкана, которые не могут контролировать свои растущие возможности без внешнего руководства и помощи. Как люди, такие псайкеры непредсказуемы и небезопасны. Тем не менее, работая вместе, эти смертоносные мутанты могут быть ценными в бою."/>
@@ -825,7 +825,7 @@
 	<entry name="AstraMilitarum/AstraBasic" value="Эдикт базового производства"/>
 	<entry name="AstraMilitarum/AstraBasicDescription" value="Повышает производство энергии, руды, влияния, пищи и исследований на 10%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
 	<entry name="AstraMilitarum/AstraDefence" value="Эдикт мобилизации гарнизона"/>
-	<entry name="AstraMilitarum/AstraDefenceDescription" value="Даёт +2 к броне союзных подразделений на городских клетках и повышает производство влияния и лояльности на 33%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
+	<entry name="AstraMilitarum/AstraDefenceDescription" value="Даёт +2 к броне и +1 к дальности стрельбы союзных подразделений на городских клетках и повышает производство влияния и лояльности на 33%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
 	<entry name="AstraMilitarum/AstraProd" value="Эдикт производства сухопутных войск"/>
 	<entry name="AstraMilitarum/AstraProdDescription" value="Повышает производство в Имперских казармах, Казармах ветеранов и Мануфакторуме на 33%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
 	<entry name="AstraMilitarum/AstraProd2" value="Эдикт производства тяжёлой техники"/>
@@ -1079,4 +1079,10 @@
 	<entry name="Tau/KrootShaperFlavor" value="&lt;string name='Units/Tau/KrootShaperFlavor'/&gt;"/>
 	<entry name="Tyranids/EndlessSwarmMerge" value="Слияние роя"/>
 	<entry name="Tyranids/EndlessSwarmMergeDescription" value="Открывает способность «Слияние роя» для термагантов, хормагантов и гаргулий, позволяющую объединить два одинаковых отряда с полным здоровьем в один усиленный отряд с трейтом «Бесконечный рой»."/>
+	<entry name="AstraMilitarum/DigTrenches" value="Рыть окопы"/>
+	<entry name="AstraMilitarum/DigTrenchesDescription" value="Позволяет гвардейцам рыть траншею на своей клетке."/>
+	<entry name="AstraMilitarum/DigTrenchesFlavor" value="Хорошо вырытая траншея — лучший друг гвардейца."/>
+	<entry name="AstraMilitarum/BuildFortifications" value="Строить укрепления"/>
+	<entry name="AstraMilitarum/BuildFortificationsDescription" value="Позволяет гвардейцам возводить укрепления на своей клетке."/>
+	<entry name="AstraMilitarum/BuildFortificationsFlavor" value="Сталь и мешки с песком превращают открытый участок земли в поле смерти."/>
 </language>

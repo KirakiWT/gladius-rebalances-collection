@@ -371,6 +371,40 @@
 
 
 		
+		<genericUnitAbility name="BuildFieldHeadquarters" icon="Buildings/AstraMilitarum/Headquarters" cooldown="10">
+			<model>
+				<action animation="Units/AstraMilitarum/LordCommissarIdle"
+						sound="Actions/Construct"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="0">
+					<conditions>
+						<tile>
+							<noFeatureCategory name="Resource"/>
+							<noFeatureCategory name="WireWeed"/>
+							<noFeatureCategory name="Building"/>
+							<land/>
+							<noFeature name="Outpost"/>
+							<noFeature name="Trench"/>
+							<noFeature name="AstraMilitarum/Fortifications"/>
+							<noFeature name="AstraMilitarum/FieldHeadquarters"/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addFeature name="AstraMilitarum/FieldHeadquarters"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 		<levelUp/>
 		<shop/>
 	</actions>

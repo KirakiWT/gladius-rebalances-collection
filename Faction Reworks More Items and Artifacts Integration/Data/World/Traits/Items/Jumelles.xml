@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait visibilityCategory="Unit" category="Buff" icon="Items/Volpone">
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Jumelles">
 	<modifiers>
 		<modifier>
 			<effects>
-				<influence add="4"/>
+				<sight add="1"/>
 			</effects>
 		</modifier>
 	</modifiers>

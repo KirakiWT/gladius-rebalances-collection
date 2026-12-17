@@ -886,11 +886,13 @@
 	<entry name="Tau/ArmourHunterDescription" value="This Unit Deals 75% more Damage vs Vehicles and Monstrous Creature"/>
 	
 	<entry name="Tau/TheGreaterGood" value="For the greater Good!"/>
-	<entry name="Tau/TheGreaterGoodDescription" value="Inspired by the Etheral, Tau Troops gain 17% Feel no Pain damage redcution"/>
+	<entry name="Tau/TheGreaterGoodDescription" value="Inspired by the Ethereal, Tau troops within 2 tiles gain 17% ranged invulnerable damage reduction."/>
 	<entry name="Tau/TheGreaterGoodFlavor" value="The presence of an Ethereal steels the spirit of the Fire Caste. Pain is cast aside, for to suffer in silence is to serve the T’au’va."/>
 	<entry name="Tau/EtherealWill" value="Ethereal's Will"/>
-	<entry name="Tau/EtherealWillDescription" value="Grants +60% ranged damage reduction."/>
+	<entry name="Tau/EtherealWillDescription" value="Grants +50% invulnerable damage reduction."/>
 	<entry name="Tau/EtherealWillFlavor" value="An Ethereal’s unwavering will turns aside the storm of enemy fire."/>
+	<entry name="Tau/MontkaDescription" value="Increases the damage against units that are not attacking."/>
+	<entry name="Tau/RinyonDescription" value="Increases the movement of the unit by 1."/>
 
 	<entry name="Haywire2" value="Haywire Granades"/>
 	<entry name="Haywire2Description" value="This Weapon deals 1.5 damage which ignores armour against vehicles and fortifications."/>
@@ -1042,7 +1044,7 @@
 	<entry name="AstraMilitarum/AstraBasicDescription" value="Increases Energy, Ore, Influence, Food and Research output by 10%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraDefence" value="Garrison Mobilisation Edict"/>
-	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
+	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and +1 range, and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraProd" value="Ground Forces Production Edict"/>
 	<entry name="AstraMilitarum/AstraProdDescription" value="Increases production in the Imperial Barracks, Veteran Barracks and Manufactorum by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
@@ -1537,5 +1539,14 @@
 	<entry name="Tau/KrootMarch" value="On the Hunt"/>
 	<entry name="Tau/KrootMarchDescription" value="Movement is increased for this turn."/>
 	<entry name="Tyranids/EndlessSwarmTrait" value="Endless Swarm"/>
-	<entry name="Tyranids/EndlessSwarmTraitDescription" value="Squad size doubled. Accuracy reduced by 33%. Full upkeep is charged instead of no upkeep."/>
+	<entry name="Tyranids/EndlessSwarmTraitDescription" value="Squad size doubled. Accuracy reduced by 17%. Full upkeep is charged instead of no upkeep."/>
+	<entry name="SistersOfBattle/EmperorsDome" value="Emperor's Dome"/>
+	<entry name="SistersOfBattle/EmperorsDomeDescription" value="Increases the ranged damage reduction."/>
+	<entry name="SistersOfBattle/EmperorsDomeFlavor" value="The Emperor's light solidifies into a shimmering barrier around His Living Saint, turning aside the fire of the heretic."/>
+	<entry name="AstraMilitarum/Fortifications" value="Fortified"/>
+	<entry name="AstraMilitarum/FortificationsDescription" value="Provides protection against attacks. Stronger cover takes precedence."/>
+	<entry name="AstraMilitarum/FortificationsFlavor" value="Entrenched positions, reinforced with sandbags and steel, turn a stretch of open ground into a killing field."/>
+	<entry name="AstraMilitarum/FieldHeadquarters" value="Field Headquarters"/>
+	<entry name="AstraMilitarum/FieldHeadquartersDescription" value="Grants allied units on the tile +1 range and +100% healing rate."/>
+	<entry name="AstraMilitarum/FieldHeadquartersFlavor" value="A commissar's presence steadies the line—and a well-placed headquarters ensures every order reaches the front."/>
 </language>

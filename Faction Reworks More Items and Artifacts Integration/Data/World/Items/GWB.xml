@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<item>
+<item icon="Items/GWB">
 	<actions>
 		<genericUnitAbility passive="1">
 			<beginTargets>
@@ -9,7 +9,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait name="Items/Volpone"/>
+										<addTrait name="Items/GWB"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -22,11 +22,11 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<influenceCost base="80"/>
+				<influenceCost base="160"/>
 			</effects>
 		</modifier>
 	</modifiers>
 	<traits>
-		<trait name="Uncommon"/>
+		<trait name="Artefact"/>
 	</traits>
 </item>

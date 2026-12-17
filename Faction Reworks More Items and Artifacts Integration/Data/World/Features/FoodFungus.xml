@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feature category="Resource" icon="Traits/OrkoidFungus">
+	<model>
+		<vegetation material="Features/FoodFungus"
+				depthMaterial="Features/BloodshadeFungusDepth"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<food mul="0.5"/>
+				<biomass mul="0.5"/>
+				<buildingSlots max="0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="Necrons"/>
+				</player>
+			</conditions>
+			<effects>
+				<energy mul="0.25"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<vegetation>
+		<trees clusterSizeMin="30" clusterSizeMax="60"
+				scaleMin="1" scaleMax="2">
+			<meshes>
+				<mesh name="Terrain/Vegetation/BloodshadeFungus0"/>
+				<mesh name="Terrain/Vegetation/BloodshadeFungus1"/>
+				<mesh name="Terrain/Vegetation/BloodshadeFungus2"/>
+				<mesh name="Terrain/Vegetation/BloodshadeFungus3"/>
+				<mesh name="Terrain/Vegetation/BloodshadeFungus4"/>
+				<mesh name="Terrain/Vegetation/BloodshadeFungus5"/>
+				<mesh name="Terrain/Vegetation/BloodshadeFungus6"/>
+				<mesh name="Terrain/Vegetation/BloodshadeFungus7"/>
+			</meshes>
+		</trees>
+	</vegetation>
+</feature>

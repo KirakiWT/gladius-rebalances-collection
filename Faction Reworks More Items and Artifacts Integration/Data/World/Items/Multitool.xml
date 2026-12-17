@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Volkite">
+	<actions>
+		<uncreatorGauntlet
+				consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="3"
+				icon="Items/Volkite"
+				name="Items/Multitool"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Heal"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1" lineOfSight="1">
+					<conditions>
+						<unit>
+							<allied/>
+							<damaged/>
+						</unit>
+						<unit match="Any">
+							<trait name="Fortification"/>
+							<trait name="Vehicle"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<hitpoints add="16"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</uncreatorGauntlet>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="300"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Relic"/>
+	</traits>
+</item>

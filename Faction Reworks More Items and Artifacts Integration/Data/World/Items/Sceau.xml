@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Sceau">
+	<actions>
+		<ereWeGo charges="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				icon="Items/Sceau"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/DivineGuidance"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Items/Sceau" duration="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</ereWeGo>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="40"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</item>

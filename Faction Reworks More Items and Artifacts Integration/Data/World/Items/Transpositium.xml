@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Transpositium">
+	<actions>
+		<daJump cooldown="8"
+				radius="3">
+			<model>
+				<action sound="Actions/Teleport"/>
+			</model>
+		</daJump>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="400"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Relic"/>
+	</traits>
+</item>

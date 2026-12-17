@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/TauSupportImplant">
+	<actions>
+		<genericUnitAbility passive="1">
+			<conditions>
+				<player>
+					<faction name="Tau"/>
+				</player>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Items/TauSupportImplant"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>

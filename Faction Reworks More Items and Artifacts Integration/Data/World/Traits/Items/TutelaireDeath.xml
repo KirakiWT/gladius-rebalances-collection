@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visible="0">
+	<onUnitDisappearedModifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<destroyed/>
+				</unit>
+			</conditions>
+			<effects>
+				<addUnit name="Neutral/Horror"/>
+			</effects>
+		</modifier>
+	</onUnitDisappearedModifiers>
+</trait>

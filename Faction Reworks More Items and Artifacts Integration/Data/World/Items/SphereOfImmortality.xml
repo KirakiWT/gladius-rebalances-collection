@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/Orbe">
+	<actions>
+		<miraculousIntervention beginOnDisappear="1"
+				charges="1"
+				name="Items/SphereOfImmortality"
+				passive="1">
+			<model>
+				<action sound="Actions/MiraculousIntervention"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<destroyed/>
+											<noTrait name="Broken"/>
+										</unit>
+										<unit match="Any">
+											<noTrait name="Shaken"/>
+											<trait name="SistersOfBattle/LaudHailer"/>
+										</unit>
+										<unit match="Any">
+											<noType name="SistersOfBattle/SaintCelestine"/>
+											<cooldownAction name="SistersOfBattle/MiraculousIntervention"/>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="0.5"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</miraculousIntervention>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="500"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Mythic"/>
+	</traits>
+</item>

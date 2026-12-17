@@ -100,6 +100,35 @@
 						soundCount="2"/>
 			</model>
 		</move>
+		<jumpPack cooldown="3">
+			<model>
+				<action sound="Actions/GargoyleJumpPack"
+						soundCount="2"/>
+			</model>
+			<modifiers>
+				<modifier>
+					<effects>
+						<movement add="1"/>
+						<movementMax add="1"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier requiredUpgrade="Tyranids/HammerOfWrath">
+									<effects>
+										<addTrait duration="1" name="HammerOfWrath"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</jumpPack>
 
 		<instinctiveBehaviourOverride consumedActionPoints="0"
 				consumedMovement="0"
@@ -159,6 +188,36 @@
 
 			</modifiers>
 </subterraneanAssault>
+		<infernalPower name="Tyranids/AntiFlyer" cooldown="1" consumedActionPoints="0"
+				consumedMovement="1" requiredMovement="1" requiredActionPoints="0" icon="Traits/Flyer">
+			<model>
+				<action sound="Actions/ChargeUp"/>
+			</model>
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="1">
+						<enemy/>
+						<trait name="Flyer"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Flyer" duration="1"/>
+										<addTrait name="Tyranids/GargoyleAirCombat" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</infernalPower>
 		<genericUnitAbility name="Tyranids/EndlessSwarmMergeGargoyle"
 				icon="Upgrades/Tyranids/EndlessSwarm"
 				cooldown="1"

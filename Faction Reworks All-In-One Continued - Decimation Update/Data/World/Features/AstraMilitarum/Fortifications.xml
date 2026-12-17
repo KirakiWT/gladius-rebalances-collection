@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feature category="ImperialRuins"
+		visible="1"
+		icon="Features/Trench">
+	<model>
+		<simpleModel mesh="Units/Trench"
+				material="Units/AstraMilitarum/TrenchTxt"/>
+	</model>
+	<traits>
+		<trait name="AstraMilitarum/Fortifications"/>
+	</traits>
+</feature>

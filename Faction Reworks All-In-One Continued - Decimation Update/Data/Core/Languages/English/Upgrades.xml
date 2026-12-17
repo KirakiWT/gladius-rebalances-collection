@@ -1076,14 +1076,6 @@
 	<entry name="Tau/PhotonandEMPGrenadesDescription" value="Grants Fire Warriors, Fire Warriors Breachers, Pathfinders and Cadre Fireblades the ability to throw blinding- and EMP grenades."/>
 	<entry name="Tau/PhotonandEMPGrenadesFlavor" value="<string name='Weapons/PhotonGrenadeFlavor'/>"/>
 
-	<entry name="Tau/ForTheGreaterGood" value="For The Greater Good"/>
-	<entry name="Tau/ForTheGreaterGoodDescription" value="Grants a faction ability that lowers the morale of a targeted enemy unit. The cost increases with the target’s strength."/>
-	<entry name="Tau/ForTheGreaterGoodFlavor" value="“There are two kinds of conduct the Ethereals will not countenance. The first is a failure to reflect upon what is for the Greater Good of the T'au race. The second is the deliberate refusal to follow the path of the Greater Good when it is clear what it must be.”<br/>  — Por'ui Dal'yth Ukos, water caste envoy"/>
-
-	<entry name="Tau/ForTheGreaterGoodBonus" value="Charpactin Ambassaspores"/>
-	<entry name="Tau/ForTheGreaterGoodBonusDescription" value="Reduces the influence cost of 'For The Greater Good' by 50% and reduces the cooldown by 1 turn."/>
-	<entry name="Tau/ForTheGreaterGoodBonusFlavor" value="When our Water Caste diplomats are in the field, they sometimes find it useful to take along our fungoid Charpactin allies, whose strobing ultraviolet communications have a sedative, almost hypnotic, effect on nearly all races."/>
-
 	<entry name="Tau/VespidStingwing1" value="Vespid Stingwings"/>
 	<entry name="Tau/VespidStingwing1Description" value="winged ranged infantry unit with low damage but high armor penetration, effective in combat within ruins and forests."/>
 	<entry name="Tau/VespidStingwing1Flavor" value="Vespid Stingwings dart into battle with unsettling insectile speed. The high pitched whine of their wings inspires atavistic revulsion, seeming to come from every direction at once as it echoes and bounces from ruins and wreckage. When they strike, the Vespids do so with lightning speed, dropping from above with their neutron blasters emitting bolts of translucent fire. Each shot shimmers clean through the armour of the foe, scouring their bodies with massive doses of radiation and burning them alive from the inside."/>
@@ -1146,7 +1138,13 @@
 	<entry name="Tau/AdvancedOffensivUpgradeDescription" value="All units produced in the Xar'vesa Crisis Centre and Kor'vattra Support Complex gain +1 accuracy.&lt;br/&gt;&lt;br/&gt;All units produced in the Shas'm Barracks, Auxiliary Deployment Hub and Fio'xar Arsenal gain +10% damage."/>
 
 	<entry name="Tau/AdvancedDefensivUpgrade" value="Improved Elite Wargear"/>
-	<entry name="Tau/AdvancedDefensivUpgradeDescription" value="All units produced in the Xar'vesa Crisis Centre and Kor'vattra Support Complex gain +1 armour.&lt;br/&gt;&lt;br/&gt;All units produced in the Shas'm Barracks, Auxiliary Deployment Hub and Fio'xar Arsenal gain +10% maximum hit points.&lt;br/&gt;&lt;br/&gt;The Orca gains +6 transport capacity."/>
+	<entry name="Tau/AdvancedDefensivUpgradeDescription" value="All units produced in the Xar'vesa Crisis Centre and Kor'vattra Support Complex gain +1 armour.&lt;br/&gt;&lt;br/&gt;All units produced in the Shas'm Barracks, Auxiliary Deployment Hub and Fio'xar Arsenal gain +10% maximum hit points."/>
+
+	<entry name="Tau/OrcaTransport" value="Orca Transport Upgrade"/>
+	<entry name="Tau/OrcaTransportDescription" value="The Orca gains +6 transport capacity."/>
+
+	<entry name="Tau/MassiveDroneSupport" value="Massive Drone Support"/>
+	<entry name="Tau/MassiveDroneSupportDescription" value="Reduces the cooldown of all drone abilities by 50%."/>
 
 
 
@@ -1245,7 +1243,7 @@
 	<entry name="AstraMilitarum/AstraBasicDescription" value="Increases Energy, Ore, Influence, Food and Research output by 10%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraDefence" value="Garrison Mobilisation Edict"/>
-	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
+	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and +1 range, and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraProd" value="Ground Forces Production Edict"/>
 	<entry name="AstraMilitarum/AstraProdDescription" value="Increases production in the Imperial Barracks, Veteran Barracks and Manufactorum by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
@@ -1638,4 +1636,10 @@
 	<entry name="Tau/KrootShaperFlavor" value="&lt;string name='Units/Tau/KrootShaperFlavor'/&gt;"/>
 	<entry name="Tyranids/EndlessSwarmMerge" value="Swarm Merge"/>
 	<entry name="Tyranids/EndlessSwarmMergeDescription" value="Unlocks the Swarm Merge ability for Termagants, Hormagaunts and Gargoyles, allowing two identical full-health squads to merge into one reinforced squad with the Endless Swarm trait."/>
+	<entry name="AstraMilitarum/DigTrenches" value="Dig Trenches"/>
+	<entry name="AstraMilitarum/DigTrenchesDescription" value="Allows Guardsmen to dig a trench on their tile."/>
+	<entry name="AstraMilitarum/DigTrenchesFlavor" value="A well-dug trench is the guardsman's best friend."/>
+	<entry name="AstraMilitarum/BuildFortifications" value="Build Fortifications"/>
+	<entry name="AstraMilitarum/BuildFortificationsDescription" value="Allows Guardsmen to build fortifications on their tile."/>
+	<entry name="AstraMilitarum/BuildFortificationsFlavor" value="Steel and sandbags turn a stretch of open ground into a killing field."/>
 </language>

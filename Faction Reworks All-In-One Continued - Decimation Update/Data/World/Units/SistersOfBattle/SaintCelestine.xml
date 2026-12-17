@@ -259,7 +259,6 @@
 				consumedActionPoints="0"
 				consumedMovement="0"
 				requiredActionPoints="0"
-				elite="1"
 				levelUpPriority="1"
 				rank="-1"
 				rankMax="0"
@@ -294,6 +293,41 @@
 				</target>
 			</beginTargets>
 		</theEmperorsVengeance>
+		<telekineDome cooldown="5"
+				elite="1"
+				levelUpPriority="0.3"
+				rank="-1"
+				rankMax="0"
+				name="SistersOfBattle/EmperorsDome">
+			<model>
+				<action animation="Units/SistersOfBattle/SaintCelestineAbility"
+						sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="SistersOfBattle/EmperorsDome"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="0">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addFeature duration="3" name="SistersOfBattle/EmperorsDome"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</telekineDome>
 		<levelUp/>
 		<shop/>
 	</actions>

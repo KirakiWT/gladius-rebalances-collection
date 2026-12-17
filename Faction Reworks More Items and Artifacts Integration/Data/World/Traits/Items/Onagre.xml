@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Onagre">
+	<onCombatOpponentModifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<self>
+						<attacking/>
+						<firingMeleeWeapons/>
+					</self>
+					<opponent>
+						<noAttacking/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<addTrait name="Items/OnagreDebuff" duration="1"/>
+			</effects>
+		</modifier>
+	</onCombatOpponentModifiers>
+</trait>

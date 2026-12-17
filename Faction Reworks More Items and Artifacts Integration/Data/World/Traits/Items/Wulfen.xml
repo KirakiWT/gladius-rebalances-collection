@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visibilityCategory="Unit" category="Buff" icon="Items/Wulfen">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<hitpointsFraction less="0.5"/>
+				</unit>
+			</conditions>
+			<effects>
+				<attacks mul="0.25"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
