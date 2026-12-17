@@ -38,7 +38,7 @@
 							<noFeature name="SpaceMarinesCity"/>
 							<noFeature name="TauCity"/>
 							<noFeature name="TyranidsCity"/>
-							<noFeature name="FoodFungus"/>
+							<noFeature name="OrkoidFungus"/>
 							<noFeature name="DrukhariCity"/>
 						</tile>
 					</conditions>
@@ -73,13 +73,12 @@
 											<noFeature name="SpaceMarinesCity"/>
 											<noFeature name="TauCity"/>
 											<noFeature name="TyranidsCity"/>
-											<noFeature name="FoodFungus"/>
+											<noFeature name="OrkoidFungus"/>
 											<noFeature name="DrukhariCity"/>
 										</tile>
 									</conditions>
 									<effects>
-										<addFeature name="FoodFungus"/>
-										<addFeature name="Outpost"/>
+										<addFeature name="OrkoidFungus"/>
 									</effects>
 								</modifier>
 							</modifiers>

@@ -186,8 +186,24 @@
 				</modifier>
 
 				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<conditions>
+						<player>
+							<noUpgrade name="Tau/PathfinderExtendedDroneSupport"/>
+						</player>
+					</conditions>
 					<effects>
 						<cooldown mul="-0.5"/>
+					</effects>
+				</modifier>
+				<!-- Halve the remaining cooldown after Scout Support. -->
+				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<conditions>
+						<player>
+							<upgrade name="Tau/PathfinderExtendedDroneSupport"/>
+						</player>
+					</conditions>
+					<effects>
+						<cooldown mul="-0.25"/>
 					</effects>
 				</modifier>
 			</modifiers>
@@ -258,8 +274,24 @@
 				</modifier>
 
 				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<conditions>
+						<player>
+							<noUpgrade name="Tau/PathfinderExtendedDroneSupport"/>
+						</player>
+					</conditions>
 					<effects>
 						<cooldown mul="-0.5"/>
+					</effects>
+				</modifier>
+				<!-- Halve the remaining cooldown after Scout Support. -->
+				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<conditions>
+						<player>
+							<upgrade name="Tau/PathfinderExtendedDroneSupport"/>
+						</player>
+					</conditions>
+					<effects>
+						<cooldown mul="-0.25"/>
 					</effects>
 				</modifier>
 			</modifiers>
@@ -329,8 +361,24 @@
 				</modifier>
 
 				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<conditions>
+						<player>
+							<noUpgrade name="Tau/PathfinderExtendedDroneSupport"/>
+						</player>
+					</conditions>
 					<effects>
 						<cooldown mul="-0.5"/>
+					</effects>
+				</modifier>
+				<!-- Halve the remaining cooldown after Scout Support. -->
+				<modifier requiredUpgrade="Tau/MassiveDroneSupport">
+					<conditions>
+						<player>
+							<upgrade name="Tau/PathfinderExtendedDroneSupport"/>
+						</player>
+					</conditions>
+					<effects>
+						<cooldown mul="-0.25"/>
 					</effects>
 				</modifier>
 			</modifiers>

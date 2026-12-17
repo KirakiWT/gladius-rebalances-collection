@@ -40,16 +40,16 @@
 	<entry name="TalosDescription" value="Very powerful medical kit that requires a cooldown."/>
 	<entry name="TalosFlavor" value="This medical pack belonged to the former apothecary Talos Valcoran of the Night Lords Legion before his prophetic gifts disrupted his duties. Although he had a narthecium to heal his peers or to harvest the progenoid glands, he still had a medical pack that was as practical as it was effective. Unlike many astartes, once again renegades, Talos respected the qualities of his serfs and cared for them. His main serf, Septimus, would have died had it not been for his master's surgery. Although practical and very effective, it takes some time to be able to use it again."/>
 	<entry name="SacrificeATK" value="Slaanesh ritual tattoo"/>
-	<entry name="SacrificeATKDescription" value="Allows the sacrifice of a member of an allied unit to increase attacks."/>
+	<entry name="SacrificeATKDescription" value="Sacrifices one member of the selected allied squad. Only that squad gains +30% attacks for 1 turn. Cannot target heroes, vehicles or fortifications."/>
 	<entry name="SacrificeATKFlavor" value="If there's one thing the lord of excess loves, it's pain. Obviously, if it is possible to make someone around you suffer, that is even better. Hit him, bruise him and when his laughter stops you will receive the blessing of zeal and creativity to further slay your enemies."/>
 	<entry name="SacrificeDMG" value="Khorne ritual tattoo"/>
-	<entry name="SacrificeDMGDescription" value="Allows the sacrifice of a member of an allied unit to increase damage."/>
+	<entry name="SacrificeDMGDescription" value="Sacrifices one member of the selected allied squad. Only that squad gains +30% damage for 1 turn. Cannot target heroes, vehicles or fortifications."/>
 	<entry name="SacrificeDMGFlavor" value="Worshiping Khorne takes courage and perseverance. However, patience is not necessarily the most common quality of the dark god. That's why it's best to shed blood as soon as possible, even in its ranks. Blood for the Blood God ! Skulls for the Skull Throne !"/>
 	<entry name="SacrificePRES" value="Tzeentch ritual tattoo"/>
-	<entry name="SacrificePRESDescription" value="Allows the sacrifice of a member of an allied unit to increase accuracy."/>
+	<entry name="SacrificePRESDescription" value="Sacrifices one member of the selected allied squad. Only that squad gains +3 accuracy for 1 turn. Cannot target heroes, vehicles or fortifications."/>
 	<entry name="SacrificePRESFlavor" value="In exchange for a sacrifice of your troops, the dark god can be magnanimous. Your weapons will adapt to your morphology by marrying your limbs. Your eyes will see what really should be. And your projectiles will spit more projectiles themselves. Honor the god of change and receive his relentless and deadly efficiency."/>
 	<entry name="SacrificePV" value="Nurgle's ritual tattoo"/>
-	<entry name="SacrificePVDescription" value="Allows the sacrifice of a member of an allied unit to increase resistance."/>
+	<entry name="SacrificePVDescription" value="Sacrifices one member of the selected allied squad. Only that squad gains +30% Feel No Pain damage reduction for 1 turn. Cannot target heroes, vehicles or fortifications."/>
 	<entry name="SacrificePVFlavor" value="A little blood and complete faith in Grandfather can see your troops through the worst of assaults. Taste the festering flesh, share it and receive the blessings of Nurgle. Before long, your bodies will change and adapt. You will no longer feel pain or fear. Instead, you will be a bulwark of bloated flesh that will poison your enemies. Glory to the pestilence!"/>
 	<entry name="Infiltration" value="Camouflage cloth"/>
 	<entry name="InfiltrationDescription" value="Canvas that thwarts enemy surveillance"/>
@@ -160,7 +160,7 @@
 	<entry name="AegisHarnessDescription" value="Blocks the damage and effects of the next enemy psychic power directed at the unit. Reduces witchfire damage taken by 33%."/>
 	<entry name="AegisHarnessFlavor" value="Imbued with psycho-conductive filaments and hexagrammic wards, Aegis armour represents perhaps the Imperium's most effective defence against psychic attack. Most commonly employed by the Inquisition's Ordo Malleus in their crusade to purge the taint of Chaos from the galaxy."/>
 	<entry name="TauSupportImplant" value="<style color='0.4 0.75 0.4 1'/>Prototype Implant"/>
-	<entry name="TauSupportImplantDescription" value="Item that allows you to increase the number of support systems that a Tau unit can receive."/>
+	<entry name="TauSupportImplantDescription" value="Grants a T’au hero one additional support system slot."/>
 	<entry name="TauSupportImplantFlavor" value="Usually the number of support systems an exo-suit can receive is limited. However, even if this is mainly reserved for the elite, there is a way to deploy more. Through an implant, exo-armor operators can control an additional system without losing control of their equipment on the battlefield. This implant, more powerful and more experimental than the composite one, seems to have a bright future for the Fire Caste."/>
 	<entry name="BiomassReservoir" value="<style color='0.4 0.75 0.4 1'/>Biomass Reservoir"/>
 	<entry name="BiomassReservoirDescription" value="Tyranid bio-artifact that increases the hero's biomass reserve, allowing one additional bio-adaptation slot to be sustained."/>
@@ -217,7 +217,7 @@
 	<entry name="JumellesDescription" value="Binoculars that increase the bearer's sight range by 1 and grant the Scout ability."/>
 	<entry name="JumellesFlavor" value="This pair of binoculars belonged to Toren Divas, a major in the field artillery of the 12th Valhallan regiment. It's a tool as old as it is practical even if it lacks the refinement and technology of more modern devices. The lenses always make it possible to observe an area, even at very long distances. Ideal for reconnaissance and artillery strikes. This tool was found in a shop on Gravalax after its former owner had bad luck at the games."/>
 	<entry name="Ignatus" value="Ignatus armor"/>
-	<entry name="IgnatusDescription" value="Runic power armor that grants +3 armor and +10 maximum hitpoints."/>
+	<entry name="IgnatusDescription" value="Increases maximum hitpoints by 10."/>
 	<entry name="IgnatusFlavor" value="The Ignatus Armor is produced by the most skilled craftsmen of the Mechanicus to specifically equip agents of the Inquisition. Many of the most combative Inquisitors enjoy wearing this armor, sheltering their bodies under the protection of ceramite and their minds under that of faith. Like all Power Armors, the Ignatus model is composed of an ingenious assembly of thick ceramite protective plates and a complex flexible system using electrical energy to amplify the movements and the strength of the wearer. This technology is so miraculous that the wearer of the armor can fight and move as if they were wearing none, with the armor's force-amplification systems fully compensating for its weight and bulk. — Omnis Bibliotheca"/>
 	<entry name="Echec" value="Regicide game"/>
 	<entry name="EchecDescription" value="Entertainment combining strategy and deceit increasing resources taken from outposts."/>
@@ -229,7 +229,7 @@
 	<entry name="OnagreDescription" value="After the bearer attacks in melee, the target suffers -3 armor for 1 turn."/>
 	<entry name="OnagreFlavor" value="The Onager Gauntlets were developed during the Damocles Crusade to counter the armored spearheads of the Imperium. Thus equipped, a warrior can punch through the thick armor of a tank. Despite the effectiveness of this technology, the death rate among its users was extremely high, and of the original twelve prototypes, only one remains. — Omnis Bibliotheca"/>
 	<entry name="FoodFungus" value="Synthetic Mushrooms"/>
-	<entry name="FoodFungusDescription" value="Creates Synthetic Mushroom features in a circle of radius 1 around a tile within range 2. 1 charge."/>
+	<entry name="FoodFungusDescription" value="Grows Orkoid Fungus on the selected tile and eligible adjacent land tiles. Range 2. Single use."/>
 	<entry name="FoodFungusFlavor" value="When famine struck one of the hive cities of Armageddon during the Ork invasions, the Mechanicus took a most questionable initiative. Indeed, aware that starvation and the demoralization of the Astra Militarum troops would allow the Orks to reach their Manufactorias and the Forges, the Tech-priests decided to harvest Orkoid mushrooms to transform them into edible food for humans. The first tests were disastrous but the latest strains obtained very promising results. The mortality rate remained high but only in the long term and during this time the sated troops could resume the defense of the Imperium's installations."/>
 	<entry name="Transpositium" value="<style color='1 0.8 0.3 1'/>Transpositanium Tank"/>
 	<entry name="TranspositiumDescription" value="Tank containing a rare substance that can teleport an entire army. Cooldown: 8 turns."/>
@@ -238,7 +238,7 @@
 	<entry name="TutélaireDescription" value="Summons a Pink Horror on an adjacent free land tile for 3 turns (cooldown 6 turns). The bearer becomes a Psyker and, on death, summons a neutral Pink Horror."/>
 	<entry name="TutélaireFlavor" value="Congratulations, turns out you're a psyker. But unless you are already trained in the use of the powers of the warp this may bring you more trouble than anything else. However you are lucky because a demon wants to bind you. Tutelaries, discovered by the Thousand Sons who used them and still use them as familiars, are demons who yearn to serve a psyker. When the need arises, his master can invoke him to overcome the most difficult trials. Be careful, however, not to abuse such a power or the demon might get bored.[Useless for Necrons]"/>
 	<entry name="Etoile" value="<style color='1 0.8 0.3 1'/>Star of Terra"/>
-	<entry name="EtoileDescription" value="Grants an allied non-hero unit within range 1 the Hero trait and the ability to buy and sell items. Single use."/>
+	<entry name="EtoileDescription" value="Grants an allied non-hero within 1 tile the Hero trait and 6 item slots. Trade at a Jokaero Trader Encampment. Single use."/>
 	<entry name="EtoileFlavor" value="The Star of Terra is the highest possible award that an Imperial soldier can obtain in his or her own lifetime. It is awarded by the High Lords of Terra to a select few individuals for conspicuous gallantry and intrepidity at the risk of his or her life above and beyond the call of duty. Notable recipients of the Star of Terra are Sergeant Lukas Bastonne of Cadia and Sly Marbo of the Catachan Jungle Fighters, who is a multiple recipient. — Imperial Guard Codex"/>
 	<entry name="Honourifica" value="Honourifica Imperialis"/>
 	<entry name="HonourificaDescription" value="Grants +1 item slot to an allied non-hero unit. Single use."/>
