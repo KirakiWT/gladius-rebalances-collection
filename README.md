@@ -6,10 +6,10 @@ This repository contains the integrated faction reworks (AIO), the Chaos Daemons
 
 | Directory or file | Role |
 |---|---|
-| [Faction Reworks All-In-One Fixed + Eradication Integrated](./Faction%20Reworks%20All-In-One%20Fixed%20%2B%20Eradication%20Integrated/) | **Main baseline package.** The integrated mod. Its Data tree contains the current game definitions and supporting package data. Use its XML as the baseline when comparing faction mechanics and balance. |
+| [Faction Reworks All-In-One Continued - Decimation Update](./Faction%20Reworks%20All-In-One%20Continued%20-%20Decimation%20Update/) | **Main baseline package.** The integrated mod. Its Data tree contains the current game definitions and supporting package data. Use its XML as the baseline when comparing faction mechanics and balance. |
 | [Chaos Demons Faction Rework [FRAIO Integration]](./Chaos%20Demons%20Faction%20Rework%20%5BFRAIO%20Integration%5D/) | **Active Chaos Daemons add-on.** Requires AIO and adds a separate playable faction. |
-| [Chaos Demons Faction [FRAIO Integration]](./Chaos%20Demons%20Faction%20%5BFRAIO%20Integration%5D/) | Legacy Chaos Daemons package. |
-| [Faction Reworks - Suppressive Neutrals Addon](./Faction%20Reworks%20-%20Suppressive%20Neutrals%20Addon/) and [NeutralsPackReference](./NeutralsPackReference/) | Neutral unit add-on and reference files. |
+| [Faction Reworks - Suppressive Neutrals Addon](./Faction%20Reworks%20-%20Suppressive%20Neutrals%20Addon/) | Neutral unit add-on. |
+| [Faction Reworks More Items and Artifacts Integration](./Faction%20Reworks%20More%20Items%20and%20Artifacts%20Integration/) | Item add-on for AIO. |
 | [ORIGINAL VANILLA FILES](./ORIGINAL%20VANILLA%20FILES/) | **Reference only.** Original game Core and World data for comparisons. These files are not a mod package and should not replace modded files. |
 | Fallen Battle Sisters for Chaos | Outside the scope of the faction rebalance collection; ignored by this project documentation. |
 | [Documentation](./Documentation/) | Project map, modding workflow, XML reference. |
@@ -38,7 +38,7 @@ The Rework package's `SteamID.txt` records Workshop item **3846439337**. [Steam 
 
 - [Documentation](./Documentation/README.md) is the entry point for the project map, workflow, and XML reference.
 - [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) records the earlier Chaos Daemons package as of 21 November 2026.
-- [AIO Necron XML reference](./Faction%20Reworks%20All-In-One%20Fixed%20%2B%20Eradication%20Integrated/design_document.txt) records a small selection of Necron implementation details checked against the AIO XML.
+- [AIO Necron XML reference](./Faction%20Reworks%20All-In-One%20Continued%20-%20Decimation%20Update/design_document.txt) records a small selection of Necron implementation details checked against the AIO XML.
 
 When documenting a mechanic, inspect its current XML in the relevant package. Do not use old investigation notes, chat logs, proposed changes, or historical design text as proof of current implementation. XML declarations record configuration. Test in-game when the effect depends on undocumented engine semantics.
 

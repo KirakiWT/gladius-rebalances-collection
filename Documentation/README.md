@@ -7,18 +7,19 @@
 | Layer | Package root |
 |---|---|
 | V, read-only vanilla | `ORIGINAL VANILLA FILES` |
-| A, all vanilla faction edits (including Chaos Space Marines) | `Faction Reworks All-In-One Fixed + Eradication Integrated` |
+| A, all vanilla faction edits (including Chaos Space Marines) | `Faction Reworks All-In-One Continued - Decimation Update` |
 | D, Chaos Daemons only, depends on A | `Chaos Demons Faction Rework [FRAIO Integration]` |
+| I, item add-on | `Faction Reworks More Items and Artifacts Integration` |
 | S, only when requested | `Faction Reworks - Suppressive Neutrals Addon` |
 
 V stores folders directly. Mods use `Data/`. D is a separate faction. `NeutralsPackReference` is read-only reference. Leave legacy daemon packages, imports and other mods outside scope unless named. Inspect art paths and references as needed. Change models, animations, meshes, video or other assets only when requested.
 
 ## Edit, verify, deliver
 
-1. Check current base and preserve existing changes. Find the internal ID in active layers, including full XML, extensions and patches. Trace faction/research → production or construction → object → action/weapon/trait → texts and assets. Search all consumers before deleting or changing shared data.
-2. Use official documentation or shipped XML for the same type and context. A vanilla example is optional when the official docs cover the construct. Consult the full official reference when the compact catalog omits details. Keep edits minimal. Ask about ambiguous outcomes with material gameplay differences and continue independent work.
-3. Recalculate requested effective stats from base, modifiers and relevant settings. Check the exact requested target. Keep EN/RU keys in sync. In descriptions retain purpose and exceptions missing from generated tooltips.
-4. Parse changed XML, check references, patch matches, localization keys, coverage and diff. Then test load and the mechanic in a fresh game where possible. Label results as static or in-game. Diagnose the first relevant loader error.
+1. Check the revision and local changes. Match the latest intended outcome to the active ID, load order, extensions and patches. If a mistaken premise changes the choice, clarify it before editing.
+2. Trace prerequisites → availability → action → recipient → effect. Verify support in the official reference or shipped XML for that context. Check shared consumers before widening scope. Flag unsupported behavior before substituting a different mechanic.
+3. For similar edits, verify one representative case before applying the pattern. Recalculate effective values with stacking and unlocks. Check who is affected, who is excluded, duration and expiry. Keep EN/RU descriptions aligned with actual behavior.
+4. Parse changed XML and check references, patch match counts, localization, coverage and diff. Test loading and both affected and unaffected cases in a fresh game where possible. Diagnose the first relevant loader error. Record untested behavior and a short reproduction step.
 5. Follow the user's delivery instructions. Push to `main` when authorized. Otherwise provide a ZIP of changed/added files with repository paths and list deletions. Report commit or archive, deviations, and checks actually run.
 
 ## Load on demand
