@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<patches>
+	<append xpath="/unit/actions/miraculousIntervention/modifiers">
+		<modifier visible="0">
+			<conditions>
+				<unit match="Any">
+					<trait name="Items/SphereOfImmortalityBearer"/>
+					<trait name="Items/SphereOfImmortalityCooldown"/>
+				</unit>
+			</conditions>
+			<effects>
+				<cooldown min="1" max="1"/>
+			</effects>
+		</modifier>
+	</append>
+	<insertBefore xpath="/unit/actions/miraculousIntervention/beginTargets/selfTarget/areas/area[@affects='Unit']/modifiers/modifier[conditions]">
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<destroyed/>
+					<noTrait name="Broken"/>
+					<trait name="Items/SphereOfImmortalityBearer"/>
+				</unit>
+				<unit match="Any">
+					<noTrait name="Shaken"/>
+					<trait name="SistersOfBattle/LaudHailer"/>
+				</unit>
+			</conditions>
+			<effects>
+				<addTrait name="Items/SphereOfImmortalityCooldown" duration="1"/>
+				<processUse action="Items/SphereOfImmortality"/>
+			</effects>
+		</modifier>
+	</insertBefore>
+</patches>

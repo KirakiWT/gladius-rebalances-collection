@@ -59,7 +59,7 @@
 				<action animation="Units/Tau/KrootShaperMove" sound="Units/AstraMilitarum/InfantryMove" soundCount="4"/>
 			</model>
 		</move>
-		<genericUnitAbility name="Tau/KrootRally" rank="-1" rankMax="2" cooldown="3" requiredActionPoints="0" consumedActionPoints="0" consumedMovement="0">
+		<calmOfTides name="Tau/KrootRally" rank="-1" rankMax="2" cooldown="3" requiredActionPoints="0" consumedActionPoints="0" consumedMovement="0">
 			<model>
 				<action sound="Actions/CalmOfTides"/>
 			</model>
@@ -94,7 +94,7 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
-		</genericUnitAbility>
+		</calmOfTides>
 		<genericUnitAbility name="Tau/KrootMarch" rank="-1" rankMax="2" cooldownMin="3" cooldownMax="1" requiredActionPoints="1" consumedActionPoints="1" consumedMovement="0">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
@@ -150,7 +150,7 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility name="Tau/KrootCallRiders" rank="-1" rankMax="0" elite="1" cooldown="3" requiredActionPoints="1" consumedActionPoints="1" consumedMovement="0">
+		<genericUnitAbility name="Tau/KrootCallRiders" rank="-1" rankMax="0" elite="1" cooldown="5" requiredActionPoints="1" consumedActionPoints="1" consumedMovement="0">
 			<model>
 				<action sound="Actions/StormOfFire"/>
 			</model>
@@ -168,7 +168,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addUnit name="Tau/KrootoxRider" consumedAction="0" consumedMovement="0" duration="3"/>
+										<addUnit name="Tau/KrootoxRampager" consumedAction="0" consumedMovement="0" duration="3"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -190,5 +190,6 @@
 		<trait name="MoveThroughCover"/>
 		<trait name="Tau/ForestStalker"/>
 		<trait name="Tau/RuinStalker"/>
+		<trait name="Tau/MeleeMaster"/>
 	</traits>
 </unit>

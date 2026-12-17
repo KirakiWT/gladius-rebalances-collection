@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item icon="Items/Orbe">
 	<actions>
+		<genericUnitAbility passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier visible="0">
+									<effects>
+										<addTrait name="Items/SphereOfImmortalityBearer"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 		<miraculousIntervention beginOnDisappear="1"
 				charges="1"
 				name="Items/SphereOfImmortality"
@@ -8,6 +25,11 @@
 			<model>
 				<action sound="Actions/MiraculousIntervention"/>
 			</model>
+			<conditions>
+				<unit>
+					<noType name="SistersOfBattle/SaintCelestine"/>
+				</unit>
+			</conditions>
 			<beginTargets>
 				<selfTarget>
 					<areas>
@@ -23,9 +45,8 @@
 											<noTrait name="Shaken"/>
 											<trait name="SistersOfBattle/LaudHailer"/>
 										</unit>
-										<unit match="Any">
+										<unit>
 											<noType name="SistersOfBattle/SaintCelestine"/>
-											<cooldownAction name="SistersOfBattle/MiraculousIntervention"/>
 										</unit>
 									</conditions>
 									<effects>

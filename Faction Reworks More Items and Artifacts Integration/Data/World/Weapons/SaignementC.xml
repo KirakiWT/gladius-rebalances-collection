@@ -3,14 +3,15 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<attacks add="4"/>
+				<attacks set="1"/>
 				<meleeAccuracy max="12" min="12"/>
-				<meleeArmorPenetration add="3"/>
-				<meleeDamage add="4"/>
+				<meleeArmorPenetration set="4"/>
+				<meleeDamage set="3"/>
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
 	</modifiers>
+	<target rangeMax="1"/>
 	<traits>
 		<trait name="Shred"/>
 		<trait name="FuriousCharge"/>

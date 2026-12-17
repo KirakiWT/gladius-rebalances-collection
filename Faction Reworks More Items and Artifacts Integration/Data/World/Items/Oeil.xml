@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item icon="Items/Oeil">
 	<actions>
-		<genericUnitAbility cooldown="3"
+		<crucibleOfMalediction cooldown="3"
 				requiredActionPoints="1"
 				consumedActionPoints="1"
 				icon="Items/Oeil">
@@ -28,7 +28,7 @@
 					</areas>
 				</target>
 			</beginTargets>
-		</genericUnitAbility>
+		</crucibleOfMalediction>
 	</actions>
 	<modifiers>
 		<modifier>
