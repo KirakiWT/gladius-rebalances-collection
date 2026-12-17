@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement9" icon="Units/Tau/Crayfish+">
+	<model>
+		<unit mesh="Units/Tau/Crayfish+"
+				material="Units/Tau/Crayfish+"
+				idleAnimation="Units/AdeptusMechanicus/OnagerDunecrawlerIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				scale="1.8 1.8 1.8"
+				syncMovementSounds="1"
+				explosionsBone="Head"
+				walker="1"/>
+	</model>
+	<weapons>
+		<weapon name="RailDestroyer+">
+			<model>
+				<projectileWeapon muzzleBone="IcarusMuzzle" muzzleCount="2" cycleMuzzles="0" fireInterval="0.5"/>
+			</model>
+		</weapon>
+		<weapon name="MissilePod" slotName="MissilePod" enabled="0">
+			<model>
+				<missileWeapon muzzleBone="MissileMuzzle"
+						muzzleCount="2"
+						fireInterval="0.3"
+						missileScale="0.25"/>
+			</model>
+		</weapon>
+		<weapon name="Stomp" slotName="Stomp" enabled="0"/>				
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="10"/> <!-- %armor base armor=12/12/11 -->
+				<hitpointsMax base="56.0"/> <!-- %hitpointsMax base armor=12/12/11 wounds=2 -->
+				<energyCost base="80.0"/> <!-- %energyCost base tier=10 factor=0.5 -->
+				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->
+				<meleeAttacks base="2"/>
+				<strengthDamage base="2.5"/> <!-- %strengthDamage base strength=6 -->
+				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
+				<movementMax base="3"/>
+				<oreCost base="80.0"/> <!-- %oreCost base tier=10 factor=0.5 -->
+				<oreUpkeep base="8.0"/> <!-- %oreUpkeep base tier=10 factor=1 -->
+				<productionCost base="60.0"/> <!-- %productionCost base tier=10 factor=1 -->
+				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseVehiclesScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action	animation="Units/AdeptusMechanicus/OnagerDunecrawlerAttack"
+						beginFire="0.25" endFire="2.9"/>
+			</model>				
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/AdeptusMechanicus/OnagerDunecrawlerDie0"
+						sound="Units/LargeArmoredDie"
+						soundCount="4"
+						soundDelay="0.4"
+						voiceSound="Units/Tau/MonstrousWalkerDie"
+						voiceSoundCount="1"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="0.75"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/AdeptusMechanicus/OnagerDunecrawlerMove"
+						sound="Units/Tau/MonstrousWalkerMove"
+						soundCount="1"/>
+			</model>				
+		</move>
+		<hammerOfWrath consumedActionPoints="0" 
+				consumedMovement="0"
+				cooldown="3"
+				requiredUpgrade="Tau/HammerOfWrath">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="HammerOfWrath" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</hammerOfWrath>
+		<useWeapon cooldown="1" 
+				consumedActionPoints="0"
+				requiredActionPoints="0"
+				weaponSlotName="MissilePod">
+			<model>
+				<action animation="Units/AdeptusMechanicus/OnagerDunecrawlerAttack"
+						beginFire="0.25" endFire="2.9"/>
+			</model>		
+		</useWeapon>
+		<stomp consumedActionPoints="0"
+				cooldown="1"
+				requiredActionPoints="0"
+				weaponSlotName="Stomp"/>
+	</actions>
+	<traits>
+		<trait name="Tau/VehicleUpgrade" requiredUpgrade="Tau/VehicleUpgrade"/>
+		<trait name="Tau/AllOffensivUpgrade2" requiredUpgrade="Tau/AdvancedOffensivUpgrade"/>
+		<trait name="Tau/AllDefensivUpgrade2" requiredUpgrade="Tau/AdvancedDefensivUpgrade"/>
+		<trait name="Tau/SupportSystems" rank="1"/>
+		<trait name="Tau/FireTeam"/>
+		<trait name="MoveThroughCover"/>
+		<trait name="Vehicle"/>
+		<trait name="Tank"/>
+		<trait name="Walker"/>
+		<trait name="Smash"/>
+		<trait name="Tau/BlacksunFilter" requiredUpgrade="Tau/BlacksunFilter"/>
+		<trait name="Eldar/ExpertHunter"/>
+	</traits>
+</unit>

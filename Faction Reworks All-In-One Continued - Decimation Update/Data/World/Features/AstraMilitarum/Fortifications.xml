@@ -6,6 +6,13 @@
 		<simpleModel mesh="Units/Trench"
 				material="Units/AstraMilitarum/TrenchTxt"/>
 	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<buildingSlots max="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
 	<traits>
 		<trait name="AstraMilitarum/Fortifications"/>
 	</traits>

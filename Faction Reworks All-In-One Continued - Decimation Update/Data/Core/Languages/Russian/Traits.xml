@@ -660,7 +660,7 @@
 	<entry name="AstraMilitarum/AstraBasic" value="Эдикт базового производства"/>
 	<entry name="AstraMilitarum/AstraBasicDescription" value="Повышает производство энергии, руды, влияния, пищи и исследований на 10%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
 	<entry name="AstraMilitarum/AstraDefence" value="Эдикт мобилизации гарнизона"/>
-	<entry name="AstraMilitarum/AstraDefenceDescription" value="Даёт +2 к броне и +1 к дальности стрельбы союзных подразделений на городских клетках и повышает производство влияния и лояльности на 33%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
+	<entry name="AstraMilitarum/AstraDefenceDescription" value="Даёт +2 к броне и +1 к дальности дистанционного оружия союзных подразделений на городских клетках и повышает производство влияния и лояльности на 33%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
 	<entry name="AstraMilitarum/AstraProd" value="Эдикт производства сухопутных войск"/>
 	<entry name="AstraMilitarum/AstraProdDescription" value="Повышает производство в Имперских казармах, Казармах ветеранов и Мануфакторуме на 33%. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
 	<entry name="AstraMilitarum/AstraProd2" value="Эдикт производства тяжёлой техники"/>
@@ -994,6 +994,12 @@
 	<entry name="AstraMilitarum/FortificationsDescription" value="Даёт защиту от атак. Если другое укрытие сильнее, применяется его защита."/>
 	<entry name="AstraMilitarum/FortificationsFlavor" value="Окопавшиеся позиции, усиленные мешками с песком и сталью, превращают открытый участок земли в поле смерти."/>
 	<entry name="AstraMilitarum/FieldHeadquarters" value="Полевой штаб"/>
-	<entry name="AstraMilitarum/FieldHeadquartersDescription" value="Даёт союзным подразделениям на клетке +1 к дальности стрельбы и +100% к скорости восстановления."/>
+	<entry name="AstraMilitarum/FieldHeadquartersDescription" value="Даёт союзным подразделениям на клетке +1 к броне, +1 к дальности дистанционного оружия и +100% к скорости восстановления."/>
 	<entry name="AstraMilitarum/FieldHeadquartersFlavor" value="Присутствие комиссара укрепляет линию, а хорошо размещённый штаб гарантирует, что каждый приказ дойдёт до фронта."/>
+	<entry name="AstraMilitarum/BarbedWire+" value="&lt;string name='Features/BarbedWire+'/&gt;"/>
+	<entry name="AstraMilitarum/BarbedWire+Description" value="&lt;string name='Features/BarbedWire+Description'/&gt;"/>
+	<entry name="AstraMilitarum/BarbedWire+Flavor" value="&lt;string name='Features/BarbedWire+Flavor'/&gt;"/>
+	<entry name="AstraMilitarum/AntiTank+" value="&lt;string name='Features/AntiTank+'/&gt;"/>
+	<entry name="AstraMilitarum/AntiTank+Description" value="&lt;string name='Features/AntiTank+Description'/&gt;"/>
+	<entry name="AstraMilitarum/AntiTank+Flavor" value="&lt;string name='Features/AntiTank+Flavor'/&gt;"/>
 </language>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feature icon="Actions/AstraMilitarum/BarbedWire"
+		explorable="1"
+		exploreSound="Explosions/DefaultMedium0"
+		removeOnExplore="1"
+		category="Resource">
+	<exploreConditions>
+		<unit>
+			<trait name="Vehicle"/>
+			<noTrait name="Flyer"/>
+			<noTrait name="JetPack"/>
+			<noTrait name="Jetbike"/>
+			<noTrait name="Skimmer"/>
+		</unit>
+	</exploreConditions>
+	<model>
+		<simpleModel mesh="Units/AstraMilitarum/KriegBarded+"
+				material="Features/KriegDef+"
+				groundMaterial="Units/AstraMilitarum/ImperialStrongpointGround"
+				scale="1 1 1"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="Flyer"/>
+					<noTrait name="Necrons/ImmuneToNaturalLaw"/>
+					<noTrait name="JetPack"/>
+					<noTrait name="Jetbike"/>
+					<noTrait name="Skimmer"/>
+					<noTrait name="Vehicle"/>
+					<noTrait name="MonstrousCreature"/>
+					<noTrait name="Fortification"/>
+				</unit>
+			</conditions>
+			<effects>
+				<movementCost min="100"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="AstraMilitarum/BarbedWire+"/>
+	</traits>
+</feature>

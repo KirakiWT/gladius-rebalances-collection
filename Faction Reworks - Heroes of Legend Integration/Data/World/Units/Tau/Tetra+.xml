@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement5" icon="Units/Tau/Tetra+">
+	<model>		
+		<unit mesh="Units/Tau/Tetra+"
+				material="Units/Tau/Tetra+"
+				idleAnimation="Units/Tau/PiranhaIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				position="0 0 24"
+				scale="0.5 0.5 0.5"
+				explosionsBone="Hull"
+				uvAnimated="0"/>
+	</model>
+	<weapons>
+		<weapon name="PulseRifle" count="2">
+			<model>
+				<missileWeapon muzzleBone=".Missile" muzzleCount="2"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="6"/> <!-- %armor base armor=11/10/10 -->
+				<energyCost base="15.0"/> <!-- %energyCost base tier=5 factor=0.5 -->
+				<oreUpkeep base="1.5"/> <!-- %oreUpkeep base tier=5 factor=1 -->
+				<oreCost base="15.0"/> <!-- %oreCost base tier=5 factor=0.5 -->
+				<hitpointsMax base="16.0"/> <!-- %hitpointsMax base armor=11/10/10 wounds=2 -->
+				<moraleMax base="10"/>
+				<rangedAttacks mul="1"/>
+				<movementMax base="6"/>
+				<productionCost base="30.0"/> <!-- %productionCost base tier=5 factor=1 -->
+				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseVehiclesScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/Tau/PiranhaAttack"
+						beginFire="0.667"
+						endFire="2"/>
+			</model>				
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Tau/PiranhaDie0"
+						sound="Units/Tau/VehicleDie"
+						soundCount="1"
+						soundDelay="0.1"/>
+			</model>		
+		</die>
+		<move>
+			<model>
+				<action animation="Units/Tau/PiranhaMove"
+						sound="Units/Tau/SkimmerMove"
+						soundCount="1"/>
+			</model>
+		</move>
+		<scout consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="3"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Scan"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="3">
+							<modifiers>
+								<modifier>
+									<effects>
+										<reveal/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</scout>
+		<markerlight cooldown="1"
+				name="Tau/Markerlight">
+			<model>
+				<action animation=""
+						sound="Actions/Markerlight"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2" lineOfSight="1">
+					<conditions>
+						<unit>
+							<enemy/>
+							<noTrait name="Tau/TargetAcquired"/>
+							<noTrait name="Fortification"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="2" name="Tau/TargetAcquired"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</markerlight>
+		<jink consumedActionPoints="0" consumedMovement="0" requiredActionPoints="0" cooldown="3">
+			<model>
+				<action sound="Actions/ChargeUp"/>
+			</model>
+			<conditions>
+				<unit>
+					<notAttackedThisTurn/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Jink"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</jink>
+	</actions>
+	<traits>
+		<trait name="Tau/VehicleUpgrade" requiredUpgrade="Tau/VehicleUpgrade"/>
+		<trait name="Tau/AllOffensivUpgrade2" requiredUpgrade="Tau/AdvancedOffensivUpgrade"/>
+		<trait name="Tau/AllDefensivUpgrade2" requiredUpgrade="Tau/AdvancedDefensivUpgrade"/>
+		<trait name="Tau/SupportSystems" rank="0"/>
+		<trait name="Tau/BlacksunFilter" requiredUpgrade="Tau/BlacksunFilter"/>
+		<trait name="OpenTopped"/>
+		<trait name="Skimmer"/>
+		<trait name="Vehicle"/>
+		<trait name="Infiltrate"/>
+		<trait name="Tau/Kauyon+"/>
+	</traits>
+</unit>

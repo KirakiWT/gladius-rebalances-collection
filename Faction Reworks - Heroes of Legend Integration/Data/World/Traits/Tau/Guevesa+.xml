@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<opponent match="Any">
+						<faction name="SpaceMarines"/>
+						<faction name="SistersOfBattle"/>
+						<faction name="AstraMilitarum"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<accuracy add="2"/>
+				<damageTaken mul="0.33"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

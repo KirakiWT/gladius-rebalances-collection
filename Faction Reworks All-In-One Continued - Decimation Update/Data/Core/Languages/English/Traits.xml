@@ -1044,7 +1044,7 @@
 	<entry name="AstraMilitarum/AstraBasicDescription" value="Increases Energy, Ore, Influence, Food and Research output by 10%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraDefence" value="Garrison Mobilisation Edict"/>
-	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and +1 range, and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
+	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and +1 range to ranged weapons, and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraProd" value="Ground Forces Production Edict"/>
 	<entry name="AstraMilitarum/AstraProdDescription" value="Increases production in the Imperial Barracks, Veteran Barracks and Manufactorum by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
@@ -1549,6 +1549,12 @@
 	<entry name="AstraMilitarum/FortificationsDescription" value="Provides protection against attacks. Stronger cover takes precedence."/>
 	<entry name="AstraMilitarum/FortificationsFlavor" value="Entrenched positions, reinforced with sandbags and steel, turn a stretch of open ground into a killing field."/>
 	<entry name="AstraMilitarum/FieldHeadquarters" value="Field Headquarters"/>
-	<entry name="AstraMilitarum/FieldHeadquartersDescription" value="Grants allied units on the tile +1 range and +100% healing rate."/>
+	<entry name="AstraMilitarum/FieldHeadquartersDescription" value="Grants allied units on the tile +1 armour, +1 range to ranged weapons, and +100% healing rate."/>
 	<entry name="AstraMilitarum/FieldHeadquartersFlavor" value="A commissar's presence steadies the line—and a well-placed headquarters ensures every order reaches the front."/>
+	<entry name="AstraMilitarum/BarbedWire+" value="&lt;string name='Features/BarbedWire+'/&gt;"/>
+	<entry name="AstraMilitarum/BarbedWire+Description" value="&lt;string name='Features/BarbedWire+Description'/&gt;"/>
+	<entry name="AstraMilitarum/BarbedWire+Flavor" value="&lt;string name='Features/BarbedWire+Flavor'/&gt;"/>
+	<entry name="AstraMilitarum/AntiTank+" value="&lt;string name='Features/AntiTank+'/&gt;"/>
+	<entry name="AstraMilitarum/AntiTank+Description" value="&lt;string name='Features/AntiTank+Description'/&gt;"/>
+	<entry name="AstraMilitarum/AntiTank+Flavor" value="&lt;string name='Features/AntiTank+Flavor'/&gt;"/>
 </language>

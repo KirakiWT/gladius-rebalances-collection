@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Actions/AstraMilitarum/BarbedWire">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="Flyer"/>
+					<noTrait name="Necrons/ImmuneToNaturalLaw"/>
+					<noTrait name="JetPack"/>
+					<noTrait name="Jetbike"/>
+					<noTrait name="Skimmer"/>
+					<noTrait name="Vehicle"/>
+					<noTrait name="MonstrousCreature"/>
+					<noTrait name="Fortification"/>
+				</unit>
+			</conditions>
+			<effects>
+				<weaponDamage weapon="WireWeed"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="Flyer"/>
+					<noTrait name="Necrons/ImmuneToNaturalLaw"/>
+					<noTrait name="JetPack"/>
+					<noTrait name="Jetbike"/>
+					<noTrait name="Skimmer"/>
+					<noTrait name="Vehicle"/>
+					<noTrait name="MonstrousCreature"/>
+					<noTrait name="Fortification"/>
+				</unit>
+			</conditions>
+			<effects>
+				<armor add="-2"/>
+				<movementMax mul="-0.33"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

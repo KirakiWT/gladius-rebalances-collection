@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visible="0">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<encounterRange greater="1"/>
+				<encounter>
+					<opponent>
+						<trait name="Tau/StealthField+"/>
+						<movement greater="0"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<accuracy min="-999" max="-999"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

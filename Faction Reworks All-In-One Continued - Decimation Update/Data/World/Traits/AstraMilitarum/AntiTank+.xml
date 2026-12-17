@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" icon="Actions/AstraMilitarum/AntiTank+">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="Flyer"/>
+					<noTrait name="Necrons/ImmuneToNaturalLaw"/>
+					<noTrait name="JetPack"/>
+					<noTrait name="Jetbike"/>
+					<noTrait name="Skimmer"/>
+					<noTrait name="SuperHeavy"/>
+					<noTrait name="Walker"/>
+					<trait name="Vehicle"/>
+				</unit>
+			</conditions>
+			<effects>
+				<armor add="-2"/>
+				<movementMax mul="-0.33"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

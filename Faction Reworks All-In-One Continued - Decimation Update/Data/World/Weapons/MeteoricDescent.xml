@@ -10,7 +10,7 @@
 				<meleeAttacks base="2"/>
 				<meleeAccuracy min="12"/> <!-- Don't roll to hit. -->
 				<meleeArmorPenetration add="6"/> <!-- %meleeArmorPenetration add armorPiercing=2 -->
-				<strengthDamage base="5"/> <!-- %strengthDamage base strength=7 -->
+				<strengthDamage base="2.5"/> <!-- %strengthDamage base strength=7 -->
 			</effects>
 		</modifier>
 	</modifiers>

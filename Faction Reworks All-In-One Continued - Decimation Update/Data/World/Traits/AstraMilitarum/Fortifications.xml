@@ -23,7 +23,12 @@
 				</unit>
 			</conditions>
 			<effects>
-				<rangedDamageReduction min="0.33"/>
+				<rangedDamageReduction min="0.17"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<effects>
+				<movementCost min="2.0"/>
 			</effects>
 		</modifier>
 	</modifiers>

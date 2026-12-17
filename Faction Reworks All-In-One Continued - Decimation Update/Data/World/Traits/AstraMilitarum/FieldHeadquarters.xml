@@ -8,8 +8,21 @@
 				</unit>
 			</conditions>
 			<effects>
-				<rangeMax add="1"/>
+				<armor add="1"/>
 				<healingRate mul="1.0"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<allied/>
+				</unit>
+				<weapon>
+					<noTrait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<rangeMax add="1"/>
 			</effects>
 		</modifier>
 	</modifiers>

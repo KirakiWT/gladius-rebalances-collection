@@ -7,9 +7,18 @@
 		visible="1" 
 		icon="Features/Trench">
 	<model>
-	<simpleModel mesh="Units/Trench"
-				material="Units/AstraMilitarum/TrenchTxt"/>
+	<simpleModel mesh="Units/AstraMilitarum/KriegDefposition+"
+				material="Features/KriegDef+"
+				groundMaterial="Units/AstraMilitarum/ImperialStrongpointGround"
+				scale="1 1 1"/>
 	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<buildingSlots max="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
 	<traits>
 		<trait name="Trench"/>
 	</traits>

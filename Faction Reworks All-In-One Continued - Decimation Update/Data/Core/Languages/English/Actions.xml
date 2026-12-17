@@ -651,7 +651,7 @@
 	<entry name="AstraMilitarum/AstraBasicDescription" value="Increases Energy, Ore, Influence, Food and Research output by 10%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraDefence" value="Garrison Mobilisation Edict"/>
-	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and +1 range, and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
+	<entry name="AstraMilitarum/AstraDefenceDescription" value="Grants allied units on city tiles +2 armour and +1 range to ranged weapons, and increases Influence and Loyalty output by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
 
 	<entry name="AstraMilitarum/AstraProd" value="Ground Forces Production Edict"/>
 	<entry name="AstraMilitarum/AstraProdDescription" value="Increases production in the Imperial Barracks, Veteran Barracks and Manufactorum by 33%. &lt;br/&gt;&lt;br/&gt;Only one edict can be active at a time."/>
@@ -949,6 +949,8 @@
 	<entry name="BuildFortificationsDescription" value="Fortifies the Guardsman's tile with fortifications. Replaces an existing trench. Stronger cover takes precedence."/>
 	<entry name="BuildFortificationsFlavor" value="A well-prepared position is worth ten times its weight in guardsmen."/>
 	<entry name="BuildFieldHeadquarters" value="Build Field Headquarters"/>
-	<entry name="BuildFieldHeadquartersDescription" value="Builds a field headquarters on the Lord Commissar's tile. Allied units on the tile gain +1 range and +100% healing rate. Guardsmen can dig trenches and build fortifications on this tile."/>
+	<entry name="BuildFieldHeadquartersDescription" value="Builds a field headquarters on the Lord Commissar's tile. Allied units on the tile gain +1 armour, +1 range to ranged weapons, and +100% healing rate. Guardsmen can dig trenches and build fortifications on this tile."/>
 	<entry name="BuildFieldHeadquartersFlavor" value="A commissar's presence steadies the line—and a well-placed headquarters ensures every order reaches the front."/>
+	<entry name="ClearTileDescription" value="Restores the tile to its normal state and clears it of wire weed, orkoid fungus, holy sites, imperial ruins and forests, one at a time."/>
+	<entry name="Tyranids/ClearTileDescription" value="Clears the tile of wire weed, orkoid fungus, holy sites, imperial ruins, and forests, one at a time."/>
 </language>

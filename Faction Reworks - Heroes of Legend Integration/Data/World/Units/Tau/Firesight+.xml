@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit dlc="Supplement5" icon="Units/Tau/Firesight+">
+	<model>
+		<unit mesh="Units/Tau/Firesight+"
+				material="Units/Tau/Firesight+"
+				idleAnimation="Units/Drukhari/ArchonIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				portraitZoomModifier="1.1"
+				scale="0.55 0.55 0.55"
+				bloodBone="Chest"
+				walker="1"/>
+	</model>
+	<weapons>
+		<weapon name="PulsePistol+">
+			<model>
+				<beamWeapon muzzleBone="Muzzle" fireInterval="0.1"/>
+			</model>
+		</weapon>
+		<weapon name="PhotonGrenade" slotName="PhotonGrenade" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_R"
+						grenadeScale="0.8 0.8 0.8"/>
+			</model>		
+		</weapon>
+		<weapon name="EMPGrenade" slotName="EMPGrenade" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_R"
+						grenadeScale="0.8 0.8 0.8"/>
+			</model>		
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="6"/> <!-- %armor base armor=4+ -->
+				<foodUpkeep base="2"/> <!-- %foodUpkeep base tier=5 factor=1 -->
+				<foodCost base="20.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
+				<hitpointsMax base="6.0"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
+				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->
+				<meleeAttacks base="3"/>
+				<rangedAttacks base="2"/>
+				<!-- <meleeInitiative base="3"/> -->
+				<oreCost base="20.0"/> <!-- %oreCost base tier=5 factor=0.5 -->
+				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
+				<moraleMax base="8"/> <!-- %moraleMax base leadership=6 -->
+				<movementMax base="3"/>
+				<productionCost base="30.0"/> <!-- %productionCost base tier=5 factor=1 -->
+				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/Drukhari/ArchonAttack"
+						beginFire="1.0"
+						endFire="2.0"
+						chargeAnimation="Units/Drukhari/ArchonCharge"
+						chargeBeginFire="0.5"
+						chargeEndFire="1.1"
+						meleeAnimation="Units/Drukhari/ArchonMelee"
+						meleeBeginSwing="0.15"
+						meleeEndSwing="0.25"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Drukhari/ArchonDie0"
+						sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="1.8"
+						voiceSound="Units/Tau/InfantryDie"
+						voiceSoundCount="5"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="1.0"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Drukhari/ArchonMove"
+						sound="Units/AstraMilitarum/InfantryMove"
+						soundCount="4"/>
+			</model>
+		</move>
+		<throwGrenade weaponSlotName="PhotonGrenade" cooldown="10"
+				requiredUpgrade="Tau/PhotonandEMPGrenades">
+			<model>
+				<action animation="Units/Drukhari/ArchonGrenade"
+						beginFire="1.7"/>
+			</model>				
+		</throwGrenade>
+		<throwGrenade weaponSlotName="EMPGrenade" cooldown="10"
+				requiredUpgrade="Tau/PhotonandEMPGrenades">
+			<model>
+				<action animation="Units/Drukhari/ArchonGrenade"
+						beginFire="1.7"/>
+			</model>				
+		</throwGrenade>
+		<bondingKnifeRitual cooldown="10"
+		 		consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				name="Tau/BondingKnifeRitual" 
+				requiredUpgrade="Tau/BondingKnifeRitual">
+			<model>
+				<action bone="Chest"
+						sound="Actions/BondingKnifeRitual"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<morale add="100"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</bondingKnifeRitual>
+		<markerlight cooldown="1"
+				name="Tau/Markerlight"
+				consumedMovement="0">
+			<model>
+				<action animation="Units/Drukhari/ArchonAbility"
+						sound="Actions/Markerlight"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2" lineOfSight="1">
+					<conditions>
+						<unit>
+							<enemy/>
+							<noTrait name="Tau/TargetAcquired"/>
+							<noTrait name="Fortification"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Tau/TargetAcquired"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</markerlight>
+		<deployGunDrone cooldown="5"
+				name="Tau/DeployDrone"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				unitType="Tau/SniperDrone+">
+			<model>
+				<action animation="Units/Drukhari/ArchonAbility"
+						sound="Actions/DeployDrone"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="Tau/SniperDrone+" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="Summon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</deployGunDrone>
+		<command cooldown="1"
+				name="Tau/TargetingArray+"
+				icon="Traits/Tau/TargetingArray+"
+				consumedMovement="0">
+			<model>
+				<action animation="Units/Drukhari/ArchonAbility"
+						sound="Actions/SplinteredGenius"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="3">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+						<unit match="Any">
+							<type name="Tau/ShieldedMissileDrone"/>
+							<type name="Tau/ReconDrone"/>
+							<type name="Tau/GunDrone"/>
+							<type name="Tau/InterceptorDrone"/>
+							<type name="Tau/SniperDrone+"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Tau/TargetingArray+"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</command>
+		<command cooldown="1"
+				name="Tau/TargetLock+"
+				icon="Traits/Tau/TargetLock+"
+				consumedMovement="0">
+			<model>
+				<action animation="Units/Drukhari/ArchonAbility"
+						sound="Actions/SplinteredGenius"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="3">
+					<conditions>
+						<unit>
+							<allied/>
+						</unit>
+						<unit match="Any">
+							<type name="Tau/ShieldedMissileDrone"/>
+							<type name="Tau/ReconDrone"/>
+							<type name="Tau/GunDrone"/>
+							<type name="Tau/InterceptorDrone"/>
+							<type name="Tau/SniperDrone+"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Tau/TargetLock+"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</command>
+		<genericUnitAbility passive="1"
+				name="Tau/StealthField+"
+				icon="Traits/Tau/StealthField+"
+				consumedMovement="0">
+			<conditions>							
+				<unit>						
+					<movement greater="0"/>					
+				</unit>						
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Tau/StealthField+"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile" radius="10">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Tau/StealthField++"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<traits>
+		<trait name="Tau/InfantryUpgrade" requiredUpgrade="Tau/InfantryUpgrade"/>
+		<trait name="Tau/AllOffensivUpgrade2" requiredUpgrade="Tau/AdvancedOffensivUpgrade"/>
+		<trait name="Tau/AllDefensivUpgrade2" requiredUpgrade="Tau/AdvancedDefensivUpgrade"/>
+		<trait name="Tau/SupportSystems" rank="1"/>
+		<trait name="Tau/NanitesInRange"/>
+		<trait name="Tau/SupportingFire"/>
+		<trait name="Infiltrate"/>
+		<trait name="Tau/Kauyon+"/>
+	</traits>
+</unit>

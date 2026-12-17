@@ -9,6 +9,18 @@
 			</conditions>
 			<effects>
 				<armor add="2"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<allied/>
+				</unit>
+				<weapon>
+					<noTrait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
 				<rangeMax add="1"/>
 			</effects>
 		</modifier>
