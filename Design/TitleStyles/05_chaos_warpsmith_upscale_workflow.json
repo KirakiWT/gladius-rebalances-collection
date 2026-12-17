@@ -1,0 +1,174 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "05 Chaos Warpsmith — raw green-screen source 896x384"
+    },
+    "inputs": {
+      "image": "05_chaos_warpsmith_screen.png"
+    }
+  },
+  "2": {
+    "class_type": "UpscaleModelLoader",
+    "_meta": {
+      "title": "4x-UltraSharpV2 — clean detailed init"
+    },
+    "inputs": {
+      "model_name": "4x-UltraSharpV2.pth"
+    }
+  },
+  "3": {
+    "class_type": "ImageUpscaleWithModel",
+    "_meta": {
+      "title": "Dry upscale x4 → init 3584x1536"
+    },
+    "inputs": {
+      "upscale_model": [
+        "2",
+        0
+      ],
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "MOSS Image SFT int8 — img2img refiner"
+    },
+    "inputs": {
+      "unet_name": "moss_image_sft_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "5": {
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Qwen3.5 9B moss_image"
+    },
+    "inputs": {
+      "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+      "type": "moss_image"
+    }
+  },
+  "6": {
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Flux2 VAE"
+    },
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "7": {
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Positive style prompt (img2img)"
+    },
+    "inputs": {
+      "clip": [
+        "5",
+        0
+      ],
+      "text": "Warhammer 40,000 Chaos title logo, two-line text lockup, jagged gothic serif lettering, obsidian black faces, tarnished silver bevels, glowing violet-purple warpfire cracks, eight-pointed star ornaments, jagged black iron subtitle bar with violet glow and hooked ends, crisp clean edges, fine metal texture, isolated on flat pure chroma-key green #00FF00, empty uniform green background, no scenery."
+    }
+  },
+  "8": {
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Negative prompt"
+    },
+    "inputs": {
+      "clip": [
+        "5",
+        0
+      ],
+      "text": "scenery, wall, paper, frame, gradient, objects, extra text, extra letters, symbols, blurry, distorted letters, misspelled, noisy speckles, grain, artifacts, watermark"
+    }
+  },
+  "9": {
+    "class_type": "VAEEncodeTiled",
+    "_meta": {
+      "title": "Encode 4x init image (tiled)"
+    },
+    "inputs": {
+      "pixels": [
+        "3",
+        0
+      ],
+      "vae": [
+        "6",
+        0
+      ],
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 16,
+      "temporal_overlap": 4
+    }
+  },
+  "10": {
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "MOSS img2img — denoise 0.25, 20 steps"
+    },
+    "inputs": {
+      "model": [
+        "4",
+        0
+      ],
+      "seed": 740021,
+      "steps": 20,
+      "cfg": 3,
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "positive": [
+        "7",
+        0
+      ],
+      "negative": [
+        "8",
+        0
+      ],
+      "latent_image": [
+        "9",
+        0
+      ],
+      "denoise": 0.25
+    }
+  },
+  "11": {
+    "class_type": "VAEDecodeTiled",
+    "_meta": {
+      "title": "Decode tiled 3584x1536"
+    },
+    "inputs": {
+      "samples": [
+        "10",
+        0
+      ],
+      "vae": [
+        "6",
+        0
+      ],
+      "tile_size": 256,
+      "overlap": 64,
+      "temporal_size": 16,
+      "temporal_overlap": 4
+    }
+  },
+  "12": {
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save refined green-screen raw for normalized chroma key"
+    },
+    "inputs": {
+      "images": [
+        "11",
+        0
+      ],
+      "filename_prefix": "faction_title_upscale/05_chaos_warpsmith_quality_4x"
+    }
+  }
+}
