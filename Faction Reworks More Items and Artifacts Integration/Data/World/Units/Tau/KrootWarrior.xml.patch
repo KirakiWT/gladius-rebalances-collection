@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <patches>
-	<append xpath="/unit/actions[not(shop)]">
+	<append xpath="/unit[model/*/@mesh and modifiers]/actions[not(shop)][1]">
 		<shop>
 			<conditions>
 				<unit>
