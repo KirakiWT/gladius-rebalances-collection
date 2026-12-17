@@ -1,24 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item icon="Items/Tutélaire">
 	<actions>
-		<genericUnitAbility name="Items/TutelairePassive" passive="1">
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="Psyker"/>
-										<addTrait name="Items/TutelaireDeath"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</genericUnitAbility>
 		<genericUnitAbility name="Items/Tutelaire"
 				cooldown="6"
 				consumedActionPoints="0"
@@ -29,7 +11,7 @@
 				<action sound="Actions/ChaosBuff"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="1">
+				<target rangeMin="1" rangeMax="1">
 					<conditions>
 						<tile>
 							<land/>
@@ -58,6 +40,24 @@
 						</area>
 					</areas>
 				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="Items/TutelairePassive" passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Psyker"/>
+										<addTrait name="Items/TutelaireDeath"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
 	</actions>

@@ -10,7 +10,7 @@
 				<action sound="Actions/Montka"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="1">
+				<target rangeMin="1" rangeMax="1">
 					<conditions>
 						<tile>
 							<land/>

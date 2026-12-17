@@ -1,23 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item icon="Items/Jumelles">
 	<actions>
-		<genericUnitAbility passive="1">
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="Items/Jumelles"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</genericUnitAbility>
 		<scout cooldown="3"
 				consumedActionPoints="0"
 				consumedMovement="0"
@@ -42,6 +25,23 @@
 				</selfTarget>
 			</beginTargets>
 		</scout>
+		<genericUnitAbility passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Items/Jumelles"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 	</actions>
 	<modifiers>
 		<modifier>
