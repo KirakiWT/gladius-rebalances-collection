@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item>
 	<actions>
-		<ereWeGo cooldown="3"
+		<genericUnitAbility cooldown="3"
 				consumedActionPoints="0"
 				consumedMovement="0"
 				icon="Items/SacrificeATK"
@@ -25,32 +25,15 @@
 								<modifier>
 									<effects>
 										<groupSize add="-1"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</target>
-				<selfTarget>
-					<areas>
-						<area affects="Unit" radius="3">
-							<modifiers>
-								<modifier>
-									<conditions>
-										<unit>
-											<allied/>
-										</unit>
-									</conditions>
-									<effects>
 										<addTrait duration="1" name="Items/SacrificeATK"/>
 									</effects>
 								</modifier>
 							</modifiers>
 						</area>
 					</areas>
-				</selfTarget>
-			</beginTargets>	
-		</ereWeGo>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 	</actions>
 	<modifiers>
 		<modifier>

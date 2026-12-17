@@ -18,7 +18,7 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<scout cooldown="5"
+		<scout cooldown="3"
 				consumedActionPoints="0"
 				consumedMovement="0"
 				icon="Items/Jumelles"
@@ -27,9 +27,9 @@
 				<action sound="Actions/Scan"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="-1" sighted="0">
+				<selfTarget>
 					<areas>
-						<area affects="Tile" radius="1">
+						<area affects="Tile" radius="4">
 							<modifiers>
 								<modifier>
 									<effects>
@@ -39,7 +39,7 @@
 							</modifiers>
 						</area>
 					</areas>
-				</target>
+				</selfTarget>
 			</beginTargets>
 		</scout>
 	</actions>

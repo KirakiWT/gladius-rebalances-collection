@@ -35,7 +35,7 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-		<produceUnit unit="Tau/Commander"/>
+		<produceUnit unit="Tau/Commander" requiredUpgrade="Tau/Commander"/>
 		<produceUnit unit="Tau/StealthBattlesuit"/>
 		<produceUnit unit="Tau/CrisisBattlesuit" requiredUpgrade="Tau/CrisisBattlesuit"/>
 		<produceUnit unit="Tau/BroadsideBattlesuit" requiredUpgrade="Tau/BroadsideBattlesuit"/>
