@@ -44,7 +44,7 @@
 	<strategyModifiers>
 	</strategyModifiers>
 	<actions>
-		<genericUnitAbility cooldown="0" name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkNurgle" icon="Actions/ChaosSpaceMarines/IconOfDespair" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
+		<genericUnitAbility cooldown="1" name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkNurgle" icon="Actions/ChaosSpaceMarines/IconOfDespair" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
 			<model>
 				<action sound="Interface/MarkOfChaos"/>
 			</model>
@@ -173,8 +173,14 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
+			<sharedCooldowns>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkKhorne"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkSlaanesh"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkTzeentch"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/DisableAura"/>
+			</sharedCooldowns>
 		</genericUnitAbility>
-		<genericUnitAbility cooldown="0" name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkKhorne" icon="Actions/ChaosSpaceMarines/IconOfWrath" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
+		<genericUnitAbility cooldown="1" name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkKhorne" icon="Actions/ChaosSpaceMarines/IconOfWrath" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
 			<model>
 				<action sound="Interface/MarkOfChaos"/>
 			</model>
@@ -303,8 +309,14 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
+			<sharedCooldowns>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkNurgle"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkSlaanesh"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkTzeentch"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/DisableAura"/>
+			</sharedCooldowns>
 		</genericUnitAbility>
-		<genericUnitAbility cooldown="0" name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkSlaanesh" icon="Actions/ChaosSpaceMarines/IconOfExcess" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
+		<genericUnitAbility cooldown="1" name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkSlaanesh" icon="Actions/ChaosSpaceMarines/IconOfExcess" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
 			<model>
 				<action sound="Interface/MarkOfChaos"/>
 			</model>
@@ -433,8 +445,14 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
+			<sharedCooldowns>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkNurgle"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkKhorne"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkTzeentch"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/DisableAura"/>
+			</sharedCooldowns>
 		</genericUnitAbility>
-		<genericUnitAbility cooldown="0" name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkTzeentch" icon="Actions/ChaosSpaceMarines/IconOfFlame" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
+		<genericUnitAbility cooldown="1" name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkTzeentch" icon="Actions/ChaosSpaceMarines/IconOfFlame" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
 			<model>
 				<action sound="Interface/MarkOfChaos"/>
 			</model>
@@ -563,6 +581,12 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
+			<sharedCooldowns>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkNurgle"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkKhorne"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkSlaanesh"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/DisableAura"/>
+			</sharedCooldowns>
 		</genericUnitAbility>
 		<attack>
 			<model>
@@ -578,7 +602,7 @@
 			</model>
 		</die>
 		<setRallyPoint/>
-		<genericUnitAbility cooldown="0" name="ChaosDaemons_MT/WarpTerritory/DisableAura" icon="Actions/ChaosDaemons_MT/WarpTerritory/DisableAura" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
+		<genericUnitAbility cooldown="1" name="ChaosDaemons_MT/WarpTerritory/DisableAura" icon="Actions/ChaosDaemons_MT/WarpTerritory/DisableAura" requiredMovement="0" consumedMovement="0" requiredActionPoints="0" consumedActionPoints="0">
 			<model>
 				<action sound="Interface/MarkOfChaos"/>
 			</model>
@@ -651,6 +675,12 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
+			<sharedCooldowns>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkNurgle"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkKhorne"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkSlaanesh"/>
+				<action name="ChaosDaemons_MT/WarpTerritory/HeadquartersMarkTzeentch"/>
+			</sharedCooldowns>
 		</genericUnitAbility>
 	</actions>
 	<traits>
