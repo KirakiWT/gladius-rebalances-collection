@@ -132,14 +132,19 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility cooldownMin="4"
+		<psychicScream cooldownMin="4"
 				cooldownMax="2"
 				name="ChaosDaemons_MT/SirenShriek"
 				icon="Actions/ChaosSpaceMarines/RiteOfUnholyPleasure"
 				rank="-1"
 				rankMax="2">
 			<model>
-				<action sound="Weapons/PsychicScream" soundCount="3"/>
+				<action animation="Units/ChaosDaemons_MT/SlaaneshHerald/SlaaneshHeraldIdle"
+						bone="zerkhub03"
+						beginFire="0.67"
+						sound="Weapons/PsychicScream"
+						soundCount="3"
+						soundDelay="0.67"/>
 			</model>
 			<beginTargets>
 				<selfTarget>
@@ -161,7 +166,7 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
-		</genericUnitAbility>
+		</psychicScream>
 		<splinteredGenius cooldown="3"
 				icon="Actions/Eldar/MindWar"
 				consumedActionPoints="0"
