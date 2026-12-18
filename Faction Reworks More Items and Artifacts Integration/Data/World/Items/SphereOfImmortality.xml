@@ -1,21 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item icon="Items/Orbe">
 	<actions>
-		<genericUnitAbility name="Items/SphereOfImmortality"
-				icon="Items/Orbe"
-				charges="1"
-				passive="1"
-				requiredActionPoints="0"
+		<necrodermisRepair name="Items/SphereOfImmortality"
+				cooldown="3"
 				consumedActionPoints="0"
-				consumedMovement="0">
+				consumedMovement="0"
+				icon="Items/Orbe"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit">
+						<area affects="Unit" radius="1">
 							<modifiers>
-								<modifier visible="0">
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<damaged/>
+										</unit>
+									</conditions>
 									<effects>
-										<addTrait name="Items/SphereOfImmortalityBearer"/>
+										<hitpointsFactorFromMax add="0.5"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+											<damaged/>
+											<faction name="Necrons"/>
+										</unit>
+									</conditions>
+									<effects>
+										<hitpointsFactorFromMax add="0.5"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -23,7 +43,7 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
-		</genericUnitAbility>
+		</necrodermisRepair>
 	</actions>
 	<modifiers>
 		<modifier>
