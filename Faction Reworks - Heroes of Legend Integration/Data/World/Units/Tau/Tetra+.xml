@@ -22,14 +22,13 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=11/10/10 -->
-				<energyCost base="15.0"/> <!-- %energyCost base tier=5 factor=0.5 -->
-				<oreUpkeep base="1.5"/> <!-- %oreUpkeep base tier=5 factor=1 -->
-				<oreCost base="15.0"/> <!-- %oreCost base tier=5 factor=0.5 -->
+				<oreUpkeep base="2"/>
+				<oreCost base="40"/>
 				<hitpointsMax base="16.0"/> <!-- %hitpointsMax base armor=11/10/10 wounds=2 -->
 				<moraleMax base="10"/>
 				<rangedAttacks mul="1"/>
 				<movementMax base="6"/>
-				<productionCost base="30.0"/> <!-- %productionCost base tier=5 factor=1 -->
+				<productionCost base="36"/>
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 			</effects>
 		</modifier>
