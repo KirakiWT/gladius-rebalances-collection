@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item icon="Items/Orbe">
 	<actions>
-		<genericUnitAbility passive="1">
+		<genericUnitAbility name="Items/SphereOfImmortality"
+				icon="Items/Orbe"
+				charges="1"
+				passive="1"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0">
 			<beginTargets>
 				<selfTarget>
 					<areas>
@@ -18,40 +24,6 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<ironWill beginOnDisappear="1"
-				charges="1"
-				name="Items/SphereOfImmortality"
-				passive="1">
-			<model>
-				<action sound="Actions/MiraculousIntervention"/>
-			</model>
-			<conditions>
-				<unit>
-					<noType name="SistersOfBattle/SaintCelestine"/>
-				</unit>
-			</conditions>
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<conditions>
-										<unit>
-											<destroyed/>
-											<noType name="SistersOfBattle/SaintCelestine"/>
-										</unit>
-									</conditions>
-									<effects>
-										<hitpointsFactorFromMax add="0.5"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</ironWill>
 	</actions>
 	<modifiers>
 		<modifier>
