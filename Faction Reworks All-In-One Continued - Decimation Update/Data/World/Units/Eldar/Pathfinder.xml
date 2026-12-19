@@ -14,10 +14,10 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/>
-				<foodUpkeep base="1.5"/>
-				<energyUpkeep base="1.5"/>
-				<foodCost base="30.0"/>
-				<energyCost base="30.0"/>
+				<foodUpkeep base="2.0"/>
+				<energyUpkeep base="2.0"/>
+				<foodCost base="40.0"/>
+				<energyCost base="40.0"/>
 				<hitpointsMax base="14.0"/>
 				<influenceCost base="120.0"/>
 				<itemSlots base="6"/>
@@ -27,7 +27,7 @@
 				<strengthDamage base="1"/>
 				<moraleMax base="11"/>
 				<movementMax base="4"/>
-				<productionCost base="42.0"/>
+				<productionCost base="48.0"/>
 				<rangedAccuracy base="12"/>
 			</effects>
 		</modifier>
@@ -124,40 +124,28 @@
 				</selfTarget>
 			</beginTargets>
 		</signum>
-		<genericUnitAbility cooldown="3" levelUpPriority="0.1" rank="-1" rankMax="2" requiredActionPoints="0" consumedActionPoints="0" consumedMovement="0" name="Eldar/PathfinderVolley" icon="Actions/Tau/VolleyFire">
+		<genericUnitAbility cooldownMin="9" cooldownMax="3" levelUpPriority="0.1" rank="-1" rankMax="2" requiredActionPoints="0" consumedActionPoints="0" consumedMovement="0" name="Eldar/PathfinderVolley" icon="Actions/Tau/Markerlight">
 			<beginTargets>
-				<selfTarget>
+				<target rangeMax="4">
+					<conditions>
+						<unit>
+							<enemy/>
+						</unit>
+					</conditions>
 					<areas>
-						<area affects="Tile" excludeRadius="0" radius="1">
+						<area affects="Unit">
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait duration="1" name="Eldar/PathfinderVolley"/>
+										<addTrait duration="3" name="Eldar/Prey"/>
 									</effects>
 								</modifier>
 							</modifiers>
 						</area>
 					</areas>
-				</selfTarget>
+				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<breakComposure passive="1" levelUpPriority="0.1" rank="-1" rankMax="2" name="Eldar/PathfinderDread" icon="Actions/Tau/BreakComposure">
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Tile" radius="2">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="Eldar/PathfinderDread"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</breakComposure>
 		<preciseShot cooldown="3" icon="Actions/Tau/PreciseShot" rank="-1" rankMax="2" weaponSlotName="PathfinderLongRifle" name="Eldar/PathfinderShot">
 			<model>
 				<action animation="Units/Eldar/PathfinderAttack" beginFire="0.28" endFire="0.38" sound="Actions/PreciseShot"/>
@@ -169,9 +157,14 @@
 						<rangeMax add="1"/>
 					</effects>
 				</modifier>
+				<modifier visible="0">
+					<effects>
+						<ignoreLineOfSight add="1"/>
+					</effects>
+				</modifier>
 			</modifiers>
 		</preciseShot>
-		<genericUnitAbility cooldown="6" name="Eldar/PathfinderAmbush" rank="-1" rankMax="0" elite="1" levelUpPriority="1" icon="Units/Eldar/Ranger">
+		<genericUnitAbility cooldownMin="5" cooldownMax="3" name="Eldar/PathfinderAmbush" rank="-1" rankMax="2" levelUpPriority="0.1" icon="Units/Eldar/Ranger">
 			<beginTargets>
 				<target rangeMax="1">
 					<conditions>
@@ -202,6 +195,40 @@
 						</area>
 					</areas>
 				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<breakComposure passive="1" levelUpPriority="0.1" rank="-1" rankMax="2" name="Eldar/PathfinderDread" icon="Actions/Tau/BreakComposure">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="2">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Eldar/PathfinderDread"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</breakComposure>
+		<genericUnitAbility passive="1" cooldown="1" name="Eldar/PathfinderHeadhunting" rank="-1" rankMax="0" elite="1" levelUpPriority="1" icon="Actions/Eldar/ExpertHunter">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Eldar/PathfinderHeadhunting"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
 		<levelUp/>

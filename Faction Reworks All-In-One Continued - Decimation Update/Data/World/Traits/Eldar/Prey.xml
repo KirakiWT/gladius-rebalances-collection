@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Debuff" icon="Actions/Tau/Markerlight" rankMax="2">
+	<modifiers>
+		<modifier>
+			<effects>
+				<rangedDamageReduction addMin="-0.17" addMax="-0.33"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

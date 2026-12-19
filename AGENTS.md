@@ -8,7 +8,7 @@
 
 ## Investigation
 - Verify the requested outcome against active IDs and effective values. If a mismatch leaves materially different gameplay choices, use `question` before the affected edit. Explain the difference and recommend an option. Ask in chat if the tool is unavailable. Continue independent work.
-- For Gladius unit/weapon edits, start with `D:\AI\ToolsForUse\bin\gladius_inspect.py unit <UnitId>` or `weapon <WeaponId>` (resolved effects, actions, EN/RU names, shared weapon consumers); after edits run `gladius_validate.py` (route: `D:\AI\ToolsForUse\bin\README.md`).
+- For Gladius edits, inspect with `D:\AI\ToolsForUse\bin\gladius_inspect.py` (`unit`, `weapon`, `trait`, `--traits`, `diff`); use `gladius_weapon_clone.py --apply` for unit-specific copies of shared weapons; after edits run `gladius_validate.py` and `gladius_inspect.py diff` (route: `D:\AI\ToolsForUse\bin\README.md`).
 - Search relevant directories once per related batch. Reuse valid evidence. Consult official documents and shipped XML before targeted disassembly. Reuse cached symbols instead of reparsing Gladius.pdb.
 
 ## Validation

@@ -954,12 +954,15 @@
 	<entry name="ClearTileDescription" value="Restores the tile to its normal state and clears it of wire weed, orkoid fungus, holy sites, imperial ruins and forests, one at a time."/>
 	<entry name="Tyranids/ClearTileDescription" value="Clears the tile of wire weed, orkoid fungus, holy sites, imperial ruins, and forests, one at a time."/>
 
-	<entry name="Eldar/PathfinderVolley" value="Silent Volley"/>
-	<entry name="Eldar/PathfinderVolleyDescription" value="Adjacent allied infantry gain 15/30/45% more ranged attacks for one turn."/>
+	<entry name="Eldar/PathfinderVolley" value="Death Mark"/>
+	<entry name="Eldar/PathfinderVolleyDescription" value="Marks an enemy unit within 4 tiles, applying Prey for 3 turns. Prey reduces the target's ranged damage reduction by 17/25/33%. Any allied unit that kills the target gains +3 movement points. Cooldown 9/6/3 turns."/>
 	<entry name="Eldar/PathfinderDread" value="Unseen Hunter"/>
-	<entry name="Eldar/PathfinderDreadDescription" value="Allied infantry within 2 tiles reduce enemy morale by 1/2/3 when attacking."/>
-	<entry name="Eldar/PathfinderShot" value="Thread the Needle"/>
-	<entry name="Eldar/PathfinderShotDescription" value="Fire the long rifle with +1 range and +2/4/6 armour penetration."/>
+	<entry name="Eldar/PathfinderDreadDescription" value="Allied infantry within 2 tiles gain 5/10/15% Feel No Pain damage reduction."/>
+	<entry name="Eldar/PathfinderShot" value="Deadly Precision"/>
+	<entry name="Eldar/PathfinderShotDescription" value="Fire the long rifle with +1 range and +2/4/6 armour penetration. Penetrating Shot: does not require line of sight to the target."/>
+	<entry name="Eldar/PathfinderShotProperties" value="&lt;icon texture='GUI/Bullet'/&gt;Penetrating Shot: does not require line of sight to the target."/>
 	<entry name="Eldar/PathfinderAmbush" value="Hidden Reserves"/>
-	<entry name="Eldar/PathfinderAmbushDescription" value="Call a Ranger squad to an adjacent empty land tile for 3 turns."/>
+	<entry name="Eldar/PathfinderAmbushDescription" value="Call a Ranger squad to an adjacent empty land tile for 3 turns. Cooldown 5/4/3 turns."/>
+	<entry name="Eldar/PathfinderHeadhunting" value="Headhunting"/>
+	<entry name="Eldar/PathfinderHeadhuntingDescription" value="Passive. After killing an enemy unit, restores 1 action point and 1 movement point. Cooldown 1 turn."/>
 </language>

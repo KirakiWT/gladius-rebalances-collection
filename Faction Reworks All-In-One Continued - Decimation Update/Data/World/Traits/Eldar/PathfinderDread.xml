@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <trait alwaysVisible="1" category="Buff" rankMax="2" icon="Actions/Tau/BreakComposure">
-	<onCombatOpponentModifiers>
+	<modifiers>
 		<modifier>
 			<conditions>
 				<unit>
@@ -9,18 +9,10 @@
 					<noTrait name="MonstrousCreature"/>
 					<noTrait name="Vehicle"/>
 				</unit>
-				<encounter>
-					<self>
-						<attacking/>
-					</self>
-					<opponent>
-						<noAttacking/>
-					</opponent>
-				</encounter>
 			</conditions>
 			<effects>
-				<morale addMin="-1" addMax="-3"/>
+				<feelNoPainDamageReduction addMin="0.05" addMax="0.15"/>
 			</effects>
 		</modifier>
-	</onCombatOpponentModifiers>
+	</modifiers>
 </trait>

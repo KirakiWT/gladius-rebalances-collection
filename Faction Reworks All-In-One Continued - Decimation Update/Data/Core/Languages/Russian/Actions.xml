@@ -672,12 +672,15 @@
 	<entry name="ClearTileDescription" value="Возвращает плитке нормальное состояние и очищает её от ползучей проволоки, оркоидного грибка, святых мест, имперских руин и лесов, по одной за раз."/>
 	<entry name="Tyranids/ClearTileDescription" value="Очищает плитку от ползучей проволоки, оркоидного грибка, святых мест, имперских руин и леса, по одной за раз."/>
 
-	<entry name="Eldar/PathfinderVolley" value="Бесшумный залп"/>
-	<entry name="Eldar/PathfinderVolleyDescription" value="На один ход увеличивает число дальнобойных атак соседней союзной пехоты на 15/30/45%."/>
+	<entry name="Eldar/PathfinderVolley" value="Метка смерти"/>
+	<entry name="Eldar/PathfinderVolleyDescription" value="Отмечает противника в радиусе 4 клеток, накладывая на него свойство «Добыча» на 3 хода. «Добыча» снижает сокращение дистанционного урона цели на 17/25/33%. Любой союзник, убивший цель, получает +3 очка движения. Перезарядка 9/6/3 хода."/>
 	<entry name="Eldar/PathfinderDread" value="Незримая охотница"/>
-	<entry name="Eldar/PathfinderDreadDescription" value="Союзная пехота в радиусе 2 клеток при атаке снижает боевой дух врага на 1/2/3."/>
-	<entry name="Eldar/PathfinderShot" value="В ушко иглы"/>
-	<entry name="Eldar/PathfinderShotDescription" value="Выстрел из длинной винтовки с дополнительной клеткой дальности и бонусом к бронепробитию +2/4/6."/>
+	<entry name="Eldar/PathfinderDreadDescription" value="Союзная пехота в радиусе 2 клеток получает 5/10/15% сокращения урона нечувствительностью к боли."/>
+	<entry name="Eldar/PathfinderShot" value="Смертельная точность"/>
+	<entry name="Eldar/PathfinderShotDescription" value="Выстрел из длинной винтовки с дополнительной клеткой дальности и бонусом к бронепробитию +2/4/6. Свойство «Сквозное пробитие»: выстрел не требует прямой видимости цели."/>
+	<entry name="Eldar/PathfinderShotProperties" value="&lt;icon texture='GUI/Bullet'/&gt;Сквозное пробитие: выстрел не требует прямой видимости цели."/>
 	<entry name="Eldar/PathfinderAmbush" value="Скрытый резерв"/>
-	<entry name="Eldar/PathfinderAmbushDescription" value="Вызывает отряд рейнджеров на свободную соседнюю клетку суши на 3 хода."/>
+	<entry name="Eldar/PathfinderAmbushDescription" value="Вызывает отряд рейнджеров на свободную соседнюю клетку суши на 3 хода. Перезарядка 5/4/3 хода."/>
+	<entry name="Eldar/PathfinderHeadhunting" value="Охота за головами"/>
+	<entry name="Eldar/PathfinderHeadhuntingDescription" value="Пассивно. После убийства вражеского отряда персонаж восстанавливает 1 очко действия и 1 очко перемещения. Перезарядка 1 ход."/>
 </language>

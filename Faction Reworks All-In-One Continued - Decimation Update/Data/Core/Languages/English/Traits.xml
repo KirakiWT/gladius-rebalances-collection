@@ -1560,8 +1560,10 @@
 	<entry name="AstraMilitarum/AntiTank+Description" value="&lt;string name='Features/AntiTank+Description'/&gt;"/>
 	<entry name="AstraMilitarum/AntiTank+Flavor" value="&lt;string name='Features/AntiTank+Flavor'/&gt;"/>
 
-	<entry name="Eldar/PathfinderVolley" value="Silent Volley"/>
-	<entry name="Eldar/PathfinderVolleyDescription" value="Adjacent allied infantry gain 15/30/45% more ranged attacks for one turn."/>
 	<entry name="Eldar/PathfinderDread" value="Unseen Hunter"/>
-	<entry name="Eldar/PathfinderDreadDescription" value="Allied infantry within 2 tiles reduce enemy morale by 1/2/3 when attacking."/>
+	<entry name="Eldar/PathfinderDreadDescription" value="Allied infantry within 2 tiles gain 5/10/15% Feel No Pain damage reduction."/>
+	<entry name="Eldar/Prey" value="Prey"/>
+	<entry name="Eldar/PreyDescription" value="Ranged damage reduction is reduced by 17/25/33%. Any allied unit that kills this unit gains +3 movement points."/>
+	<entry name="Eldar/PathfinderHeadhunting" value="Headhunting"/>
+	<entry name="Eldar/PathfinderHeadhuntingDescription" value="After killing an enemy unit, restores 1 action point and 1 movement point."/>
 </language>
