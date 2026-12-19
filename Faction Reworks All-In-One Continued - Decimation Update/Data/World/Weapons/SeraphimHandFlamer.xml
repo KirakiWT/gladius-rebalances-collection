@@ -7,9 +7,10 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<attacks add="1"/>
+				<attacks add="2"/>
+				<rangedAccuracy add="7"/>
 				<rangedArmorPenetration add="0"/> <!-- %rangedArmorPenetration add armorPiercing=6 -->
-				<rangedDamage add="0.7"/> <!-- %rangedDamage add strength=3 -->
+				<rangedDamage add="1"/> <!-- %rangedDamage add strength=3 -->
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
@@ -28,6 +29,5 @@
 		<trait name="Luminagen"/>
 		<trait name="IgnoresCover"/>
 		<trait name="NoEscape"/>
-		<trait name="Template"/>
 	</traits>
 </weapon>
