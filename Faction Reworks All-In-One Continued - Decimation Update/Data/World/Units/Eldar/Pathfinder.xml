@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <unit dlc="Supplement7" icon="Units/Eldar/Pathfinder">
 	<model>
-		<unit mesh="Units/Eldar/Pathfinder" material="Units/Eldar/Pathfinder" idleAnimation="Units/Eldar/PathfinderIdle" idleContinuously="1" normalWeight="0.1" scale="1 1 1" bloodBone="bip01 spine3" explosionsBone="bip01 spine3" walker="1"/>
+		<unit mesh="Units/Eldar/Pathfinder" material="Units/Eldar/Pathfinder" idleAnimation="Units/Eldar/PathfinderIdle" idleAnimationCount="1" idleContinuously="1" normalWeight="0.1" scale="2 2 2" bloodBone="bip01 spine3" explosionsBone="bip01 spine3" walker="1"/>
 	</model>
 	<weapons>
 		<weapon name="PathfinderLongRifle" slotName="PathfinderLongRifle">
