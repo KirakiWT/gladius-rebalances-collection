@@ -3,7 +3,7 @@
 
 
 	<entry name="ChaosDaemons_MT/AntiFlyer" value="Aerial Combat"/>
-	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Costs 1 movement point and no action points. While adjacent to an enemy flyer, gain Flyer for 1 turn or until the first attack."/>
+	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="While adjacent to an enemy flyer, gain Flyer until the first attack."/>
 	<entry name="ChaosDaemons_MT/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/CentreOfAttention" value="Centre of Attention"/>
@@ -297,7 +297,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroDescription" value="Creates Warp Territory, replacing territory of another god."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/TimeStop" value="Time Stop"/>
-	<entry name="ChaosDaemons_MT/TimeStopDescription" value="Stuns enemy units within 3 tiles for 1 turn. Leaves Tzeentch territory for 3 turns, replacing temporary territory of the other gods."/>
+	<entry name="ChaosDaemons_MT/TimeStopDescription" value="Stuns enemy units in the affected area. Leaves Tzeentch territory behind, replacing temporary territory of the other gods."/>
 	<entry name="ChaosDaemons_MT/TimeStopFlavor" value="The Lord of Change halts the flow of time, leaving its foes frozen mid-stride."/>
 	<entry name="ChaosDaemons_MT/BloodTide" value="Blood Tide"/>
 	<entry name="ChaosDaemons_MT/BloodTideDescription" value="Drives the daemon and nearby allies into a battle frenzy."/>
@@ -373,7 +373,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentch" value="<string name='Actions/ChaosDaemons_MT/Tzeentch'/> (Crown)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentchDescription" value="Changes the structure’s mark and creates or replaces Warp Territory around it. Activate again to renew the territory. The Crown skips tiles with city Warp Territory."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Shadow Bargain"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Be’lakor loses 4/5/6 hit points to restore 8/10/12 hit points to another allied unit. Cannot target vehicles."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Be’lakor sacrifices his own hit points to restore hit points to another allied unit. Cannot target vehicles."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Shadows serve those who know their price."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeath'/>"/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription'/>"/>
@@ -382,7 +382,7 @@
 	<entry name="ChaosDaemons_MT/SplitHorrorsDescription" value="<string name='Traits/ChaosDaemons_MT/SplitHorrorsDescription'/>"/>
 	<entry name="ChaosDaemons_MT/SplitHorrorsFlavor" value="<string name='Traits/ChaosDaemons_MT/SplitHorrorsFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDuration" value="Summoned Horror"/>
-	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationDescription" value="This summoned unit disappears after 2 turns."/>
+	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationDescription" value="This summoned unit disappears after a short time."/>
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationFlavor" value="<string name='Units/ChaosDaemons_MT/BlueHorrorFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAura" value="Disperse Warp Territory"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAuraDescription" value="Disperses the structure’s Warp Territory and clears its mark."/>
@@ -418,7 +418,7 @@
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasure" value="<string name='Actions/ChaosSpaceMarines/RiteOfUnholyPleasure'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasureDescription" value="Offers a sacrifice to Slaanesh to increase the city’s influence output and loyalty."/>
 	<entry name="ChaosDaemons_MT/DaemonFuryFlight" value="Flight"/>
-	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Flies over obstacles and gains 1 movement point. Once researched, Hammer of Wrath activates for 1 turn on landing according to the unit’s mark."/>
+	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Flies over obstacles and gains extra movement. Once researched, Hammer of Wrath activates on landing according to the unit’s mark."/>
 	<entry name="ChaosDaemons_MT/ThirstForAgony" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgony'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyDescription" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyDescription'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyFlavor" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyFlavor'/>"/>
@@ -426,11 +426,11 @@
 	<entry name="ChaosDaemons_MT/PerfectDuelistDescription" value="<string name='Traits/ChaosDaemons_MT/PerfectDuelistDescription'/>"/>
 	<entry name="ChaosDaemons_MT/PerfectDuelistFlavor" value="<string name='Traits/ChaosDaemons_MT/PerfectDuelistFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/SirenShriek" value="Siren’s Shriek"/>
-	<entry name="ChaosDaemons_MT/SirenShriekDescription" value="Reduces enemy morale by 2/4/6 within 2 tiles."/>
+	<entry name="ChaosDaemons_MT/SirenShriekDescription" value="Reduces enemy morale."/>
 	<entry name="ChaosDaemons_MT/SirenShriekFlavor" value="Those who cover their ears hear her all the more clearly."/>
 	<entry name="ChaosDaemons_MT/FinalFlourish" value="Final Lunge"/>
-	<entry name="ChaosDaemons_MT/FinalFlourishDescription" value="Restores 1 action point when all action points have been spent."/>
+	<entry name="ChaosDaemons_MT/FinalFlourishDescription" value="Restores an action point when all action points have been spent."/>
 	<entry name="ChaosDaemons_MT/FinalFlourishFlavor" value="A courteous bow exposes the throat for one last strike."/>
 	<entry name="ChaosDaemons_MT/FocusedHunt" value="Focused Hunt"/>
-	<entry name="ChaosDaemons_MT/FocusedHuntDescription" value="Increases accuracy by 2 for 1 turn."/>
+	<entry name="ChaosDaemons_MT/FocusedHuntDescription" value="Increases accuracy."/>
 </language>

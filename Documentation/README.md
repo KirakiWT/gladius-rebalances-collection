@@ -18,7 +18,7 @@ V stores folders directly. Mods use `Data/`. D is a separate faction. `NeutralsP
 
 1. Check the revision and local changes. Match the latest intended outcome to the active ID, load order, extensions and patches. If a mistaken premise changes the choice, clarify it before editing.
 2. Trace prerequisites → availability → action → recipient → effect. Verify support in the official reference or shipped XML for that context. Check shared consumers before widening scope. Flag unsupported behavior before substituting a different mechanic.
-3. For similar edits, verify one representative case before applying the pattern. Recalculate effective values with stacking and unlocks. Check who is affected, who is excluded, duration and expiry. Keep EN/RU descriptions aligned with actual behavior.
+3. For similar edits, verify one representative case before applying the pattern. Recalculate effective values with stacking and unlocks. Check who is affected, who is excluded, duration and expiry. Keep EN/RU descriptions aligned with actual behavior, and do not duplicate values or properties already shown by the object card (see [ENGINE](ENGINE.md#text-and-assets)).
 4. Parse changed XML and check references, patch match counts, localization, coverage and diff. Test loading and both affected and unaffected cases in a fresh game where possible. Diagnose the first relevant loader error. Record untested behavior and a short reproduction step.
 5. Follow the user's delivery instructions. Push to `main` when authorized. Otherwise provide a ZIP of changed/added files with repository paths and list deletions. Report commit or archive, deviations, and checks actually run.
 

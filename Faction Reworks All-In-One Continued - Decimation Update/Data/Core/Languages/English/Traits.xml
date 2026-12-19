@@ -1561,9 +1561,9 @@
 	<entry name="AstraMilitarum/AntiTank+Flavor" value="&lt;string name='Features/AntiTank+Flavor'/&gt;"/>
 
 	<entry name="Eldar/PathfinderDread" value="Unseen Hunter"/>
-	<entry name="Eldar/PathfinderDreadDescription" value="Allied infantry within 2 tiles gain 5/10/15% Feel No Pain damage reduction."/>
+	<entry name="Eldar/PathfinderDreadDescription" value="Allied infantry gain Feel No Pain damage reduction."/>
 	<entry name="Eldar/Prey" value="Prey"/>
-	<entry name="Eldar/PreyDescription" value="Ranged damage reduction is reduced by 17/25/33%. Any allied unit that kills this unit gains +3 movement points."/>
+	<entry name="Eldar/PreyDescription" value="Reduces ranged damage reduction. Any allied unit that kills this unit gains movement points."/>
 	<entry name="Eldar/PathfinderHeadhunting" value="Headhunting"/>
-	<entry name="Eldar/PathfinderHeadhuntingDescription" value="After killing an enemy unit, restores 1 action point and 1 movement point."/>
+	<entry name="Eldar/PathfinderHeadhuntingDescription" value="After killing an enemy unit, restores an action point and a movement point."/>
 </language>

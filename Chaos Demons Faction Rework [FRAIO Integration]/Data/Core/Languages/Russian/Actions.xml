@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <language>
 	<entry name="ChaosDaemons_MT/AntiFlyer" value="Воздушный бой"/>
-	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Расходует 1 очко движения без затрат действия. Рядом с вражеской авиацией даёт свойство «Летающий» на 1 ход или до первой атаки."/>
+	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Рядом с вражеской авиацией даёт свойство «Летающий» до первой атаки."/>
 	<entry name="ChaosDaemons_MT/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/CentreOfAttention" value="Центр внимания"/>
 	<entry name="ChaosDaemons_MT/CentreOfAttentionDescription" value="Наносит соседним противникам урон колдовским огнём и оглушает их."/>
@@ -226,7 +226,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/TimeStop" value="Остановка времени"/>
-	<entry name="ChaosDaemons_MT/TimeStopDescription" value="Оглушает вражеские подразделения в радиусе 3 клеток на 1 ход. На 3 хода оставляет территорию Тзинча, вытесняя временные территории других богов."/>
+	<entry name="ChaosDaemons_MT/TimeStopDescription" value="Оглушает вражеские подразделения в зоне действия. Оставляет территорию Тзинча, вытесняя временные территории других богов."/>
 	<entry name="ChaosDaemons_MT/TimeStopFlavor" value="Владыка перемен останавливает течение времени, заставляя врагов застыть на месте."/>
 	<entry name="ChaosDaemons_MT/BloodTide" value="Кровавый прилив"/>
 	<entry name="ChaosDaemons_MT/BloodTideDescription" value="Вводит отряд и ближайших союзников в боевой раж."/>
@@ -302,7 +302,7 @@
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentch" value="<string name='Actions/ChaosDaemons_MT/Tzeentch'/> (Корона)"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/NoctilithCrownMarkTzeentchDescription" value="Меняет метку сооружения и создаёт вокруг него варп-территорию, заменяя уже существующую. Повторное применение обновляет территорию. Корона пропускает клетки с варп-территорией города."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPact" value="Теневая сделка"/>
-	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Бе’лакор теряет 4/5/6 здоровья и восстанавливает 8/10/12 здоровья другому союзному отряду. Не действует на технику."/>
+	<entry name="ChaosDaemons_MT/Belakor/ShadowPactDescription" value="Бе’лакор жертвует собственным здоровьем, чтобы восстановить здоровье другому союзному отряду. Не действует на технику."/>
 	<entry name="ChaosDaemons_MT/Belakor/ShadowPactFlavor" value="Тени служат тому, кто знает их цену."/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeath" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeath'/>"/>
 	<entry name="ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription" value="<string name='Traits/ChaosDaemons_MT/BrimstoneHorrorsOnDeathDescription'/>"/>
@@ -311,7 +311,7 @@
 	<entry name="ChaosDaemons_MT/SplitHorrorsDescription" value="<string name='Traits/ChaosDaemons_MT/SplitHorrorsDescription'/>"/>
 	<entry name="ChaosDaemons_MT/SplitHorrorsFlavor" value="<string name='Traits/ChaosDaemons_MT/SplitHorrorsFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDuration" value="Призванный ужас"/>
-	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationDescription" value="Призванный отряд исчезает через 2 хода."/>
+	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationDescription" value="Призванный отряд исчезает через некоторое время."/>
 	<entry name="ChaosDaemons_MT/SummonedBlueHorrorDurationFlavor" value="<string name='Units/ChaosDaemons_MT/BlueHorrorFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAura" value="Рассеять варп-территорию"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/DisableAuraDescription" value="Рассеивает варп-территорию сооружения и снимает с него метку."/>
@@ -347,7 +347,7 @@
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasure" value="<string name='Actions/ChaosSpaceMarines/RiteOfUnholyPleasure'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasureDescription" value="Приносит жертву Слаанеш, чтобы увеличить выработку влияния и лояльность города."/>
 	<entry name="ChaosDaemons_MT/DaemonFuryFlight" value="Полёт"/>
-	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Перелетает через препятствия и получает 1 очко движения. После изучения «Молота гнева» перелёт даёт его эффект на 1 ход в зависимости от метки."/>
+	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Перелетает через препятствия и получает дополнительное передвижение. После изучения «Молота гнева» перелёт даёт его эффект при приземлении в зависимости от метки."/>
 	<entry name="ChaosDaemons_MT/ThirstForAgony" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgony'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyDescription" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyDescription'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyFlavor" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyFlavor'/>"/>
@@ -355,11 +355,11 @@
 	<entry name="ChaosDaemons_MT/PerfectDuelistDescription" value="<string name='Traits/ChaosDaemons_MT/PerfectDuelistDescription'/>"/>
 	<entry name="ChaosDaemons_MT/PerfectDuelistFlavor" value="<string name='Traits/ChaosDaemons_MT/PerfectDuelistFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/SirenShriek" value="Визг сирены"/>
-	<entry name="ChaosDaemons_MT/SirenShriekDescription" value="Снижает боевой дух врагов в радиусе 2 клеток на 2/4/6."/>
+	<entry name="ChaosDaemons_MT/SirenShriekDescription" value="Снижает боевой дух врагов."/>
 	<entry name="ChaosDaemons_MT/SirenShriekFlavor" value="Те, кто зажимает уши, слышат её ещё яснее."/>
 	<entry name="ChaosDaemons_MT/FinalFlourish" value="Последний выпад"/>
-	<entry name="ChaosDaemons_MT/FinalFlourishDescription" value="Восстанавливает 1 очко действия, когда все очки действия израсходованы."/>
+	<entry name="ChaosDaemons_MT/FinalFlourishDescription" value="Восстанавливает очко действия, когда все очки действия израсходованы."/>
 	<entry name="ChaosDaemons_MT/FinalFlourishFlavor" value="Поклон открывает горло противника для последнего удара."/>
 	<entry name="ChaosDaemons_MT/FocusedHunt" value="Прицельная охота"/>
-	<entry name="ChaosDaemons_MT/FocusedHuntDescription" value="Повышает точность на 2 на 1 ход."/>
+	<entry name="ChaosDaemons_MT/FocusedHuntDescription" value="Повышает точность."/>
 </language>
