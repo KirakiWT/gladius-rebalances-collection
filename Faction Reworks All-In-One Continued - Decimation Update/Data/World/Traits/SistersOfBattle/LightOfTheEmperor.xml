@@ -7,5 +7,15 @@
 			<accuracy add="1"/>
 			</effects>
 		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<type name="SistersOfBattle/Seraphim"/>
+				</unit>
+			</conditions>
+			<effects>
+				<accuracy add="1"/>
+			</effects>
+		</modifier>
 	</modifiers>
 </trait>
