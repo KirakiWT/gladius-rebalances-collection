@@ -188,8 +188,7 @@ def export(cfg, root):
                   'Для группы Idle используйте общий стык вместо входа и выхода: '+key)
     scene.render.fps=30
     scene.render.fps_base=1
-    for key,s in sources.items():
-        reserve(key)
+    def bind_action(key,s):
         action=bpy.data.actions.get(s['action'])
         check(action is not None,'Action: '+s['action'])
         ad.action=None
@@ -204,6 +203,78 @@ def export(cfg, root):
             if len(match)>1: warnings.append(key+' → '+match[0].identifier+' (первый слот объекта)')
         start=number(s.get('start',float(action.frame_range[0])),-1000000,1000000,'Start')
         end=number(s.get('end',float(action.frame_range[1])),start,1000000,'End')
+        return action,start,end
+
+    def pose_at(t):
+        scene.frame_set(math.floor(t),subframe=t-math.floor(t))
+        view.update()
+        # Accumulate and add deltas in parent space, never in mesh/world space.
+        mats={k:arm.matrix_world@arm.pose.bones[k].matrix for k in order}
+        return {k:mats[parent[k]].inverted()@v if parent[k] else v for k,v in mats.items()}
+
+    def overlay(key,frames,layer):
+        title=key+' · наложение'
+        check(isinstance(layer,dict) and isinstance(layer.get('action'),str) and layer['action'],
+              title+': выберите дополнительный Action')
+        action,start,end=bind_action(title,layer)
+        check(end>start,title+': нужен диапазон минимум из двух разных поз по времени')
+        cycles=number(layer.get('cycles',1),1,100,title+' · циклы',True)
+        weight=number(layer.get('weight',1),0,1,title+' · вес')
+        seam=number(layer.get('seam',.1),0,.5,title+' · доля стыка')
+        reference=layer.get('reference','first')
+        check(reference in ('first','rest'),title+': reference = first / rest')
+        mask=layer.get('bones',[])
+        check(isinstance(mask,list) and all(isinstance(k,str) for k in mask),title+': bones должен быть списком имён')
+        check(set(mask)<=set(order),title+': нет костей '+', '.join(sorted(set(mask)-set(order))))
+        targets=list(dict.fromkeys(mask or order))
+        steps=len(frames)-1
+        check(steps>=2*cycles,title+': слишком много циклов для '+str(len(frames))+' кадров. Уменьшите число циклов или скорость основы.')
+        if steps<5*cycles:warnings.append(title+': меньше пяти интервалов на цикл, возможны рывки.')
+        first,last=pose_at(start),pose_at(end)
+        def differs(a,b):
+            return any(abs(x-y)>1e-5 for ra,rb in zip(a,b) for x,y in zip(ra,rb))
+        if not any(differs(first[k],last[k]) for k in targets):
+            seam=0
+        elif not seam:
+            warnings.append(title+': края различаются, включите сглаживание стыка.')
+        # Use local bind transforms for rest-relative Actions. First-frame deltas
+        # also support clips imported with an arbitrary static offset.
+        origin=first
+        if reference=='rest':
+            bind={k:world@arm.data.bones[k].matrix_local for k in order}
+            origin={k:bind[parent[k]].inverted()@bind[k] if parent[k] else bind[k] for k in targets}
+        refs={k:origin[k].decompose() for k in targets}
+        for k,(_,_,sc) in refs.items():
+            check(min(map(abs,sc))>1e-8,title+': нулевой масштаб '+k)
+        changed=set()
+        for i,base in enumerate(frames):
+            # Integer remainder avoids drift at exact cycle boundaries, including
+            # the last sample. No extra keys, even for fractional cycle lengths.
+            phase=((i*cycles)%steps)/steps
+            if phase==0:
+                sample=first
+            elif phase>1-seam:
+                sample=blend(last,first,(phase-1+seam)/seam)
+            else:
+                sample=pose_at(start+(end-start)*phase/(1-seam))
+            for k in targets:
+                if not weight or not differs(sample[k],origin[k]):continue
+                p0,q0,s0=refs[k]
+                p1,q1,s1=sample[k].decompose()
+                p,q,sc=base[k].decompose()
+                p+=(p1-p0)*weight
+                q=q@(q0.inverted()@q0.slerp(q1,weight))
+                for j in range(3):sc[j]*=1+weight*(s1[j]/s0[j]-1)
+                base[k]=Matrix.LocRotScale(p,q.normalized(),sc)
+                changed.add(k)
+        if weight and not changed:warnings.append(title+': нет движения на выбранных костях. Проверьте маску, слот и число циклов.')
+        return dict(action=action.name,source_range=[start,end],cycles=cycles,
+                    weight=weight,reference=reference,seam=seam,frames=len(frames),
+                    bones=sorted(changed))
+
+    for key,s in sources.items():
+        reserve(key)
+        action,start,end=bind_action(key,s)
         fps=number(s.get('fps',rate(action)),.1,1000,'FPS')
         speed=number(s.get('speed',1),.01,100,'Speed')
         count=number(s.get('repeat',1),1,100,'Repeat',True)
@@ -213,17 +284,18 @@ def export(cfg, root):
         raw=[]
         for i in range(steps+1):
             t=start+(end-start)*i/max(steps,1)
-            scene.frame_set(math.floor(t),subframe=t-math.floor(t))
-            view.update()
-            # Capture the evaluated hierarchy, including constraints, in parent space.
-            mats={k:arm.matrix_world@arm.pose.bones[k].matrix for k in order}
-            raw.append({k:mats[parent[k]].inverted()@v if parent[k] else v for k,v in mats.items()})
+            raw.append(pose_at(t))
         samples=list(raw)
         for _ in range(count-1):
             samples.extend(between(raw[-1],raw[0],join))
             samples.extend(raw)
         clips[key]=samples
         info[key]=dict(action=action.name,source_range=[start,end],source_fps=fps,repeat=count,body_frames=len(raw))
+        if 'overlay' in s:
+            # Repeated poses must not share mutable dictionaries.
+            samples=[dict(frame) for frame in samples]
+            clips[key]=samples
+            info[key]['overlay']=overlay(key,samples,s['overlay'])
         lead=max(0,frames_n(s.get('intro',0))-1)
         stride=len(raw)+max(0,join-2)
         info[key]['starts']=[dict(frame=lead+j*stride,seconds=round((lead+j*stride)/30,6)) for j in range(count)]

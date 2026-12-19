@@ -1,0 +1,21 @@
+{
+  "mesh": "Bird",
+  "unit": "Bird",
+  "faction": "Test",
+  "scale": 1,
+  "curve": "smooth",
+  "clips": {
+    "Idle": {
+      "action": "Idle",
+      "overlay": {"action":"Flap", "cycles":1, "weight":0.35, "reference":"first", "bones":["Wing.L"]}
+    },
+    "Fly": {
+      "action": "Fly",
+      "overlay": {"action":"Flap", "cycles":2, "weight":1, "reference":"first", "bones":["Wing.L"]}
+    }
+  },
+  "bridges": {
+    "FlyBegin": {"from":"Idle","to":"Fly","frames":4},
+    "FlyEnd": {"from":"Fly","to":"Idle","frames":4}
+  }
+}

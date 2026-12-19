@@ -27,7 +27,7 @@ with tempfile.TemporaryDirectory() as folder:
         assert 'renderGL' in page
         ids=re.findall(r' id="([^"]+)"',page.split('<script>')[0])
         assert len(set(ids))==len(ids),'Duplicate HTML id'
-        assert {'clipDetail','detail','strength','blur','three','two','dock'} <= set(ids)
+        assert {'clipDetail','detail','strength','blur','three','two','dock','flies','flyFrames','flightTo'} <= set(ids)
         assert api('blender',path=str(Path(blender).parent))['found']
         assert str(source) in api('list',kind='file',path=folder)['files']
         assert api('scan',cfg={'input':str(source)})['meshes'][0]['name']=='RigTest'
@@ -50,6 +50,15 @@ with tempfile.TemporaryDirectory() as folder:
             data=api('preview',clip=key)
             assert len(data['uv'])==len(data['normals'])==36
             assert len(data['tracks'][0])==(1 if key=='—' else 21)
+        cfg['clips']['Fly']=dict(action='Run',overlay=dict(action='Fire',cycles=2,bones=['Bone']))
+        cfg['bridges']={'FlyBegin':{'from':'Idle','to':'Fly','frames':4},'FlyEnd':{'from':'Fly','to':'Idle','frames':4}}
+        flight=api('draft',cfg=cfg)
+        assert flight['clips']['Fly']['overlay']['frames']==21
+        fly=api('preview',clip='Fly')['tracks'][0]
+        begin=api('preview',clip='FlyBegin')['tracks'][0]
+        end=api('preview',clip='FlyEnd')['tracks'][0]
+        assert len(begin)==len(end)==4 and len(fly)==21
+        assert begin[-1]==fly[0] and end[0]==fly[-1]
         cfg['idle_variants']=[dict(action='Run'),dict(action='Fire')]
         final=api('export',cfg=cfg)
         sequence=api('preview',clip='Все Idle')['tracks'][0]

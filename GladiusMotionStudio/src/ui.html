@@ -55,9 +55,16 @@ main{max-width:1860px;padding:18px 24px 60px}
  #dock:not(.big) #viewtools{margin-top:5px}#dock:not(.big) .note{display:none}
 }
 @media(max-width:550px){#editor .model{grid-template-columns:1fr 1fr}#editor section{padding:12px}.slider{grid-template-columns:95px 1fr 40px}}
+.overlayBox{border:1px solid var(--line);border-radius:8px;padding:12px;margin:12px 0}
+.overlayBox select,.overlayBox input{min-width:0;width:100%}
+.overlayBox .fields{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:8px}
+.overlayBox .row{flex-wrap:wrap;margin:8px 0}
+.overlayBox .row select{flex:1;min-width:115px}
+.overlayBox strong{color:var(--sea)}
+#flightTo{width:105px}#flyFrames{width:75px}
 </style></head>
 <body><main>
-<header><svg width="38" height="43" viewBox="0 0 40 44"><path fill="#edbc74" d="M20 0 39 10v17L20 44 1 27V10zm0 5L6 13v12l14 13 14-13V13z" fill-rule="evenodd"/><path fill="#83d7ca" d="M13 13v17l15-9z"/></svg><div><h1>Gladius Motion Studio</h1><div class="badge">BLENDER &nbsp;/&nbsp; XML &nbsp;·&nbsp; DDS &nbsp;·&nbsp; 2.4</div></div><div class="sp"></div><small id="engine"></small><input type="file" id="file" accept=".json"><button id="load">Открыть пресет</button><button id="save">Сохранить</button><button class="light" id="stop">Выход</button></header>
+<header><svg width="38" height="43" viewBox="0 0 40 44"><path fill="#edbc74" d="M20 0 39 10v17L20 44 1 27V10zm0 5L6 13v12l14 13 14-13V13z" fill-rule="evenodd"/><path fill="#83d7ca" d="M13 13v17l15-9z"/></svg><div><h1>Gladius Motion Studio</h1><div class="badge">BLENDER &nbsp;/&nbsp; XML &nbsp;·&nbsp; DDS &nbsp;·&nbsp; 2.5</div></div><div class="sp"></div><small id="engine"></small><input type="file" id="file" accept=".json"><button id="load">Открыть пресет</button><button id="save">Сохранить</button><button class="light" id="stop">Выход</button></header>
 <div id="notice" hidden role="status"></div>
 <dialog id="picker"><div class="row"><button id="up">↑ Вверх</button><button id="drives">Диски</button><input id="location" aria-label="Путь"><button id="go">Перейти</button></div><div id="entries"></div><div class="between"><button id="cancel">Отмена</button><button class="primary" id="choose">Выбрать папку</button></div></dialog>
 <details id="setup"><summary>Настроить Blender и выбор файлов</summary><div class="row"><input id="exe" placeholder="Папка Blender или blender.exe"><button id="blFolder">Папка…</button><button id="blFile">Файл…</button><button id="detect">Найти</button><button class="primary" id="apply">Проверить и сохранить</button></div>
@@ -77,6 +84,9 @@ main{max-width:1860px;padding:18px 24px 60px}
 <div class="row" style="margin-top:10px"><input id="custom" placeholder="Melee, Charge…" aria-label="Имя нового клипа"><button id="add">+ Клип</button><small>Пустые строки пропускаются</small></div>
 <hr><div class="between"><label class="check"><input type="checkbox" checked id="moves">MoveBegin и MoveEnd</label><div class="row"><input type="number" value="4" min="2" max="120" id="mv" aria-label="Длина перехода"><small>кадр.</small></div></div>
 <div class="note">Idle → Move и Move → Idle. В длину входят обе крайние позы.</div>
+<hr><div class="between"><label class="check"><input type="checkbox" id="flies">FlyBegin и FlyEnd</label><div class="row"><input type="number" value="4" min="2" max="120" id="flyFrames" aria-label="Длина переходов полёта"><small>кадр.</small></div></div>
+<div class="row"><label for="flightTo">Idle ↔</label><select id="flightTo"><option>Fly</option><option>Move</option></select><small>Клип полёта</small></div>
+<div class="note">Выберите Fly для отдельного полёта или Move, если в нём уже есть полёт. Длина включает обе крайние позы.</div>
 <details><summary>Другие переходы и крайние кадры</summary><div id="extras"></div><button id="addbridge" style="margin-top:10px">+ Переход</button><div class="note">Индексы считаются в готовом клипе. Первый кадр — 0, последний — −1.</div></details>
 </section>
 <section><div class="between"><h2><span class="num">03</span><span id="current">Attack</span></h2><button class="light" id="remove">Убрать</button></div>
@@ -133,7 +143,7 @@ main{max-width:1860px;padding:18px 24px 60px}
 </aside></div></main>
 <script>
 'use strict';
-const $=s=>document.getElementById(s), tags=['Idle','Move','Attack','Die'];
+const $=s=>document.getElementById(s), tags=['Idle','Move','Attack','Die','Fly'];
 let db=null, source='', current='Attack', clips={}, bridges=[],busy=false;
 const mk=(tag,text)=>{let n=document.createElement(tag);if(text!=null)n.textContent=text;return n};
 const clear=n=>n.replaceChildren();
@@ -171,7 +181,7 @@ function idleRows(){
   rowField(g,v,'end','По кадр',a?.end??'авто',null,'any');
   rowField(g,v,'speed','Скорость ×',1,null,'any');
   if(a?.slots.length)rowField(g,v,'slot','Слот Action','',['',...a.slots]).parentNode.className='wide';
-  card.append(details);root.append(card)
+  card.append(details);overlayEditor(card,v);root.append(card)
  })
 }
 function idleHint(){
@@ -197,13 +207,70 @@ bind('findIdle',()=>{
 
 function defaults(){
  variants=[];$('idleBlend').value=5;idleRows();
- clips={Idle:{},Move:{},Attack:{intro:4,outro:4,join:4},Die:{}};
- const patterns=[/^(fb_idle_stand_01|idle0?|.*[_. ]idle)$/i,/^(fb_run|move|run|walk)$/i,/^(fb_fire_stand|attack|shoot|fire)$/i,/^(fb_die_normal_b|die|death)$/i];
+ clips={Idle:{},Move:{},Attack:{intro:4,outro:4,join:4},Die:{},Fly:{}};
+ const patterns=[/^(fb_idle_stand_01|idle0?|.*[_. ]idle)$/i,/^(fb_run|move|run|walk)$/i,/^(fb_fire_stand|attack|shoot|fire)$/i,/^(fb_die_normal_b|die|death)$/i,/^(fly|flight|flying|fly[_. ]?loop)$/i];
  tags.forEach((k,i)=>{let a=db?.actions.find(a=>patterns[i].test(a.name));if(a)clips[k].action=a.name});if(!clips.Idle.action){clips.Attack.intro=clips.Attack.outro=0}
 }
 function rowField(box,o,k,title,def,opt,step){
  let l=mk('label',title),n=mk(opt?'select':'input');if(opt)options(n,opt,o[k]??def);else{n.type=step==='text'?'text':'number';n.step=step||'1';n.value=o[k]??'';n.placeholder=def??''}
  n.oninput=()=>{if(n.value==='')delete o[k];else o[k]=opt||step==='text'?n.value:+n.value;refresh()};l.append(n);box.append(l);return n
+}
+function overlayEditor(box,s){
+ const panel=mk('div');panel.className='overlayBox';box.append(panel);
+ function render(){
+  clear(panel);
+  const title=mk('strong','Аддитивное наложение'),row=mk('div'),select=mk('select');
+  row.className='row';panel.append(title,row);
+  const layer=s.overlay, names=(db?.actions||[]).map(x=>x.name);
+  const unknown=layer?.action&&!names.includes(layer.action);
+  options(select,['',...names,...(unknown?[layer.action]:[])],layer?.action);
+  select.setAttribute('aria-label','Дополнительный Action');
+  if(unknown)select.className='bad';
+  select.onchange=()=>{
+   if(!select.value)delete s.overlay;
+   else s.overlay={action:select.value,cycles:layer?.cycles??1,...(layer?.bones?{bones:layer.bones}:{})};
+   render();refresh()
+  };
+  row.append(select);
+  if(!layer){
+   panel.append(mk('small','Выберите Action, например взмах крыльев. Циклы займут ровно длину основы.'));
+   return
+  }
+  const remove=mk('button','Убрать');remove.className='light';
+  remove.onclick=()=>{delete s.overlay;render();refresh()};row.append(remove);
+  const a=db?.actions.find(x=>x.name===layer.action),g=mk('div');g.className='fields';panel.append(g);
+  const cycles=rowField(g,layer,'cycles','Циклов за клип',1);cycles.min=1;cycles.max=100;
+  const weight=rowField(g,layer,'weight','Вес · 0–1',1,null,'any');weight.min=0;weight.max=1;
+  const opts=mk('details'),more=mk('div');more.className='fields';
+  opts.append(mk('summary','Кости, диапазон и стык'),more);panel.append(opts);
+  if(a?.slots.length)rowField(more,layer,'slot','Слот Action','',['',...a.slots]).parentNode.className='wide';
+  rowField(more,layer,'start','С кадра',a?.start??'авто',null,'any');
+  rowField(more,layer,'end','По кадр',a?.end??'авто',null,'any');
+  const ref=rowField(more,layer,'reference','Опорная поза','first',['first','rest']);
+  ref.children[0].textContent='Первый кадр';ref.children[1].textContent='Поза покоя';
+  const seam=rowField(more,layer,'seam','Доля стыка · 0–0,5',0.1,null,'any');seam.min=0;seam.max=.5;
+  const label=mk('label','Только эти кости'),mask=mk('input');
+  mask.placeholder='Все кости · имена через запятую';mask.value=(layer.bones||[]).join(', ');
+  mask.oninput=()=>{
+   const bones=[...new Set(mask.value.split(',').map(x=>x.trim()).filter(Boolean))];
+   if(bones.length)layer.bones=bones;else delete layer.bones;refresh()
+  };
+  label.append(mask);opts.append(label);
+  const pick=mk('select'),line=mk('div');line.className='row';
+  const bones=db?.meshes?.find(m=>m.name===$('mesh').value)?.bones||[];
+  options(pick,['',...bones],'');pick.children[0].textContent='+ Выбрать кость';
+  pick.onchange=()=>{if(pick.value){mask.value=[...new Set([...(layer.bones||[]),pick.value])].join(', ');mask.oninput();pick.value=''}};
+  const wings=mk('button','Крылья');wings.title='Найти кости по словам wing, крыл';
+  wings.onclick=()=>{
+   const found=bones.filter(n=>/wing|крыл/i.test(n));
+   if(!found.length){notice('Названия крыльев не найдены. Выберите кости вручную.',true);return}
+   mask.value=found.join(', ');mask.oninput()
+  };
+  line.append(pick,wings);opts.append(line);
+  opts.append(mk('small','Первый кадр даёт нулевую добавку в начале и конце. Стык замыкает открытый взмах внутри цикла. Проверьте маску после автоподбора.'));
+  panel.append(mk('small','Повторы основы входят в длину. Вход, выход и переходы строятся после наложения.'));
+ }
+ render()
 }
 function frameCount(s){
  const a=db?.actions.find(x=>x.name===s.action);if(!a)return null;
@@ -226,7 +293,7 @@ function display(){
  rowField(g,s,'speed','Скорость ×',1,null,'any');rowField(g,s,'repeat','Повторов',1);rowField(g,s,'join','Стык, кадр.',0);
  rowField(g,s,'intro','Вход, кадр.',0);rowField(g,s,'outro','Выход, кадр.',0);rowField(g,s,'anchor','Опорный клип','Idle',Object.keys(clips));
  box.append(mk('div','0 отключает переход. Вход начинается последней позой опорного клипа, выход завершается первой.'));
- box.lastChild.className='note';renderBridges();refresh()
+ box.lastChild.className='note';overlayEditor(box,s);renderBridges();refresh()
 }
 function renderBridges(){
  clear($('extras'));for(let s of bridges){
@@ -238,6 +305,11 @@ function cfg(){
  const out={mesh:$('mesh').value,uv:$('uv').value,unit:$('unit').value.trim(),faction:$('faction').value.trim(),scale:+$('scale').value,curve:$('curve').value,extra_bones:$('bones').value.split(',').map(x=>x.trim()).filter(Boolean),clips:Object.fromEntries(Object.entries(clips).filter(([k,s])=>s.action)),bridges:{}};
  for(const {key,...s} of bridges)out.bridges[key]=s;
  if($('moves').checked)for(let [k,from,to] of [['MoveBegin','Idle','Move'],['MoveEnd','Move','Idle']])if(!out.bridges[k])out.bridges[k]={from,to,frames:+$('mv').value};
+ if($('flies').checked){
+  const flight=$('flightTo').value,frames=+$('flyFrames').value;
+  out.bridges.FlyBegin??={from:'Idle',to:flight,frames};
+  out.bridges.FlyEnd??={from:flight,to:'Idle',frames}
+ }
  if(variants.length){out.idle_variants=variants;out.idle_blend=+$('idleBlend').value}
  out.textures=mapConfig();return out
 }
@@ -254,6 +326,12 @@ function refresh(){
  $('view').textContent=JSON.stringify(cfg(),null,2);const q=frameCount(clips[current]);clear($('timeline'));
  $('timing').textContent=q?q.total+' кадров · '+(q.total/30).toFixed(2)+' с · старт действия '+(q.front/30).toFixed(2)+' с':'Выберите клип для расчёта';
  if(current==='Idle'&&variants.length&&q)$('timing').textContent+=' · без общего стыка';
+ const layer=clips[current].overlay;
+ if(q&&layer){
+  const count=layer.cycles??1,steps=q.total-q.front-q.back-1;
+  $('timing').textContent+=' · '+count+' цикл. × '+(steps/count).toFixed(2)+' интервалов';
+  if(!Number.isInteger(count)||count<1||count>100||steps<2*count)$('timing').textContent+=' · проверьте число циклов'
+ }
  if(!q)return;function bar(n,c){if(n>0){let s=mk('i');s.className=c;s.style.flex=n;s.title=n+' кадр.';$('timeline').append(s)}}
  bar(q.front,'edge');for(let i=0;i<Math.min(100,q.rep);i++){if(i)bar(q.join,'join');bar(q.body,'')}bar(q.back,'edge')
 }
@@ -263,16 +341,20 @@ bind('scan',async()=>{
  toggle(false);model=null;invalidate();$('viewer').hidden=true;$('empty').hidden=false;setStatus('Blender читает сцену…');$('result').textContent='';let src=$('input').value.trim();db=null;db=await request('scan',{cfg:{input:src}});
  let meshes=db.meshes.filter(m=>m.rig);if(!meshes.length)throw Error('Сеток со скелетом не найдено.');
  source=src;zoom=1;angle=-.62;pitch=.15;options($('mesh'),meshes.map(x=>x.name),meshes[0].name);$('uv').value='';meshInfo(true);
- defaults();bridges=[];current='Attack';$('moves').checked=!!(clips.Move.action&&clips.Idle.action);display();
+ defaults();bridges=[];current='Attack';$('flightTo').value=clips.Fly.action?'Fly':'Move';$('flies').checked=!!(clips.Fly.action&&clips.Idle.action);$('moves').checked=!!(clips.Move.action&&clips.Idle.action);display();
  $('ac').textContent=db.actions.length+' ACTIONS';setStatus('Blender '+db.blender+' · сеток со скелетом: '+meshes.length+' · проверьте автоматически выбранные действия.')
 });
-$('mesh').onchange=()=>{meshInfo(true);refresh()};
+$('mesh').onchange=()=>{meshInfo(true);idleRows();display()};
 bind('add',()=>{let k=$('custom').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]*$/.test(k)||k in clips)throw Error('Нужно новое имя латиницей');clips[k]={};current=k;$('custom').value='';display()});
 bind('remove',()=>{delete clips[current];current='Attack';display()});
 bind('addbridge',()=>{bridges.push({key:'AttackBegin',from:'Idle',to:'Attack',frames:4});renderBridges();refresh()});
 for(let operation of ['draft','export'])bind(operation,async()=>{
  if(!db||source!==$('input').value.trim())throw Error('Сначала прочитайте выбранный файл.');
  let config=cfg();
+ if($('flies').checked){
+  if(!config.clips.Idle||!config.clips[$('flightTo').value])throw Error('Для полёта назначьте Idle и '+$('flightTo').value);
+  if(bridges.some(b=>['FlyBegin','FlyEnd'].includes(b.key)))throw Error('Для ручных переходов выключите автоматические FlyBegin и FlyEnd.')
+ }
  if(variants.length&&(!config.clips.Idle||variants.some(v=>!v.action)))throw Error('Выберите основной Idle и действия для всех вариантов.');
  if(bridges.some(s=>!s.key||!s.from||!s.to))throw Error('Укажите имя и оба клипа перехода.');if(new Set(bridges.map(b=>b.key)).size!==bridges.length)throw Error('Повторяются имена переходов');
  if(!Object.keys(config.clips).length&&Object.keys(config.bridges).length)throw Error('Для экспорта только сетки отключите переходы.');
@@ -295,10 +377,15 @@ $('file').onchange=async()=>{try{
  let p=JSON.parse((await $('file').files[0].text()).replace(/^\uFEFF/,''));if(!p.clips||!p.mesh)throw Error('Неверный пресет');
  for(let k of ['mesh','unit','faction','scale','curve'])$(k).value=p[k]??(k==='curve'?'smooth':1);
  meshInfo();if(p.uv)$('uv').value=p.uv;$('bones').value=(p.extra_bones||[]).join(', ');
- clips={Idle:{},Move:{},Attack:{},Die:{},...p.clips};bridges=Object.entries(p.bridges||{}).map(([key,v])=>({...v,key}));
+ clips={Idle:{},Move:{},Attack:{},Die:{},Fly:{},...p.clips};bridges=Object.entries(p.bridges||{}).map(([key,v])=>({...v,key}));
  let standard=bridges.filter(b=>['MoveBegin','MoveEnd'].includes(b.key));
  let simple=standard.length===2&&standard.every(b=>b.frames===standard[0].frames&&b.from_index==null&&b.to_index==null&&b.from===(b.key==='MoveBegin'?'Idle':'Move')&&b.to===(b.key==='MoveBegin'?'Move':'Idle'));
  $('moves').checked=simple;if(simple){$('mv').value=standard[0].frames||4;bridges=bridges.filter(b=>!standard.includes(b))}
+ const begin=p.bridges?.FlyBegin,end=p.bridges?.FlyEnd;
+ const flyPair=!!(begin&&end&&begin.from==='Idle'&&end.to==='Idle'&&['Move','Fly'].includes(begin.to)&&begin.to===end.from&&
+   (begin.frames??4)===(end.frames??4)&&[begin,end].every(b=>b.from_index==null&&b.to_index==null));
+ $('flies').checked=flyPair;$('flightTo').value=flyPair?begin.to:'Fly';$('flyFrames').value=flyPair?begin.frames??4:4;
+ if(flyPair)bridges=bridges.filter(b=>!['FlyBegin','FlyEnd'].includes(b.key));
  variants=p.idle_variants??[];if(!Array.isArray(variants)) {variants=[];throw Error('Неверные варианты Idle')}
  $('idleBlend').value=p.idle_blend??5;idleRows();restoreMaps(p.textures||{});current='Attack';display();setStatus('Пресет загружен. Проверьте сетку и назначения.');$('result').textContent=''
  }catch(e){setStatus(e.message,true)}finally{$('file').value=''}};
