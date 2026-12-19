@@ -43,7 +43,7 @@
 	<actions>
 		<attack>
 			<model>
-				<action animation="Units/Eldar/PathfinderAttack" beginFire="0.13" endFire="0.49"/>
+				<action animation="Units/Eldar/PathfinderAttack" beginFire="0.33" endFire="0.69"/>
 			</model>
 		</attack>
 		<die>
@@ -160,7 +160,7 @@
 		</breakComposure>
 		<preciseShot cooldown="3" icon="Actions/Tau/PreciseShot" rank="-1" rankMax="2" weaponSlotName="PathfinderLongRifle" name="Eldar/PathfinderShot">
 			<model>
-				<action animation="Units/Eldar/PathfinderAttack" beginFire="0.13" endFire="0.49" sound="Actions/PreciseShot"/>
+				<action animation="Units/Eldar/PathfinderAttack" beginFire="0.33" endFire="0.69" sound="Actions/PreciseShot"/>
 			</model>
 			<modifiers>
 				<modifier>
