@@ -1,0 +1,14 @@
+{
+  "mesh":"Ranger", "unit":"Pathfinder", "faction":"Eldar", "scale":15,
+  "extra_bones":["marker_muzzle"], "curve":"smooth",
+  "clips":{
+    "Idle":{"action":"fb_idle_stand_01"},
+    "Move":{"action":"fb_run"},
+    "Attack":{"action":"fb_fire_stand","intro":4,"outro":4,"repeat":2,"join":4},
+    "Die":{"action":"fb_die_normal_b"}
+  },
+  "bridges":{
+    "MoveBegin":{"from":"Idle","to":"Move","frames":4},
+    "MoveEnd":{"from":"Move","to":"Idle","frames":4}
+  }
+}

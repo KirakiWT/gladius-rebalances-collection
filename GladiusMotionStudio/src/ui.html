@@ -1,0 +1,363 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gladius Motion Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101419;color:#e5e9ec;font:14px/1.45 "Segoe UI",Arial,sans-serif;--line:#313941;--gold:#edbc74;--sea:#83d7ca;color-scheme:dark}header,section,footer{border:1px solid var(--line);background:#191f26;border-radius:10px;padding:20px}main{max-width:1330px;margin:auto;padding:20px 30px 60px}header,.row,footer,.between{display:flex;align-items:center;gap:10px}header{background:none;border:none;padding:0 0 20px;gap:15px}h1{font-size:21px;letter-spacing:-.4px;margin:0}h2{font-size:16px;margin:0 0 14px}small,.muted,label,summary{color:#a7b3bf;font-size:13px}.sp{flex:1}.grid{display:grid;grid-template-columns: minmax(0,1.52fr) minmax(330px,1fr);gap:16px}section{margin-bottom:16px;min-width:0}.grid section{margin-bottom:0}.between,footer{justify-content:space-between}input,select,button{font:inherit;border:1px solid #3b4650;background:#10161c;color:#ecf0f3;border-radius:6px;padding:9px 10px;min-width:0;outline-color:var(--gold)}input,select{width:100%}input[type=checkbox]{width:auto;accent-color:var(--gold)}input[type=number]{font-variant-numeric:tabular-nums}button{background:#242d36;cursor:pointer;white-space:nowrap}button:hover{border-color:var(--gold)}button:disabled{opacity:.5;cursor:progress}button.primary{background:var(--gold);color:#191b20;font-weight:650;border-color:transparent}.fields{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:13px}label{display:block}label input,label select{display:block;margin-top:5px;font-size:14px}.fields.model{grid-template-columns:1.55fr 1.1fr 1fr 1fr .65fr}summary{cursor:pointer;padding:12px 0 2px}.num{color:var(--gold);font:13px monospace;margin-right:10px}.badge{color:var(--sea);font:12px monospace;letter-spacing:.5px}.bad{color:#ff998b!important}.clip{display:grid;grid-template-columns:1.15fr 2fr 68px;gap:8px;align-items:center;padding:6px 0}.clip button{text-align:left;overflow:hidden;text-overflow:ellipsis}.clip.selected button{color:var(--gold);border-color:#b18752;background:#332d27}.clip span{text-align:right;font:13px monospace;color:#aab8c5}.clip.selected span{color:var(--gold)}.clip.cap{font-size:12px;color:#95a5b4}.clip.cap span{font:12px "Segoe UI",sans-serif}hr{border:none;border-top:1px solid var(--line);margin:18px 0 12px}.active,.gold{color:var(--gold)}#timeline{display:flex;gap:2px;height:22px;border-radius:4px;overflow:hidden;margin:12px 0;background:#0d1318}#timeline i{background:var(--sea)}#timeline i.edge{background:var(--gold)}#timeline i.join{background:#938ac7}#timeline i:nth-child(even):not(.edge):not(.join){background:#65ada9}#status,#result{white-space:pre-wrap;overflow-wrap:anywhere}#status{margin-top:10px;color:var(--sea)}#result{color:#c3d6e0;line-height:1.7}footer{margin-top:16px;flex-wrap:wrap}#extras .row{margin-top:9px}.note{font-size:12px;color:#90a2b3;margin-top:8px}#clipDetail{min-height:180px}.twocol{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}.check{display:flex;align-items:center;gap:8px;color:#e5e9ec}.check input{margin:0}.light{background:none;border-color:transparent;color:#a7b3bf}#engine{max-width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#view{margin-top:12px}#custom{width:145px}#mv{width:70px}#file{display:none}#hint{color:#aabac7}pre{max-height:300px;overflow:auto;background:#10161c;padding:12px}body.busy{cursor:progress}body.busy section,body.busy footer{pointer-events:none}
+@media(max-width:900px){.grid{grid-template-columns:1fr}header,.row{flex-wrap:wrap}.fields.model{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:14px}.row input{flex:1;min-width:140px}.clip{grid-template-columns:1fr 1.5fr 55px}.fields{gap:7px}header .sp{display:none}}
+#maps,#viewer{margin-top:16px}#flat{width:100%;height:280px;object-fit:contain;cursor:zoom-in;background:repeating-conic-gradient(#202832 0 25%,#151b22 0 50%) 0/24px 24px;border-radius:8px;margin:10px 0}
+#flat:fullscreen{height:100vh;cursor:zoom-out}#flat.large{height:75vh}
+#maps .row,.switches{margin:8px 0;flex-wrap:wrap}.row input:not([type=checkbox]),.row select{flex:1;min-width:100px}
+#slots span,#masks span{width:75px}#team{max-width:65px;height:40px;padding:4px}#mapResult{overflow-wrap:anywhere;color:var(--sea)}
+dialog{background:#191f26;color:white;border:1px solid var(--line);border-radius:12px;width:min(760px,96vw)}dialog::backdrop{background:#070b10bc}#entries{height:52vh;overflow:auto;display:flex;flex-direction:column;gap:4px;margin:12px 0}#entries button{text-align:left;white-space:normal;overflow-wrap:anywhere}
+#notice{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#242d36;color:var(--sea);border:1px solid currentColor;border-radius:8px;padding:10px 18px;z-index:10;max-height:30vh;overflow:auto;overflow-wrap:anywhere}
+#setup{padding:0 15px 12px;border:1px solid var(--line);border-radius:8px;margin-bottom:14px}#setup summary{padding-bottom:10px}.row{flex-wrap:wrap}#pose{border-radius:8px}#viewtools{margin-top:10px}#frame{padding:0}#engine{cursor:pointer}#viewer[hidden]{display:none}
+main{max-width:1860px;padding:18px 24px 60px}
+#workbench{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(410px,1fr);align-items:start;gap:18px}
+#editor,#dock,#dock>*{min-width:0}
+#editor .grid{grid-template-columns:1fr}
+#editor .grid section{margin:0}
+#editor .model{grid-template-columns:repeat(3,minmax(0,1fr))}
+#editor .between,#dock .between{flex-wrap:wrap}
+#dock{position:sticky;top:12px;background:#191f26;border:1px solid #384752;border-radius:12px;padding:14px;max-height:calc(100vh - 24px);overflow:auto;scrollbar-width:thin}
+#dock #viewer{border:0;margin:0;padding:0}
+#dock .row{gap:7px}
+#dock button,#dock select{padding:7px 10px}
+#dock .tabs{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:10px}
+.tabs button[aria-pressed=true],.presets button[aria-pressed=true]{color:var(--gold);border-color:#b18752;background:#332d27}
+#empty{display:grid;place-content:center;text-align:center;min-height:32vh;gap:12px;padding:18px;background:#10161c;border-radius:8px}
+#empty[hidden],#dock [hidden],#editor [hidden]{display:none!important}
+#pose,#still{background:#10161c;width:100%;max-height:clamp(170px,calc(100vh - 395px),66vh);object-fit:contain;display:block;border-radius:8px}
+#flat{height:clamp(220px,calc(100vh - 260px),68vh)}
+#dock #frame{display:block;width:100%;margin:12px 0}
+#dock #tempo{flex:0 0 95px;min-width:85px}
+#dock #team{min-width:50px}
+#dock #counter{min-width:0!important}
+#dock #mode{max-width:240px}
+.block{padding:14px;background:#141a21;border:1px solid #34424d;border-radius:8px;margin:12px 0}
+.slider{display:grid;grid-template-columns:110px 1fr 50px;gap:10px;align-items:center;margin:10px 0}
+.slider input{margin:0;padding:0;accent-color:var(--sea)}
+.slider output{text-align:right;font-variant-numeric:tabular-nums;color:var(--sea)}
+#normalState{color:var(--sea)}
+#dock.big{position:fixed;inset:10px;z-index:6;max-height:none;box-shadow:0 0 0 100vw #070b10cf}
+#dock.big #pose,#dock.big #still{height:calc(100vh - 350px);max-height:none}
+#dock.big #flat{height:calc(100vh - 190px)}
+#dock #flat:fullscreen{height:100vh}
+#dock .note{overflow-wrap:anywhere}
+#editor input[type=range]{accent-color:var(--sea)}
+#viewNav{display:flex;gap:16px;margin:0 0 12px;flex-wrap:wrap}
+#viewNav a{color:var(--sea);text-decoration:none;font-size:13px}
+#viewNav a:hover{text-decoration:underline}
+@media(min-width:1630px){#editor>.grid{grid-template-columns:1.15fr 1fr}}
+@media(max-width:1000px){
+ main{padding:10px}#workbench{display:flex;flex-direction:column;gap:10px}
+ #dock{order:-1;top:4px;width:100%;z-index:4;max-height:47vh;padding:9px}
+ #editor{width:100%}#dock:not(.big) #pose,#dock:not(.big) #still,#dock:not(.big) #flat{height:24vh;max-height:24vh}
+ #dock:not(.big) #empty{min-height:10vh}#editor>*{scroll-margin-top:49vh}
+ #dock .tabs{margin-bottom:5px;padding-bottom:5px}#dock button{font-size:12px;padding:6px}
+ #dock:not(.big) #viewtools{margin-top:5px}#dock:not(.big) .note{display:none}
+}
+@media(max-width:550px){#editor .model{grid-template-columns:1fr 1fr}#editor section{padding:12px}.slider{grid-template-columns:95px 1fr 40px}}
+</style></head>
+<body><main>
+<header><svg width="38" height="43" viewBox="0 0 40 44"><path fill="#edbc74" d="M20 0 39 10v17L20 44 1 27V10zm0 5L6 13v12l14 13 14-13V13z" fill-rule="evenodd"/><path fill="#83d7ca" d="M13 13v17l15-9z"/></svg><div><h1>Gladius Motion Studio</h1><div class="badge">BLENDER &nbsp;/&nbsp; XML &nbsp;·&nbsp; DDS &nbsp;·&nbsp; 2.4</div></div><div class="sp"></div><small id="engine"></small><input type="file" id="file" accept=".json"><button id="load">Открыть пресет</button><button id="save">Сохранить</button><button class="light" id="stop">Выход</button></header>
+<div id="notice" hidden role="status"></div>
+<dialog id="picker"><div class="row"><button id="up">↑ Вверх</button><button id="drives">Диски</button><input id="location" aria-label="Путь"><button id="go">Перейти</button></div><div id="entries"></div><div class="between"><button id="cancel">Отмена</button><button class="primary" id="choose">Выбрать папку</button></div></dialog>
+<details id="setup"><summary>Настроить Blender и выбор файлов</summary><div class="row"><input id="exe" placeholder="Папка Blender или blender.exe"><button id="blFolder">Папка…</button><button id="blFile">Файл…</button><button id="detect">Найти</button><button class="primary" id="apply">Проверить и сохранить</button></div>
+<label class="check" style="margin-top:12px"><input id="internal" type="checkbox">Выбирать файлы внутри приложения, если системное окно не открывается</label></details>
+<div id="workbench"><div id="editor">
+<nav id="viewNav"><a href="#scene">Модель</a><a href="#anim">Анимации</a><a href="#maps">Текстуры</a><a href="#output">Экспорт</a></nav>
+<section id="scene"><h2><span class="num">01</span>Модель</h2>
+<div class="row"><input id="input" placeholder="Полный путь к файлу .blend" aria-label="Файл Blender"><button id="browse">Обзор…</button><button id="scan" class="primary">Прочитать файл</button></div>
+<div class="fields model"><label>Сетка<select id="mesh"></select></label><label>UV-слой<select id="uv"></select></label><label>Фракция<input id="faction" value="Eldar"></label><label>ID модели<input id="unit" value="Pathfinder"></label><label>Масштаб ×<input type="number" step="any" min=".0001" value="15" id="scale"></label></div>
+<details><summary>Дополнительные кости и маркеры</summary><input id="bones" placeholder="Через запятую, например marker_muzzle"><div id="hint" class="note"></div></details><div role="status" id="status">Выберите .blend, чтобы получить список сеток и анимаций.</div></section>
+<div class="grid" id="anim"><section><div class="between"><h2><span class="num">02</span>Назначение анимаций</h2><span id="ac" class="badge"></span></div>
+<div class="clip cap"><div>Клип</div><div>Action в Blender</div><span>Кадры</span></div><div id="list"></div>
+<hr><div class="row"><strong>Варианты Idle</strong><button id="moreIdle">+ Вариант</button><button id="findIdle">Найти Idle</button></div>
+<div class="note" id="idleHint"></div><div id="idleList"></div>
+<div class="row" style="margin-top:10px"><label for="idleBlend">Общий стык, кадр.</label><input id="idleBlend" type="number" min="0" max="120" value="5" style="max-width:90px"><small>0 отключает стык</small></div>
+<div class="note">Варианты начинают и заканчивают первой позой основного Idle. 2–120 кадров, включая крайние позы. Обычные вход и выход основного Idle оставьте пустыми.</div>
+<div class="row" style="margin-top:10px"><input id="custom" placeholder="Melee, Charge…" aria-label="Имя нового клипа"><button id="add">+ Клип</button><small>Пустые строки пропускаются</small></div>
+<hr><div class="between"><label class="check"><input type="checkbox" checked id="moves">MoveBegin и MoveEnd</label><div class="row"><input type="number" value="4" min="2" max="120" id="mv" aria-label="Длина перехода"><small>кадр.</small></div></div>
+<div class="note">Idle → Move и Move → Idle. В длину входят обе крайние позы.</div>
+<details><summary>Другие переходы и крайние кадры</summary><div id="extras"></div><button id="addbridge" style="margin-top:10px">+ Переход</button><div class="note">Индексы считаются в готовом клипе. Первый кадр — 0, последний — −1.</div></details>
+</section>
+<section><div class="between"><h2><span class="num">03</span><span id="current">Attack</span></h2><button class="light" id="remove">Убрать</button></div>
+<div id="clipDetail"></div>
+<hr><div class="between"><span>Переходы</span><select style="width:155px" id="curve" aria-label="Интерполяция"><option value="smooth">Сглаженные</option><option value="linear">Равномерные</option></select></div>
+<div id="timeline"></div><small id="timing"></small>
+<div class="note"><span class="gold">■ Вход / выход</span> &nbsp; <span style="color:#83d7ca">■ Действие</span> &nbsp; <span style="color:#af9fe2">■ Стык повторов</span></div></section></div>
+<section id="maps"><div class="between"><h2><span class="num">04</span>Текстуры</h2><span class="badge" id="mapstate"></span></div>
+<div>
+<div class="row"><button id="nearby">Найти рядом</button><button id="wipe" class="light">Очистить карты</button><small>Заполнить пустые поля по именам файлов</small></div><div id="slots"></div>
+<div class="block">
+<div class="between"><label class="check"><input id="generate" type="checkbox">Создать Normal</label><small id="normalState" role="status">Из файла</small></div>
+<div id="genOptions" hidden>
+<div class="row"><select id="heightSource" aria-label="Источник высоты"><option value="Diffuse">Из Diffuse</option><option value="Height">Карта высот</option></select>
+<select id="heightChannel" aria-label="Канал высоты"><option value="L">Яркость</option><option value="R">Красный</option><option value="G">Зелёный</option><option value="B">Синий</option><option value="A">Альфа</option></select></div>
+<div id="heightRow" hidden><div class="row"><input id="Height" placeholder="Карта высот" aria-label="Карта высот"><button id="browseHeight">Обзор…</button></div></div>
+<div class="row presets"><button id="soft">Мягкий</button><button id="standard" aria-pressed="true">Средний</button><button id="sharp">Выраженный</button></div>
+<label class="slider">Сила<input type="range" min="0" max="20" step=".1" value="3" id="strength"><output id="strengthV">3</output></label>
+<label class="slider">Сглаживание<input type="range" min="0" max="12" step=".1" value="1" id="blur"><output id="blurV">1</output></label>
+<label class="slider">Детали<input type="range" min="0" max="2" step=".05" value="0" id="detail"><output id="detailV">0</output></label>
+<label class="check"><input type="checkbox" id="invert">Поменять местами выступы и впадины</label>
+<div class="row"><input id="maskPath" placeholder="Маска рельефа (необязательно)" aria-label="Маска рельефа"><button id="browseMask">Обзор…</button><button id="clearMask" title="Убрать маску">×</button></div>
+<small>Белый даёт полный рельеф, чёрный оставляет поверхность гладкой. Размер маски должен совпадать с источником. Сгенерированная карта заменяет Normal в сборке. Исходный файл сохраняется.</small>
+</div></div>
+<div class="row switches"><label class="check"><input type="checkbox" id="flip">Инвертировать Y нормалей</label><label class="check"><input type="checkbox" id="z">Восстановить Z из RG</label></div>
+<div class="row"><label for="sicGain">Блеск SIC · R</label><input id="sicGain" type="range" min="0" max="200" value="100"><output id="gainValue">100%</output><button id="sicRaw">Исходная SIC</button></div>
+<div class="row"><label for="sicMin">Минимум блеска SIC · R</label><input id="sicMin" type="range" min="0" max="100" step="1" value="20" style="accent-color:var(--gold)"><output id="sicValue" for="sicMin">20% · 51/255</output></div>
+<small>Оба ползунка меняют экспорт. Сначала применяется множитель R, затем нижняя граница. Кнопка «Исходная SIC» возвращает 100% и 0%.</small>
+<details><summary>Собрать SIC из трёх масок</summary>
+<label class="check"><input type="checkbox" id="pack">Использовать маски вместо SIC</label><div id="masks"></div><small>Три изображения одного размера. Используется яркость каждого.</small></details>
+<hr><div class="row"><select id="format" aria-label="Формат"><option value="DDS">DDS · RGBA без сжатия</option><option value="DXT5">DDS · DXT5</option><option value="DXT1">DDS · DXT1</option><option>PNG</option><option>TGA</option></select><label class="check"><input id="mips" type="checkbox" checked>Mip-уровни</label></div>
+<div id="alphaInfo" class="note" role="status"></div>
+<div class="row switches"><label class="check"><input id="include" type="checkbox">Добавить к экспорту XML</label><button id="convert">Только текстуры</button><button id="normalOnly">Только Normal</button></div>
+<div class="note">Отдельная конвертация использует ID модели и папку вывода ниже. Для игры выберите DDS.</div><div id="mapResult" role="status"></div>
+</div></section>
+<footer id="output"><div style="width:100%"><h2><span class="num">05</span>Экспорт</h2><div class="row"><input id="out" placeholder="Папка для новой сборки" aria-label="Каталог экспорта"><button id="dir">Обзор…</button><button class="primary" id="export">Экспортировать XML</button></div><div class="note">Каждый запуск создаёт новую папку. Исходная сцена не меняется.</div><div id="result" role="status"></div><details><summary>JSON для автоматизации</summary><pre id="view"></pre></details></div></footer>
+</div><aside id="dock">
+<div class="row tabs"><button id="modelTab" aria-pressed="true">3D</button><button id="mapTab" aria-pressed="false">Карта</button><div class="sp"></div><button id="draft" class="primary" title="Обновить модель и анимации · Ctrl + Enter">Обновить 3D</button><button id="expand" title="Развернуть или свернуть">Развернуть</button></div>
+<div id="three">
+<div id="empty"><strong>Предпросмотр модели</strong><small>Прочитайте .blend и нажмите «Обновить 3D».<br>Для просмотра текстуры откройте «Карта».</small></div>
+<section id="viewer" hidden>
+<canvas id="pose"  width="960" height="720" style="width:100%;margin-top:10px;cursor:grab;touch-action:none"></canvas>
+<input id="frame" aria-label="Кадр" type="range" min="0" max="0" value="0" style="accent-color:var(--gold)">
+<div class="row"><select id="previewClip" aria-label="Просмотр клипа"></select><button id="play">Старт</button><select id="tempo" style="width:120px" aria-label="Воспроизведение"><option value=".1">× 0.1</option><option value=".25" selected>× 0.25</option><option value=".5">× 0.5</option><option value="1">× 1</option></select><span id="counter" style="min-width:145px" class="badge"></span></div>
+<div class="row" id="viewtools"><select id="mode" aria-label="Режим"><option>Материал</option><option>Diffuse</option><option>Normal</option><option>SIC</option><option>SIC · R</option><option>SIC · G</option><option>SIC · B</option><option>Геометрия</option><option>Только блики</option></select><label>Команда</label><input type="color" id="team" value="#3283df"><button id="reset">Сброс вида</button><button id="render">Пререндер</button><button id="snapshot">Кадр PNG</button></div><small id="renderInfo"></small>
+<div class="row" style="margin-top:10px"><select id="lighting" aria-label="Освещение"><option value="game">Gladius · сумерки</option><option value="neutral">Нейтральное</option><option value="studio">Студия 2.3</option></select><button id="gameView">Вид сверху</button><label class="check"><input type="checkbox" checked id="useShine">Блики</label></div>
+<div class="row" style="margin-top:8px"><label class="check"><input id="useNormals" type="checkbox" checked>Рельеф</label><label for="lightAngle">Свет</label><input id="lightAngle" type="range" min="-180" max="180" value="145" style="accent-color:var(--sea);padding:0"></div>
+<div class="note">Мышь вращает модель, колесо меняет масштаб. «Все Idle» показывает варианты по порядку. Свет и «Блики» меняют только просмотр. Освещение приблизительное.</div>
+</section>
+</div><div id="two" hidden><div class="row"><select id="layer" aria-label="Карта"><option>Diffuse</option><option>Normal</option><option>SIC</option></select><select id="channel" aria-label="Канал"><option>RGB</option><option>RGBA</option><option>R</option><option>G</option><option>B</option><option>A</option></select></div>
+<canvas id="flat" width="512" height="320" title="Открыть крупно"></canvas><div class="between"><small id="dims">Выберите текстуру</small></div>
+<small>SIC · R блеск · G свечение · B цвет команды</small></div>
+<div class="between" style="margin-top:8px"><small id="sync">Ctrl + Enter · обновить модель</small><button id="refreshMaps" title="Перечитать карты с диска">Обновить карты</button></div>
+</aside></div></main>
+<script>
+'use strict';
+const $=s=>document.getElementById(s), tags=['Idle','Move','Attack','Die'];
+let db=null, source='', current='Attack', clips={}, bridges=[],busy=false;
+const mk=(tag,text)=>{let n=document.createElement(tag);if(text!=null)n.textContent=text;return n};
+const clear=n=>n.replaceChildren();
+function options(n,list,v){clear(n);for(const l of list){let o=mk('option',l||'—');o.value=l;n.append(o)}n.value=v||''}
+function setStatus(s,bad=false){$('status').textContent=s;$('status').className=bad?'bad':''}
+async function request(op,other={}){
+ const res=await fetch(location.pathname,{method:'POST',headers:{'X-GMS':'1','Content-Type':'application/json'},body:JSON.stringify({op,...other})});
+ const data=await res.json();if(!data.ok)throw Error(data.error);return data.data
+}
+function bind(id,fn){$(id).onclick=async()=>{if(busy)return;busy=true;document.body.classList.add('busy');try{await fn()}catch(e){notice(e.message,true);setStatus(e.message,true);$('result').textContent=e.message;$('result').className='bad'}finally{busy=false;document.body.classList.remove('busy')}}}
+function meshInfo(auto=false){
+ const m=db?.meshes.find(x=>x.name===$('mesh').value);
+ options($('uv'),m?.uv||[],$('uv').value||m?.uv[0]);
+ const b=m?.bones.filter(k=>/muzzle|blood|effect|marker_fx/i.test(k))||[];
+ $('hint').textContent='Маркеры в скелете: '+(b.join(', ')||'—');
+ if(auto)$('bones').value=b.filter(k=>/muzzle/i.test(k)).join(', ');
+}
+let variants=[];
+function idleRows(){
+ const root=$('idleList');clear(root);
+ const names=db?.actions.map(a=>a.name)||[];
+ variants.forEach((v,i)=>{
+  let card=mk('div'),row=mk('div'),sel=mk('select'),del=mk('button','Убрать');
+  row.className='row';row.style.marginTop='12px';
+  sel.setAttribute('aria-label','Idle'+(i+1));
+  let unknown=v.action&&!names.includes(v.action);
+  options(sel,['',...names,...(unknown?[v.action]:[])],v.action);
+  if(unknown)sel.className='bad';
+  sel.onchange=()=>{v.action=sel.value;for(let k of ['start','end','slot','fps'])delete v[k];idleRows();refresh()};
+  del.onclick=()=>{variants.splice(i,1);idleRows();refresh()};
+  row.append(mk('span','Idle'+(i+1)),sel,del);card.append(row);
+  let a=db?.actions.find(x=>x.name===v.action),details=mk('details'),g=mk('div');g.className='fields';
+  details.append(mk('summary','Диапазон, скорость и слот'),g);
+  rowField(g,v,'start','С кадра',a?.start??'авто',null,'any');
+  rowField(g,v,'end','По кадр',a?.end??'авто',null,'any');
+  rowField(g,v,'speed','Скорость ×',1,null,'any');
+  if(a?.slots.length)rowField(g,v,'slot','Слот Action','',['',...a.slots]).parentNode.className='wide';
+  card.append(details);root.append(card)
+ })
+}
+function idleHint(){
+ const base=clips.Idle?.action,n=variants.length+1;
+ $('idleHint').textContent=!base?'Назначьте основной Idle в таблице выше.':
+  variants.some(v=>!v.action)?'Выберите действие для каждой строки или уберите пустые.':
+  n===1?'Один клип · '+$('unit').value+'Idle.xml':
+  'Основной Idle → Idle0 · всего '+n+' · '+$('unit').value+'Idle0.xml … '+$('unit').value+'Idle'+(n-1)+'.xml';
+ $('idleBlend').disabled=n===1
+}
+bind('moreIdle',()=>{variants.push({});idleRows();refresh()});
+bind('findIdle',()=>{
+ if(!db)throw Error('Сначала прочитайте .blend.');
+ const names=db.actions.map(a=>a.name).filter(k=>!/^(vis|hide)_/i.test(k)&&/(^|[_. -])idle(?:[_. -]?stand)?[_. -]?\d*$/i.test(k)).sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
+ if(!clips.Idle.action&&names.length)clips.Idle.action=names.shift();
+ const used=new Set([clips.Idle.action,...variants.map(v=>v.action)]);
+ let added=0;
+ for(let action of names)if(!used.has(action)){
+  let empty=variants.find(v=>!v.action);if(empty)empty.action=action;else variants.push({action});added++
+ }
+ idleRows();display();notice(added?'Добавлено вариантов · '+added+'. Проверьте действия.':'Других подходящих Idle не найдено.')
+});
+
+function defaults(){
+ variants=[];$('idleBlend').value=5;idleRows();
+ clips={Idle:{},Move:{},Attack:{intro:4,outro:4,join:4},Die:{}};
+ const patterns=[/^(fb_idle_stand_01|idle0?|.*[_. ]idle)$/i,/^(fb_run|move|run|walk)$/i,/^(fb_fire_stand|attack|shoot|fire)$/i,/^(fb_die_normal_b|die|death)$/i];
+ tags.forEach((k,i)=>{let a=db?.actions.find(a=>patterns[i].test(a.name));if(a)clips[k].action=a.name});if(!clips.Idle.action){clips.Attack.intro=clips.Attack.outro=0}
+}
+function rowField(box,o,k,title,def,opt,step){
+ let l=mk('label',title),n=mk(opt?'select':'input');if(opt)options(n,opt,o[k]??def);else{n.type=step==='text'?'text':'number';n.step=step||'1';n.value=o[k]??'';n.placeholder=def??''}
+ n.oninput=()=>{if(n.value==='')delete o[k];else o[k]=opt||step==='text'?n.value:+n.value;refresh()};l.append(n);box.append(l);return n
+}
+function frameCount(s){
+ const a=db?.actions.find(x=>x.name===s.action);if(!a)return null;
+ const len=(s.end??a.end)-(s.start??a.start), body=1+(len?Math.max(1,Math.round(len*30/(s.fps??a.fps)/(s.speed??1))):0),rep=s.repeat??1;
+ const front=Math.max(0,(s.intro||0)-1),back=Math.max(0,(s.outro||0)-1),join=Math.max(0,(s.join||0)-2);
+ return {body,front,back,join,rep,total:body*rep+front+back+(rep-1)*join}
+}
+function display(){
+ clear($('list'));for(let [k,s] of Object.entries(clips)){
+ let row=mk('div');row.className='clip'+(k===current?' selected':'');let b=mk('button',k);b.title=k;b.onclick=()=>{current=k;display()};
+ let n=mk('select');n.setAttribute('aria-label',k);let names=db?.actions.map(x=>x.name)||[];let unknown=s.action&&!names.includes(s.action);options(n,['',...names,...(unknown?[s.action]:[])],s.action);
+ if(unknown&&db)n.className='bad';
+ n.onchange=()=>{current=k;s.action=n.value;for(let key of ['start','end','slot','fps'])delete s[key];display()};
+ let count=mk('span');count.className='count';row.append(b,n,count);$('list').append(row)}
+ const s=clips[current];$('current').textContent=current;$('remove').style.visibility=tags.includes(current)?'hidden':'visible';
+ const a=db?.actions.find(x=>x.name===s.action);let box=$('clipDetail');clear(box);box.append(mk('small',a?a.name+'  ·  '+a.fps+' FPS':'Выберите Action в таблице слева.'));
+ let g=mk('div');g.className='fields';box.append(g);
+ if(a?.slots.length){let sel=rowField(g,s,'slot','Слот Action','',['',...a.slots]);sel.parentNode.className='wide'}
+ rowField(g,s,'start','С кадра',a?.start??'авто',null,'any');rowField(g,s,'end','По кадр',a?.end??'авто',null,'any');rowField(g,s,'fps','Исходный FPS',a?.fps??'авто',null,'any');
+ rowField(g,s,'speed','Скорость ×',1,null,'any');rowField(g,s,'repeat','Повторов',1);rowField(g,s,'join','Стык, кадр.',0);
+ rowField(g,s,'intro','Вход, кадр.',0);rowField(g,s,'outro','Выход, кадр.',0);rowField(g,s,'anchor','Опорный клип','Idle',Object.keys(clips));
+ box.append(mk('div','0 отключает переход. Вход начинается последней позой опорного клипа, выход завершается первой.'));
+ box.lastChild.className='note';renderBridges();refresh()
+}
+function renderBridges(){
+ clear($('extras'));for(let s of bridges){
+ let g=mk('div');g.className='fields';$('extras').append(g);
+ rowField(g,s,'key','Имя','',null,'text');rowField(g,s,'from','Из','Idle',Object.keys(clips));rowField(g,s,'to','В','Attack',Object.keys(clips));rowField(g,s,'from_index','Кадр из',-1);rowField(g,s,'to_index','Кадр в',0);rowField(g,s,'frames','Длина',4);
+ let b=mk('button','Удалить переход');b.className='light';b.onclick=()=>{bridges=bridges.filter(x=>x!==s);renderBridges();refresh()};$('extras').append(b)}
+}
+function cfg(){
+ const out={mesh:$('mesh').value,uv:$('uv').value,unit:$('unit').value.trim(),faction:$('faction').value.trim(),scale:+$('scale').value,curve:$('curve').value,extra_bones:$('bones').value.split(',').map(x=>x.trim()).filter(Boolean),clips:Object.fromEntries(Object.entries(clips).filter(([k,s])=>s.action)),bridges:{}};
+ for(const {key,...s} of bridges)out.bridges[key]=s;
+ if($('moves').checked)for(let [k,from,to] of [['MoveBegin','Idle','Move'],['MoveEnd','Move','Idle']])if(!out.bridges[k])out.bridges[k]={from,to,frames:+$('mv').value};
+ if(variants.length){out.idle_variants=variants;out.idle_blend=+$('idleBlend').value}
+ out.textures=mapConfig();return out
+}
+let builtConfig='';
+function geometryConfig(){
+ const {textures,...settings}=cfg();
+ return JSON.stringify([$('input').value,settings])
+}
+function refresh(){
+ idleHint();
+ if(!$('viewer').hidden && builtConfig!==geometryConfig())$('sync').textContent='Есть правки · Ctrl + Enter';
+ else if(!$('viewer').hidden)$('sync').textContent='Модель обновлена · Ctrl + Enter';
+ const all=Object.values(clips);document.querySelectorAll('.count').forEach((n,i)=>n.textContent=frameCount(all[i])?.total??'—');
+ $('view').textContent=JSON.stringify(cfg(),null,2);const q=frameCount(clips[current]);clear($('timeline'));
+ $('timing').textContent=q?q.total+' кадров · '+(q.total/30).toFixed(2)+' с · старт действия '+(q.front/30).toFixed(2)+' с':'Выберите клип для расчёта';
+ if(current==='Idle'&&variants.length&&q)$('timing').textContent+=' · без общего стыка';
+ if(!q)return;function bar(n,c){if(n>0){let s=mk('i');s.className=c;s.style.flex=n;s.title=n+' кадр.';$('timeline').append(s)}}
+ bar(q.front,'edge');for(let i=0;i<Math.min(100,q.rep);i++){if(i)bar(q.join,'join');bar(q.body,'')}bar(q.back,'edge')
+}
+for(let [id,target,kind] of [['browse','input','file'],['dir','out','dir']])bind(id,async()=>{await browse(target,kind)});
+bind('scan',async()=>{
+ source='';
+ toggle(false);model=null;invalidate();$('viewer').hidden=true;$('empty').hidden=false;setStatus('Blender читает сцену…');$('result').textContent='';let src=$('input').value.trim();db=null;db=await request('scan',{cfg:{input:src}});
+ let meshes=db.meshes.filter(m=>m.rig);if(!meshes.length)throw Error('Сеток со скелетом не найдено.');
+ source=src;zoom=1;angle=-.62;pitch=.15;options($('mesh'),meshes.map(x=>x.name),meshes[0].name);$('uv').value='';meshInfo(true);
+ defaults();bridges=[];current='Attack';$('moves').checked=!!(clips.Move.action&&clips.Idle.action);display();
+ $('ac').textContent=db.actions.length+' ACTIONS';setStatus('Blender '+db.blender+' · сеток со скелетом: '+meshes.length+' · проверьте автоматически выбранные действия.')
+});
+$('mesh').onchange=()=>{meshInfo(true);refresh()};
+bind('add',()=>{let k=$('custom').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]*$/.test(k)||k in clips)throw Error('Нужно новое имя латиницей');clips[k]={};current=k;$('custom').value='';display()});
+bind('remove',()=>{delete clips[current];current='Attack';display()});
+bind('addbridge',()=>{bridges.push({key:'AttackBegin',from:'Idle',to:'Attack',frames:4});renderBridges();refresh()});
+for(let operation of ['draft','export'])bind(operation,async()=>{
+ if(!db||source!==$('input').value.trim())throw Error('Сначала прочитайте выбранный файл.');
+ let config=cfg();
+ if(variants.length&&(!config.clips.Idle||variants.some(v=>!v.action)))throw Error('Выберите основной Idle и действия для всех вариантов.');
+ if(bridges.some(s=>!s.key||!s.from||!s.to))throw Error('Укажите имя и оба клипа перехода.');if(new Set(bridges.map(b=>b.key)).size!==bridges.length)throw Error('Повторяются имена переходов');
+ if(!Object.keys(config.clips).length&&Object.keys(config.bridges).length)throw Error('Для экспорта только сетки отключите переходы.');
+ if(operation==='export'&&!clean('out')){await browse('out','dir');if(!clean('out'))return}
+ if(!config.mesh||!config.uv)throw Error('Проверьте сетку и UV-слой.');
+ $('result').className='';setStatus('Расчёт и проверка…');notice('Blender рассчитывает позы…');$('result').textContent='Blender рассчитывает позы…';
+ const snapshotConfig=geometryConfig();const prev=model?$('previewClip').value:'',resume=playing,pos=+$('frame').value;toggle(false);let r=await request(operation,{cfg:{...config,input:source,out:$('out').value.trim()}});
+ setStatus('Сборка проверена · '+r.validation.bones+' костей · '+r.validation.triangles+' треугольников · стыков: '+r.validation.seams);
+ $('result').textContent=(operation==='draft'?'Временный просмотр':'Готово  '+r.folder)+'\n'+Object.entries(r.clips).map(([k,v])=>k+' × '+v.frames).join('   ·   ')+'\n'+r.warnings.join('\n');if(r.idle)$('result').textContent+='\nАтрибуты model/unit · '+r.idle.attributes;
+ let names=Object.keys(r.clips);names.push('—');
+ let multiple=r.idle?.keys.length>1;
+ if(multiple)names.push('Все Idle');
+ options($('previewClip'),names,names.includes(prev)?prev:multiple&&current==='Idle'?'Все Idle':r.clips[current]?current:names[0]);$('viewer').hidden=false;$('empty').hidden=true;tab3d(true);
+ await show();if(prev===$('previewClip').value){$('frame').value=Math.min(pos,+$('frame').max);draw();toggle(resume)}
+ builtConfig=snapshotConfig;refresh();notice(operation==='draft'?'Просмотр готов':'Сборка готова')
+});
+bind('save',()=>{let a=mk('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(cfg(),null,2)],{type:'application/json'}));a.download=$('unit').value+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)});
+bind('load',()=>{if(!db)throw Error('Сначала прочитайте .blend.');$('file').click()});
+$('file').onchange=async()=>{try{
+ let p=JSON.parse((await $('file').files[0].text()).replace(/^\uFEFF/,''));if(!p.clips||!p.mesh)throw Error('Неверный пресет');
+ for(let k of ['mesh','unit','faction','scale','curve'])$(k).value=p[k]??(k==='curve'?'smooth':1);
+ meshInfo();if(p.uv)$('uv').value=p.uv;$('bones').value=(p.extra_bones||[]).join(', ');
+ clips={Idle:{},Move:{},Attack:{},Die:{},...p.clips};bridges=Object.entries(p.bridges||{}).map(([key,v])=>({...v,key}));
+ let standard=bridges.filter(b=>['MoveBegin','MoveEnd'].includes(b.key));
+ let simple=standard.length===2&&standard.every(b=>b.frames===standard[0].frames&&b.from_index==null&&b.to_index==null&&b.from===(b.key==='MoveBegin'?'Idle':'Move')&&b.to===(b.key==='MoveBegin'?'Move':'Idle'));
+ $('moves').checked=simple;if(simple){$('mv').value=standard[0].frames||4;bridges=bridges.filter(b=>!standard.includes(b))}
+ variants=p.idle_variants??[];if(!Array.isArray(variants)) {variants=[];throw Error('Неверные варианты Idle')}
+ $('idleBlend').value=p.idle_blend??5;idleRows();restoreMaps(p.textures||{});current='Attack';display();setStatus('Пресет загружен. Проверьте сетку и назначения.');$('result').textContent=''
+ }catch(e){setStatus(e.message,true)}finally{$('file').value=''}};
+bind('stop',async()=>{await request('stop');document.body.textContent='Утилита остановлена. Вкладку можно закрыть.'});
+let model=null,angle=-.62,zoom=1,playing=false,stamp=0,sequence=0;
+function transformFrame(d,index){
+ const mats=d.tracks.map((t,j)=>{
+  let [dx,dy,dz,x,y,z,w,sx,sy,sz]=t[index], [a,b,c]=d.pivots[j];
+  return [a,b,c,a+dx,b+dy,c+dz,1-2*(y*y+z*z),2*(x*y-z*w),2*(x*z+y*w),2*(x*y+z*w),1-2*(x*x+z*z),2*(y*z-x*w),2*(x*z-y*w),2*(y*z+x*w),1-2*(x*x+y*y),sx,sy,sz]
+ });
+ d.mats=mats;return d.vertices.map(([x,y,z],i)=>{
+  let a=0,b=0,c=0;
+  for(let [j,f] of d.weights[i]){
+   let m=mats[j],u=(x-m[0])*m[15],v=(y-m[1])*m[16],q=(z-m[2])*m[17];
+   a+=f*(m[3]+u*m[6]+v*m[7]+q*m[8]);b+=f*(m[4]+u*m[9]+v*m[10]+q*m[11]);c+=f*(m[5]+u*m[12]+v*m[13]+q*m[14])
+  }
+  return [a,b,c]
+ })
+}
+function fallback(){
+ if(!model)return;
+ let can=$('pose'),ctx=can.getContext('2d'),fr=+$('frame').value,points=transformFrame(model,fr);
+ $('counter').textContent=fr+' / '+$('frame').max+'  ·  '+(fr/30).toFixed(3)+' с';
+ let cs=Math.cos(angle),sn=Math.sin(angle),s=zoom*model.fit;
+ let p=points.map(([x,y,z])=>{let d=x*cs+y*sn;return [can.width/2+(y*cs-x*sn)*s,can.height/2+(model.z-z+.13*d)*s,d+.13*z]});
+ ctx.fillStyle='#10161c';ctx.fillRect(0,0,can.width,can.height);
+ let tris=model.faces.map(([i,j,k])=>[p[i],p[j],p[k],p[i][2]+p[j][2]+p[k][2]]).sort((a,b)=>a[3]-b[3]);
+ for(let [a,b,c] of tris){
+  let x=b[0]-a[0],y=b[1]-a[1],z=(b[2]-a[2])*s,u=c[0]-a[0],v=c[1]-a[1],w=(c[2]-a[2])*s;
+  let A=y*w-z*v,B=z*u-x*w,C=x*v-y*u;
+  let f=60+150*Math.abs(.35*A+.66*B+.65*C)/(Math.hypot(A,B,C)||1);
+  ctx.fillStyle=ctx.strokeStyle='rgb('+f+','+(f+14)+','+(f+18)+')';ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.closePath();ctx.fill();ctx.stroke()
+ }
+}
+function toggle(flag){playing=flag;$('play').textContent=flag?'Пауза':'Старт';stamp=performance.now()}
+async function show(){
+ const seq=++sequence;toggle(false);invalidate();model=null;
+ try{
+  let d=await request('preview',{clip:$('previewClip').value});if(seq!==sequence)return;
+  let n=d.tracks[0].length;$('frame').max=n-1;$('frame').value=0;
+  let low=Infinity,high=-Infinity,radius=0;
+  for(let i=0;i<n;i+=Math.max(1,Math.floor(n/10)))for(let [x,y,z] of transformFrame(d,i)){
+   low=Math.min(low,z);high=Math.max(high,z);radius=Math.max(radius,Math.hypot(x,y))
+  }
+  d.z=(low+high)/2;d.fit=Math.min(596/Math.max(.00001,high-low),435/Math.max(.00001,radius));model=d;invalidate();draw()
+ }catch(e){notice(e.message,true);throw e}
+}
+$('previewClip').onchange=()=>show().catch(e=>notice(e.message,true));$('frame').oninput=()=>{toggle(false);draw()};
+$('play').onclick=()=>toggle(!playing);
+$('pose').onpointerdown=e=>$('pose').setPointerCapture(e.pointerId);
+$('pose').onpointermove=e=>{if(e.buttons){angle+=e.movementX*.012;pitch=Math.max(-1.5,Math.min(1.5,pitch+e.movementY*.01));invalidate();draw()}};
+$('pose').onwheel=e=>{e.preventDefault();zoom=Math.max(.2,Math.min(7,zoom*Math.exp(-e.deltaY*.001)));invalidate();draw()};
+function tick(now){
+ if(model&&playing){
+  let dt=1000/(30*Number($('tempo').value)),step=Math.floor((now-stamp)/dt);
+  if(step>0){stamp+=dt*step;$('frame').value=(+$('frame').value+step)%model.tracks[0].length;draw()}
+ }
+ requestAnimationFrame(tick)
+}
+/*VIEWER*/
+requestAnimationFrame(tick);
+</script></body></html>
