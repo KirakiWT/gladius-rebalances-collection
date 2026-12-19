@@ -28,7 +28,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor set="8"/>
+				<armor set="7"/>
 				<hitpointsMax set="12"/>
 				<meleeAccuracy set="8"/>
 				<meleeArmorPenetration set="3.0"/>
@@ -90,6 +90,39 @@
 				</target>
 			</beginTargets>
 		</warpath>
+		<scarabHive cooldown="10"
+				name="Neutral/SummonPinkHorrors"
+				icon="Units/Neutral/Horror"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0">
+			<model>
+				<action animation="Units/Neutral/MagnaDeamonusPyrosAbility"
+						sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<land/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="Neutral/Horror" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</scarabHive>
 		<moltenBeam cooldown="3"
 				levelUpPriority="0.15"
 				psychicPower="1"
