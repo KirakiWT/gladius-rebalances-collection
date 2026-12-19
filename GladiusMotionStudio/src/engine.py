@@ -64,6 +64,10 @@ def write_mesh(path,obj,uvname,names,rest,factor,world):
     data=obj.data
     uv=data.uv_layers.get(uvname) if uvname else data.uv_layers.active
     check(uv is not None,'У сетки нет выбранной UV-развёртки')
+    # Edit meshes can expose a UV layer with no readable corner values.
+    count=len(data.loops)
+    check(not data.is_editmode, f'{obj.name}: выйдите из Edit Mode и сохраните копию модели')
+    check(len(uv.uv)==count, f'{obj.name} / {uv.name}: UV-координат {len(uv.uv)} из {count}. Проверьте развёртку в Blender')
     data.calc_loop_triangles()
     faces=[tuple(x.loops) for x in data.loop_triangles]
     check(faces and data.vertices,'Пустая сетка')
@@ -73,6 +77,7 @@ def write_mesh(path,obj,uvname,names,rest,factor,world):
         faces=[tuple(reversed(x)) for x in faces]
     loops=[i for tri in faces for i in tri]
     normals=data.corner_normals
+    check(len(normals)==count, f'{obj.name}: нормалей {len(normals)} из {count}. Проверьте сетку в Blender')
     with path.open('w',encoding='utf8',newline='\n') as f:
         header(f)
         def line(s): f.write(s+'\n')
@@ -84,7 +89,7 @@ def write_mesh(path,obj,uvname,names,rest,factor,world):
         for v in data.vertices:
             line('\t'+coords('vertex',(world@v.co)*factor,f' id="{v.index}"'))
         for i,l in enumerate(loops):
-            line('\t'+coords('textureCoordinate',uv.data[l].uv,f' id="{i}"'))
+            line('\t'+coords('textureCoordinate',uv.uv[l].vector,f' id="{i}"'))
         for i,l in enumerate(loops):
             n=(normalmat@normals[l].vector).normalized()
             check(n.length>.99,f'Нулевая нормаль, угол {l}')
@@ -384,6 +389,11 @@ if __name__=='__main__':
     reqpath,reply=sys.argv[sys.argv.index('--')+1:]
     try:
         job=json.loads(Path(reqpath).read_text(encoding='utf8'))
+        # Flush the edit mesh only in this disposable Blender process.
+        if bpy.context.edit_object is not None:
+            check(bpy.ops.object.mode_set.poll() and 'FINISHED' in bpy.ops.object.mode_set(mode='OBJECT'),
+                  'Не удалось выйти из Edit Mode. Сохраните копию в Object Mode')
+            view.update()
         result=scan() if job['op']=='scan' else export(job['config'],Path(job['temp']))
         Path(reply).write_text(json.dumps(result,ensure_ascii=False),encoding='utf8')
     except Exception as e:

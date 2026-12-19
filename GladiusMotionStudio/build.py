@@ -13,7 +13,7 @@ def build():
     print('OK:',base/'MotionStudio.pyz')
     if '--package' in sys.argv:
         with zipfile.ZipFile(base/'GladiusMotionStudio.zip','w',zipfile.ZIP_DEFLATED) as z:
-            for fn in ['MotionStudio.pyz','build.py','Start.cmd','Build.cmd','Run.cmd','Pathfinder.json','Winged.json','README.md','AGENTS.md','src/__main__.py','src/engine.py','src/ui.html','tests/test_export.py','tests/test_flight.py','src/desktop.py','src/maps_io.py','src/normal_map.py','tests/test_normal.py','src/textures.py','src/viewer.js','SetupTextures.cmd','SelectBlender.cmd','install_maps.py','tests/test_ui.py','tests/test_maps.py']:
+            for fn in ['MotionStudio.pyz','build.py','Start.cmd','Build.cmd','Run.cmd','Pathfinder.json','Winged.json','HateAngel.json','README.md','AGENTS.md','src/__main__.py','src/engine.py','src/ui.html','tests/test_export.py','tests/test_flight.py','src/desktop.py','src/maps_io.py','src/normal_map.py','tests/test_normal.py','src/textures.py','src/viewer.js','SetupTextures.cmd','SelectBlender.cmd','install_maps.py','tests/test_ui.py','tests/test_maps.py']:
                 z.write(base/fn,'GladiusMotionStudio/'+fn)
         print('OK:',base/'GladiusMotionStudio.zip')
 if __name__=='__main__':build()

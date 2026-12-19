@@ -1,0 +1,75 @@
+{
+  "mesh": "right_wing",
+  "unit": "HateAngel",
+  "faction": "Test",
+  "scale": 1,
+  "curve": "smooth",
+  "clips": {
+    "Idle": {
+      "action": "idle_1",
+      "overlay": {
+        "action": "idle_wings",
+        "cycles": 1,
+        "weight": 1,
+        "reference": "first",
+        "bones": [
+          "bloodthirster_bone_1_wing_r",
+          "bloodthirster_bone_3_wing_r",
+          "bloodthirster_bone_4_wing_r",
+          "bloodthirster_bone_5_wing_r",
+          "bloodthirster_bone_6_wing_r",
+          "bloodthirster_bone_7_wing_r",
+          "bloodthirster_bone_2_wing_r",
+          "bloodthirster_bone_1_wing_l",
+          "bloodthirster_bone_3_wing_l",
+          "bloodthirster_bone_4_wing_l",
+          "bloodthirster_bone_5_wing_l",
+          "bloodthirster_bone_6_wing_l",
+          "bloodthirster_bone_7_wing_l",
+          "bloodthirster_bone_2_wing_l"
+        ],
+        "slot": "OBSkeleton"
+      },
+      "slot": "OBSkeleton"
+    },
+    "Fly": {
+      "action": "fly_idle",
+      "overlay": {
+        "action": "fly_wings",
+        "cycles": 2,
+        "weight": 1,
+        "reference": "first",
+        "bones": [
+          "bloodthirster_bone_1_wing_r",
+          "bloodthirster_bone_3_wing_r",
+          "bloodthirster_bone_4_wing_r",
+          "bloodthirster_bone_5_wing_r",
+          "bloodthirster_bone_6_wing_r",
+          "bloodthirster_bone_7_wing_r",
+          "bloodthirster_bone_2_wing_r",
+          "bloodthirster_bone_1_wing_l",
+          "bloodthirster_bone_3_wing_l",
+          "bloodthirster_bone_4_wing_l",
+          "bloodthirster_bone_5_wing_l",
+          "bloodthirster_bone_6_wing_l",
+          "bloodthirster_bone_7_wing_l",
+          "bloodthirster_bone_2_wing_l"
+        ],
+        "slot": "OBSkeleton"
+      },
+      "slot": "OBSkeleton"
+    }
+  },
+  "bridges": {
+    "FlyBegin": {
+      "from": "Idle",
+      "to": "Fly",
+      "frames": 4
+    },
+    "FlyEnd": {
+      "from": "Fly",
+      "to": "Idle",
+      "frames": 4
+    }
+  }
+}

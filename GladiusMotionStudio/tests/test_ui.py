@@ -11,8 +11,15 @@ with tempfile.TemporaryDirectory() as folder:
     assert blender
     source=tmp/'Модель тест.blend'
     script=tmp/'sample.py'
-    script.write_text((root/'tests/test_export.py').read_text(encoding='utf8').split('build.write_text("""')[1].split('"""')[0],encoding='utf8')
+    fixture=(root/'tests/test_export.py').read_text(encoding='utf8').split('build.write_text("""')[1].split('"""')[0]
+    # Saving in Edit Mode leaves UV layer data empty until the worker exits that mode.
+    fixture=fixture.replace('b.ops.wm.save_as_mainfile(',"""b.context.view_layer.objects.active=obj
+obj.select_set(True)
+b.ops.object.mode_set(mode='EDIT')
+b.ops.wm.save_as_mainfile(""")
+    script.write_text(fixture,encoding='utf8')
     subprocess.run([blender,'-b','--factory-startup','-Y','--python-exit-code','1','-P',str(script),'--',str(source)],check=True)
+    before=source.read_bytes()
     env=dict(os.environ,LOCALAPPDATA=str(tmp))
     proc=subprocess.Popen([sys.executable,str(root/'MotionStudio.pyz'),'--no-browser'],stdout=subprocess.PIPE,text=True,env=env)
     try:
@@ -66,6 +73,7 @@ with tempfile.TemporaryDirectory() as folder:
         assert sequence[0]==sequence[-1]
         assert not Path(draft['folder']).exists()
         assert len(list(Path(final['folder']).rglob('*.dds')))==3
+        assert source.read_bytes()==before
         api('stop');proc.wait(timeout=10)
         print('PASS: UI API, paths, preview, export and clean shutdown')
     finally:
