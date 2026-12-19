@@ -39,7 +39,7 @@
 				<energyUpkeep base="3"/>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 
-				<hitpointsMax base="22.0"/> <!-- %hitpointsMax base toughness=5 wounds=3 -->
+				<hitpointsMax base="25.0"/> <!-- %hitpointsMax base toughness=5 wounds=3 -->
 
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
@@ -193,9 +193,7 @@
 
 
 
-		<crucibleOfMalediction 
-		cooldownMin="5"
-		cooldownMax="3"
+		<crucibleOfMalediction cooldown="2"
 				name="Necrons/StaffofSearingLight"
 				rank="-1"
 				rankMax="2">
@@ -262,7 +260,7 @@
 
 
 
-		<royalGuard cooldown="5"
+		<royalGuard cooldown="6"
 				elite="1"
 				levelUpPriority="1"
 				name="Necrons/RoyalGuard"

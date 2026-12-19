@@ -200,11 +200,18 @@
 				</target>
 			</beginTargets>
 		</jetCharge>
-		<bloodyCrusade name="Necrons/BloodyCrusade"
+		<reaper cooldown="3"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
 				levelUpPriority="0.1"
-				passive="1"
+				name="Necrons/Reaper"
 				rank="-1"
 				rankMax="2">
+			<model>
+				<action animation="Units/Necrons/DestroyerLordAbility"
+						sound="Actions/PsychicBuff"/>
+			</model>
 			<beginTargets>
 				<selfTarget>
 					<areas>
@@ -212,7 +219,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait name="Necrons/BloodyCrusade"/>
+										<addTrait duration="3" name="Necrons/Reaper"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -220,7 +227,7 @@
 					</areas>
 				</selfTarget>
 			</beginTargets>
-		</bloodyCrusade>
+		</reaper>
 		<destructionProtocols name="Necrons/DestructionProtocols"
 				levelUpPriority="0.1"
 				passive="1"
@@ -242,13 +249,11 @@
 				</selfTarget>
 			</beginTargets>
 		</destructionProtocols>
-		<reaper cooldown="10"
-				requiredActionPoints="0"
-				consumedActionPoints="0"
-				consumedMovement="0"
+		<royalGuard cooldown="8"
 				elite="1"
 				levelUpPriority="1"
-				name="Necrons/Reaper"
+				name="Necrons/SummonSkorpekhDestroyers"
+				icon="Units/Necrons/SkorpekhDestroyer"
 				rank="-1"
 				rankMax="0">
 			<model>
@@ -256,21 +261,37 @@
 						sound="Actions/PsychicBuff"/>
 			</model>
 			<beginTargets>
-				<selfTarget>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<land/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
 					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="Necrons/SkorpekhDestroyer" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
 						<area affects="Unit">
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait duration="3" name="Necrons/Reaper"/>
+										<addTrait duration="3" name="Summon"/>
 									</effects>
 								</modifier>
 							</modifiers>
 						</area>
 					</areas>
-				</selfTarget>
+				</target>
 			</beginTargets>
-		</reaper>
+		</royalGuard>
 		<levelUp/>
 		<shop/>
 	</actions>

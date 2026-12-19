@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait rankMax="2" category="Buff" icon="Actions/Necrons/Reaper">
+	<modifiers>
+		<modifier>
+			<effects>
+				<accuracy addMin="1" addMax="3"/>
+				<armorPenetration addMin="1" addMax="3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
