@@ -3,7 +3,7 @@
 	<model>
 		<unit mesh="Units/ChaosDaemons_MT/HateAngel" material="Units/ChaosDaemons_MT/HateAngel"
 				idleAnimation="Units/ChaosDaemons_MT/HateAngelIdle" idleAnimationCount="3" idleContinuously="1"
-				scale="1 1 1" bloodBone="bip01 spine2" walker="1"/>
+				scale="1.7 1.7 1.7" bloodBone="bip01 spine2" walker="1"/>
 	</model>
 	<group size="3" rowSize="3" memberDeltaX="95" memberDeltaY="85"/>
 	<weapons>
@@ -82,9 +82,44 @@
 		</idle>
 		<move>
 			<model>
-				<action animation="Units/ChaosDaemons_MT/HateAngelMove" sound="Units/AstraMilitarum/InfantryMove" soundCount="4"/>
+				<action animation="Units/ChaosDaemons_MT/HateAngelMove" sound="Units/Tyranids/HiveTyrantMove" soundCount="2"/>
 			</model>
 		</move>
+		<jumpPack name="ChaosDaemons_MT/DaemonFuryFlight" icon="Units/ChaosDaemons_MT/HateAngel" cooldown="3">
+			<model>
+				<action animation="Units/ChaosDaemons_MT/HateAngelFly"
+						sound="Units/Tyranids/HiveTyrantMove"
+						soundCount="2"/>
+			</model>
+			<modifiers>
+				<modifier>
+					<effects>
+						<movement add="1"/>
+						<movementMax add="1"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
+									<conditions>
+										<unit>
+											<trait name="ChaosDaemons_MT/Slaanesh"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="ChaosDaemons_MT/HammerOfWrath/Slaanesh"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</jumpPack>
 		<dimensionalCorridor cooldown="5"
 				name="ChaosDaemons_MT/WarpRiftTeleport"
 				icon="Actions/Necrons/GravityPulse">
