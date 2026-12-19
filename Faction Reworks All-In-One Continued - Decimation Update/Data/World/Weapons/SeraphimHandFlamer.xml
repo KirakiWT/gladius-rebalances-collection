@@ -8,8 +8,7 @@
 		<modifier>
 			<effects>
 				<attacks add="2"/>
-				<rangedAccuracy add="7"/>
-				<rangedArmorPenetration add="0"/> <!-- %rangedArmorPenetration add armorPiercing=6 -->
+				<rangedArmorPenetration add="1"/> <!-- %rangedArmorPenetration add armorPiercing=6 -->
 				<rangedDamage add="1"/> <!-- %rangedDamage add strength=3 -->
 				<strengthDamage base="0"/>
 			</effects>
