@@ -409,7 +409,7 @@
 	<entry name="Necrons/PurchaseEnergyDescription" value="Exchanges ore for energy."/>
 
 	<entry name="Necrons/HuntersFromHyperspace" value="Deep Strike"/>
-	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Teleports to target explored tile."/>
+	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Teleports to an explored tile and grants Relentless for one turn."/>
 	<entry name="Necrons/HuntersFromHyperspaceFlavor" value="From orbit, warp, or shadowed void, these warriors strike without warning, descending where the enemy is weakest"/>
 
 
@@ -683,7 +683,7 @@
 
 
 	<entry name="Necrons/HuntersFromHyperspace" value="Deep Strike"/>
-	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Teleports to target explored tile."/>
+	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Teleports to an explored tile and grants Relentless for one turn."/>
 	<entry name="Necrons/HuntersFromHyperspaceFlavor" value="From orbit, warp, or shadowed void, these warriors strike without warning, descending where the enemy is weakest"/>
 
 
@@ -965,4 +965,7 @@
 	<entry name="Eldar/PathfinderAmbushDescription" value="Calls a Ranger squad to an empty land tile."/>
 	<entry name="Eldar/PathfinderHeadhunting" value="Headhunting"/>
 	<entry name="Eldar/PathfinderHeadhuntingDescription" value="Passive. After killing an enemy unit, restores an action point and a movement point."/>
+	<entry name="Necrons/OphydianFrenzy" value="Whirlwind of Blades"/>
+	<entry name="Necrons/OphydianFrenzyDescription" value="Increases damage and armour penetration for one turn."/>
+	<entry name="Necrons/OphydianFrenzyFlavor" value="A Plasmacyte injects corrupted engrams into the Ophydian. Its blades move so swiftly that even heavy armour splits at the seams."/>
 </language>

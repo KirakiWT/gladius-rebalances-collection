@@ -6,20 +6,16 @@
 				<productionCost base="36"/>
 				<oreCost base="25"/>
 				<energyCost base="25"/>
-				<energyUpkeep add="1"/>
-				<oreUpkeep add="1"/>
+				<oreUpkeep add="2"/>
 				<populationRequired base="1"/>
 				<slotsRequired base="1"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
-				<influence add="2"/>
-				<energy add="2"/>
-
-			
 				<production add="6"/>
-				
+				<populationLimit add="2"/>
+				<influence add="2"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -61,16 +57,11 @@
 			</modifiers>
 		</rapidRise>
 		<produceUnit unit="Necrons/Warrior"/>
-
 		<produceUnit unit="Necrons/Lord" requiredUpgrade="Necrons/Lord"/>
-
 		<produceUnit unit="Necrons/FlayedOne" requiredUpgrade="Necrons/FlayedOne"/>
-
 		<produceUnit unit="Necrons/Deathmark" requiredUpgrade="Necrons/Deathmark"/>
-
 		<produceUnit unit="Necrons/HeavyDestroyer" requiredUpgrade="Necrons/HeavyDestroyer"/>
 		
-		<produceUnit unit="Necrons/TriarchPraetorian" requiredUpgrade="Necrons/TriarchPraetorian"/>
 
 
 	</actions>

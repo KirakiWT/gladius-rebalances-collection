@@ -21,16 +21,17 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
+				<productionCost base="48"/>
+				<oreCost base="40"/>
+				<energyCost base="40"/>
+				<energyUpkeep base="4"/>
 				<armor base="7"/> <!-- %armor base armor=11/11/11 -->
 				<cargoSlots base="5"/> <!-- %cargoSlots base capacity=15 -->
-				<energyCost base="30.0"/> <!-- %energyCost base tier=7 factor=1 -->
-				<oreCost base="30.0"/> <!-- %energyCost base tier=7 factor=1 -->
+
 				<hitpointsMax base="30.0"/> <!-- %hitpointsMax base armor=11/11/11 wounds=3 -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=10 -->
 				<movementMax base="5"/>
-				<energyUpkeep base="3.0"/> <!-- %oreUpkeep base tier=7 factor=1 -->
-				<oreUpkeep base="3.0"/> <!-- %oreUpkeep base tier=7 factor=1 -->
-				<productionCost base="42.0"/> <!-- %productionCost base tier=7 factor=1 -->
+
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
 			</effects>
 		</modifier>

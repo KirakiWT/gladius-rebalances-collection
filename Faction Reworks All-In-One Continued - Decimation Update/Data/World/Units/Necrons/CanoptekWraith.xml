@@ -20,7 +20,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="8"/> <!-- %armor base armor=3+ -->
+				<armor base="7"/> <!-- %armor base armor=3+ -->
 				<energyCost base="30.0"/> <!-- %energyCost base tier=7 factor=1 -->
 				<oreCost base="30.0"/> <!-- %energyCost base tier=7 factor=1 -->
 				<hitpointsMax base="10.0"/> <!-- %hitpointsMax base toughness=5 wounds=2 -->
@@ -28,7 +28,7 @@
 				<meleeAttacks base="3"/>
 				<strengthDamage base="3"/> <!-- %strengthDamage base strength=6 -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=10 -->
-				<movementMax base="5"/>
+				<movementMax base="4"/>
 				<oreUpkeep base="1.5"/> <!-- %oreUpkeep base tier=7 factor=1 -->
 				<energyUpkeep base="1.5"/> <!-- %oreUpkeep base tier=7 factor=1 -->
 				<productionCost base="42.0"/> <!-- %productionCost base tier=7 factor=1 -->

@@ -14,14 +14,10 @@
 		</modifier>
 		<modifier>
 			<effects>
-				<influence add="2"/>
-
-				<populationLimit add="1"/>
-				
-				<energy add="4"/>
-
 				<production add="12"/>
-				
+				<populationLimit add="2"/>
+				<influence add="2"/>
+				<energy add="4"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -62,19 +58,11 @@
 				</modifier>
 			</modifiers>
 		</rapidRise>
-
-
 		<produceUnit unit="Necrons/Immortal"/>
-		
-		<produceUnit unit="Necrons/TranscendentCtan" requiredUpgrade="Necrons/TranscendentCtan"/>
-
-		<produceUnit unit="Necrons/NightScythe" requiredUpgrade="Necrons/NightScythe"/>
-
+		<produceUnit unit="Necrons/TriarchPraetorian" requiredUpgrade="Necrons/TriarchPraetorian"/>
+		<produceUnit unit="Necrons/HexmarkDestroyer" requiredUpgrade="Necrons/HexmarkDestroyer"/>
 		<produceUnit unit="Necrons/SkorpekhDestroyer" requiredUpgrade="Necrons/SkorpekhDestroyer"/>
-
-		<produceUnit unit="Necrons/Monolith" requiredUpgrade="Necrons/Monolith"/>
-
-
+		<produceUnit unit="Necrons/DestroyerLord" requiredUpgrade="Necrons/DestroyerLord"/>
 	</actions>
 	<traits>
 		<trait name="Necrons/InfantryBuildingBonus" requiredUpgrade="Necrons/InfantryBuildingBonus"/>

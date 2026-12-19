@@ -14,12 +14,9 @@
 		</modifier>
 		<modifier>
 			<effects>
-				<populationLimit add="2"/>
-				<ore add="1"/>
-				<energy add="1"/>
 				<production add="6"/>
-
-
+				<research add="2"/>
+				<loyalty add="2"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -53,17 +50,11 @@
 				</modifier>
 			</modifiers>
 		</rapidRise>
-
 		<produceUnit unit="Necrons/CanoptekScarab"/>
-
 		<produceUnit unit="Necrons/Cryptek"/>
-
 		<produceUnit unit="Necrons/CanoptekReanimator" requiredUpgrade="Necrons/CanoptekReanimator"/>
-
 		<produceUnit unit="Necrons/CanoptekSpyder" requiredUpgrade="Necrons/CanoptekSpyder"/>
-
-
-
-
+		<produceUnit unit="Necrons/CanoptekWraith"/>
+		<produceUnit unit="Necrons/OphydianDestroyer" requiredUpgrade="Necrons/OphydianDestroyer"/>
 	</actions>
 </building>

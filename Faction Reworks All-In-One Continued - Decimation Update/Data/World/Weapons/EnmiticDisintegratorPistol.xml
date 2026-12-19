@@ -20,8 +20,9 @@
 			</effects>
 		</modifier>
 	</modifiers>
-	<target rangeMax="1"/>
+	<target rangeMax="3"/>
 	<traits>
+		<trait name="RapidFire"/>
 		<trait name="Assault"/>
 		<trait name="TeslaDamage" requiredUpgrade="Necrons/TeslaDamage"/>
 	</traits>

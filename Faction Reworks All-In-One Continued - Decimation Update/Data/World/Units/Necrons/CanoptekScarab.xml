@@ -22,21 +22,20 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="2"/> <!-- %armor base armor=6+ -->
-				<energyCost base="15.0"/> <!-- %energyCost base tier=4 factor=1 -->
-				<oreCost base="15.0"/> <!-- %energyCost base tier=4 factor=1 -->
+				<productionCost base="24"/>
+				<oreCost base="10"/>
+				<energyCost base="10"/>
+				<energyUpkeep base="1"/>
+				<armor base="1"/> <!-- %armor base armor=6+ -->
 
 				<hitpointsMax base="5.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
-				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=2 -->
-				<meleeAttacks base="3"/>
+				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->
+				<meleeAttacks base="4"/>
 				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
 				<!-- <meleeInitiative base="2"/> -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=10 -->
 				<movementMax base="4"/>
-				<energyUpkeep base="0.75"/> <!-- %oreUpkeep base tier=4 factor=1 -->
-				<oreUpkeep base="0.75"/> <!-- %oreUpkeep base tier=4 factor=1 -->
 
-				<productionCost base="30.0"/> <!-- %productionCost base tier=4 factor=1 -->
 				<rangedAccuracy base="4"/> <!-- %rangedAccuracy base ballisticSkill=2 -->
 			</effects>
 		</modifier>
@@ -170,6 +169,7 @@
 
 	</actions>
 	<traits>
+		<trait name="HitAndRun"/>
 
 
 		<trait name="Necrons/InfantryDefensivUpgrade" requiredUpgrade="Necrons/InfantryDefensivUpgrade"/>

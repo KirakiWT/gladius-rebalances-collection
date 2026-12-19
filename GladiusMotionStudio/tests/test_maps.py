@@ -9,6 +9,16 @@ with tempfile.TemporaryDirectory() as root:
     Image.new("RGBA",(64,32),(128,128,255,0)).save(src)
     assert read_map(src,flip_green=True,reconstruct=True).getpixel((0,0))==(128,127,255,0)
     assert 'rgb' in png({'Diffuse':src},'Diffuse')
+    mask=root/'Alpha.png'
+    Image.new('L',(64,32),127).save(mask)
+    masked={'Diffuse':src,'Alpha':mask,'format':'DDS'}
+    assert png(masked,'Diffuse')['alpha_range']==(127,127)
+    convert(masked,root,'Mask')
+    assert read_map(root/'MaskDiffuse.dds').getpixel((0,0))==(128,128,255,127)
+    Image.new('L',(16,16),255).save(mask)
+    try:png(masked,'Diffuse')
+    except ValueError as exc:assert 'Alpha' in str(exc)
+    else:raise AssertionError
     for fmt in ('PNG','TGA','DDS','DXT1','DXT5'):
         path=root/('тест.'+fmt.lower())
         im=read_map(src)

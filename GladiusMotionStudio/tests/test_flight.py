@@ -87,6 +87,12 @@ def main(tmp):
     cfg['idle_variants']=[dict(action='Idle',overlay=layer)]
     result=execute()
     assert result['validation']['seams']==9 and len(track('Idle1'))==21
+    cfg['clips']['Charge']=dict(action='Fly',intro=4,outro=4,intro_anchor='Idle',outro_anchor='Attack')
+    cfg['clips']['Attack']['intro_anchor']='Charge'
+    assert 'Цикл' in execute(True)
+    cfg['clips']['Attack']['intro']=0
+    result=execute()
+    assert ['Charge',-1,'Attack',0] in result['links'] and ['Idle0',-1,'Charge',0] in result['links']
     for bad in [dict(cycles=0),dict(cycles=11),dict(cycles=1.5),dict(action='missing'),
                 dict(bones=['missing']),dict(weight=2),dict(start=8,end=8)]:
         cfg['clips']['Fly']['overlay']=dict(layer,**bad)

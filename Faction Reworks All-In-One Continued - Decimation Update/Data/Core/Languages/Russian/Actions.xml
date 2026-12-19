@@ -278,7 +278,7 @@
 	<entry name="Necrons/PurchaseEnergy" value="Преобразование энергии"/>
 	<entry name="Necrons/PurchaseEnergyDescription" value="Обменивает руду на энергию."/>
 	<entry name="Necrons/HuntersFromHyperspace" value="Глубокий удар"/>
-	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Телепортирует на выбранную исследованную плитку."/>
+	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Телепортирует на исследованную клетку и даёт свойство «Безжалостный» на один ход."/>
 	<entry name="Necrons/HuntersFromHyperspaceFlavor" value="С орбиты, из Варпа или из тёмной пустоты эти воины обрушиваются без предупреждения — туда, где враг слабее всего."/>
 	<entry name="SistersOfBattle/BringTheCondemned!" value="Приведите осуждённых!"/>
 	<entry name="SistersOfBattle/BringTheCondemned!Description" value="Разворачивает подразделение арко-флагеллянтов."/>
@@ -467,7 +467,7 @@
 	<entry name="AstraMilitarum/TakeAim!" value="Приказ: целься!"/>
 	<entry name="AstraMilitarum/TakeAim!Description" value="Все подразделения в зоне действия получают точность, повышающую их урон. Бонус действует только на подразделения, которые ещё не перемещались в этом ходу."/>
 	<entry name="Necrons/HuntersFromHyperspace" value="Глубокий удар"/>
-	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Телепортирует на выбранную исследованную плитку."/>
+	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Телепортирует на исследованную клетку и даёт свойство «Безжалостный» на один ход."/>
 	<entry name="Necrons/HuntersFromHyperspaceFlavor" value="С орбиты, из Варпа или из тёмной пустоты эти воины обрушиваются без предупреждения — туда, где враг слабее всего."/>
 	<entry name="AdeptusMechanicus/GiftOfTheOmnissiah" value="Дар Омниссии"/>
 	<entry name="AdeptusMechanicus/GiftOfTheOmnissiahDescription" value="Повышает очки здоровья и число атак этого подразделения."/>
@@ -683,4 +683,7 @@
 	<entry name="Eldar/PathfinderAmbushDescription" value="Вызывает отряд рейнджеров на свободную клетку суши."/>
 	<entry name="Eldar/PathfinderHeadhunting" value="Охота за головами"/>
 	<entry name="Eldar/PathfinderHeadhuntingDescription" value="Пассивно. После убийства вражеского отряда персонаж восстанавливает очко действия и очко перемещения."/>
+	<entry name="Necrons/OphydianFrenzy" value="Режущий вихрь"/>
+	<entry name="Necrons/OphydianFrenzyDescription" value="На один ход повышает урон и бронебойность."/>
+	<entry name="Necrons/OphydianFrenzyFlavor" value="Плазмацит впрыскивает искажённые энграммы в разум офидиана. Лезвия мелькают так быстро, что даже тяжёлая броня расходится по швам."/>
 </language>

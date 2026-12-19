@@ -325,18 +325,28 @@ def export(cfg, root):
             if key!='Idle':links.append(['Idle',0,key,0])
     elif variants:
         warnings.append('Стык Idle выключен. Совпадение крайних поз вариантов не гарантируется.')
+    # Resolve each end separately, independent of JSON order. The opposite
+    # end of an anchor can itself be a transition (Idle -> Charge -> Attack).
+    def endpoint(key,index,seen):
+        check((key,index) not in seen,'Цикл переходов у '+key+' — оставьте переход только с одной стороны стыка')
+        s=sources[key]
+        side='intro' if index==0 else 'outro'
+        if not s.get(side):return clips[key][index]
+        ref=s.get(side+'_anchor',s.get('anchor','Idle'))
+        check(ref in clips and ref!=key,'Проверьте опорный клип '+key+' / '+side+': '+str(ref))
+        return endpoint(ref,-1-index,seen|{(key,index)})
     for key,s in cfg['clips'].items():
         intro,outro=frames_n(s.get('intro',0)),frames_n(s.get('outro',0))
         if not (intro or outro):continue
-        ref=s.get('anchor','Idle')
-        check(ref in clips and ref!=key and not any(cfg['clips'][ref].get(k) for k in ('intro','outro')),'Нужен опорный клип без переходов: '+ref)
         a=clips[key]
         if intro:
-            a=[clips[ref][-1]]+between(clips[ref][-1],a[0],intro)+a
-            links.append([ref,-1,key,0])
+            start=endpoint(key,0,set())
+            a=[start]+between(start,a[0],intro)+a
+            links.append([s.get('intro_anchor',s.get('anchor','Idle')),-1,key,0])
         if outro:
-            a+=between(a[-1],clips[ref][0],outro)+[clips[ref][0]]
-            links.append([key,-1,ref,0])
+            end=endpoint(key,-1,set())
+            a+=between(a[-1],end,outro)+[end]
+            links.append([key,-1,s.get('outro_anchor',s.get('anchor','Idle')),0])
         clips[key]=a
         info[key]['body_start_seconds']=round(max(0,intro-1)/30,6)
     for key,s in cfg.get('bridges',{}).items():

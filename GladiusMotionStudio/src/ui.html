@@ -62,9 +62,9 @@ main{max-width:1860px;padding:18px 24px 60px}
 .overlayBox .row select{flex:1;min-width:115px}
 .overlayBox strong{color:var(--sea)}
 #flightTo{width:105px}#flyFrames{width:75px}
-</style></head>
+#flat{background:repeating-conic-gradient(#39414a 0 25%,#252a31 0 50%) 0/24px 24px}</style></head>
 <body><main>
-<header><svg width="38" height="43" viewBox="0 0 40 44"><path fill="#edbc74" d="M20 0 39 10v17L20 44 1 27V10zm0 5L6 13v12l14 13 14-13V13z" fill-rule="evenodd"/><path fill="#83d7ca" d="M13 13v17l15-9z"/></svg><div><h1>Gladius Motion Studio</h1><div class="badge">BLENDER &nbsp;/&nbsp; XML &nbsp;·&nbsp; DDS &nbsp;·&nbsp; 2.5.1</div></div><div class="sp"></div><small id="engine"></small><input type="file" id="file" accept=".json"><button id="load">Открыть пресет</button><button id="save">Сохранить</button><button class="light" id="stop">Выход</button></header>
+<header><svg width="38" height="43" viewBox="0 0 40 44"><path fill="#edbc74" d="M20 0 39 10v17L20 44 1 27V10zm0 5L6 13v12l14 13 14-13V13z" fill-rule="evenodd"/><path fill="#83d7ca" d="M13 13v17l15-9z"/></svg><div><h1>Gladius Motion Studio</h1><div class="badge">BLENDER &nbsp;/&nbsp; XML &nbsp;·&nbsp; DDS &nbsp;·&nbsp; 2.6</div></div><div class="sp"></div><small id="engine"></small><input type="file" id="file" accept=".json"><button id="load">Открыть пресет</button><button id="save">Сохранить</button><button class="light" id="stop">Выход</button></header>
 <div id="notice" hidden role="status"></div>
 <dialog id="picker"><div class="row"><button id="up">↑ Вверх</button><button id="drives">Диски</button><input id="location" aria-label="Путь"><button id="go">Перейти</button></div><div id="entries"></div><div class="between"><button id="cancel">Отмена</button><button class="primary" id="choose">Выбрать папку</button></div></dialog>
 <details id="setup"><summary>Настроить Blender и выбор файлов</summary><div class="row"><input id="exe" placeholder="Папка Blender или blender.exe"><button id="blFolder">Папка…</button><button id="blFile">Файл…</button><button id="detect">Найти</button><button class="primary" id="apply">Проверить и сохранить</button></div>
@@ -81,7 +81,7 @@ main{max-width:1860px;padding:18px 24px 60px}
 <div class="note" id="idleHint"></div><div id="idleList"></div>
 <div class="row" style="margin-top:10px"><label for="idleBlend">Общий стык, кадр.</label><input id="idleBlend" type="number" min="0" max="120" value="5" style="max-width:90px"><small>0 отключает стык</small></div>
 <div class="note">Варианты начинают и заканчивают первой позой основного Idle. 2–120 кадров, включая крайние позы. Обычные вход и выход основного Idle оставьте пустыми.</div>
-<div class="row" style="margin-top:10px"><input id="custom" placeholder="Melee, Charge…" aria-label="Имя нового клипа"><button id="add">+ Клип</button><small>Пустые строки пропускаются</small></div>
+<div class="row" style="margin-top:10px"><input id="custom" placeholder="Melee, Charge…" aria-label="Имя нового клипа"><button id="add">+ Клип</button><button id="charge">+ Разбег Charge</button><small>Пустые строки пропускаются</small></div>
 <hr><div class="between"><label class="check"><input type="checkbox" checked id="moves">MoveBegin и MoveEnd</label><div class="row"><input type="number" value="4" min="2" max="120" id="mv" aria-label="Длина перехода"><small>кадр.</small></div></div>
 <div class="note">Idle → Move и Move → Idle. В длину входят обе крайние позы.</div>
 <hr><div class="between"><label class="check"><input type="checkbox" id="flies">FlyBegin и FlyEnd</label><div class="row"><input type="number" value="4" min="2" max="120" id="flyFrames" aria-label="Длина переходов полёта"><small>кадр.</small></div></div>
@@ -118,6 +118,7 @@ main{max-width:1860px;padding:18px 24px 60px}
 <details><summary>Собрать SIC из трёх масок</summary>
 <label class="check"><input type="checkbox" id="pack">Использовать маски вместо SIC</label><div id="masks"></div><small>Три изображения одного размера. Используется яркость каждого.</small></details>
 <hr><div class="row"><select id="format" aria-label="Формат"><option value="DDS">DDS · RGBA без сжатия</option><option value="DXT5">DDS · DXT5</option><option value="DXT1">DDS · DXT1</option><option>PNG</option><option>TGA</option></select><label class="check"><input id="mips" type="checkbox" checked>Mip-уровни</label></div>
+<div class="note">Alpha заменяет прозрачность Diffuse. Белый — непрозрачно, чёрный — прозрачно. Оставьте поле пустым для встроенной альфы PNG.</div>
 <div id="alphaInfo" class="note" role="status"></div>
 <div class="row switches"><label class="check"><input id="include" type="checkbox">Добавить к экспорту XML</label><button id="convert">Только текстуры</button><button id="normalOnly">Только Normal</button></div>
 <div class="note">Отдельная конвертация использует ID модели и папку вывода ниже. Для игры выберите DDS.</div><div id="mapResult" role="status"></div>
@@ -131,12 +132,12 @@ main{max-width:1860px;padding:18px 24px 60px}
 <canvas id="pose"  width="960" height="720" style="width:100%;margin-top:10px;cursor:grab;touch-action:none"></canvas>
 <input id="frame" aria-label="Кадр" type="range" min="0" max="0" value="0" style="accent-color:var(--gold)">
 <div class="row"><select id="previewClip" aria-label="Просмотр клипа"></select><button id="play">Старт</button><select id="tempo" style="width:120px" aria-label="Воспроизведение"><option value=".1">× 0.1</option><option value=".25" selected>× 0.25</option><option value=".5">× 0.5</option><option value="1">× 1</option></select><span id="counter" style="min-width:145px" class="badge"></span></div>
-<div class="row" id="viewtools"><select id="mode" aria-label="Режим"><option>Материал</option><option>Diffuse</option><option>Normal</option><option>SIC</option><option>SIC · R</option><option>SIC · G</option><option>SIC · B</option><option>Геометрия</option><option>Только блики</option></select><label>Команда</label><input type="color" id="team" value="#3283df"><button id="reset">Сброс вида</button><button id="render">Пререндер</button><button id="snapshot">Кадр PNG</button></div><small id="renderInfo"></small>
+<div class="row" id="viewtools"><select id="mode" aria-label="Режим"><option>Материал</option><option>Diffuse</option><option>Normal</option><option>SIC</option><option>SIC · R</option><option>SIC · G</option><option>SIC · B</option><option>Геометрия</option><option>Только блики</option><option>Альфа Diffuse</option></select><label><input id="useAlpha" type="checkbox" checked>Прозрачность</label><label>Команда</label><input type="color" id="team" value="#3283df"><button id="reset">Сброс вида</button><button id="render">Пререндер</button><button id="snapshot">Кадр PNG</button></div><small id="renderInfo"></small>
 <div class="row" style="margin-top:10px"><select id="lighting" aria-label="Освещение"><option value="game">Gladius · сумерки</option><option value="neutral">Нейтральное</option><option value="studio">Студия 2.3</option></select><button id="gameView">Вид сверху</button><label class="check"><input type="checkbox" checked id="useShine">Блики</label></div>
 <div class="row" style="margin-top:8px"><label class="check"><input id="useNormals" type="checkbox" checked>Рельеф</label><label for="lightAngle">Свет</label><input id="lightAngle" type="range" min="-180" max="180" value="145" style="accent-color:var(--sea);padding:0"></div>
 <div class="note">Мышь вращает модель, колесо меняет масштаб. «Все Idle» показывает варианты по порядку. Свет и «Блики» меняют только просмотр. Освещение приблизительное.</div>
 </section>
-</div><div id="two" hidden><div class="row"><select id="layer" aria-label="Карта"><option>Diffuse</option><option>Normal</option><option>SIC</option></select><select id="channel" aria-label="Канал"><option>RGB</option><option>RGBA</option><option>R</option><option>G</option><option>B</option><option>A</option></select></div>
+</div><div id="two" hidden><div class="row"><select id="layer" aria-label="Карта"><option>Diffuse</option><option>Normal</option><option>SIC</option></select><select id="channel" aria-label="Канал"><option>RGB</option><option selected>RGBA</option><option>R</option><option>G</option><option>B</option><option>A</option></select></div>
 <canvas id="flat" width="512" height="320" title="Открыть крупно"></canvas><div class="between"><small id="dims">Выберите текстуру</small></div>
 <small>SIC · R блеск · G свечение · B цвет команды</small></div>
 <div class="between" style="margin-top:8px"><small id="sync">Ctrl + Enter · обновить модель</small><button id="refreshMaps" title="Перечитать карты с диска">Обновить карты</button></div>
@@ -291,8 +292,10 @@ function display(){
  if(a?.slots.length){let sel=rowField(g,s,'slot','Слот Action','',['',...a.slots]);sel.parentNode.className='wide'}
  rowField(g,s,'start','С кадра',a?.start??'авто',null,'any');rowField(g,s,'end','По кадр',a?.end??'авто',null,'any');rowField(g,s,'fps','Исходный FPS',a?.fps??'авто',null,'any');
  rowField(g,s,'speed','Скорость ×',1,null,'any');rowField(g,s,'repeat','Повторов',1);rowField(g,s,'join','Стык, кадр.',0);
- rowField(g,s,'intro','Вход, кадр.',0);rowField(g,s,'outro','Выход, кадр.',0);rowField(g,s,'anchor','Опорный клип','Idle',Object.keys(clips));
- box.append(mk('div','0 отключает переход. Вход начинается последней позой опорного клипа, выход завершается первой.'));
+ rowField(g,s,'intro','Вход, кадр.',0);rowField(g,s,'outro','Выход, кадр.',0);const opts=Object.keys(clips).filter(k=>k!==current);
+ rowField(g,s,'intro_anchor','Вход из',s.anchor||'Idle',opts);
+ rowField(g,s,'outro_anchor','Выход в',s.anchor||'Idle',opts);
+ box.append(mk('div','0 отключает переход. Вход берёт последнюю позу выбранного клипа, выход — первую. Для Charge → Attack задайте стык только с одной стороны.'));
  box.lastChild.className='note';overlayEditor(box,s);renderBridges();refresh()
 }
 function renderBridges(){
@@ -345,7 +348,15 @@ bind('scan',async()=>{
  $('ac').textContent=db.actions.length+' ACTIONS';setStatus('Blender '+db.blender+' · сеток со скелетом: '+meshes.length+' · проверьте автоматически выбранные действия.')
 });
 $('mesh').onchange=()=>{meshInfo(true);idleRows();display()};
-bind('add',()=>{let k=$('custom').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]*$/.test(k)||k in clips)throw Error('Нужно новое имя латиницей');clips[k]={};current=k;$('custom').value='';display()});
+bind('charge',()=>{
+ if(!clips.Charge){
+  clips.Charge={action:db?.actions.find(a=>a.name==='run_tracking')?.name||clips.Move?.action||'',intro:4,intro_anchor:'Idle',outro:4,outro_anchor:'Attack'};
+  if(clips.Attack)clips.Attack.intro=0;
+  notice('Выберите Action для Charge. Вход Attack отключён, стык задаёт Charge.')
+ }
+ current='Charge';display()
+});
+bind('add',()=>{let k=$('custom').value.trim();if(!/^[A-Za-z][A-Za-z0-9_]{0,62}$/.test(k)||k in clips||Object.keys(clips).some(n=>n.toLowerCase()===k.toLowerCase()))throw Error('Нужно новое имя латиницей');clips[k]={};current=k;$('custom').value='';display()});
 bind('remove',()=>{delete clips[current];current='Attack';display()});
 bind('addbridge',()=>{bridges.push({key:'AttackBegin',from:'Idle',to:'Attack',frames:4});renderBridges();refresh()});
 for(let operation of ['draft','export'])bind(operation,async()=>{
@@ -386,6 +397,12 @@ $('file').onchange=async()=>{try{
    (begin.frames??4)===(end.frames??4)&&[begin,end].every(b=>b.from_index==null&&b.to_index==null));
  $('flies').checked=flyPair;$('flightTo').value=flyPair?begin.to:'Fly';$('flyFrames').value=flyPair?begin.frames??4:4;
  if(flyPair)bridges=bridges.filter(b=>!['FlyBegin','FlyEnd'].includes(b.key));
+ for(const [key,path] of Object.entries(p.textures||{})){
+  if(typeof path==='string'&&path.startsWith('@model/')){
+   if(!source)throw Error('Сначала прочитайте модель для загрузки карт рядом с .blend');
+   p.textures[key]=source.slice(0,Math.max(source.lastIndexOf('/'),source.lastIndexOf('\\'))+1)+path.slice(7)
+  }
+ }
  variants=p.idle_variants??[];if(!Array.isArray(variants)) {variants=[];throw Error('Неверные варианты Idle')}
  $('idleBlend').value=p.idle_blend??5;idleRows();restoreMaps(p.textures||{});current='Attack';display();setStatus('Пресет загружен. Проверьте сетку и назначения.');$('result').textContent=''
  }catch(e){setStatus(e.message,true)}finally{$('file').value=''}};

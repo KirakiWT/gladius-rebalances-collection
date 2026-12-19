@@ -22,7 +22,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="8"/> <!-- %armor base armor=4+ -->
+				<armor base="7"/> <!-- %armor base armor=4+ -->
 				<energyCost base="40.0"/> <!-- %energyCost base tier=6 factor=1 -->
 				<hitpointsMax base="8.0"/> <!-- %hitpointsMax base toughness=5 wounds=2 -->
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
@@ -174,7 +174,7 @@
 		<plasmacyte consumedActionPoints="0"
 				consumedMovement="0"
 				cooldown="3"
-				name="Necrons/Plasmacyte"
+				name="Necrons/OphydianFrenzy" icon="Actions/Necrons/Plasmacyte"
 				requiredActionPoints="0">
 			<model>
 				<action sound="Actions/ChargeUp"

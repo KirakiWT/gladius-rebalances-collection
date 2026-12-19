@@ -1,75 +1,120 @@
 {
-  "mesh": "right_wing",
+  "mesh": "HateAngel.001",
+  "uv": "AtlasUV",
   "unit": "HateAngel",
-  "faction": "Test",
-  "scale": 1,
+  "faction": "ChaosDaemons_MT",
+  "scale": 25,
   "curve": "smooth",
+  "extra_bones": [
+    "marker_fx_plasma_fire"
+  ],
   "clips": {
     "Idle": {
       "action": "idle_1",
+      "slot": "OBSkeleton"
+    },
+    "Move": {
+      "action": "run",
       "overlay": {
-        "action": "idle_wings",
+        "action": "fly_idle",
         "cycles": 1,
-        "weight": 1,
-        "reference": "first",
-        "bones": [
-          "bloodthirster_bone_1_wing_r",
-          "bloodthirster_bone_3_wing_r",
-          "bloodthirster_bone_4_wing_r",
-          "bloodthirster_bone_5_wing_r",
-          "bloodthirster_bone_6_wing_r",
-          "bloodthirster_bone_7_wing_r",
-          "bloodthirster_bone_2_wing_r",
-          "bloodthirster_bone_1_wing_l",
-          "bloodthirster_bone_3_wing_l",
-          "bloodthirster_bone_4_wing_l",
-          "bloodthirster_bone_5_wing_l",
-          "bloodthirster_bone_6_wing_l",
-          "bloodthirster_bone_7_wing_l",
-          "bloodthirster_bone_2_wing_l"
-        ],
         "slot": "OBSkeleton"
       },
       "slot": "OBSkeleton"
     },
+    "Attack": {
+      "intro": 0,
+      "outro": 4,
+      "join": 4,
+      "action": "melee_1",
+      "slot": "OBSkeleton"
+    },
+    "Die": {
+      "action": "die_1",
+      "slot": "OBSkeleton"
+    },
     "Fly": {
-      "action": "fly_idle",
+      "action": "run",
       "overlay": {
-        "action": "fly_wings",
-        "cycles": 2,
-        "weight": 1,
-        "reference": "first",
-        "bones": [
-          "bloodthirster_bone_1_wing_r",
-          "bloodthirster_bone_3_wing_r",
-          "bloodthirster_bone_4_wing_r",
-          "bloodthirster_bone_5_wing_r",
-          "bloodthirster_bone_6_wing_r",
-          "bloodthirster_bone_7_wing_r",
-          "bloodthirster_bone_2_wing_r",
-          "bloodthirster_bone_1_wing_l",
-          "bloodthirster_bone_3_wing_l",
-          "bloodthirster_bone_4_wing_l",
-          "bloodthirster_bone_5_wing_l",
-          "bloodthirster_bone_6_wing_l",
-          "bloodthirster_bone_7_wing_l",
-          "bloodthirster_bone_2_wing_l"
-        ],
+        "action": "fly_idle",
+        "cycles": 1,
         "slot": "OBSkeleton"
       },
       "slot": "OBSkeleton"
+    },
+    "Charge": {
+      "action": "run_tracking",
+      "intro": 4,
+      "outro": 4,
+      "intro_anchor": "Idle",
+      "outro_anchor": "Attack",
+      "slot": "OBSkeleton"
+    },
+    "Shoot": {
+      "action": "bolter_fire",
+      "slot": "OBSkeleton",
+      "intro": 4,
+      "outro": 4
     }
   },
   "bridges": {
+    "MoveBegin": {
+      "from": "Idle",
+      "to": "Move",
+      "frames": 4
+    },
+    "MoveEnd": {
+      "from": "Move",
+      "to": "Idle",
+      "frames": 4
+    },
     "FlyBegin": {
       "from": "Idle",
       "to": "Fly",
-      "frames": 4
+      "frames": 6
     },
     "FlyEnd": {
       "from": "Fly",
       "to": "Idle",
-      "frames": 4
+      "frames": 6
     }
+  },
+  "idle_variants": [
+    {
+      "action": "idle_2",
+      "slot": "OBSkeleton"
+    },
+    {
+      "action": "idle_3",
+      "slot": "OBSkeleton"
+    }
+  ],
+  "idle_blend": 5,
+  "textures": {
+    "format": "DXT5",
+    "sic_min": 14,
+    "sic_gain": 100,
+    "generate_normal": {
+      "enabled": false,
+      "source": "Diffuse",
+      "channel": "L",
+      "strength": 3,
+      "blur": 1,
+      "detail": 0,
+      "invert": false,
+      "mask": ""
+    },
+    "Height": "",
+    "Diffuse": "@model/Diffuse.png",
+    "Normal": "@model/Normal.png",
+    "SIC": "@model/SIC.png",
+    "R": "",
+    "G": "",
+    "B": "",
+    "pack": false,
+    "mips": true,
+    "flip": false,
+    "z": false,
+    "include": true
   }
 }

@@ -25,11 +25,16 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
+				<productionCost base="48"/>
+				<oreCost base="40"/>
+				<energyCost base="40"/>
+				<influenceCost base="160"/>
+				<energyUpkeep base="2"/>
+				<oreUpkeep base="2"/>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
-				<energyCost base="30.0"/> <!-- %energyCost base tier=7 factor=1 -->
-				<oreCost base="30.0"/> <!-- %energyCost base tier=7 factor=1 -->
+
 				<hitpointsMax base="32.0"/> <!-- %hitpointsMax base toughness=6 wounds=3 -->
-				<influenceCost base="120.0"/> <!-- %influenceCost base tier=7 factor=2 -->
+
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
@@ -38,9 +43,7 @@
 				<!-- <meleeInitiative base="2"/> -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=10 -->
 				<movementMax base="3"/>
-				<oreUpkeep base="1.5"/> <!-- %oreUpkeep base tier=7 factor=1 -->
-				<energyUpkeep base="1.5"/> <!-- %oreUpkeep base tier=7 factor=1 -->
-				<productionCost base="42.0"/> <!-- %productionCost base tier=7 factor=1 -->
+
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
 			</effects>
 		</modifier>

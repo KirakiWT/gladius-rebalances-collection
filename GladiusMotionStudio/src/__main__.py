@@ -263,6 +263,10 @@ def main():
     cfg=json.loads(Path(args.preset).read_text(encoding='utf-8-sig')) if args.preset else {}
     if args.input:cfg['input']=args.input
     if args.out:cfg['out']=args.out
+    for key,value in cfg.get('textures',{}).items():
+        if isinstance(value,str) and value.startswith('@model/'):
+            require(cfg.get('input'),'Для путей @model/ нужен --input с файлом .blend')
+            cfg['textures'][key]=str(Path(cfg['input']).resolve().parent/value[7:])
     require(args.op not in ('export','textures') or args.preset,'Укажите --preset')
     print(dump({'ok':True,'data':run(args.op,cfg,exe)}))
 

@@ -6,17 +6,16 @@
 				<productionCost base="36"/>
 				<oreCost base="25"/>
 				<energyCost base="25"/>
-				<energyUpkeep add="1"/>
-				<oreUpkeep add="1"/>
+				<energyUpkeep add="2"/>
 				<populationRequired base="1"/>
 				<slotsRequired base="1"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
-				<ore add="2"/>
-				<influence add="2"/>
 				<production add="6"/>
+				<research add="2"/>
+				<influence add="2"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -51,17 +50,12 @@
 			</modifiers>
 		</rapidRise>
 		<produceUnit unit="Necrons/TombBlade"/>
-
 		<produceUnit unit="Necrons/GhostArk" requiredUpgrade="Necrons/GhostArk"/>
-
 		<produceUnit unit="Necrons/AnnihilationBarge" requiredUpgrade="Necrons/AnnihilationBarge"/>
-
-		<produceUnit unit="Necrons/DestroyerLord" requiredUpgrade="Necrons/DestroyerLord"/>
-
 		<produceUnit unit="Necrons/TriarchStalker" requiredUpgrade="Necrons/TriarchStalker"/>
-
+		<produceUnit unit="Necrons/DoomsdayArk" requiredUpgrade="Necrons/DoomsdayArk"/>
 	</actions>
 	<traits>
 		<trait name="Necrons/VehiclesBuildingBonus" requiredUpgrade="Necrons/VehiclesBuildingBonus"/>
 	</traits>
-</building>
+</building>

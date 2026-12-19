@@ -15,6 +15,11 @@ def image(cfg,key):
     else:
         normal=key=='Normal'
         im=read_map(cfg[key],flip_green=normal and cfg.get('flip'),reconstruct=normal and cfg.get('z'))
+    if key=='Diffuse' and cfg.get('Alpha'):
+        mask=read_map(cfg['Alpha'],'RGB').convert('L')
+        if mask.size!=im.size:
+            raise ValueError(f'Alpha {mask.size} и Diffuse {im.size} должны совпадать по размеру')
+        im.putalpha(mask)
     if key=='SIC':
         percent=cfg.get('sic_min',20)
         if type(percent) is not int or not 0<=percent<=100:
@@ -43,6 +48,8 @@ def png(cfg,key):
     return data
 
 def convert(cfg,folder,unit,warnings=None):
+    if cfg.get('Alpha') and not cfg.get('Diffuse') and not cfg.get('normal_only'):
+        raise ValueError('Для маски Alpha нужна карта Diffuse')
     if not re.fullmatch('[A-Za-z][A-Za-z0-9_]*',unit):raise ValueError('Нужен ID модели латиницей')
     fmt=cfg['format']
     ext=fmt.lower() if fmt in ('TGA','PNG') else 'dds'

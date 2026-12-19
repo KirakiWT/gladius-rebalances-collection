@@ -50,19 +50,19 @@ for(let k of ['apply','detect'])bind(k,async()=>{
 });
 request('status').then(statusInfo).catch(e=>notice(e.message,true));
 const keys=['Diffuse','Normal','SIC'], masks=['R','G','B'], images={};
-for(let id of [...keys,...masks]){
- let row=mk('div');row.className='row';let ip=mk('input');ip.id=id;ip.placeholder=({Diffuse:'Основной цвет',Normal:'Нормали',SIC:'Блеск, свечение, команда',R:'Блеск',G:'Свечение',B:'Цвет команды'})[id];
+for(let id of ['Diffuse','Alpha','Normal','SIC',...masks]){
+ let row=mk('div');row.className='row';let ip=mk('input');ip.id=id;ip.placeholder=({Alpha:'Чёрно-белая маска (необязательно)',Diffuse:'Основной цвет',Normal:'Нормали',SIC:'Блеск, свечение, команда',R:'Блеск',G:'Свечение',B:'Цвет команды'})[id];
  ip.setAttribute('aria-label',id);let btn=mk('button','Обзор…');btn.id='b'+id;
  let x=mk('button','×');x.title='Убрать карту';x.onclick=()=>{ip.value='';ip.onchange();refresh()};
- row.append(mk('span',id),ip,btn,x);$(keys.includes(id)?'slots':'masks').append(row);
+ row.append(mk('span',id),ip,btn,x);$(!masks.includes(id)?'slots':'masks').append(row);
  bind(btn.id,()=>browse(id,'map'));
- ip.onchange=()=>{let layer=keys.includes(id)?id:'SIC';$('layer').value=layer;loadLayer(layer);
+ ip.onchange=()=>{let layer=id==='Alpha'?'Diffuse':keys.includes(id)?id:'SIC';if(layer==='Diffuse')$('channel').value='RGBA';$('layer').value=layer;loadLayer(layer);
  if(!model)tab3d(false);
  if(id==='Diffuse'&&$('generate').checked&&$('heightSource').value==='Diffuse')loadLayer('Normal')}
 }
 function mapConfig(){
  let cfg={format:$('format').value,sic_min:+$('sicMin').value,sic_gain:+$('sicGain').value,generate_normal:genConfig(),Height:clean('Height')};
- for(let k of [...keys,...masks])cfg[k]=clean(k);
+ for(let k of ['Diffuse','Alpha','Normal','SIC',...masks])cfg[k]=clean(k);
  for(let k of ['pack','mips','flip','z','include'])cfg[k]=$(k).checked;
  return cfg
 }
@@ -93,7 +93,7 @@ $('format').onchange=alphaInfo;
 function restoreMaps(cfg){
  restoreGen(cfg);
  $('sicGain').value=cfg.sic_gain??100;$('sicMin').value=cfg.sic_min??20;sicLabel();
- for(let k of [...keys,...masks])$(k).value=cfg[k]||'';
+ for(let k of ['Diffuse','Alpha','Normal','SIC',...masks])$(k).value=cfg[k]||'';
  for(let k of ['pack','mips','flip','z','include'])$(k).checked=!!(cfg[k]??(k==='mips'));
  $('format').value=cfg.format||'DDS';reload()
 }
@@ -181,7 +181,7 @@ bind('nearby',async()=>{
  $('layer').value=keys.find(k=>clean(k))||'Diffuse';refresh();
  if(!model)tab3d(false);notice(changed?'Добавлено карт · '+changed:'Новых совпадений нет');await reload()
 });
-bind('wipe',()=>{restoreGen({});for(let k of [...keys,...masks])$(k).value='';$('include').checked=$('pack').checked=false;refresh();return reload()});
+bind('wipe',()=>{restoreGen({});for(let k of ['Diffuse','Alpha','Normal','SIC',...masks])$(k).value='';$('include').checked=$('pack').checked=false;refresh();return reload()});
 for(let id of ['flip','z','pack'])$(id).onchange=()=>{let k=id==='pack'?'SIC':'Normal';$('layer').value=k;loadLayer(k)};
 $('layer').onchange=$('channel').onchange=flat;
 $('flat').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('flat').requestFullscreen();
@@ -226,8 +226,8 @@ try{if(gl){
  }
  shader(gl.VERTEX_SHADER, 'precision highp float; layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec2 uv;out vec2 st;out vec3 P,N;uniform vec4 camera;uniform float tilt;void main(){float c=cos(camera.x),s=sin(camera.x),a=cos(tilt),b=sin(tilt);mat3 rot=mat3(-s,-b*c,a*c,c,-b*s,a*s,0.,a,b);P=rot*(p-vec3(0.,0.,camera.y));N=rot*n;st=uv;gl_Position=vec4(P.xy*camera.zw,-P.z*camera.w*.01,1.);}');
  shader(gl.FRAGMENT_SHADER, [
- 'precision highp float;in vec2 st;in vec3 P,N;out vec4 outColor;uniform sampler2D diffuse,norm,sic;uniform vec3 team;uniform int mode;uniform float lightAngle;uniform bool relief,highlights;uniform int lighting;uniform vec2 sicAdjust;',
- 'void main(){vec3 base=texture(diffuse,st).rgb;vec3 nm=texture(norm,st).rgb;vec3 m=texture(sic,st).rgb;vec3 n=normalize(N);m.r=clamp(m.r*sicAdjust.x,sicAdjust.y,1.);',
+ 'precision highp float;in vec2 st;in vec3 P,N;out vec4 outColor;uniform sampler2D diffuse,norm,sic;uniform vec3 team;uniform int mode;uniform float lightAngle;uniform bool relief,highlights,useAlpha;uniform int passId;uniform int lighting;uniform vec2 sicAdjust;',
+ 'void main(){vec4 texel=texture(diffuse,st);vec3 base=texel.rgb;float opacity=useAlpha?texel.a:1.;if(mode==9){outColor=vec4(vec3(texel.a),1.);return;}if(opacity<=0.||(passId==0&&opacity<1.)||(passId==1&&opacity>=1.))discard;vec3 nm=texture(norm,st).rgb;vec3 m=texture(sic,st).rgb;vec3 n=normalize(N);m.r=clamp(m.r*sicAdjust.x,sicAdjust.y,1.);',
  'vec3 x=dFdx(P),y=dFdy(P);vec2 u=dFdx(st),v=dFdy(st);float det=u.x*v.y-v.x*u.y;',
  'if(abs(det)>1e-12 && (mode==0||mode==8) && relief){vec3 T=(x*v.y-y*u.y)/det;T=normalize(T-n*dot(n,T));vec3 B=cross(n,T);B*=sign(dot(B,(y*u.x-x*v.x)/det));n=normalize(mat3(T,B,n)*(nm*2.-1.));}',
  'vec3 L=normalize(vec3(cos(lightAngle),sin(lightAngle),.85));vec3 V=vec3(0.,0.,1.);',
@@ -247,7 +247,7 @@ try{if(gl){
  'vec3 albedo=pow(paint,vec3(2.2));vec3 illumination=sky+tint*d*.95;',
  'col=pow(albedo*illumination+light+pow(base,vec3(2.2))*m.g,vec3(1./2.2));}',
  'if(mode==8)col=spec;',
- 'if(mode==1)col=base;if(mode==2)col=nm;if(mode==3)col=m;if(mode==4)col=vec3(m.r);if(mode==5)col=vec3(m.g);if(mode==6)col=vec3(m.b);if(mode==7)col=vec3(.69,.75,.8)*(.45+.72*d);outColor=vec4(col,1.);}'].join('\n'));
+ 'if(mode==1)col=base;if(mode==2)col=nm;if(mode==3)col=m;if(mode==4)col=vec3(m.r);if(mode==5)col=vec3(m.g);if(mode==6)col=vec3(m.b);if(mode==7)col=vec3(.69,.75,.8)*(.45+.72*d);outColor=vec4(col,opacity);}'].join('\n'));
  gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
  gl.useProgram(program);gl.enable(gl.DEPTH_TEST);gl.clearColor(.061,.086,.11,1);
  const loc=name=>gl.getUniformLocation(program,name),buffer=gl.createBuffer();
@@ -260,7 +260,7 @@ try{if(gl){
  renderGL=(d,fr)=>{
   gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
   textures.forEach((t,i)=>{
-   let src=images[keys[i]]?.rgb||images[keys[i]]?.im;
+   let item=images[keys[i]],src=i===0&&($('useAlpha').checked||$('mode').selectedIndex===9)?item?.im:item?.rgb||item?.im;
    if(t.src===src)return;
    gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t.tex);
    if(src)gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,src);
@@ -284,7 +284,13 @@ try{if(gl){
   gl.uniform1i(loc('relief'),$('useNormals').checked?1:0);
   gl.uniform1f(loc('tilt'),pitch);gl.uniform1i(loc('mode'),$('mode').selectedIndex);
   gl.uniform3fv(loc('team'),$('team').value.slice(1).match(/../g).map(x=>parseInt(x,16)/255));
-  gl.bufferData(gl.ARRAY_BUFFER,data,gl.DYNAMIC_DRAW);gl.drawArrays(gl.TRIANGLES,0,k)
+  gl.bufferData(gl.ARRAY_BUFFER,data,gl.DYNAMIC_DRAW);gl.uniform1i(loc('useAlpha'),$('useAlpha').checked);
+  gl.uniform1i(loc('passId'),0);gl.drawArrays(gl.TRIANGLES,0,k);
+  if($('useAlpha').checked&&images.Diffuse?.alpha&&$('mode').selectedIndex!==9){
+   gl.depthMask(false);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+   gl.uniform1i(loc('passId'),1);gl.drawArrays(gl.TRIANGLES,0,k);
+   gl.disable(gl.BLEND);gl.depthMask(true)
+  }
  }
 }
 }catch(e){
@@ -308,7 +314,7 @@ still.style.cssText=canvas.style.cssText;canvas.after(still);
 still.onpointerdown=e=>still.setPointerCapture(e.pointerId);still.onpointermove=canvas.onpointermove;still.onwheel=canvas.onwheel;
 $('reset').onclick=()=>{pitch=.15;angle=-.62;zoom=1;invalidate();draw()};
 $('gameView').onclick=()=>{angle=1.65;pitch=.69;zoom=.88;$('lighting').selectedIndex=0;$('mode').selectedIndex=0;$('lightAngle').value=145;invalidate();draw()};
-$('lighting').onchange=$('useShine').onchange=$('useNormals').onchange=$('lightAngle').oninput=$('mode').onchange=$('team').oninput=()=>{invalidate();draw()};
+$('useAlpha').onchange=$('lighting').onchange=$('useShine').onchange=$('useNormals').onchange=$('lightAngle').oninput=$('mode').onchange=$('team').oninput=()=>{invalidate();draw()};
 $('snapshot').onclick=()=>{if(model){let a=mk('a');a.download=clean('unit')+'_'+$('previewClip').value+'_'+$('frame').value+'.png';a.href=(still.hidden?canvas:still).toDataURL();a.click()}};
 bind('render',async()=>{
  if(!model)return;
