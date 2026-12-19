@@ -34,10 +34,8 @@
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=4+ -->
 				<foodCost base="30.0"/> <!-- %foodCost base tier=6 factor=0.5 -->
-				<foodUpkeep base="1.5"/> <!-- %foodUpkeep base tier=6 factor=1 -->
-				<energyUpkeep base="1.5"/>
+				<foodUpkeep base="3"/>
 				<hitpointsMax base="14.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
-				<influenceCost base="120.0"/> <!-- %influenceCost base tier=6 factor=2 -->
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=4 -->
@@ -45,7 +43,7 @@
 				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
 				<movementMax base="3"/>
-				<energyCost base="30.0"/>
+				<oreCost base="30"/>
 				<productionCost base="42.0"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
 			</effects>

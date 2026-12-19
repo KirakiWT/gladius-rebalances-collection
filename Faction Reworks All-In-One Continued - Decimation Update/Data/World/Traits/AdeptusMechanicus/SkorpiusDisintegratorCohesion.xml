@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" icon="Units/AdeptusMechanicus/SkorpiusDisintegrator">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="1">
+						<allied/>
+						<type name="AdeptusMechanicus/SkorpiusDisintegrator"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<accuracy add="2"/>
+				<armorPenetration add="2"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

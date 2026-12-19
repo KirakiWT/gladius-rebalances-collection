@@ -11,7 +11,7 @@
 				uvAnimated="1"/>
 	</model>
 	<weapons>
-		<weapon name="MeltaCannon">
+		<weapon name="CinderfangMeltaCannon">
 			<model>
 				<beamWeapon muzzleBone="Cannon_Muzzle" muzzleCount="1"
 						fireInterval="0.2"/>
@@ -26,7 +26,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="6"/> <!-- %armor base armor=12/12/10 -->
+				<armor base="7"/>
 				<hitpointsMax base="30.0"/> <!-- %hitpointsMax base armor=12/12/10 wounds=3 -->
 				<moraleMax base="8"/> <!-- %moraleMax base leadership=7 -->
 				<movementMax base="4"/>
@@ -127,6 +127,7 @@
 
 	</actions>
 	<traits>
+		<trait name="AdeptusMechanicus/CinderfangCohesion"/>
 <trait name="AdeptusMechanicus/DoctrinaImperatives"/>
 <trait name="AdeptusMechanicus/EmanatusForceField"/>
 <trait name="ExtraVehicleArmour" requiredUpgrade="AdeptusMechanicus/ExtraVehicleArmour"/>

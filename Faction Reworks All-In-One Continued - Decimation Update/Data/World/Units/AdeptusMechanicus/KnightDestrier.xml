@@ -43,10 +43,12 @@
 				<!-- <meleeInitiative base="4"/> -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
+				<energyCost base="80"/>
+				<energyUpkeep base="4"/>
 				<productionCost base="60.0"/> <!-- %productionCost base tier=10 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
-				<oreUpkeep base="8.0"/> <!-- %oreUpkeep base tier=10 factor=1 -->
-				<oreCost base="160.0"/> <!-- %oreCost base tier=10 factor=1 -->
+				<oreUpkeep base="4"/>
+				<oreCost base="80"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -140,6 +142,8 @@
 				weaponSlotName="Stomp"/>
 	</actions>
 	<traits>
+		<trait name="AdeptusMechanicus/AdvancedDefensivUpgrade" requiredUpgrade="AdeptusMechanicus/AdvancedDefensivUpgrade"/>
+		<trait name="AdeptusMechanicus/AdvancedOffensivUpgrade" requiredUpgrade="AdeptusMechanicus/AdvancedOffensivUpgrade"/>
 		<trait name="ExtraVehicleArmour" requiredUpgrade="AdeptusMechanicus/ExtraVehicleArmour"/>	
 		<trait name="Fleet"/>
 		<trait name="AdeptusMechanicus/IonShield"/>
