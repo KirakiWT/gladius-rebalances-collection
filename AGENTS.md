@@ -15,4 +15,4 @@
 - Check intended and unaffected cases against the latest request. Follow the project verification steps and review the final diff. Separate documented, inferred and in-game results.
 
 ## Implementation and delivery
-- Preserve unrelated work. Do not deploy intermediate changes. Follow project delivery instructions. Obtain authorization before external deployment or pushing commits.
+- Preserve unrelated work. Do not deploy intermediate changes. Follow project delivery instructions. Publish changes to `main`.
