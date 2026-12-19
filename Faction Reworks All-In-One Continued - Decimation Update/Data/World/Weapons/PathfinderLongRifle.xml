@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <weapon icon="Weapons/RangerLongRifle">
 	<model>
-		<beamWeapon fireSound="Weapons/RangerLongRifle" fireSoundCount="3" fireInterval="0.11" beamsBlueprint="Effects/LaserBeams" beamsEmitterBlueprint="Effects/RangerLongRifleBeamsEmitter" muzzleFlashesBlueprint="Effects/LaserMuzzleFlashes" muzzleFlashesEmitterBlueprint="Effects/RangerLongRifleMuzzleFlashesEmitter"/>
+		<beamWeapon fireSound="Weapons/RangerLongRifle" fireSoundCount="3" fireInterval="10" beamsBlueprint="Effects/LaserBeams" beamsEmitterBlueprint="Effects/RangerLongRifleBeamsEmitter" muzzleFlashesBlueprint="Effects/LaserMuzzleFlashes" muzzleFlashesEmitterBlueprint="Effects/RangerLongRifleMuzzleFlashesEmitter"/>
 	</model>
 	<modifiers>
 		<modifier>
