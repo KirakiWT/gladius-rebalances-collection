@@ -38,10 +38,12 @@
 				<meleeDamage set="5"/>
 				<moraleMax set="8"/>
 				<movementMax set="3"/>
+				<foodCost base="30"/>
+				<foodUpkeep base="2"/>
 				<productionCost base="54"/>
-				<influenceCost base="40"/>
+				<influenceCost base="30"/>
 				<energyCost base="60"/>
-				<influenceUpkeep base="2"/>
+				<influenceUpkeep base="1"/>
 				<energyUpkeep base="3"/>
 			</effects>
 		</modifier>

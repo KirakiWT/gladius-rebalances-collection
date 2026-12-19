@@ -26,9 +26,33 @@
 	</strategyModifiers>
 	<actions>
 		<produceUnit unit="ChaosDaemons_MT/Belakor"/>
-		<produceUnit unit="ChaosDaemons_MT/Bloodthirster" requiredUpgrade="ChaosDaemons_MT/Bloodthirster"/>
-		<produceUnit unit="ChaosDaemons_MT/GreatUncleanOne" requiredUpgrade="ChaosDaemons_MT/GreatUncleanOne"/>
-		<produceUnit unit="ChaosDaemons_MT/LordOfChange" requiredUpgrade="ChaosDaemons_MT/LordOfChange"/>
-		<produceUnit unit="ChaosDaemons_MT/KeeperOfSecrets" requiredUpgrade="ChaosDaemons_MT/KeeperOfSecrets"/>
+		<produceUnit unit="ChaosDaemons_MT/Bloodthirster" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Khorne"/>
+				</player>
+			</conditions>
+		</produceUnit>
+		<produceUnit unit="ChaosDaemons_MT/GreatUncleanOne" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Nurgle"/>
+				</player>
+			</conditions>
+		</produceUnit>
+		<produceUnit unit="ChaosDaemons_MT/LordOfChange" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Tzeentch"/>
+				</player>
+			</conditions>
+		</produceUnit>
+		<produceUnit unit="ChaosDaemons_MT/KeeperOfSecrets" useConditionsForVisiblity="1">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/Slaanesh"/>
+				</player>
+			</conditions>
+		</produceUnit>
 	</actions>
 </building>
