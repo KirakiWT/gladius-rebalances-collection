@@ -88,7 +88,7 @@
 		</move>
 	
 
-<genericUnitAbility cooldown="10"
+<genericUnitAbility cooldown="6"
 				name="Tau/SummonTheHounds"
 				requiredActionPoints="0"
 				consumedActionPoints="0"
@@ -98,15 +98,12 @@
 						sound="Actions/DeployDrone"/>
 			</model>
 			<modifiers>
-		<modifier requiredUpgrade="Tau/PathfinderExtendedDroneSupport">
+				<modifier requiredUpgrade="Tau/PathfinderExtendedDroneSupport">
 					<effects>
 						<cooldown mul="-0.5"/>
 					</effects>
 				</modifier>
-</modifiers>
 
-
-			<modifiers>
 				<modifier visible="0">
 					<effects>
 						<foodCost base="15"/>
@@ -129,7 +126,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addUnit name="Neutral/KrootHound" consumedAction="0" consumedMovement="0"/>
+										<addUnit name="Tau/KrootHound1" consumedAction="0" consumedMovement="0"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -138,7 +135,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-							
+										<addTrait duration="3" name="Summon"/>
 									</effects>
 								</modifier>
 							</modifiers>

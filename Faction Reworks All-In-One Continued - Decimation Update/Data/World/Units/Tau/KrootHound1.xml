@@ -11,7 +11,7 @@
 				bloodBone="ChestBone"
 				walker="1"/>
 	</model>
-	<group size="6" rowSize="4" memberDeltaX="90" memberDeltaY="50"/>
+	<group size="7" rowSize="4" memberDeltaX="90" memberDeltaY="50"/>
 	<weapons>
 		<weapon name="CloseCombatWeapon">
 			<model>
@@ -27,7 +27,7 @@
 				<foodUpkeep base="1"/> <!-- %foodUpkeep base tier=4 factor=1 -->
 				<foodCost base="20"/> <!-- %foodCost base tier=4 factor=1 -->
 
-				<hitpointsMax base="3.0"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
+				<hitpointsMax base="2"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="3"/>
 				<!-- <meleeInitiative base="5"/> -->

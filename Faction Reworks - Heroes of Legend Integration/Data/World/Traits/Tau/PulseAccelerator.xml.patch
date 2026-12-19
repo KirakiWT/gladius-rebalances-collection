@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<patches>
+	<append xpath="/trait/modifiers/modifier/conditions/weapon[@match='Any'][type[@name='PulseRifle']]">
+		<type name="PulseCarbine+"/>
+	</append>
+</patches>

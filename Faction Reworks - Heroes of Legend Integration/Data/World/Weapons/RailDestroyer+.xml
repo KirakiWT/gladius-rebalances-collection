@@ -20,8 +20,10 @@
 			</effects>
 		</modifier>
 	</modifiers>
-	<target rangeMax="3"/>
+	<target rangeMax="4"/>
 	<traits>
+		<trait name="IgnoresCover"/>
+		<trait name="Barrage"/>
 		<trait name="HeavyWeapon"/>
 		<trait name="Tau/BoltDamage" requiredUpgrade="Tau/BoltDamage"/>
 		<trait name="TwinLinked"/>

@@ -30,17 +30,18 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="10"/> <!-- %armor base armor=12/12/11 -->
+				<armor base="11"/> <!-- %armor base armor=12/12/11 -->
 				<hitpointsMax base="56.0"/> <!-- %hitpointsMax base armor=12/12/11 wounds=2 -->
-				<energyCost base="80.0"/> <!-- %energyCost base tier=10 factor=0.5 -->
+				<energyCost base="120"/> <!-- %energyCost base tier=10 factor=0.5 -->
 				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->
 				<meleeAttacks base="2"/>
 				<strengthDamage base="2.5"/> <!-- %strengthDamage base strength=6 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<oreCost base="160.0"/> <!-- %oreCost base tier=10 factor=0.5 -->
-				<oreUpkeep base="8.0"/> <!-- %oreUpkeep base tier=10 factor=1 -->
-				<productionCost base="60.0"/> <!-- %productionCost base tier=10 factor=1 -->
+				<oreCost base="120"/> <!-- %oreCost base tier=10 factor=0.5 -->
+				<energyUpkeep base="6"/>
+				<oreUpkeep base="6"/> <!-- %oreUpkeep base tier=10 factor=1 -->
+				<productionCost base="72"/> <!-- %productionCost base tier=10 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 			</effects>
 		</modifier>

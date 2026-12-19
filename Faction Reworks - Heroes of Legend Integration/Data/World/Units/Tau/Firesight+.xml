@@ -35,18 +35,19 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=4+ -->
-				<foodUpkeep base="2"/> <!-- %foodUpkeep base tier=5 factor=1 -->
-				<foodCost base="20.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
+				<energyUpkeep base="1.5"/>
+				<foodUpkeep base="1.5"/> <!-- %foodUpkeep base tier=5 factor=1 -->
+				<foodCost base="30"/> <!-- %foodCost base tier=5 factor=0.5 -->
 				<hitpointsMax base="6.0"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
 				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->
 				<meleeAttacks base="3"/>
 				<rangedAttacks base="2"/>
 				<!-- <meleeInitiative base="3"/> -->
-				<oreCost base="20.0"/> <!-- %oreCost base tier=5 factor=0.5 -->
+				<oreCost base="30"/> <!-- %oreCost base tier=5 factor=0.5 -->
 				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
 				<moraleMax base="8"/> <!-- %moraleMax base leadership=6 -->
 				<movementMax base="3"/>
-				<productionCost base="30.0"/> <!-- %productionCost base tier=5 factor=1 -->
+				<productionCost base="42"/> <!-- %productionCost base tier=5 factor=1 -->
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 			</effects>
 		</modifier>

@@ -36,10 +36,10 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="6"/> <!-- %armor base armor=5+ -->
+				<armor base="5"/> <!-- %armor base armor=5+ -->
 				<foodUpkeep base="1.5"/>
 				<foodCost base="15"/>
-				<hitpointsMax base="3"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
+				<hitpointsMax base="3.6"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
 				<meleeAttacks base="1"/>
 				<!-- <meleeInitiative base="3"/> -->
