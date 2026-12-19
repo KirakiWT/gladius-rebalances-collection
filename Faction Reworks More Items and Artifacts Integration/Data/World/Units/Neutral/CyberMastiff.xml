@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit icon="Units/Neutral/CyberMastiff">
+	<responses>
+		<select sound="Units/Neutral/KrootHoundAttack" soundCount="2"/>
+	</responses>
+	<model>
+		<unit mesh="Units/Neutral/CyberMastiff"
+				material="Units/Neutral/CyberMastiff"
+				idleAnimation="Units/Neutral/CyberMastiffIdle"
+				idleAnimationCount="4"
+				idleContinuously="1"
+				normalWeight="0.1"
+				portraitFocusHeightModifier="-5"
+				portraitZoomModifier="0.85"
+				scale="1 1 1"
+				bloodBone="wb_spine_2"
+				walker="1"/>
+	</model>
+	<group size="1" rowSize="1" memberDeltaX="90" memberDeltaY="50"/>
+	<weapons>
+		<weapon name="CloseCombatWeapon">
+			<model>
+				<weapon fireInterval="1.0" fireSoundCount="0"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="6"/>
+				<hitpointsMax base="10"/>
+				<meleeAccuracy base="8"/>
+				<meleeArmorPenetration base="2"/>
+				<meleeAttacks base="3"/>
+				<strengthDamage base="3"/>
+				<moraleMax base="8"/>
+				<movementMax base="5"/>
+				<productionCost base="24"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/Neutral/CyberMastiffAttack"
+						chargeAnimation="Units/Neutral/CyberMastiffMove"
+						meleeAnimation="Units/Neutral/CyberMastiffAttack"
+						meleeBeginSwing="0.80"
+						meleeEndSwing="1.10"
+						meleeDefenseAnimation="Units/Neutral/CyberMastiffAttack"
+						meleeDefenseBeginSwing="0.80"
+						meleeDefenseEndSwing="1.10"
+						meleeSound="Units/Neutral/KrootHoundAttack"
+						meleeSoundCount="2"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Neutral/CyberMastiffDie"
+						sound="Units/Neutral/KrootHoundDie" soundCount="2" soundDelay="0.5"/>
+			</model>
+		</die>
+		<idle>
+			<model>
+				<action/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Neutral/CyberMastiffMove"
+						sound="Units/Neutral/KrootHoundMove" soundCount="4"/>
+			</model>
+		</move>
+		<genericUnitAbility name="CyberMastiffLock"
+				icon="Units/Neutral/CyberMastiff"
+				cooldown="3"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0">
+			<model>
+				<action animation="Units/Neutral/CyberMastiffAttack"
+						sound="Units/Neutral/KrootHoundAttack" soundCount="2" soundDelay="0.8"/>
+			</model>
+			<beginTargets>
+				<target rangeMin="1" rangeMax="1" lineOfSight="1">
+					<conditions>
+						<unit>
+							<enemy/>
+							<noTrait name="Vehicle"/>
+							<noTrait name="Flyer"/>
+							<noTrait name="Fortification"/>
+							<noTrait name="CyberMastiffLock"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<morale add="-2"/>
+										<addTrait name="CyberMastiffLock" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<traits>
+		<trait name="Infiltrate"/>
+		<trait name="MoveThroughCover"/>
+	</traits>
+</unit>

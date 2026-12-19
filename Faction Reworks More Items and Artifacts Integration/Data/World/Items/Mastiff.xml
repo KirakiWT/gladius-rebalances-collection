@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item icon="Items/Mastiff">
 	<actions>
-		<genericUnitAbility cooldown="3"
+		<genericUnitAbility name="Items/Mastiff" cooldown="3"
 				consumedActionPoints="0"
 				consumedMovement="0"
 				icon="Items/Mastiff"
@@ -23,7 +23,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addUnit name="Neutral/DominaKrootHound" consumedAction="0" consumedMovement="0"/>
+										<addUnit name="Neutral/CyberMastiff" consumedAction="0" consumedMovement="0"/>
 									</effects>
 								</modifier>
 							</modifiers>
