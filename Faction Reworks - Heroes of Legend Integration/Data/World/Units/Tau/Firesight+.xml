@@ -164,7 +164,7 @@
 				</target>
 			</beginTargets>
 		</markerlight>
-		<deployGunDrone cooldown="5"
+		<deployGunDrone cooldown="3"
 				name="Tau/DeployDrone"
 				requiredActionPoints="0"
 				consumedActionPoints="0"
@@ -205,7 +205,7 @@
 				</target>
 			</beginTargets>
 		</deployGunDrone>
-		<command cooldown="1"
+		<command cooldown="3"
 				name="Tau/TargetingArray+"
 				icon="Traits/Tau/TargetingArray+"
 				consumedMovement="0">
@@ -241,7 +241,7 @@
 				</target>
 			</beginTargets>
 		</command>
-		<command cooldown="1"
+		<command cooldown="3"
 				name="Tau/TargetLock+"
 				icon="Traits/Tau/TargetLock+"
 				consumedMovement="0">

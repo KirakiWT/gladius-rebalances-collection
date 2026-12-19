@@ -20,11 +20,12 @@
 			</effects>
 		</modifier>
 	</modifiers>
-	<target rangeMax="2"/>
+	<target rangeMax="3"/>
 	<traits>
 		<trait name="HeavyWeapon"/>
 		<trait name="Tau/BoltDamage" requiredUpgrade="Tau/BoltDamage"/>
 		<trait name="TwinLinked"/>
 		<trait name="TankHunters"/>
+		<trait name="Eldar/ExpertHunter"/>
 	</traits>
 </weapon>

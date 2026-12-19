@@ -18,7 +18,7 @@
 				<projectileWeapon muzzleBone="IcarusMuzzle" muzzleCount="2" cycleMuzzles="0" fireInterval="0.5"/>
 			</model>
 		</weapon>
-		<weapon name="MissilePod" slotName="MissilePod" enabled="0">
+		<weapon name="MissilePod+" slotName="MissilePod" enabled="0">
 			<model>
 				<missileWeapon muzzleBone="MissileMuzzle"
 						muzzleCount="2"
@@ -26,7 +26,6 @@
 						missileScale="0.25"/>
 			</model>
 		</weapon>
-		<weapon name="Stomp" slotName="Stomp" enabled="0"/>				
 	</weapons>
 	<modifiers>
 		<modifier visible="0">
@@ -39,7 +38,7 @@
 				<strengthDamage base="2.5"/> <!-- %strengthDamage base strength=6 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<oreCost base="80.0"/> <!-- %oreCost base tier=10 factor=0.5 -->
+				<oreCost base="160.0"/> <!-- %oreCost base tier=10 factor=0.5 -->
 				<oreUpkeep base="8.0"/> <!-- %oreUpkeep base tier=10 factor=1 -->
 				<productionCost base="60.0"/> <!-- %productionCost base tier=10 factor=1 -->
 				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
@@ -114,10 +113,6 @@
 						beginFire="0.25" endFire="2.9"/>
 			</model>		
 		</useWeapon>
-		<stomp consumedActionPoints="0"
-				cooldown="1"
-				requiredActionPoints="0"
-				weaponSlotName="Stomp"/>
 	</actions>
 	<traits>
 		<trait name="Tau/VehicleUpgrade" requiredUpgrade="Tau/VehicleUpgrade"/>
@@ -129,8 +124,6 @@
 		<trait name="Vehicle"/>
 		<trait name="Tank"/>
 		<trait name="Walker"/>
-		<trait name="Smash"/>
 		<trait name="Tau/BlacksunFilter" requiredUpgrade="Tau/BlacksunFilter"/>
-		<trait name="Eldar/ExpertHunter"/>
 	</traits>
 </unit>

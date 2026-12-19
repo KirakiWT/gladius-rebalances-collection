@@ -15,12 +15,13 @@
 			<effects>
 				<attacks add="1"/>
 				<rangedArmorPenetration add="8"/> <!-- %rangedArmorPenetration add armorPiercing=1 -->
-				<rangedDamage add="10"/> <!-- %rangedDamage add strength=8 -->
+				<rangedAccuracy add="-1"/>
+				<rangedDamage add="5"/> <!-- %rangedDamage add strength=8 -->
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
 	</modifiers>
-	<target rangeMax="4"/>
+	<target rangeMin="2" rangeMax="4"/>
 	<traits>
 		<trait name="HeavyWeapon"/>
 		<trait name="Tau/BoltDamage" requiredUpgrade="Tau/BoltDamage"/>

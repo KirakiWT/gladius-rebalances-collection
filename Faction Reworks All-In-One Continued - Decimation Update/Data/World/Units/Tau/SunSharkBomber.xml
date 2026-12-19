@@ -19,22 +19,13 @@
 						missileScale="0.4"/>
 			</model>
 		</weapon>
-		<weapon name="SeekerMissile" count="2" enabled="0"
-				 slotName="SeekerMissile">
-			<model>
-				<missileWeapon muzzleBone="SeekerMissileMuzzle"
-						muzzleCount="2"
-						missileScale="0.8"
-						fireInterval="1.4"/>
-			</model>	
-		</weapon>
 		<weapon name="PulseBomb" slotName="PulseBomb" enabled="0">
 		</weapon>
 	</weapons>
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="8"/> <!-- %armor base armor=11/10/10 -->
+				<armor base="6"/> <!-- %armor base armor=11/10/10 -->
 				<energyUpkeep base="4.0"/> <!-- %energyUpkeep base tier=8 factor=1 -->
 				<energyCost base="40.0"/> <!-- %energyCost base tier=8 factor=0.5 -->
 				<hitpointsMax base="26.0"/> <!-- %hitpointsMax base armor=11/10/10 wounds=3 -->
@@ -100,14 +91,6 @@
 				</selfTarget>
 			</beginTargets>
 		</jink>
-		<useWeapon cooldown="5" 
-				consumedActionPoints="0"
-				requiredActionPoints="0"
-				weaponSlotName="SeekerMissile">
-			<model>
-				<action beginFire="1" endFire="2.2"/>
-			</model>
-		</useWeapon>
 		<heavyBombClusters consumedActionPoints="0"
 				requiredActionPoints="0"
 				weaponSlotName="PulseBomb" cooldown="3">

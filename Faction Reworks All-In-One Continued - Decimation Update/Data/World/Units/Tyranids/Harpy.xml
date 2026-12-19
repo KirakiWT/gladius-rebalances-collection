@@ -46,7 +46,7 @@
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<biomassUpkeep base="4.0"/> <!-- %biomassUpkeep base tier=8 factor=1 -->
 				<biomassCost base="80.0"/> <!-- %biomassCost base tier=8 factor=1 -->
-				<hitpointsMax base="36.0"/> <!-- %hitpointsMax base toughness=6 wounds=6 -->
+				<hitpointsMax base="20.0"/> <!-- %hitpointsMax base toughness=6 wounds=6 -->
 				<meleeAccuracy base="6"/> <!-- %meleeAccuracy base weaponSkill=3 -->
 				<meleeAttacks base="2"/>
 				<strengthDamage base="2"/> <!-- %strengthDamage base strength=5 -->
@@ -246,6 +246,30 @@
 				<action name="UseWeapon/SporeMineCysts"/>
 			</sharedCooldowns>
 		</sporeMine>
+		<scout icon="Actions/Scout" consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="3"
+				name="AerialRecon"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Scan"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="5">
+							<modifiers>
+								<modifier>
+									<effects>
+										<reveal/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</scout>
 	</actions>
 	<traits>
 		<trait name="Tyranids/ExplodedSporeburstCarapace"/>

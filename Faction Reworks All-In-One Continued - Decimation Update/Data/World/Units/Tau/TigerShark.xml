@@ -39,7 +39,7 @@
 						missileScale="0.4"/>
 			</model>
 		</weapon>
-		<weapon name="BurstCannon" count="2">
+		<weapon name="Tau/TigerSharkBurstCannon" count="2">
 			<model>
 				<projectileWeapon muzzleBone="TurretMuzzle"
 						muzzleCount="2"
@@ -71,7 +71,7 @@
 				<armor base="8"/> <!-- %armor base armor=12/12/10 -->
 				<energyUpkeep base="16.0"/> <!-- %energyUpkeep base tier=12 factor=1 -->
 				<energyCost base="160.0"/> <!-- %energyCost base tier=12 factor=0.5 -->
-				<hitpointsMax base="72.0"/> <!-- %hitpointsMax base armor=12/12/10 wounds=6 -->
+				<hitpointsMax base="40.0"/> <!-- %hitpointsMax base armor=12/12/10 wounds=6 -->
 				<cargoSlotsRequired base="0"/>
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="5"/>
@@ -193,30 +193,6 @@
 						beginFire="1" endFire="2.33"/>
 			</model>				
 		</useWeapon>
-		<scout icon="Actions/Scout" consumedActionPoints="0"
-				consumedMovement="0"
-				cooldown="3"
-				name="AerialRecon"
-				requiredActionPoints="0">
-			<model>
-				<action sound="Actions/Scan"/>
-			</model>
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Tile" radius="5">
-							<modifiers>
-								<modifier>
-									<effects>
-										<reveal/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</scout>
 	</actions>
 	<traits>
 

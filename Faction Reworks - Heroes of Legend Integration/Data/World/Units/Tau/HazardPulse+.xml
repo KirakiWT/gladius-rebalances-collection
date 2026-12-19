@@ -63,16 +63,17 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="9"/> <!-- %armor base armor=3+ -->
-				<foodCost base="80.0"/> <!-- %foodCost base tier=7 factor=0.5 -->
-				<foodUpkeep base="8.0"/> <!-- %foodUpkeep base tier=7 factor=1 -->
+				<energyCost base="60.0"/>
+				<energyUpkeep base="3.0"/>
 				<hitpointsMax base="12.0"/> <!-- %hitpointsMax base toughness=4 wounds=2 -->
 				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->
 				<meleeAttacks base="2"/>
 				<strengthDamage base="2"/> <!-- %strengthDamage base strength=5 -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=7 -->
 				<movementMax base="3"/>
-				<oreCost base="80.0"/> <!-- %oreCost base tier=7 factor=0.5 -->
-				<productionCost base="48.0"/> <!-- %productionCost base tier=7 factor=1 -->
+				<oreCost base="60.0"/>
+				<oreUpkeep base="3.0"/>
+				<productionCost base="54.0"/>
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 			</effects>
 		</modifier>
@@ -247,14 +248,6 @@
 				<action name="Tau/DeployDrone/Tau/ShieldDrone"/>
 			</sharedCooldowns>
 		</deployMarkerDrone>
-		<gateOfInfinity cooldown="10"
-				name="Tau/SwiftProtectorWing+"
-				icon="Actions/Tau/SwiftProtectorWing+"
-				cooldownRemaining="3">
-			<model>
-				<action sound="Actions/JumpPackEnd0"/>
-			</model>
-		</gateOfInfinity>
 		<hammerOfWrath consumedActionPoints="0" consumedMovement="0"
 				cooldown="3"
 				requiredUpgrade="Tau/HammerOfWrath">

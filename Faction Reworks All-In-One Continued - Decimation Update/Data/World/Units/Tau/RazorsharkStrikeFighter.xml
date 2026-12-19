@@ -46,13 +46,13 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=11/10/10 -->
-				<energyUpkeep base="3.0"/> <!-- %energyUpkeep base tier=7 factor=1 -->
-				<energyCost base="30.0"/> <!-- %energyCost base tier=7 factor=0.5 -->
+				<energyUpkeep base="4.0"/> <!-- %energyUpkeep base tier=7 factor=1 -->
+				<energyCost base="40.0"/> <!-- %energyCost base tier=7 factor=0.5 -->
 				<hitpointsMax base="20.0"/> <!-- %hitpointsMax base armor=11/10/10 wounds=3 -->
 				<moraleMax base="6"/> <!-- %moraleMax base leadership=6 -->
 				<movementMax base="6"/>
-				<oreCost base="30.0"/> <!-- %oreCost base tier=7 factor=0.5 -->
-				<productionCost base="42.0"/> <!-- %productionCost base tier=7 factor=1 -->
+				<oreCost base="40.0"/> <!-- %oreCost base tier=7 factor=0.5 -->
+				<productionCost base="48.0"/> <!-- %productionCost base tier=7 factor=1 -->
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=3 -->
 			</effects>
 		</modifier>
