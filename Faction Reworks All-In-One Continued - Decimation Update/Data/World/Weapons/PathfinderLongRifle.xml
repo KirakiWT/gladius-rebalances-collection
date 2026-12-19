@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Weapons/RangerLongRifle">
+	<model>
+		<beamWeapon fireSound="Weapons/RangerLongRifle" fireSoundCount="3" fireInterval="0.11" beamsBlueprint="Effects/LaserBeams" beamsEmitterBlueprint="Effects/RangerLongRifleBeamsEmitter" muzzleFlashesBlueprint="Effects/LaserMuzzleFlashes" muzzleFlashesEmitterBlueprint="Effects/RangerLongRifleMuzzleFlashesEmitter"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="3"/>
+				<rangedArmorPenetration add="2"/>
+				<rangedDamage add="2"/>
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<target rangeMax="3"/>
+	<traits>
+		<trait name="HeavyWeapon"/>
+		<trait name="Eldar/HeavyWeaponBonus" requiredUpgrade="Eldar/HeavyWeaponBonus"/>
+		<trait name="Sniper"/>
+	</traits>
+</weapon>
