@@ -6,14 +6,14 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<attacks add="2"/>
+				<attacks add="5"/>
 				<rangedArmorPenetration add="4"/>
 				<rangedDamage add="5"/>
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
 	</modifiers>
-	<target rangeMax="3"/>
+	<target rangeMax="5"/>
 	<traits>
 		<trait name="HeavyWeapon"/>
 	</traits>
