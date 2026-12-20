@@ -973,6 +973,8 @@
 	<entry name="AstraMilitarum/PsyonicGift" value="Psionic Gift"/>
 	<entry name="AstraMilitarum/PsyonicGiftDescription" value="This Gift of Biomancy increases the Hitpoints of the Psyker."/>
 	<entry name="AstraMilitarum/PsyonicGiftFlavor" value="Touched by the warp but not consumed, the psyker's body adapts to the strain. Veins hum with raw energy, flesh hardens under invisible pressure — a mind strengthened, a vessel transformed."/>
+	<entry name="AstraMilitarum/SacrificeWard" value="Sacrificial Ward"/>
+	<entry name="AstraMilitarum/SacrificeWardDescription" value="The Biomancer's sacrifice shields this unit from ranged attacks."/>
 
 	<entry name="AstraMilitarum/HeroesProductionEdict" value="Heroic Doctrine"/>
 	<entry name="AstraMilitarum/HeroesProductionEdictDescription" value="Edict that increases the production output of the Shrine of the Aquila by 33%"/>
@@ -1008,25 +1010,13 @@
 	<entry name="SniperDescription" value="Increases the damage by 100% and armour penetration by 4 against infantry and monstrous creature units."/>
 	<entry name="SniperFlavor" value="Sniper weapons are precision instruments, used to pick out a target's weak points."/>
 
-	<entry name="AstraMilitarum/Granadelaunchers" value="Grenade Launchers"/>
-	<entry name="AstraMilitarum/GranadelaunchersDescription" value="Grants the unit the ability to fire frag grenades at range and increases its unit size by one."/>
-	<entry name="AstraMilitarum/GranadelaunchersFlavor" value="Mass-produced and battle-proven, these launchers add punch to the ordinary Guardsman — a few well-placed rounds can shred sandbags, clear trenches, and change the face of a firefight."/>
-
 	<entry name="AstraMilitarum/ExpandedRanksGuard" value="Expanded Ranks Guardsman"/>
-	<entry name="AstraMilitarum/ExpandedRanksGuardDescription" value="Bolsters Guardsmen morale and increases their squad size."/>
+	<entry name="AstraMilitarum/ExpandedRanksGuardDescription" value="Bolsters Guardsmen morale."/>
 	<entry name="AstraMilitarum/ExpandedRanksGuardFlavor" value="By decree of the Departmento Munitorum, regiments are granted authorization to expand their ranks. More bodies mean more fire, more faith, and fewer questions."/>
 
 	<entry name="AstraMilitarum/ExpandedRanksScions" value="Expanded Ranks Tempestus Scion"/>
-	<entry name="AstraMilitarum/ExpandedRanksScionsDescription" value="Increase the Squad Size of Tempestus Scions by 1 and morale by 2"/>
+	<entry name="AstraMilitarum/ExpandedRanksScionsDescription" value="Increases the morale of Tempestus Scions by 2."/>
 	<entry name="AstraMilitarum/ExpandedRanksScionsFlavor" value="By decree of the Departmento Munitorum, regiments are granted authorization to expand their ranks. More bodies mean more fire, more faith, and fewer questions."/>
-
-	<entry name="AstraMilitarum/MoreSoldiers!Guard" value="More Soldiers!"/>
-	<entry name="AstraMilitarum/MoreSoldiers!GuardDescription" value="Increase the Squad Size of Guardsmen by another 2"/>
-	<entry name="AstraMilitarum/MoreSoldiers!GuardFlavor" value="The line breaks? Then make another line! More soldiers, more guns — drown the heretic in the weight of Imperial flesh!"/>
-
-	<entry name="AstraMilitarum/MoreSoldiers!" value="More Soldiers!"/>
-	<entry name="AstraMilitarum/MoreSoldiers!Description" value="Increase the Squad Size of all infantry Units by 1 (Except Anti-Tank Guns)"/>
-	<entry name="AstraMilitarum/MoreSoldiers!Flavor" value="The line breaks? Then make another line! More soldiers, more guns — drown the heretic in the weight of Imperial flesh!"/>
 
 	<entry name="Burn" value="Burn"/>
 	<entry name="BurnDescription" value="Deals flame damage each turn."/>
