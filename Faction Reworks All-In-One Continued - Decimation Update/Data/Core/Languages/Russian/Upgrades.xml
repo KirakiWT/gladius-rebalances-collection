@@ -12,10 +12,10 @@
 	<entry name="Orks/BosspoleDescription" value="Ещё сильнее снижает потерю морали у всех подразделений с «Правилом толпы»."/>
 	<entry name="Orks/BosspoleFlavor" value="Нобы Орков часто носят трофейные посохи, которые показывают, что с ними не стоит связываться. Ноб с Боссшестом часто считает, что он очень полезен, когда он им ломает головы, чтобы восстановить порядок в пылу битвы."/>
 	<entry name="Orks/Stikkbomb" value="&lt;string name='Weapons/Stikkbomb'/&gt;"/>
-	<entry name="Orks/StikkbombDescription" value="Даёт Парням, Варбагги, Поджигалам, Флэш-гитцам, Меганобам и Танкобоям возможность бросать противопехотные гранаты."/>
+	<entry name="Orks/StikkbombDescription" value="Даёт Парням, Варбагги, Поджигалам, Флэш-гитцам, Меганобам, Танкобоям, Гретчинам-камандос и Мегагротам возможность бросать противопехотные гранаты."/>
 	<entry name="Orks/StikkbombFlavor" value="&lt;string name='Weapons/StikkbombFlavor'/&gt;"/>
 	<entry name="Orks/TankbustaBomb" value="&lt;string name='Weapons/TankbustaBomb'/&gt;"/>
-	<entry name="Orks/TankbustaBombDescription" value="Даёт Танкобоям, Мекам, Варбайкерам, Коммандос и Большому Меку возможность бросать противотанковые бомбы."/>
+	<entry name="Orks/TankbustaBombDescription" value="Даёт Танкобоям, Мекам, Варбайкерам, Камандос, Большому Меку и Гретчинам-камандос возможность бросать противотанковые бомбы."/>
 	<entry name="Orks/TankbustaBombFlavor" value="&lt;string name='Weapons/TankbustaBombFlavor'/&gt;"/>
 	<entry name="Orks/Kommando" value="Камандос"/>
 	<entry name="Orks/KommandoDescription" value="Лазутчик для первого удара, особенно эффективный в лесах и имперских руинах и способный нанести мощный внезапный удар."/>
@@ -36,23 +36,23 @@
 	<entry name="Orks/BonusEliteProduction" value="Бонус к производству элиты"/>
 	<entry name="Orks/BonusEliteProductionDescription" value="Повышает производство Боссовской ямы и Кузни дредов на 17%."/>
 	<entry name="Orks/ExpandedRanks1" value="Бесконечная орда"/>
-	<entry name="Orks/ExpandedRanks1Description" value="Все подразделения, произведённые в Куче дакки и у Меков, получают +1 к размеру отделения."/>
+	<entry name="Orks/ExpandedRanks1Description" value="Все подразделения, произведённые в Куче для Дакки и у Меков, получают +1 к размеру отделения. Отряды гретчинов из Гретчинских нор также получают +1 к размеру отделения."/>
 	<entry name="Orks/VehicleOffensivUpgrade" value="Улучшения дакки техники"/>
 	<entry name="Orks/VehicleOffensivUpgradeDescription" value="Вся техника, произведённая в Культе Скорости и на Дворе мек-запчастей, получает +1 к точности."/>
 	<entry name="Orks/VehicleDefensivUpgrade" value="Модификации брони техники"/>
 	<entry name="Orks/VehicleDefensivUpgradeDescription" value="Вся техника, произведённая в Культе Скорости и на Дворе мек-запчастей, получает +1 к броне."/>
 	<entry name="Orks/InfantryOffensivUpgrade2" value="Улучшения пехотной дакки"/>
-	<entry name="Orks/InfantryOffensivUpgrade2Description" value="Вся пехота, произведённая в Куче дакки и у Меков, получает +1 к точности."/>
+	<entry name="Orks/InfantryOffensivUpgrade2Description" value="Вся пехота, произведённая в Куче для Дакки и у Меков, получает +1 к точности. Отряды гретчинов из Гретчинских нор также получают +1 к точности."/>
 	<entry name="Orks/InfantryDefensivUpgrade2" value="Модификации пехотной брони"/>
-	<entry name="Orks/InfantryDefensivUpgrade2Description" value="Вся пехота, произведённая в Куче дакки и у Меков, получает +10% к максимуму очков здоровья."/>
+	<entry name="Orks/InfantryDefensivUpgrade2Description" value="Вся пехота, произведённая в Куче для Дакки и у Меков, получает +10% к максимуму очков здоровья. Отряды гретчинов из Гретчинских нор также получают +10% к максимуму очков здоровья."/>
 	<entry name="Orks/VehicleOffensivUpgrade2" value="ЕЩЁ БОЛЬШЕ улучшений дакки техники"/>
 	<entry name="Orks/VehicleOffensivUpgrade2Description" value="Вся техника, произведённая в Культе Скорости и на Дворе мек-запчастей, получает +10% к урону."/>
 	<entry name="Orks/VehicleDefensivUpgrade2" value="ЕЩЁ БОЛЬШЕ модификаций брони техники"/>
 	<entry name="Orks/VehicleDefensivUpgrade2Description" value="Вся техника, произведённая в Культе Скорости и на Дворе мек-запчастей, получает +10% к максимуму очков здоровья."/>
 	<entry name="Orks/AdvancedOffensivUpgrade" value="Улучшения элитной дакки"/>
-	<entry name="Orks/AdvancedOffensivUpgradeDescription" value="Подразделения из Кузни дредов, Боссовской ямы, Кучи дакки и от Меков получают +1 к точности.&lt;br/&gt;&lt;br/&gt;Техника, произведённая в Культе Скорости и на Дворе мек-запчастей, получает +10% к урону."/>
+	<entry name="Orks/AdvancedOffensivUpgradeDescription" value="Подразделения из Кузни дредов, Боссовской ямы, Кучи для Дакки, от Меков и из Гретчинских нор получают +1 к точности.&lt;br/&gt;&lt;br/&gt;Техника, произведённая в Культе Скорости и на Дворе мек-запчастей, получает +10% к урону."/>
 	<entry name="Orks/AdvancedDefensivUpgrade" value="Модификации элитной брони"/>
-	<entry name="Orks/AdvancedDefensivUpgradeDescription" value="Все подразделения, произведённые в Кузне дредов и Боссовской яме, получают +1 к броне.&lt;br/&gt;&lt;br/&gt;Все подразделения, произведённые в Куче дакки, у Меков, в Культе Скорости и на Дворе мек-запчастей, получают +10% к максимуму очков здоровья."/>
+	<entry name="Orks/AdvancedDefensivUpgradeDescription" value="Все подразделения, произведённые в Кузне дредов, Боссовской яме и Гретчинских норах, получают +1 к броне.&lt;br/&gt;&lt;br/&gt;Все подразделения, произведённые в Куче для Дакки, у Меков, в Культе Скорости и на Дворе мек-запчастей, получают +10% к максимуму очков здоровья. Отряды гретчинов из Гретчинских нор также получают +10% к максимуму очков здоровья."/>
 	<entry name="Orks/Heroes" value="Боссовская яма"/>
 	<entry name="Orks/HeroesDescription" value="Здание производит пехоту средней и поздней игры: Военных боссов, Флэш-гитсов и Гигантских Сквигготов.&lt;br/&gt;&lt;br/&gt;Подразделения здесь требуют пищу и руду. Для работы нужны 2 ячейки строительства и 2 единицы населения, но здание обладает повышенной производительностью."/>
 	<entry name="Orks/HeroesFlavor" value="Из Боссовской ямы выходят тока самые крепкие орки. Остальных топчут, плющат или превращают в наглядный урок для следующей драки."/>
@@ -1091,4 +1091,7 @@
 	<entry name="AstraMilitarum/BuildFortifications" value="Строить укрепления"/>
 	<entry name="AstraMilitarum/BuildFortificationsDescription" value="Позволяет гвардейцам возводить укрепления на своей клетке."/>
 	<entry name="AstraMilitarum/BuildFortificationsFlavor" value="Сталь и мешки с песком превращают открытый участок земли в поле смерти."/>
+	<entry name="Orks/GretchinElusive" value="Мы бежим и прячемся!"/>
+	<entry name="Orks/GretchinElusiveDescription" value="Снижает получаемый гретчинами дистанционный урон и позволяет им выходить из зоны контроля."/>
+	<entry name="Orks/GretchinElusiveFlavor" value="Гретчины могут быть трусливыми и слабыми, но они не глупы. Столкнувшись с более сильным или многочисленным врагом (или даже с гневом орков), гретчины сделают всё возможное, чтобы использовать окружение и при необходимости спрятаться, а значит — прожить дольше."/>
 </language>

@@ -17,11 +17,11 @@
 	<entry name="Orks/BosspoleFlavor" value="Ork Nobz often sport a trophy pole that shows they are not to be messed with. A Nob with a Bosspole often finds it comes in handy when cracking heads to restore some order in the heat of battle."/>
 
 	<entry name="Orks/Stikkbomb" value="<string name='Weapons/Stikkbomb'/>"/>
-	<entry name="Orks/StikkbombDescription" value="Grants Boys, Warbuggies, Burna Boys, Flash Gitz, Meganobz and Tankbustas the ability to throw anti-infantry grenades."/>
+	<entry name="Orks/StikkbombDescription" value="Grants Boys, Warbuggies, Burna Boys, Flash Gitz, Meganobz, Tankbustas, Gretchin Kommandos and Megagrotz the ability to throw anti-infantry grenades."/>
 	<entry name="Orks/StikkbombFlavor" value="<string name='Weapons/StikkbombFlavor'/>"/>
 
 	<entry name="Orks/TankbustaBomb" value="<string name='Weapons/TankbustaBomb'/>"/>
-	<entry name="Orks/TankbustaBombDescription" value="Grants Tankbustas, Meks, Warbikers, Kommandos and Big Mek the ability to throw anti-armour bombs."/>
+	<entry name="Orks/TankbustaBombDescription" value="Grants Tankbustas, Meks, Warbikers, Kommandos, Big Mek and Gretchin Kommandos the ability to throw anti-armour bombs."/>
 	<entry name="Orks/TankbustaBombFlavor" value="<string name='Weapons/TankbustaBombFlavor'/>"/>
 
 	<entry name="Orks/Kommando" value="Kommandos"/>
@@ -54,7 +54,7 @@
 
 
 	<entry name="Orks/ExpandedRanks1" value="Endless Horde"/>
-	<entry name="Orks/ExpandedRanks1Description" value="All units produced Units in the Pile O' Dakka and Meks increase their Squad Size by 1."/>
+	<entry name="Orks/ExpandedRanks1Description" value="All units produced in the Pile O' Dakka and Meks increase their Squad Size by 1. Gretchin squads from the Gretchin Warrens also gain +1 Squad Size."/>
 
 
 	<entry name="Orks/VehicleOffensivUpgrade" value="Vehicle Dakka Enhancements"/>
@@ -65,10 +65,10 @@
 
 
 	<entry name="Orks/InfantryOffensivUpgrade2" value="Infantry Dakka Enhancements"/>
-	<entry name="Orks/InfantryOffensivUpgrade2Description" value="All Infantry Units produced in the Pile O' Dakka and Meks gain +1 accuracy."/>
+	<entry name="Orks/InfantryOffensivUpgrade2Description" value="All Infantry Units produced in the Pile O' Dakka and Meks gain +1 accuracy. Gretchin squads from the Gretchin Warrens also gain +1 accuracy."/>
 
 	<entry name="Orks/InfantryDefensivUpgrade2" value="Infantry Armour Modz"/>
-	<entry name="Orks/InfantryDefensivUpgrade2Description" value="All Infantry Units produced in the Pile O' Dakka and Meks gain +10% maximum hit points."/>
+	<entry name="Orks/InfantryDefensivUpgrade2Description" value="All Infantry Units produced in the Pile O' Dakka and Meks gain +10% maximum hit points. Gretchin squads from the Gretchin Warrens also gain +10% maximum hit points."/>
 
 
 	<entry name="Orks/VehicleOffensivUpgrade2" value="MORE Vehicle Dakka Enhancements"/>
@@ -80,10 +80,10 @@
 
 
 	<entry name="Orks/AdvancedOffensivUpgrade" value="Elite Dakka Enhancements"/>
-	<entry name="Orks/AdvancedOffensivUpgradeDescription" value="Units produced in Da Dread Forge, Da Boss Pit, Pile O' Dakka and Meks gain +1 accuracy.&lt;br/&gt;&lt;br/&gt;Vehicles produced in the Kult ov Speed and Mek Bitz Yard gain +10% damage."/>
+	<entry name="Orks/AdvancedOffensivUpgradeDescription" value="Units produced in Da Dread Forge, Da Boss Pit, Pile O' Dakka, Meks and Gretchin Warrens gain +1 accuracy.&lt;br/&gt;&lt;br/&gt;Vehicles produced in the Kult ov Speed and Mek Bitz Yard gain +10% damage."/>
 
 	<entry name="Orks/AdvancedDefensivUpgrade" value="Elite Armour Modz"/>
-	<entry name="Orks/AdvancedDefensivUpgradeDescription" value="All Units produced in Da Dread Forge and Da Boss Pit gain +1 armour.&lt;br/&gt;&lt;br/&gt;All units produced in the Pile O' Dakka, Meks, Kult ov Speed and Mek Bitz Yard gain +10% maximum hit points."/>
+	<entry name="Orks/AdvancedDefensivUpgradeDescription" value="All Units produced in Da Dread Forge, Da Boss Pit and Gretchin Warrens gain +1 armour.&lt;br/&gt;&lt;br/&gt;All units produced in the Pile O' Dakka, Meks, Kult ov Speed and Mek Bitz Yard gain +10% maximum hit points. Gretchin squads from the Gretchin Warrens also gain +10% maximum hit points."/>
 
 
 	<entry name="Orks/Heroes" value="Da Boss Pit"/>
@@ -1648,4 +1648,7 @@
 	<entry name="AstraMilitarum/BuildFortifications" value="Build Fortifications"/>
 	<entry name="AstraMilitarum/BuildFortificationsDescription" value="Allows Guardsmen to build fortifications on their tile."/>
 	<entry name="AstraMilitarum/BuildFortificationsFlavor" value="Steel and sandbags turn a stretch of open ground into a killing field."/>
+	<entry name="Orks/GretchinElusive" value="We run and hide !"/>
+	<entry name="Orks/GretchinElusiveDescription" value="Reduces ranged damage taken by Gretchins and allows them to leave control area."/>
+	<entry name="Orks/GretchinElusiveFlavor" value="Gretchins may be cowardly and weak, but they are not stupid. Faced with a stronger or more numerous enemy (or even the wrath of the Orks), Gretchins will do their best to use the environment, hiding if necessary, and thus survive longer."/>
 </language>

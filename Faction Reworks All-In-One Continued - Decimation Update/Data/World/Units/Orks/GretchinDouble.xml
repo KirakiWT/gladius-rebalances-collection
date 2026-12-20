@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit icon="Units/Orks/GretchinDouble">
+	<model>
+		<unit mesh="Units/Orks/GretchinDouble"
+				material="Units/Orks/Gretchin"
+				idleAnimation="Units/Orks/GretchinDoubleIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				scale="0.528 0.528 0.528"
+				bloodBone="Chest"
+				walker="1"/>
+	</model>
+	<group size="7" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
+	<weapons>
+		<weapon name="GretchinPistol">
+			<model>
+				<projectileWeapon muzzleBone="GunMuzzle" fireInterval="0.4"/>
+			</model>
+		</weapon>
+		<weapon name="GretchinPistol" count="2">
+			<model>
+				<projectileWeapon muzzleBone="DoubleMuzzle" muzzleCount="2" fireInterval="0.5"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="0"/> <!-- %armor base armor=4+ -->
+				<foodCost base="10.0"/> <!-- %foodCost base tier=6 factor=0.5 -->
+				<foodUpkeep base="1.5"/> <!-- %foodUpkeep base tier=6 factor=1 -->
+				<hitpointsMax base="2.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
+				<influenceUpkeep base="1.5"/> <!-- %influenceUpkeep base tier=6 factor=2 -->
+				<meleeAttacks base="1"/>
+				<strengthDamage base="0.5"/> <!-- %strengthDamage base strength=3 -->
+				<moraleMax base="4"/> <!-- %moraleMax base leadership=9 -->
+				<movementMax base="4"/>
+				<productionCost base="24.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<meleeAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
+				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/Orks/GretchinDoubleAttack"
+						beginFire="1.1"
+						endFire="2.0"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Orks/GretchinDoubleDie"
+						sound="Units/SmallUnarmoredDie"
+						soundCount="4"
+						soundDelay="0.5"
+						voiceSound="Units/Orks/GretchinDie"
+						voiceSoundCount="6"/>
+			</model>
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="1.0"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Orks/GretchinDoubleMove"
+						sound="Units/AstraMilitarum/InfantryMove"
+						soundCount="4"/>
+			</model>
+		</move>
+		<ereWeGo consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="5"
+				requiredActionPoints="0"
+				requiredMovement="1"
+				usableInTransport="1">
+			<model>
+				<action sound="Actions/OrksBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="EreWeGo"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ereWeGo>
+	</actions>
+	<traits>
+		<trait name="Orks/ExpandedRanks1" requiredUpgrade="Orks/ExpandedRanks1"/>
+		<trait name="Orks/InfantryDefensivUpgrade2" requiredUpgrade="Orks/AdvancedDefensivUpgrade"/>
+		<trait name="Orks/InfantryOffensivUpgrade2" requiredUpgrade="Orks/AdvancedOffensivUpgrade"/>
+		<trait name="Bosspole" requiredUpgrade="Orks/Bosspole"/>
+		<trait name="Orks/CreateOrkoidFungusOnDeath"/>
+		<trait name="Orks/MightMakesRight"/>
+		<trait name="MobRule"/>
+		<trait name="Orks/GreenTideHealing"/>
+		<trait name="OrkoidFungusBonusHealingRate" requiredUpgrade="Orks/OrkoidFungusBonusHealingRate"/>
+		<trait name="Orks/Scavenger"/>
+		<trait name="Pinning"/>
+		<trait name="Orks/GretchinElusive" requiredUpgrade="Orks/GretchinElusive"/>
+	</traits>
+</unit>

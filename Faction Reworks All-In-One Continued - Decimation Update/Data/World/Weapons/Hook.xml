@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Weapons/Hook">
+	<model>
+		<weapon fireSound="Weapons/GrenadeThrow"
+				fireSoundCount="6"/>
+	</model>
+	<traits>
+		<trait name="Orks/MeleeDamage" requiredUpgrade="Orks/MeleeDamage"/>
+		<trait name="Concussive"/>
+		<trait name="Orks/GretchinHook"/>
+	</traits>
+</weapon>

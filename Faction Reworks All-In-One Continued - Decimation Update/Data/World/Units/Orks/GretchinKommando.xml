@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit icon="Units/Orks/GretchinKommando">
+	<model>
+		<unit mesh="Units/Orks/GretchinKommando"
+				material="Units/Orks/GretchinKommando"
+				scale="0.48 0.48 0.48"
+				idleAnimation="Units/Drukhari/ScourgeIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				bloodBone="Chest"
+				walker="1"/>
+	</model>
+	<group size="10" rowSize="4" memberDeltaX="50" memberDeltaY="50"/>
+	<weapons>
+		<weapon name="Hook">
+			<model>
+				<beamWeapon muzzleBone="Muzzle"
+						fireInterval="0.2"/>
+			</model>
+		</weapon>
+		<weapon name="Stikkbomb" slotName="Stikkbomb" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_R"/>
+			</model>
+		</weapon>
+		<weapon name="TankbustaBomb" slotName="TankbustaBomb" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_R"/>
+			</model>
+		</weapon>
+		<weapon name="BurnaBottle" slotName="BurnaBottle" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_R"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="1"/> <!-- %armor base armor=4+ -->
+				<foodUpkeep base="1.5"/> <!-- %foodUpkeep base tier=5 factor=1 -->
+				<influenceUpkeep base="1.5"/> <!-- %influenceUpkeep base tier=5 factor=1 -->
+				<foodCost base="15.0"/> <!-- %foodCost base tier=5 factor=0.5 -->
+				<hitpointsMax base="1.5"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
+				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
+				<meleeAttacks base="1"/>
+				<rangedAttacks base="1"/>
+				<moraleMax base="7"/> <!-- %moraleMax base leadership=7 -->
+				<movementMax base="3"/>
+				<oreCost base="15.0"/> <!-- %oreCost base tier=5 factor=0.5 -->
+				<productionCost base="30.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
+				<rangedAccuracy base="8"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/Orks/GretchinKommandoAttack"
+						beginFire="0.833"
+						endFire="1.867"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/Drukhari/ScourgeDie"
+						animationCount="2"
+						sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="0.7"
+						voiceSound="Units/Orks/GretchinDie"
+						voiceSoundCount="6"/>
+			</model>
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="1.0"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Drukhari/ScourgeMove"
+						sound="Units/AstraMilitarum/InfantryMove"
+						soundCount="4"/>
+			</model>
+		</move>
+		<ereWeGo consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="5"
+				requiredActionPoints="0"
+				requiredMovement="1"
+				usableInTransport="1">
+			<model>
+				<action sound="Actions/OrksBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="EreWeGo"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ereWeGo>
+		<throwGrenade weaponSlotName="BurnaBottle" cooldown="10">
+			<model>
+				<action animation="Units/Drukhari/ScourgeGrenade"
+						beginFire="1.56"/>
+			</model>
+		</throwGrenade>
+		<throwGrenade weaponSlotName="Stikkbomb" cooldown="10"
+				requiredUpgrade="Orks/Stikkbomb">
+			<model>
+				<action animation="Units/Drukhari/ScourgeGrenade"
+						beginFire="1.56"/>
+			</model>
+		</throwGrenade>
+		<throwGrenade weaponSlotName="TankbustaBomb" cooldown="10"
+				requiredUpgrade="Orks/TankbustaBomb">
+			<model>
+				<action animation="Units/Drukhari/ScourgeGrenade"
+						beginFire="1.56"/>
+			</model>
+		</throwGrenade>
+		<jumpPack cooldown="3">
+			<model>
+				<action animation="Units/Drukhari/ScourgeJumpMove"
+						sound="Actions/JumpPack"/>
+			</model>
+			<modifiers>
+				<modifier>
+					<effects>
+						<movement add="1"/>
+						<movementMax add="1"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier requiredUpgrade="Orks/HammerOfWrath">
+									<effects>
+										<addTrait duration="1" name="HammerOfWrath"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</jumpPack>
+	</actions>
+	<traits>
+		<trait name="Orks/ExpandedRanks1" requiredUpgrade="Orks/ExpandedRanks1"/>
+		<trait name="Orks/InfantryDefensivUpgrade2" requiredUpgrade="Orks/AdvancedDefensivUpgrade"/>
+		<trait name="Orks/InfantryOffensivUpgrade2" requiredUpgrade="Orks/AdvancedOffensivUpgrade"/>
+		<trait name="Bosspole" requiredUpgrade="Orks/Bosspole"/>
+		<trait name="Orks/CreateOrkoidFungusOnDeath"/>
+		<trait name="Infiltrate"/>
+		<trait name="Orks/MightMakesRight"/>
+		<trait name="MoveThroughCover"/>
+		<trait name="MobRule"/>
+		<trait name="Orks/GreenTideHealing"/>
+		<trait name="OrkoidFungusBonusHealingRate" requiredUpgrade="Orks/OrkoidFungusBonusHealingRate"/>
+		<trait name="Orks/Scavenger"/>
+		<trait name="Stealth"/>
+		<trait name="Fleet"/>
+		<trait name="Orks/ForestStalker"/>
+		<trait name="Orks/RuinStalker"/>
+		<trait name="Orks/GretchinElusive" requiredUpgrade="Orks/GretchinElusive"/>
+	</traits>
+</unit>
