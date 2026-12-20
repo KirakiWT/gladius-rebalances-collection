@@ -6,19 +6,15 @@
 				<productionCost base="42"/>
 				<oreCost base="30"/>
 				<energyCost base="30"/>
-				<energyUpkeep add="1"/>
-				<oreUpkeep add="1"/>
+				<influenceUpkeep add="2"/>
 				<populationRequired base="2"/>
 				<slotsRequired base="2"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
-				<energy add="7"/>
 				<ore add="7"/>
-				<populationLimit add="1"/>
-				<influence add="1"/>
-
+				<energy add="7"/>
 			</effects>
 		</modifier>
 	</modifiers>

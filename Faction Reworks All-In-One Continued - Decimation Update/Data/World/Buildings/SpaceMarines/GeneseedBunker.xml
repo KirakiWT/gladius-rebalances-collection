@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<building>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<productionCost base="42"/>
+				<requisitionsCost base="50"/>
+				<slotsRequired base="2"/>
+				<populationRequired base="2"/>
+				<energyUpkeep add="2"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<effects>
+				<influence add="12"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</building>
