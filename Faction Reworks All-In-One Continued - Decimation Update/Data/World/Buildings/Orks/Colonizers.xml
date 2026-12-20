@@ -39,9 +39,11 @@
 
 		<produceUnit unit="Orks/MekGun" requiredUpgrade="Orks/MekGun"/>
 	
-		<produceUnit unit="Orks/Deffkopta" requiredUpgrade="Orks/Deffkopta"/>
 	
 		
+		<produceUnit unit="Orks/Meganob" requiredUpgrade="Orks/Meganob"/>
+		<produceUnit unit="Orks/BigMek" requiredUpgrade="Orks/BigMek"/>
+		<produceUnit unit="Orks/DeffDread"/>
 	</actions>
 	<traits>
 		<trait name="Orks/BonusColonizersProduction" requiredUpgrade="Orks/BonusColonizersProduction"/>

@@ -49,17 +49,16 @@
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=4+ -->
 				<cargoSlots base="6"/> <!-- %cargoSlots base capacity=20 -->
-				<foodUpkeep base="10.0"/> <!-- %foodUpkeep base tier=11 factor=1 -->
-				<foodCost base="100.0"/> <!-- %foodCost base tier=11 factor=0.5 -->
+				<foodUpkeep base="8.0"/> <!-- %foodUpkeep base tier=11 factor=1 -->
+				<foodCost base="160.0"/> <!-- %foodCost base tier=11 factor=0.5 -->
 				<hitpointsMax base="120.0"/> <!-- %hitpointsMax base toughness=8 wounds=8 -->
-				<influenceUpkeep base="10.0"/> <!-- %influenceUpkeep base tier=11 factor=1 -->
+				<influenceUpkeep base="8.0"/> <!-- %influenceUpkeep base tier=11 factor=1 -->
 				<meleeAccuracy base="4"/> <!-- %meleeAccuracy base weaponSkill=2 -->
 				<meleeAttacks base="3"/>
 				<strengthDamage base="12"/> <!-- %strengthDamage base strength=10 -->
 				<!-- <meleeInitiative base="1"/> -->
 				<moraleMax base="8"/> <!-- %moraleMax base leadership=7 -->
 				<movementMax base="3"/>
-				<oreCost base="100.0"/> <!-- %oreCost base tier=11 factor=0.5 -->
 				<productionCost base="60.0"/> <!-- %productionCost base tier=11 factor=1 -->
 				<rangedAccuracy base="4"/> <!-- %rangedAccuracy base ballisticSkill=2 -->
 			</effects>

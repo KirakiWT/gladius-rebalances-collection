@@ -39,11 +39,9 @@
 	</strategyModifiers>
 	<actions>
 
-		<produceUnit unit="Orks/DeffDread"/>
 
 		<produceUnit unit="Orks/KillBursta" requiredUpgrade="Orks/KillBursta"/>
 
-		<produceUnit unit="Orks/BigMek" requiredUpgrade="Orks/BigMek"/>
 
 		<produceUnit unit="Orks/Gorkanaut" requiredUpgrade="Orks/Gorkanaut"/>
 
@@ -56,6 +54,7 @@
 		<produceUnit unit="Orks/WazbomBlastajet" requiredUpgrade="Orks/WazbomBlastajet"/>
 
 
+		<produceUnit unit="Orks/Battlewagon" requiredUpgrade="Orks/Battlewagon"/>
 	</actions>
 	<traits>
 		<trait name="Orks/BonusEliteProduction" requiredUpgrade="Orks/BonusEliteProduction"/>

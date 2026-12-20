@@ -65,16 +65,18 @@
 				<armor base="9"/> <!-- %armor base armor=13/13/12 -->
 				<cargoSlots base="6"/> <!-- %cargoSlots base capacity=20 -->
 				<hitpointsMax base="192.0"/> <!-- %hitpointsMax base armor=13/13/12 wounds=12 -->
-				<influenceUpkeep base="24.0"/> <!-- %influenceUpkeep base tier=13 factor=1 -->
+				<influenceUpkeep base="6.0"/> <!-- %influenceUpkeep base tier=13 factor=1 -->
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="2"/>
 				<strengthDamage base="12"/> <!-- %strengthDamage base strength=10 -->
 				<!-- <meleeInitiative base="1"/> -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
-				<oreUpkeep base="24.0"/> <!-- %oreUpkeep base tier=13 factor=1 -->
-				<oreCost base="480.0"/> <!-- %oreCost base tier=13 factor=1 -->
-				<productionCost base="78.0"/> <!-- %productionCost base tier=13 factor=1 -->
+				<oreUpkeep base="6.0"/> <!-- %oreUpkeep base tier=13 factor=1 -->
+				<energyUpkeep base="6.0"/>
+				<oreCost base="120.0"/> <!-- %oreCost base tier=13 factor=1 -->
+				<energyCost base="120.0"/>
+				<productionCost base="72.0"/> <!-- %productionCost base tier=13 factor=1 -->
 				<rangedAccuracy base="4"/> <!-- %rangedAccuracy base ballisticSkill=2 -->
 			</effects>
 		</modifier>
