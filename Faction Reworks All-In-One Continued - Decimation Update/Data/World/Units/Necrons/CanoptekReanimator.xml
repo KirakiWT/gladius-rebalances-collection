@@ -78,30 +78,6 @@
 		</move>
 
 
-		<foundCity name="FoundCityNecrons" icon="Actions/FoundCity">
-			<model>
-	
-			</model>
-			<modifiers>
-				<modifier visible="0">
-					<effects>
-						<energyCost base="15"/>
-						<oreCost base="15"/>
-						<influenceCost base="30"/>
-					</effects>
-				</modifier>
-			</modifiers>	
-			<beginTargets>
-				<target>
-					<conditions>
-						<tile>
-							<feature name="NecronTomb"/>
-						</tile>
-					</conditions>
-				</target>
-			</beginTargets>
-		</foundCity>
-
 
 
 
@@ -170,6 +146,40 @@
 				</selfTarget>
 			</beginTargets>
 		</necrodermisRepair>
+
+		<genericUnitAbility cooldown="1"
+				consumedActionPoints="1" consumedMovement="0"
+				icon="Actions/Necrons/NanoscarabReanimationBeam"
+				name="Necrons/NanoscarabRepairBeam"
+				requiredActionPoints="1">
+			<model>
+				<action sound="Actions/Heal"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit>
+							<allied/>
+							<damaged/>
+							<faction name="Necrons"/>
+							<noTrait name="Fortification"/>
+							<noTrait name="Vehicle"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<hitpoints add="6"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 
 
 <clearTileUnitAbility cooldown="1"
