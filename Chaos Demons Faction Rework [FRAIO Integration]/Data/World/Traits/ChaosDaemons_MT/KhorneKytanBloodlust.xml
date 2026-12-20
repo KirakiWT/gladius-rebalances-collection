@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait icon="Traits/ChaosSpaceMarines/Sekhetar" alwaysVisible="1">
+<trait icon="Units/ChaosDaemons_MT/KhorneKytan" alwaysVisible="1">
 	<modifiers>
 		<modifier>
 			<conditions>
 				<unit>
-					<overwatching/>
+					<movedThisTurn/>
+					<attacking/>
 				</unit>
 			</conditions>
 			<effects>
-				<rangedAccuracy add="4"/>
+				<meleeAttacks add="1"/>
 			</effects>
 		</modifier>
 	</modifiers>

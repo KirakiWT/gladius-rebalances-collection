@@ -16,5 +16,6 @@
 	<target rangeMax="5"/>
 	<traits>
 		<trait name="HeavyWeapon"/>
+		<trait name="ChaosSpaceMarines/BlastDamage" requiredUpgrade="ChaosDaemons_MT/BlastDamage"/>
 	</traits>
 </weapon>
