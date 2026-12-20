@@ -16,3 +16,4 @@
 
 ## Implementation and delivery
 - Preserve unrelated work. Do not deploy intermediate changes. Follow project delivery instructions. Publish changes to `main`.
+- For every Gladius change, update both the repository package and its live copy in the game's `Mods` folder (`C:\Users\Tinacia\Documents\Proxy Studios\Gladius\Mods\<package>`); mirror added, modified, and deleted files, verify copied hashes, and leave unrelated or engine-generated files untouched.
