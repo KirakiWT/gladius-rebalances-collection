@@ -1,0 +1,69 @@
+{
+  "mesh": "left_claw02",
+  "uv": "UVMap",
+  "unit": "SlaaneshFiend",
+  "faction": "ChaosDaemons_MT",
+  "scale": 15,
+  "curve": "smooth",
+  "extra_bones": [
+    "point_claw_r",
+    "point_claw_l",
+    "marker_tail",
+    "marker_chest_front"
+  ],
+  "clips": {
+    "Idle": {
+      "slot": "OBSkeleton",
+      "action": "Idle0",
+      "fps": 30
+    },
+    "Move": {
+      "slot": "OBSkeleton",
+      "action": "Move",
+      "fps": 30
+    },
+    "Charge": {
+      "slot": "OBSkeleton",
+      "action": "Charge",
+      "fps": 30
+    },
+    "Melee": {
+      "slot": "OBSkeleton",
+      "action": "Melee",
+      "fps": 30
+    },
+    "Die": {
+      "slot": "OBSkeleton",
+      "action": "Die",
+      "fps": 30
+    },
+    "MoveBegin": {
+      "slot": "OBSkeleton",
+      "action": "MoveBegin",
+      "fps": 30
+    },
+    "MoveEnd": {
+      "slot": "OBSkeleton",
+      "action": "MoveEnd",
+      "fps": 30
+    }
+  },
+  "bridges": {},
+  "idle_variants": [
+    {
+      "slot": "OBSkeleton",
+      "action": "Idle1",
+      "fps": 30
+    },
+    {
+      "slot": "OBSkeleton",
+      "action": "Idle2",
+      "fps": 30
+    }
+  ],
+  "idle_blend": 4,
+  "textures": {
+    "include": false,
+    "format": "DXT1"
+  }
+}
