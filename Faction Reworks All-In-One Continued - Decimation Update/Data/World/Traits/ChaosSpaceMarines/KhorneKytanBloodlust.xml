@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait icon="Units/ChaosSpaceMarines/KhorneKytan" alwaysVisible="1">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<movedThisTurn/>
+					<attacking/>
+				</unit>
+			</conditions>
+			<effects>
+				<meleeAttacks add="1"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
