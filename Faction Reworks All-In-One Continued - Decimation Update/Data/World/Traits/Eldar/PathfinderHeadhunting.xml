@@ -3,15 +3,9 @@
 		category="Buff">
 	<onEnemyKilledSelfModifiers>
 		<modifier visible="0">
-			<conditions>
-				<unit>
-					<noTrait name="Eldar/PathfinderHeadhuntingCooldown"/>
-				</unit>
-			</conditions>
 			<effects>
 				<actionPoints add="1"/>
 				<movement add="1"/>
-				<addTrait duration="1" name="Eldar/PathfinderHeadhuntingCooldown"/>
 			</effects>
 		</modifier>
 	</onEnemyKilledSelfModifiers>

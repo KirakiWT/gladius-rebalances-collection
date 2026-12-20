@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" icon="Actions/Tau/VolleyFire">
+	<modifiers>
+		<modifier>
+			<effects>
+				<rangedAttacks add="2"/>
+				<rangedArmorPenetration add="-2"/>
+				<rangedAccuracy mul="-0.5"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

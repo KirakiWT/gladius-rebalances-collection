@@ -98,7 +98,7 @@
 				</selfTarget>
 			</beginTargets>
 		</scout>
-		<signum cooldown="4" consumedActionPoints="0" consumedMovement="0" name="Eldar/StalkersGrace" requiredUpgrade="Eldar/StalkersGrace">
+		<signum cooldown="3" consumedActionPoints="0" consumedMovement="0" requiredActionPoints="0" name="Eldar/StalkersGrace" requiredUpgrade="Eldar/StalkersGrace">
 			<model>
 			</model>
 			<modifiers>
@@ -124,6 +124,23 @@
 				</selfTarget>
 			</beginTargets>
 		</signum>
+		<genericUnitAbility requiredActionPoints="0" consumedActionPoints="0" consumedMovement="0" cooldown="0" name="Eldar/PathfinderWeaponSwitch" icon="Actions/Tau/VolleyFire">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Eldar/PathfinderRapidFire"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 		<genericUnitAbility cooldownMin="9" cooldownMax="3" levelUpPriority="0.1" rank="-1" rankMax="2" requiredActionPoints="0" consumedActionPoints="0" consumedMovement="0" name="Eldar/PathfinderVolley" icon="Actions/Tau/Markerlight">
 			<beginTargets>
 				<target rangeMax="4">
@@ -164,39 +181,6 @@
 				</modifier>
 			</modifiers>
 		</preciseShot>
-		<genericUnitAbility cooldownMin="5" cooldownMax="3" name="Eldar/PathfinderAmbush" rank="-1" rankMax="2" levelUpPriority="0.1" icon="Units/Eldar/Ranger">
-			<beginTargets>
-				<target rangeMax="1">
-					<conditions>
-						<tile>
-							<land/>
-							<noUnit/>
-							<noFeature name="GravityWaves"/>
-						</tile>
-					</conditions>
-					<areas>
-						<area affects="Tile">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addUnit name="Eldar/Ranger" consumedAction="0" consumedMovement="0"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait duration="3" name="Summon"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</target>
-			</beginTargets>
-		</genericUnitAbility>
 		<breakComposure passive="1" levelUpPriority="0.1" rank="-1" rankMax="2" name="Eldar/PathfinderDread" icon="Actions/Tau/BreakComposure">
 			<beginTargets>
 				<selfTarget>
@@ -214,7 +198,7 @@
 				</selfTarget>
 			</beginTargets>
 		</breakComposure>
-		<genericUnitAbility passive="1" cooldown="1" name="Eldar/PathfinderHeadhunting" rank="-1" rankMax="0" elite="1" levelUpPriority="1" icon="Actions/Eldar/ExpertHunter">
+		<genericUnitAbility passive="1" cooldown="0" name="Eldar/PathfinderHeadhunting" rank="-1" rankMax="0" elite="1" levelUpPriority="1" icon="Actions/Eldar/ExpertHunter">
 			<beginTargets>
 				<selfTarget>
 					<areas>
