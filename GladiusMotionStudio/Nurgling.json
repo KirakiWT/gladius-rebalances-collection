@@ -1,0 +1,70 @@
+{
+  "mesh": "sphere1",
+  "uv": "UVMap",
+  "unit": "Nurgling",
+  "faction": "ChaosDaemons_MT",
+  "scale": 25,
+  "curve": "smooth",
+  "clips": {
+    "Idle": {
+      "action": "idle_1",
+      "slot": "OBSkeleton"
+    },
+    "Move": {
+      "action": "run_1",
+      "slot": "OBSkeleton"
+    },
+    "Attack": {
+      "action": "melee_1",
+      "slot": "OBSkeleton",
+      "intro": 4,
+      "outro": 4
+    },
+    "Die": {
+      "action": "die",
+      "slot": "OBSkeleton"
+    }
+  },
+  "bridges": {
+    "MoveBegin": {
+      "from": "Idle",
+      "to": "Move",
+      "frames": 4
+    },
+    "MoveEnd": {
+      "from": "Move",
+      "to": "Idle",
+      "frames": 4
+    }
+  },
+  "idle_variants": [
+    {
+      "action": "idle_2",
+      "slot": "OBSkeleton"
+    }
+  ],
+  "idle_blend": 5,
+  "textures": {
+    "format": "DDS",
+    "mips": true,
+    "Diffuse": "@model/Diffuse.png",
+    "Normal": "@model/Normal.png",
+    "SIC": "@model/SIC.png",
+    "sic_min": 0,
+    "sic_gain": 100,
+    "generate_normal": {
+      "enabled": true,
+      "source": "Diffuse",
+      "channel": "L",
+      "strength": 3,
+      "blur": 1,
+      "detail": 0.5,
+      "invert": false,
+      "mask": ""
+    },
+    "flip": false,
+    "z": false,
+    "pack": false,
+    "include": true
+  }
+}
