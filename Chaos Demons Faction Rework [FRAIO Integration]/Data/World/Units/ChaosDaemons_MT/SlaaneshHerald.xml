@@ -25,12 +25,12 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="5"/>
-				<hitpointsMax base="20"/>
+				<hitpointsMax base="24"/>
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="5"/>
 				<strengthDamage base="2"/>
 				<moraleMax base="8"/>
-				<movementMax base="3"/>
+				<movementMax base="4"/>
 				<productionCost base="42"/>
 				<energyCost base="40"/>
 				<influenceCost base="140"/>
@@ -39,6 +39,11 @@
 				<rangedAccuracy base="8"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<effects>
+				<meleeDamageReduction add="0.33"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -59,10 +64,12 @@
 		</attack>
 		<die>
 			<model>
-				<action animation="Units/ChaosDaemons_MT/SlaaneshHerald/SlaaneshHeraldDie"
-						sound="Units/MediumUnarmoredDie"
+				<action animation="Units/ChaosDaemons_MT/SlaaneshHerald/SlaaneshHeraldDie" sound="Units/MediumUnarmoredDie"
 						soundCount="4"
-						soundDelay="0.85"/>
+						soundDelay="0.85"
+						voiceSound="Units/Drukhari/SuccubusDie"
+						voiceSoundCount="1"
+						voiceSoundDelay="0.1"/>
 			</model>
 		</die>
 		<idle>

@@ -410,6 +410,7 @@ cooldownMin="8"
 				<target rangeMax="1">
 					<conditions>
 						<unit>
+							<noType name="Neutral/Enslaver"/>
 							<enemy/>
 							<morale less="6.5"/>
 							<moraleMax greater="0.0"/>

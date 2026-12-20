@@ -22,12 +22,12 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/>
-				<hitpointsMax base="10"/>
+				<hitpointsMax base="8"/>
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="2"/>
 				<strengthDamage base="2"/>
 				<moraleMax base="10"/>
-				<movementMax base="4"/>
+				<movementMax base="3"/>
 				<productionCost base="48"/>
 				<energyCost base="60"/>
 				<energyUpkeep base="3"/>
@@ -72,7 +72,12 @@
 		</attack>
 		<die>
 			<model>
-				<action animation="Units/ChaosDaemons_MT/HateAngelDie" sound="Units/MediumUnarmoredDie" soundCount="4" soundDelay="0.85"/>
+				<action animation="Units/ChaosDaemons_MT/HateAngelDie" sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="0.85"
+						voiceSound="Units/Drukhari/SuccubusDie"
+						voiceSoundCount="1"
+						voiceSoundDelay="0.1"/>
 			</model>
 		</die>
 		<idle>
@@ -85,7 +90,7 @@
 				<action animation="Units/ChaosDaemons_MT/HateAngelMove" sound="Units/Tyranids/HiveTyrantMove" soundCount="2"/>
 			</model>
 		</move>
-		<jumpPack name="ChaosDaemons_MT/DaemonFuryFlight" icon="Units/ChaosDaemons_MT/HateAngel" cooldown="3">
+		<jumpPack name="ChaosDaemons_MT/DaemonFuryFlight" icon="Actions/JumpPack" cooldown="3">
 			<model>
 				<action animation="Units/ChaosDaemons_MT/HateAngelFly"
 						sound="Units/Tyranids/HiveTyrantMove"

@@ -23,19 +23,18 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="0"/>
-				<hitpointsMax base="1.0"/>
+				<armor base="1"/>
+				<hitpointsMax base="1.5"/>
 				<meleeAccuracy base="6"/>
 				<meleeArmorPenetration add="-1"/>
 				<meleeAttacks base="1"/>
-				<strengthDamage base="0.75"/>
+				<strengthDamage base="0.5"/>
 				<moraleMax base="4"/>
 				<movementMax base="4"/>
-				<productionCost base="30"/>
-				<foodCost base="15"/>
-				<energyCost base="15"/>
-				<foodUpkeep base="0.75"/>
-				<energyUpkeep base="0.75"/>
+				<productionCost base="24"/>
+				<foodCost base="10"/>
+				<energyCost base="10"/>
+				<foodUpkeep base="1"/>
 				<rangedAccuracy base="4"/>
 			</effects>
 		</modifier>
@@ -57,10 +56,9 @@
 		</attack>
 		<die>
 			<model>
-				<action animation="Units/ChaosDaemons_MT/NurglingDie"
-						sound="Units/SmallUnarmoredDie"
+				<action animation="Units/ChaosDaemons_MT/NurglingDie" sound="Units/SmallUnarmoredDie"
 						soundCount="4"
-						soundDelay="0.35"/>
+						soundDelay="0.35" voiceSound="Units/Orks/InfantryDie" voiceSoundCount="5"/>
 			</model>
 		</die>
 		<idle>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <unit>
 	<model>
-		<unit mesh="Units/ChaosDaemons_MT/SlaaneshFiend" material="Units/ChaosDaemons_MT/SlaaneshFiend" idleAnimation="Units/ChaosDaemons_MT/SlaaneshFiendIdle" idleAnimationCount="3" idleContinuously="1" scale="1.2 1.2 1.2" bloodBone="shekpelvis"/>
+		<unit mesh="Units/ChaosDaemons_MT/SlaaneshFiend" material="Units/ChaosDaemons_MT/SlaaneshFiend" idleAnimation="Units/ChaosDaemons_MT/SlaaneshFiendIdle" idleAnimationCount="3" idleContinuously="1" scale="1.6 1.6 1.6" bloodBone="shekpelvis"/>
 	</model>
-	<group size="3" rowSize="3" memberDeltaX="110" memberDeltaY="110"/>
+	<group size="2" rowSize="2" memberDeltaX="110" memberDeltaY="110"/>
 	<weapons>
 		<weapon name="ChaosDaemons_MT/SlaaneshFiendClaws">
 			<model>
@@ -15,18 +15,18 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/>
-				<hitpointsMax base="12"/>
+				<hitpointsMax base="17"/>
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="3"/>
 				<strengthDamage base="3"/>
 				<moraleMax base="10"/>
-				<movementMax base="5"/>
+				<movementMax base="2"/>
 				<productionCost base="54"/>
-				<energyCost base="70"/>
-				<energyUpkeep base="3.5"/>
+				<energyCost base="80"/>
+				<energyUpkeep base="4"/>
 				<rangedAccuracy base="8"/>
-				<influenceCost base="30"/>
-				<influenceUpkeep base="1.5"/>
+				<influenceCost base="40"/>
+				<influenceUpkeep base="2"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">
@@ -63,7 +63,11 @@
 		</attack>
 		<die>
 			<model>
-				<action animation="Units/ChaosDaemons_MT/SlaaneshFiendDie" sound="Units/MediumUnarmoredDie" soundCount="4" soundDelay="0.85" voiceSound="Units/Drukhari/SuccubusDie" voiceSoundCount="1" voiceSoundDelay="0.1"/>
+				<action animation="Units/ChaosDaemons_MT/SlaaneshFiendDie" sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="0.4"
+						voiceSound="Units/ChaosSpaceMarines/ChaosSpawnDie"
+						voiceSoundCount="3"/>
 			</model>
 		</die>
 		<idle>

@@ -2,7 +2,6 @@
 <unit icon="Units/Neutral/Mutant">
 	<responses>
 		<action name="DeathWail" sound="Units/Neutral/Mutant" soundCount="2"/>
-		<action name="die" sound="Units/Neutral/Mutant" soundCount="2"/>
 		<attack sound="Units/Neutral/Mutant" soundCount="2"/>
 		<move sound="Units/Neutral/Mutant" soundCount="2"/>
 		<select sound="Units/Neutral/Mutant" soundCount="2"/>
@@ -70,8 +69,11 @@
 		<die>
 			<model>
 				<action animation="Units/Neutral/MutantDie"
-						animationCount="1"
-						/>
+						animationCount="1" sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="0.4"
+						voiceSound="Units/ChaosSpaceMarines/ChaosSpawnDie"
+						voiceSoundCount="3"/>
 			</model>
 		</die>
 		<move>

@@ -608,6 +608,42 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
+		<genericUnitAbility name="ChaosDaemons_MT/SummonNurglings" icon="Units/ChaosDaemons_MT/Nurgling" cooldown="7" consumedActionPoints="1" consumedMovement="10" requiredActionPoints="1">
+			<model>
+				<action animation="Units/Reinforcements_MT/SloppityBilepiper/Range" sound="Actions/ChaosDebuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<land/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="ChaosDaemons_MT/Nurgling" consumedAction="0" consumedMovement="0"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="3" name="Summon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 	</actions>
 	<traits>
 		<trait name="ChaosDaemons_MT/DaemonHeroRivalry"/>
