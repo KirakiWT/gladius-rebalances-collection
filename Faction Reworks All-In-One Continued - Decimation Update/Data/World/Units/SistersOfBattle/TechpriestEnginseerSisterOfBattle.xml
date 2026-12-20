@@ -97,22 +97,6 @@
 		</move>
 
 
-		<foundCity>
-			<model>
-			</model>			
-			<modifiers>
-				<modifier visible="0">
-					<effects>
-						<influenceCost base="40"/>
-						<requisitionsCost base="20"/>
-						<energyCost base="20"/>
-					</effects>
-				</modifier>
-			</modifiers>
-		</foundCity>
-
-
-
 		<clearTileUnitAbility cooldown="1"
 				icon="Actions/ClearTile"
 				name="ClearTile">
