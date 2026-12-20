@@ -36,6 +36,23 @@
 		</modifier>
 	</modifiers>
 	<actions>
+		<genericUnitAbility passive="1" cooldown="999" name="Neutral/ThinVeil" icon="Units/Neutral/Enslaver">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Neutral/ThinVeil"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 		<attack>
 			<model>
 				<action chargeAnimation="Units/Neutral/EnslaverCharge"

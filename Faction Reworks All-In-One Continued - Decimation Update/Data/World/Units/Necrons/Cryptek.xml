@@ -192,7 +192,7 @@
 				</target>
 			</beginTargets>
 		</resurrectionOrb>
-		<chronometron cooldown="1"
+		<chronometron cooldown="3"
 				levelUpPriority="0.1"
 				name="Necrons/Chronometron"
 				rank="-1"
@@ -222,7 +222,7 @@
 				</target>
 			</beginTargets>
 		</chronometron>
-		<mindshackleScarabs	cooldown="1"
+		<mindshackleScarabs	cooldown="3"
 				name="Necrons/MindshackleScarabs"
 				rank="-1"
 				rankMax="2"> <!-- axis aligned billboard scarabs traveling towards unit center -->
@@ -247,7 +247,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<morale addMin="-4" addMax="-12"/>
+										<morale addMin="-4" addMax="-6"/>
 									</effects>
 								</modifier>
 							</modifiers>
