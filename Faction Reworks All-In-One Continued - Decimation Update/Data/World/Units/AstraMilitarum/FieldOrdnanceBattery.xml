@@ -119,6 +119,30 @@
 			</beginTargets>
 		</mediPack>
 
+		<hammerOfWrath consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="3"
+				requiredUpgrade="AstraMilitarum/HammerOfWrath">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="HammerOfWrath" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</hammerOfWrath>
+
 
 
 
