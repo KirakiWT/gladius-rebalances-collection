@@ -74,11 +74,15 @@
 				<hitpointsMax 		base="106.666667"/> 
 				<meleeAccuracy 		base="8"/> 
 				<meleeAttacks 		base="3"/>
-				<oreUpkeep 			base="32.0"/> 
-				<oreCost 			base="740.0"/> 
+				<oreUpkeep base="4"/>
+				<energyUpkeep base="2"/>
+				<influenceUpkeep base="2"/>
+				<oreCost base="120"/>
+				<energyCost base="60"/>
+				<influenceCost base="60"/>
 				<moraleMax 			base="12"/> 
 				<movementMax 		base="2"/>
-				<productionCost 	base="60"/>
+				<productionCost base="72"/>
 				<rangedAccuracy 	base="8"/> 
 				<strengthDamage 	base="12"/>
 
