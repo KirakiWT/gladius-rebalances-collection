@@ -5,7 +5,7 @@
 				idleAnimation="Units/ChaosDaemons_MT/HateAngelIdle" idleAnimationCount="3" idleContinuously="1"
 				scale="1.5 1.5 1.5" bloodBone="bip01 spine2" walker="1"/>
 	</model>
-	<group size="3" rowSize="3" memberDeltaX="150" memberDeltaY="130"/>
+	<group size="2" rowSize="2" memberDeltaX="150" memberDeltaY="130"/>
 	<weapons>
 		<weapon name="ChaosDaemons_MT/EcstaticScythe">
 			<model>
@@ -22,9 +22,9 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="6"/>
-				<hitpointsMax base="8"/>
+				<hitpointsMax base="12"/>
 				<meleeAccuracy base="8"/>
-				<meleeAttacks base="2"/>
+				<meleeAttacks base="3"/>
 				<strengthDamage base="2"/>
 				<moraleMax base="10"/>
 				<movementMax base="3"/>
