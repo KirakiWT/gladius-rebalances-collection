@@ -37,7 +37,7 @@
 				<productionCost base="42"/>
 				<oreCost base="60"/>
 				<oreUpkeep base="3"/>
-				<rangedAccuracy base="6"/>
+				<rangedAccuracy base="4"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">
@@ -410,6 +410,7 @@
 		</genericUnitAbility>
 </actions>
 	<traits>
+		<trait name="AstraMilitarum/Aiming"/>
 		<trait name="Daemon"/>
 		<trait name="Vehicle"/>
 		<trait name="OpenTopped"/>

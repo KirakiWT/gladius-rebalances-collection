@@ -39,7 +39,7 @@
 				<energyCost base="20"/>
 				<oreUpkeep base="2"/>
 				<energyUpkeep base="1"/>
-				<rangedAccuracy base="8"/>
+				<rangedAccuracy base="6"/>
 			</effects>
 		</modifier>
 		<modifier visible="0">
@@ -443,6 +443,7 @@
 		</genericUnitAbility>
 </actions>
 	<traits>
+		<trait name="AstraMilitarum/Aiming"/>
 		<trait name="Daemon"/>
 		<trait name="Vehicle"/>
 		<trait name="OpenTopped"/>

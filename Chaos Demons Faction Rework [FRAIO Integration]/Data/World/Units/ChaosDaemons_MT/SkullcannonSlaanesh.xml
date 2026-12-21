@@ -37,7 +37,7 @@
 				<productionCost base="42"/>
 				<oreCost base="40"/>
 				<oreUpkeep base="2"/>
-				<rangedAccuracy base="8"/>
+				<rangedAccuracy base="6"/>
 				<influenceCost base="20"/>
 				<influenceUpkeep base="1"/>
 			</effects>
@@ -413,6 +413,7 @@
 		</genericUnitAbility>
 </actions>
 	<traits>
+		<trait name="AstraMilitarum/Aiming"/>
 		<trait name="Daemon"/>
 		<trait name="Vehicle"/>
 		<trait name="Fleet"/>
