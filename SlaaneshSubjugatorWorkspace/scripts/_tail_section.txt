@@ -1,0 +1,210 @@
+# ============================================================================ tail
+log("building tail")
+tail_frames = U.frames_along(TAIL_CURVE, (0, 1, 0))
+# flexible mechanical core
+core_pts = subcurve_t(TAIL_CURVE, 0.0, 1.0, 47)
+core_fr = U.frames_along(core_pts, (0, 1, 0))
+ribbed_tube("Tail_Core", core_pts, lambda t: tail_radius(t) * 0.81, 24, MAT['rubber'], sides=18,
+            ref_side=(0, 1, 0), frames=core_fr,
+            weight=chain_weight_from_curve(core_pts, TAIL_BONES, 0.045), amp=0.055)
+
+# overlapping armored tail segments with chevron-swept rims
+seg_u = [0.0, 0.05, 0.11, 0.20, 0.32, 0.46, 0.60, 0.73, 0.83, 0.90, 0.945, 0.975, 1.0]
+seg_scale_v = [0.75, 0.89, 0.975, 1.0, 1.02, 1.035, 1.055, 1.08, 1.105, 1.125, 1.095, 0.985, 0.85]
+
+
+def tail_section_point(t, r, a):
+    exp = 2.0 / 2.32
+    ca, sa = math.cos(a), math.sin(a)
+    n = math.copysign(abs(ca) ** exp, ca) * r * 0.985
+    b = math.copysign(abs(sa) ** exp, sa) * r * 1.06
+    return n, b
+
+
+for i in range(6):
+    t0, t1 = i / 6.0, (i + 1) / 6.0
+    ov0 = -0.010 if i > 0 else 0.0
+    ov1 = 0.007 if i < 5 else 0.0
+    rings = []
+    for u in seg_u:
+        ring = []
+        for k in range(22):
+            a = TAU * k / 22
+            slant = 0.060 * u * u * math.cos(a) + 0.022 * u * u * math.cos(2 * a)
+            gt = max(0.0, min(1.0, t0 + (U.lerp(ov0, 1.0 + ov1, u) + slant) * (t1 - t0)))
+            P, (T, B, N) = sample_frame_at(TAIL_CURVE, tail_frames, gt)
+            rr = tail_radius(gt) * U.piecewise(seg_u, seg_scale_v, u)
+            n, b = tail_section_point(gt, rr, a)
+            ring.append(P + N * n + B * b)
+        rings.append(ring)
+    seg = U.loft_rings(f"Tail_Plate_{i + 1:02d}", rings, MAT['carapace'])
+    U.set_weight(seg, TAIL_BONES[i])
+    # swept pink rim binding
+    loop = []
+    ucol = 0.925
+    for k in range(26):
+        a = TAU * k / 26
+        slant = 0.060 * ucol * ucol * math.cos(a) + 0.022 * ucol * ucol * math.cos(2 * a)
+        gt = max(0.0, min(1.0, t0 + (U.lerp(ov0, 1.0 + ov1, ucol) + slant) * (t1 - t0)))
+        P, (T, B, N) = sample_frame_at(TAIL_CURVE, tail_frames, gt)
+        rr = tail_radius(gt) * U.piecewise(seg_u, seg_scale_v, ucol) * 1.012
+        n, b = tail_section_point(gt, rr, a)
+        loop.append(P + N * n + B * b)
+    Pc, (Tc, Bc, Nc) = sample_frame_at(TAIL_CURVE, tail_frames, 0.5 * (t0 + t1))
+    col = U.tube_loop(f"Tail_RimBand_{i + 1:02d}", loop, 0.039, 8, MAT['pink_trim'], axis_hint=Tc)
+    U.set_weight(col, TAIL_BONES[i])
+
+# exposed dark metal joint bearings between plates
+for j in range(1, 6):
+    gt = j / 6.0
+    Pj, (Tj, Bj, Nj) = sample_frame_at(TAIL_CURVE, tail_frames, gt)
+    rj = tail_radius(gt) * 0.90
+    loop = []
+    for k in range(22):
+        a = TAU * k / 22
+        n, b = tail_section_point(gt, rj, a)
+        loop.append(Pj + Nj * n + Bj * b)
+    ring = U.tube_loop(f"Tail_JointBearing_{j}", loop, 0.075, 9, MAT['metal_dark'], axis_hint=Tj)
+    U.set_weight(ring, TAIL_BONES[j])
+
+# sculpted socket mantle where the tail exits the carapace
+Pbs, (Tbs, Bbs, Nbs) = sample_frame_at(TAIL_CURVE, tail_frames, 0.010)
+rbs = tail_radius(0.010) * 1.10
+loop = []
+for k in range(32):
+    a = TAU * k / 32
+    n, b = tail_section_point(0.010, rbs, a)
+    loop.append(Pbs + Nbs * n + Bbs * b)
+mantle = U.tube_loop("Tail_SocketMantle", loop, 0.155, 12, MAT['carapace_dark'], axis_hint=Tbs)
+U.set_weight(mantle, "chest")
+loop1 = [Pbs + Tbs * 0.035 + (p - Pbs) * 1.065 + Tbs * 0.0 for p in loop]
+ring1 = U.tube_loop("Tail_SocketPinkEdge", loop1, 0.040, 8, MAT['pink_trim'], axis_hint=Tbs)
+U.set_weight(ring1, "chest")
+
+# tail club / hood
+club_ctrl = [V(p) for p in [
+    (-2.48, 0, 9.16), (-2.37, 0, 9.44), (-2.10, 0, 9.60), (-1.76, 0, 9.62),
+    (-1.46, 0, 9.50), (-1.26, 0, 9.24), (-1.22, 0, 9.05),
+]]
+club_pts = U.resample_polyline(U.catmull_rom(club_ctrl, 12), 33)
+club_fr = U.frames_along(club_pts, (0, 1, 0))
+club_t = [0.0, 0.10, 0.24, 0.42, 0.58, 0.74, 0.87, 0.95, 1.0]
+club_r = [0.47, 0.63, 0.76, 0.80, 0.74, 0.60, 0.40, 0.20, 0.055]
+
+
+def club_sec(t, i):
+    r = U.piecewise(club_t, club_r, t)
+    return U.superellipse_section(28, r * 0.98, r * 1.065, 2.20)
+
+
+club = U.loft_along("Tail_Club", club_pts, club_sec, MAT['carapace'], frames=club_fr)
+U.set_weight(club, "tail_club")
+# rolled pink lip around the club opening
+Pcl, (Tcl, Bcl, Ncl) = sample_frame_at(club_pts, club_fr, 0.115)
+Rcl = U.piecewise(club_t, club_r, 0.115)
+loop = []
+for k in range(32):
+    a = TAU * k / 32
+    exp = 2.0 / 2.20
+    n = math.copysign(abs(math.cos(a)) ** exp, math.cos(a)) * Rcl * 0.98 * 1.015
+    b = math.copysign(abs(math.sin(a)) ** exp, math.sin(a)) * Rcl * 1.065 * 1.015
+    loop.append(Pcl + Ncl * n + Bcl * b)
+clcol = U.tube_loop("Tail_Club_Rim", loop, 0.047, 9, MAT['pink_trim'], axis_hint=Tcl)
+U.set_weight(clcol, "tail_club")
+# small armored lip lobes at the hood rim
+for k, ang in enumerate((0.35, 1.25, 2.0, 2.8)):
+    a = ang * math.pi
+    exp = 2.0 / 2.20
+    base_dir = Ncl * (math.cos(a) * 0.98) + Bcl * (math.sin(a) * 1.065)
+    base = Pcl + base_dir.normalized() * (Rcl * 1.04)
+    lobe = cone_tooth(f"Tail_Club_Lobe_{k}", base - Tcl * 0.03, (base_dir.normalized() * 0.85 + Tcl * 0.42), 0.26, 0.12,
+                      MAT['carapace'], sides=8, weight="tail_club")
+
+# ---- tail cannon
+log("building tail cannon")
+GD = V((1.0, 0, -0.04)).normalized()
+B0 = V((-2.30, 0, 8.93))
+GLEN = 1.72
+B1 = B0 + GD * GLEN
+GU = V((0, 1, 0))
+GV = GD.cross(GU).normalized()
+
+
+def gun_part(obj, bone="tail_cannon"):
+    U.set_weight(obj, bone)
+    return obj
+
+
+# armoured housing
+h_pts = [B0 + GD * U.lerp(-0.24, 0.60, i / 8) for i in range(9)]
+h_scale = [0.70, 0.90, 0.99, 1.04, 1.06, 1.04, 0.98, 0.90, 0.82]
+h_rad = [0.30, 0.37, 0.40, 0.41, 0.40, 0.39, 0.36, 0.33, 0.29]
+
+
+def housing_sec(t, i):
+    r = h_rad[i] * (h_scale[i] / h_scale[i])
+    r = h_rad[i]
+    return U.superellipse_section(22, r * 0.92, r * 1.08, 2.65)
+
+
+hous = U.loft_along("TailCannon_Housing", h_pts, housing_sec, MAT['metal_dark'], frames=U.frames_along(h_pts, (0, 1, 0)))
+gun_part(hous)
+# pink lighting strip on each flank of the housing
+for sgn in (1, -1):
+    strip_pts = [P + GU * (sgn * 0.40) + GV * 0.07 for P in h_pts[2:8]]
+    st = U.tube_along(f"TailCannon_HousingStrip_{'L' if sgn > 0 else 'R'}", strip_pts,
+                      lambda t: 0.022 + 0.018 * math.sin(math.pi * t), 8, MAT['pink_trim'], ref_side=(0, 0, 1))
+    gun_part(st)
+# bands
+gun_part(U.torus("TailCannon_HousingBandA", B0 + GD * 0.57, GD, 0.345, 0.042, MAT['metal_mid'], sides=24, rsegs=9))
+gun_part(U.torus("TailCannon_HousingBandB", B0 + GD * 0.05, GD, 0.415, 0.042, MAT['pink_trim'], sides=24, rsegs=9))
+# barrel shaft
+gun_part(U.cylinder_between("TailCannon_Barrel", B0 + GD * 0.48, B1 - GD * 0.04, 0.155, MAT['metal_mid'], sides=20))
+# cooling fins
+for k in range(7):
+    c = B0 + GD * (0.64 + 0.082 * k)
+    rr = 0.262 - 0.006 * k
+    gun_part(U.cylinder_between(f"TailCannon_Fin_{k}", c - GD * 0.018, c + GD * 0.018, rr, MAT['metal_dark'] if k % 2 == 0 else MAT['metal_mid'], sides=20))
+# flared sonic muzzle
+muz_t = [-0.34, -0.26, -0.16, -0.06, 0.03, 0.075, 0.098]
+muz_r = [0.195, 0.235, 0.295, 0.335, 0.335, 0.30, 0.275]
+muz_pts = [B1 + GD * s for s in muz_t]
+
+
+def muzzle_sec(t, i):
+    return U.superellipse_section(24, muz_r[i], muz_r[i] * 1.02, 2.35)
+
+
+muz = U.loft_along("TailCannon_MuzzleBell", muz_pts, muzzle_sec, MAT['metal_dark'], frames=U.frames_along(muz_pts, (0, 1, 0)))
+gun_part(muz)
+gun_part(U.torus("TailCannon_MuzzleTrim", B1 - GD * 0.075 + GD * 0.0, GD, 0.343, 0.030, MAT['pink_trim'], sides=26, rsegs=8))
+# muzzle face emitter cluster
+face = B1 + GD * 0.099
+gun_part(U.torus("TailCannon_EmitterRing", face + GD * 0.004, GD, 0.088, 0.026, MAT['metal_mid'], sides=22, rsegs=8))
+gun_part(U.cylinder_between("TailCannon_CoreGlow", face - GD * 0.008, face + GD * 0.022, 0.063, MAT['glow_pink'], sides=18))
+for k in range(6):
+    a = TAU * k / 6 + math.pi / 6
+    off = GU * math.cos(a) * 0.192 + GV * math.sin(a) * 0.192
+    gun_part(U.cylinder_between(f"TailCannon_Port_{k}", face - GD * 0.018 + off, face + GD * 0.014 + off, 0.046, MAT['eye_black'], sides=14))
+# gimbal sphere / pivot
+PV = B0 - GD * 0.08
+gun_part(U.uv_sphere("TailCannon_Gimbal", PV, 0.30, MAT['metal_dark'], segs=20, rings=14, scale=(1.0, 1.15, 0.92)))
+# yoke arms mounted on the club (stay with club)
+for sgn in (1, -1):
+    y1 = V((-2.22, sgn * 0.44, 9.23))
+    y2 = PV + GU * (sgn * 0.40) + GV * 0.05
+    arm = U.cylinder_between(f"TailCannon_Yoke_{'L' if sgn > 0 else 'R'}", y1, y2, 0.085, MAT['metal_dark'], sides=14)
+    gun_part(arm, "tail_club")
+    bolt = U.uv_sphere(f"TailCannon_YokeBolt_{'L' if sgn > 0 else 'R'}", y2, 0.115, MAT['metal_mid'], segs=14, rings=10)
+    gun_part(bolt, "tail_club")
+# recoil pistons
+for sgn in (1, -1):
+    p1 = B0 - GD * 0.08 + GU * (sgn * 0.30) + GV * 0.12
+    p2 = B0 + GD * 0.48 + GU * (sgn * 0.34) + GV * 0.16
+    gun_part(U.cylinder_between(f"TailCannon_Piston_{'L' if sgn > 0 else 'R'}", p1, p2, 0.046, MAT['metal_silver'], sides=12))
+    gun_part(U.cylinder_between(f"TailCannon_PistonSleeve_{'L' if sgn > 0 else 'R'}", p1, p1.lerp(p2, 0.55), 0.070, MAT['metal_dark'], sides=12))
+# power feed cable from club underside to housing
+cab_ctrl = [V((-2.08, 0.30, 9.34)), V((-2.16, 0.32, 9.14)), V((-2.24, 0.23, 9.02)), B0 + GD * 0.30 + GU * 0.30 + GV * 0.22]
+cab_pts = U.resample_polyline(U.catmull_rom(cab_ctrl, 8), 17)
+cable = ribbed_tube("TailCannon_FeedCable", cab_pts, 0.056, 10, MAT['rubber'], sides=10, ref_side=(0, 1, 0),
+                    weight="tail_club", amp=0.10)

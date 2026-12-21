@@ -1,0 +1,135 @@
+# ============================================================================ eyes
+log("building eyes")
+
+
+def build_front_eye(s):
+    suf = '.L' if s > 0 else '.R'
+    bone = 'eye' + suf
+    s_e, th_e = 0.345, 0.58
+    Pbase = torso_point(s_e, s * th_e)
+    _, axis = torso_surface(s_e, s * th_e, 0.0)
+    R = 0.300
+    orb_c = Pbase - axis * 0.085
+    orb = U.uv_sphere(f"Eye_Orb{suf}", orb_c, R, MAT['eye'], segs=28, rings=18)
+    U.set_weight(orb, bone)
+    lid = U.torus(f"Eye_Lid{suf}", Pbase - axis * 0.015, axis, 0.350, 0.090, MAT['carapace_dark'], sides=28, rsegs=11)
+    U.set_weight(lid, "chest")
+    add_band_torus(f"Eye_PinkRim{suf}", Pbase + axis * 0.020, axis, 0.304, 0.048, MAT['carapace_painted'], "chest",
+                   sides=28, rsegs=8, painted_pink=True)
+    gasket = U.torus(f"Eye_Gasket{suf}", Pbase + axis * 0.050, axis, 0.266, 0.028, MAT['metal_dark'], sides=24, rsegs=8)
+    U.set_weight(gasket, "chest")
+    # thin dark brow strip following the upper rim of the socket
+    u = V((0, 0, 1)).cross(axis)
+    if u.length < 0.1:
+        u = V((1, 0, 0))
+    u.normalize()
+    v = axis.cross(u).normalized()
+    cents, nrms, ws = [], [], []
+    for i in range(17):
+        a = U.lerp(-0.95, 0.95, i / 16)
+        d = (v * math.cos(a) + u * math.sin(a)).normalized()
+        cents.append(orb_c + d * (R + 0.058))
+        nrms.append(d)
+        ws.append(0.060 + 0.036 * math.cos(a * 0.75))
+    ribbon_on_path(f"Eye_Brow{suf}", cents, nrms, ws, 0.056, MAT['carapace_dark'], embed=0.018, weight="chest")
+    dirs = [
+        (axis * 1.0 + v * (-0.03) + u * (0.02)).normalized(),
+        (axis * 1.0 + v * (-0.30) + u * (0.28)).normalized(),
+        (axis * 1.0 + v * (-0.27) + u * (-0.31)).normalized(),
+    ]
+    for k, d in enumerate(dirs):
+        eye_dot(f"Eye_Pupil{suf}_{k}", orb_c + d * R * 0.988, d, 0.052, MAT['eye_black'], bone, flat=0.40)
+
+
+for s in (1, -1):
+    build_front_eye(s)
+
+# ============================================================================ beak / jaw
+log("building beak and jaw")
+jaw_ctrl = [V(p) for p in [(0.78, 0, 5.92), (0.95, 0, 5.83), (1.13, 0, 5.67), (1.29, 0, 5.52), (1.38, 0, 5.44)]]
+jaw_pts = U.resample_polyline(U.catmull_rom(jaw_ctrl, 10), 19)
+jaw_fr = U.frames_along(jaw_pts, (0, 1, 0))
+jaw_rn = [0.135, 0.130, 0.115, 0.090, 0.062, 0.036, 0.018, 0.008]
+jaw_rb = [0.265, 0.275, 0.245, 0.205, 0.155, 0.10, 0.040, 0.010]
+jaw_t = [0.0, 0.16, 0.30, 0.46, 0.62, 0.78, 0.92, 1.0]
+
+
+def beak_sec(t, i):
+    return U.superellipse_section(22, U.piecewise(jaw_t, jaw_rn, t), U.piecewise(jaw_t, jaw_rb, t), 2.15)
+
+
+beak = U.loft_along("Beak_PinkPlate", jaw_pts, beak_sec, MAT['pink_armor'], frames=jaw_fr)
+U.set_weight(beak, "jaw")
+for s in (1, -1):
+    ctrl = [V((0.76, s * 0.27, 5.82)), V((0.95, s * 0.33, 5.70)), V((1.13, s * 0.27, 5.56)), V((1.27, s * 0.17, 5.46))]
+    hp = U.resample_polyline(U.catmull_rom(ctrl, 8), 11)
+    U.tube_along(f"Jaw_Mandible_{'L' if s > 0 else 'R'}", hp,
+                 lambda t: U.piecewise([0.0, 0.2, 0.7, 1.0], [0.075, 0.090, 0.055, 0.010], t),
+                 10, MAT['metal_mid'], ref_side=(0, 1, 0), weight="jaw")
+lower_ctrl = [V(p) for p in [(0.66, 0, 5.74), (0.86, 0, 5.62), (1.06, 0, 5.48), (1.22, 0, 5.39)]]
+lower_pts = U.resample_polyline(U.catmull_rom(lower_ctrl, 8), 13)
+ribbed_tube("Jaw_ThroatTube", lower_pts, lambda t: 0.14 * (1 - 0.55 * t), 6, MAT['metal_dark'], sides=12,
+            ref_side=(0, 1, 0), weight="jaw", amp=0.10)
+
+# ============================================================================ torso internals & pelvis chassis
+log("building torso mechanics & pelvis")
+sp0 = T_R0 + T_A * (T_LEN * 0.18)
+sp1 = T_R0 + T_A * (T_LEN * 0.90)
+U.cylinder_between("Mech_TorsoSpine", sp0, sp1, 0.29, MAT['metal_dark'], sides=16)
+U.set_weight(bpy.data.objects["Mech_TorsoSpine"], "spine_02")
+ribbed_tube("Mech_TorsoSpineRib", [sp0.lerp(sp1, 0.08), sp0.lerp(sp1, 0.5), sp0.lerp(sp1, 0.94)], 0.33, 7, MAT['rubber'], sides=14,
+            ref_side=(0, 1, 0), weight="spine_02", amp=0.07)
+C_sh = V((0.14, 0, 6.98))
+U.cylinder_between("Mech_ShoulderAxle", C_sh + V((0, -1.86, 0)), C_sh + V((0, 1.86, 0)), 0.17, MAT['metal_mid'], sides=18)
+U.set_weight(bpy.data.objects["Mech_ShoulderAxle"], "spine_02")
+U.set_weight(U.uv_sphere("Mech_ShoulderHub", C_sh, 0.40, MAT['metal_dark'], segs=18, rings=12, scale=(0.95, 1.0, 0.9)), "spine_02")
+for s in (1, -1):
+    U.torus(f"Mech_ShoulderBearing_{'L' if s > 0 else 'R'}", C_sh + V((0, s * 1.42, 0)), V((0, 1, 0)), 0.26, 0.07, MAT['metal_mid'], sides=22, rsegs=8)
+    U.set_weight(bpy.data.objects[f"Mech_ShoulderBearing_{'L' if s > 0 else 'R'}"], "chest")
+
+# pelvis core
+C_pel = V((0.06, 0, 5.55))
+pel = U.uv_sphere("Pelvis_Core", C_pel, 1.0, MAT['metal_dark'], segs=20, rings=12, scale=(0.60, 0.78, 0.46))
+U.set_weight(pel, "pelvis")
+for k, (ry_, rz_, rx_off) in enumerate([(0.84, 0.52, 0.02), (0.62, 0.39, 0.30)]):
+    loop = [C_pel + V((rx_off, ry_ * math.cos(TAU * j / 28), rz_ * math.sin(TAU * j / 28))) for j in range(28)]
+    tor = U.tube_loop(f"Pelvis_Band_{k}", loop, 0.048, 8, MAT['metal_mid'], axis_hint=V((1, 0, 0)))
+    U.set_weight(tor, "pelvis")
+# front hub
+U.cylinder_between("Pelvis_FrontHub", V((0.62, 0, 5.58)), V((0.93, 0, 5.58)), 0.245, MAT['metal_mid'], sides=20)
+U.set_weight(bpy.data.objects["Pelvis_FrontHub"], "pelvis")
+U.torus("Pelvis_FrontHubRing", V((0.92, 0, 5.58)), V((1, 0, 0)), 0.225, 0.052, MAT['metal_silver'], sides=24, rsegs=8)
+U.set_weight(bpy.data.objects["Pelvis_FrontHubRing"], "pelvis")
+# waist bellows toward torso rim
+ribbed_tube("Waist_Bellows", [C_pel + V((0.02, 0, 0.20)), V((-0.02, 0, 5.98)), V((-0.10, 0, 6.20))], 0.40, 5, MAT['rubber'], sides=16,
+            ref_side=(0, 1, 0), weight="spine_01", amp=0.08)
+# pink-painted pelvic guard hanging below the torso rim
+pel_ctrl = [V((0.86, 0, 5.74)), V((0.99, 0, 5.60)), V((1.075, 0, 5.38)), V((1.06, 0, 5.16)), V((0.96, 0, 5.01))]
+pel_pts = U.resample_polyline(U.catmull_rom(pel_ctrl, 8), 13)
+pelfr = U.frames_along(pel_pts, (0, 1, 0))
+pel_t = [0.0, 0.2, 0.45, 0.7, 0.9, 1.0]
+pel_rn = [0.052, 0.056, 0.052, 0.042, 0.028, 0.012]
+pel_rb = [0.29, 0.35, 0.33, 0.25, 0.13, 0.03]
+
+
+def pel_sec(t, i):
+    return U.superellipse_section(20, U.piecewise(pel_t, pel_rn, t), U.piecewise(pel_t, pel_rb, t), 2.4)
+
+
+pelplate = U.loft_along("Pelvis_PaintedPlate", pel_pts, pel_sec, MAT['carapace_painted'], frames=pelfr)
+add_const_paint_uv(pelplate, 'cannon', 0.5, 0.5)
+U.set_weight(pelplate, "pelvis")
+U.uv_sphere("Pelvis_Optic", V((1.095, 0, 5.31)), 0.070, MAT['eye'], segs=18, rings=12, scale=(0.55, 0.92, 1.0))
+U.set_weight(bpy.data.objects["Pelvis_Optic"], "pelvis")
+U.torus("Pelvis_OpticRing", V((1.09, 0, 5.31)), V((1, 0, 0)), 0.082, 0.028, MAT['metal_dark'], sides=20, rsegs=8)
+U.set_weight(bpy.data.objects["Pelvis_OpticRing"], "pelvis")
+# hip axles, hoses, struts
+for s in (1, -1):
+    hp = leg_points_hip(s)
+    U.cylinder_between(f"Hip_Axle_{'L' if s > 0 else 'R'}", C_pel + V((-0.02, s * 0.58, 0.06)), hp, 0.155, MAT['metal_silver'], sides=16)
+    U.set_weight(bpy.data.objects[f"Hip_Axle_{'L' if s > 0 else 'R'}"], "pelvis")
+    ribbed_tube(f"Pelvis_Hose_{'L' if s > 0 else 'R'}", [V((0.24, s * 0.42, 5.34)), V((0.14, s * 0.74, 5.24)), V((-0.02, s * 0.92, 5.46))],
+                0.050, 8, MAT['rubber'], sides=10, ref_side=(0, 1, 0), weight="pelvis", amp=0.10)
+    U.cylinder_between(f"Pelvis_HipStrut_{'L' if s > 0 else 'R'}", V((0.18, s * 0.52, 5.26)), C_pel + V((0.08, s * 0.74, 0.04)), 0.055, MAT['metal_silver'], sides=12)
+    U.set_weight(bpy.data.objects[f"Pelvis_HipStrut_{'L' if s > 0 else 'R'}"], "pelvis")
+

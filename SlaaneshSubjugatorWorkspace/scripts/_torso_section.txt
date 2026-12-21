@@ -1,0 +1,92 @@
+# ============================================================================ torso surface (hunched local frame)
+T_R0 = V(D.TORSO_R0)
+T_A = V(D.TORSO_AXIS).normalized()
+T_EX = V(D.TORSO_EX).normalized()
+T_EY = V((0, 1, 0))
+T_LEN = D.TORSO_LEN
+
+
+def torso_axis_center(s):
+    return T_R0 + T_A * (T_LEN * s)
+
+
+def torso_point(s, theta, inset=0.0):
+    shift, rx, ry = D.torso_params(s)
+    e = 2.0 / D.TORSO_POWER
+    ca, sa = math.cos(theta), math.sin(theta)
+    x = T_R0 + T_A * (T_LEN * s) + T_EX * (shift + (rx - inset) * math.copysign(abs(ca) ** e, ca)) \
+        + T_EY * ((ry - inset) * math.copysign(abs(sa) ** e, sa))
+    return x
+
+
+def torso_surface(s, theta, offset=0.0):
+    P = torso_point(s, theta)
+    es = 0.008
+    ds = torso_point(min(1.0, s + es), theta) - torso_point(max(0.0, s - es), theta)
+    dt = torso_point(s, theta + 0.02) - torso_point(s, theta - 0.02)
+    N = dt.cross(ds)
+    if N.length < 1e-10:
+        N = T_EX.copy()
+    N.normalize()
+    radial = P - (T_R0 + T_A * (T_LEN * s))
+    radial -= T_A * radial.dot(T_A)
+    if N.dot(radial) < 0:
+        N = -N
+    return P + N * offset, N
+
+
+def torso_weight(co):
+    return "chest"
+
+
+# ============================================================================ torso carapace
+log("building torso carapace")
+T_K = 42
+T_RINGS = 24
+
+
+def build_torso_shell():
+    ss = sorted(set([(i / (T_RINGS - 1)) ** 0.94 for i in range(T_RINGS)] + [0.0, 1.0]))
+    outer, inner, uvs = [], [], []
+    for s in ss:
+        shift, rx, ry = D.torso_params(s)
+        thick = D.TORSO_THICK * U.clamp(min(rx, ry) / 0.36, 0.14, 1.0)
+        ro, ri, ruv = [], [], []
+        for k in range(T_K):
+            th = -PI + TAU * k / T_K
+            ro.append(torso_point(s, th))
+            ri.append(torso_point(s, th, inset=thick))
+            ruv.append(D.tile_uv('carapace', (th + PI) / TAU, 1.0 - s))
+        outer.append(ro); inner.append(ri); uvs.append(ruv)
+    S, K = len(ss), T_K
+    verts, vuvs = [], []
+    oi, ii = [], []
+    for i in range(S):
+        o_row, i_row = [], []
+        for k in range(K):
+            o_row.append(len(verts)); verts.append(outer[i][k]); vuvs.append(uvs[i][k])
+        for k in range(K):
+            i_row.append(len(verts)); verts.append(inner[i][k]); vuvs.append((0.0, 0.0))
+        oi.append(o_row); ii.append(i_row)
+    faces, fm = [], []
+    for i in range(S - 1):
+        for k in range(K):
+            k2 = (k + 1) % K
+            faces.append([oi[i][k], oi[i + 1][k], oi[i + 1][k2], oi[i][k2]]); fm.append(0)
+            faces.append([ii[i][k], ii[i][k2], ii[i + 1][k2], ii[i + 1][k]]); fm.append(1)
+    # open bottom rim wall (s=0)
+    for k in range(K):
+        k2 = (k + 1) % K
+        faces.append([oi[0][k], oi[0][k2], ii[0][k2], ii[0][k]]); fm.append(1)
+    # top closure (tiny crown)
+    faces.append([oi[-1][k] for k in range(K)]); fm.append(0)
+    faces.append([ii[-1][k] for k in reversed(range(K))]); fm.append(1)
+    for k in range(K):
+        k2 = (k + 1) % K
+        faces.append([oi[-1][k], ii[-1][k], ii[-1][k2], oi[-1][k2]]); fm.append(1)
+    obj = new_mesh_multi("Torso_Shell", verts, faces, MATS_PAINTED(), fm, vuvs)
+    U.set_weight(obj, "chest")
+    return obj
+
+
+build_torso_shell()

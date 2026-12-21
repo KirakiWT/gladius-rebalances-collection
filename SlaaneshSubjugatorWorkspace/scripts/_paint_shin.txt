@@ -1,0 +1,133 @@
+def tile_shin(variant=0):
+    """Pink shin guard tile: u across arc, v top(zmax)..bottom(zmin). variant 1 gets black flame markings."""
+    W = H = 512
+    S = 2
+    W2, H2 = W * S, H * S
+    u = (np.arange(W2, dtype=np.float32) + 0.5) / W2
+    v = (np.arange(H2, dtype=np.float32) + 0.5) / H2
+    U, V = np.meshgrid(u, v)
+    A = (U * 2.0 - 1.0) * SHIN_AMAX
+    env_v = 0.40 + 0.60 * (np.sin(np.pi * np.clip(V, 0, 1)) ** 0.45)
+    env_v = env_v * (1.0 - 0.24 * smoothstep_np(0.60, 1.0, V))
+    env_a = 0.55 + 0.45 * (np.cos(np.clip(A / SHIN_AMAX, -1, 1) * math.pi * 0.5) ** 0.55)
+
+    def gauss(a, c, s):
+        return np.exp(-((a - c) / s) ** 2)
+
+    ridges = 1.0 * gauss(A, 0.0, 0.13) + 0.62 * gauss(A, 0.62, 0.15) + 0.62 * gauss(A, -0.62, 0.15)
+    valleys = 0.36 * gauss(A, 0.31, 0.10) + 0.36 * gauss(A, -0.31, 0.10) + 0.26 * gauss(A, 0.92, 0.12) + 0.26 * gauss(A, -0.92, 0.12)
+    bright = np.clip(env_v * (env_a * 0.88 + 0.58 * ridges - valleys), 0.0, 1.25)
+    n1 = smooth_noise(W2, H2, 14, 71)
+    n2 = smooth_noise(W2, H2, 56, 72)
+    n3 = smooth_noise(W2, H2, 120, 73)
+    xs = np.arange(W2, dtype=np.float32) / W2
+    streak = 0.5 + 0.5 * np.sin(xs[None, :] * 95.0 + n1 * 6.0 + np.sin(V * 8.0) * 1.5)
+    bright += 0.10 * (streak - 0.5) + 0.10 * (n2 - 0.5) + 0.05 * (n3 - 0.5)
+
+    c_deep = np.array([74, 18, 66], dtype=np.float32)
+    c_mid = np.array([162, 36, 108], dtype=np.float32)
+    c_pink = np.array([224, 68, 150], dtype=np.float32)
+    c_hi = np.array([255, 136, 202], dtype=np.float32)
+    t = np.clip(bright, 0.0, 1.35) / 1.35
+    rgb = np.zeros((H2, W2, 3), dtype=np.float32)
+    segs = [(0.0, 0.30, c_deep, c_mid), (0.30, 0.62, c_mid, c_pink), (0.62, 0.88, c_pink, c_hi),
+            (0.88, 1.0, c_hi, np.array([255, 194, 230], dtype=np.float32))]
+    for a0, a1, c0, c1 in segs:
+        m = (t >= a0) & (t <= a1)
+        k = np.clip((t - a0) / max(1e-5, a1 - a0), 0, 1)[..., None]
+        rgb = np.where(m[..., None], c0[None, None, :] * (1 - k) + c1[None, None, :] * k, rgb)
+
+    # edge darkening
+    edge = np.clip((1 - smoothstep_np(SHIN_AMAX - 0.24, SHIN_AMAX, np.abs(A))) * 0.85 + shade_edge(V), 0, 1)
+    edge = np.asarray(Image.fromarray(to_u8(edge * 255.0), 'L').resize((W, H), Image.LANCZOS), dtype=np.float32) / 255.0
+    rimline = (1 - smoothstep_np(0.0, 0.018, V)) * 0.35 + smoothstep_np(0.972, 0.998, V) * 0.45
+    rimline = np.asarray(Image.fromarray(to_u8(rimline * 255.0), 'L').resize((W, H), Image.LANCZOS), dtype=np.float32) / 255.0
+    rgb_s = np.asarray(Image.fromarray(to_u8(rgb), 'RGB').resize((W, H), Image.LANCZOS), dtype=np.float32)
+    ed = np.array([62, 16, 58], dtype=np.float32)
+    rgb_s = rgb_s * (1 - 0.62 * edge[..., None]) + ed[None, None, :] * (0.62 * edge[..., None])
+    alpha = np.ones((H, W), dtype=np.float32)
+
+    # painted panel seam runs
+    def PX(uu, vv):
+        return (uu * W2, vv * H2)
+
+    def sample_prof(prof, n=40):
+        pts = []
+        m = len(prof) - 1
+        for j in range(n):
+            tt = j / (n - 1) * m
+            i0 = min(m - 1, int(tt))
+            k = tt - i0
+            k = k * k * (3 - 2 * k)
+            pts.append(tuple(prof[i0][c] + (prof[i0 + 1][c] - prof[i0][c]) * k for c in range(3)))
+        return pts
+
+    def draw_flames(dr, scale=1.0, fill=255):
+        flames = [
+            [(0.275, 0.945, 0.015), (0.255, 0.865, 0.068), (0.300, 0.775, 0.085), (0.342, 0.685, 0.060),
+             (0.312, 0.600, 0.048), (0.352, 0.520, 0.036), (0.330, 0.435, 0.016), (0.360, 0.345, 0.003)],
+            [(0.470, 0.950, 0.015), (0.488, 0.865, 0.072), (0.530, 0.782, 0.084), (0.500, 0.692, 0.058),
+             (0.550, 0.605, 0.048), (0.512, 0.505, 0.036), (0.552, 0.415, 0.020), (0.515, 0.325, 0.003)],
+            [(0.675, 0.935, 0.012), (0.700, 0.855, 0.060), (0.662, 0.772, 0.070), (0.700, 0.682, 0.052),
+             (0.670, 0.595, 0.042), (0.718, 0.515, 0.030), (0.690, 0.435, 0.012), (0.720, 0.355, 0.003)],
+            # side licks / sparks
+            [(0.565, 0.890, 0.008), (0.585, 0.820, 0.038), (0.573, 0.745, 0.046), (0.598, 0.670, 0.022), (0.582, 0.600, 0.003)],
+            [(0.395, 0.895, 0.008), (0.380, 0.830, 0.032), (0.395, 0.765, 0.038), (0.382, 0.700, 0.018), (0.396, 0.640, 0.003)],
+        ]
+        for prof in flames:
+            pts, hw = [], []
+            for uu, vv, ww in sample_prof(prof):
+                pts.append(PX(uu, vv))
+                hw.append(max(0.0015, ww * scale) * W2)
+            draw_ribbon(dr, pts, hw, fill=fill)
+        # small floating embers
+        for uu, vv, rr in [(0.60, 0.57, 0.012), (0.38, 0.56, 0.011), (0.74, 0.64, 0.009), (0.16, 0.70, 0.010), (0.82, 0.72, 0.010)]:
+            cx, cy = PX(uu, vv)
+            dr.ellipse([cx - rr * W2 * scale, cy - rr * W2 * scale, cx + rr * W2 * scale, cy + rr * W2 * scale], fill=fill)
+
+    if variant == 1:
+        # black flame tongues rising from the lower rim
+        base = smoothstep_np(0.875, 0.945, V) * smoothstep_np(0.10, 0.20, U) * (1 - smoothstep_np(0.80, 0.90, U))
+        m_wide = mask_from_draw(W2, H2, lambda dr: draw_flames(dr, 1.45), W, H)
+        m_flame = mask_from_draw(W2, H2, lambda dr: draw_flames(dr, 1.0), W, H)
+        rgb_s, alpha = compose(rgb_s, alpha, np.array([52, 16, 44], dtype=np.float32), m_wide * 0.55)
+        rgb_s, alpha = compose(rgb_s, alpha, np.array([26, 9, 28], dtype=np.float32), np.clip(m_flame * 1.05 + base * 0.92, 0, 1))
+        # ember inner accent near flame edges
+        m_core = mask_from_draw(W2, H2, lambda dr: draw_flames(dr, 0.38), W, H)
+        rgb_s, alpha = compose(rgb_s, alpha, np.array([132, 24, 74], dtype=np.float32), m_core * 0.35)
+    else:
+        # quiet variant: subtle dark wine scroll lines, no bold flames
+        def draw_seams(dr, scale=1.0, fill=255):
+            for prof in [
+                [(0.38, 0.46, 0.004), (0.42, 0.56, 0.020), (0.40, 0.66, 0.024), (0.45, 0.77, 0.018), (0.43, 0.88, 0.006)],
+                [(0.60, 0.50, 0.004), (0.58, 0.61, 0.018), (0.62, 0.71, 0.022), (0.58, 0.82, 0.016), (0.61, 0.91, 0.005)],
+            ]:
+                pts, hw = [], []
+                for uu, vv, ww in sample_prof(prof):
+                    pts.append(PX(uu, vv))
+                    hw.append(max(0.0015, ww * scale) * W2)
+                draw_ribbon(dr, pts, hw, fill=fill)
+        m_se = mask_from_draw(W2, H2, lambda dr: draw_seams(dr, 1.0), W, H)
+        rgb_s, alpha = compose(rgb_s, alpha, np.array([86, 22, 74], dtype=np.float32), m_se * 0.42)
+    rgb_s, alpha = compose(rgb_s, alpha, np.array([255, 148, 212], dtype=np.float32), rimline * 0.85)
+    # rivets on the pink shell borders
+    def draw_rivets(dr, r_px, fill=255):
+        for vv in np.linspace(0.10, 0.90, 7):
+            for uu in (0.030, 0.970):
+                cx, cy = uu * W2, vv * H2
+                dr.ellipse([cx - r_px, cy - r_px, cx + r_px, cy + r_px], fill=fill)
+        for uu in np.linspace(0.12, 0.88, 6):
+            for vv in (0.032, 0.945):
+                cx, cy = uu * W2, vv * H2
+                dr.ellipse([cx - r_px, cy - r_px, cx + r_px, cy + r_px], fill=fill)
+    m_riv = mask_from_draw(W2, H2, lambda dr: draw_rivets(dr, 0.0060 * W2), W, H)
+    m_riv_d = mask_from_draw(W2, H2, lambda dr: draw_rivets(dr, 0.0095 * W2), W, H)
+    rgb_s, alpha = compose(rgb_s, alpha, np.array([72, 18, 62], dtype=np.float32), m_riv_d * 0.55)
+    rgb_s, alpha = compose(rgb_s, alpha, np.array([255, 194, 230], dtype=np.float32), m_riv * 0.82)
+    return rgb_s, alpha
+
+
+def shade_edge(V):
+    return (1 - smoothstep_np(0.0, 0.055, V)) * 0.55 + smoothstep_np(0.93, 1.0, V) * 0.65
+
+

@@ -1,0 +1,286 @@
+# ============================================================================ arms
+log("building arms")
+
+
+def core_radius_fore(t):
+    return U.piecewise([0.0, 0.25, 0.7, 1.0], [0.27, 0.26, 0.235, 0.215], max(0.0, min(1.0, t)))
+
+
+def arc_shell_section(segs, rn, rb, thickness, a_min=-2.25, a_max=2.25, power=2.45, keel=0.08):
+    exp = 2.0 / power
+
+    def pos(a, rn_, rb_):
+        ca, sa = math.cos(a), math.sin(a)
+        n = math.copysign(abs(ca) ** exp, ca) * rn_
+        b = math.copysign(abs(sa) ** exp, sa) * rb_
+        if ca > 0:
+            n *= 1.0 + keel * ca ** 3
+        return (n, b)
+
+    outer = [pos(U.lerp(a_min, a_max, j / (segs - 1)), rn, rb) for j in range(segs)]
+    inner = [pos(U.lerp(a_min, a_max, j / (segs - 1)), max(0.03, rn - thickness), max(0.03, rb - thickness)) for j in range(segs)]
+    return outer + inner[::-1]
+
+
+def build_arm(s):
+    suf = '.L' if s > 0 else '.R'
+    ap = arm_points(s)
+    S, E, W, H = ap['S'], ap['E'], ap['W'], ap['H']
+    upper_bone = 'upper_arm' + suf
+    fore_bone = 'forearm' + suf
+    palm_bone = 'claw_palm' + suf
+
+    # ---- shoulder socket (anchored to chest)
+    ball = U.uv_sphere(f"Shoulder_Ball{suf}", S, 0.44, MAT['metal_dark'], segs=20, rings=14)
+    U.set_weight(ball, "chest")
+    udir = (E - S).normalized()
+    U.torus(f"Shoulder_Collar{suf}", S + udir * 0.11, udir, 0.445, 0.085, MAT['pink_trim'], sides=24, rsegs=9)
+    U.set_weight(bpy.data.objects[f"Shoulder_Collar{suf}"], "chest")
+    U.torus(f"Shoulder_Ring{suf}", S - udir * 0.26, udir, 0.46, 0.095, MAT['carapace_dark'], sides=24, rsegs=9)
+    U.set_weight(bpy.data.objects[f"Shoulder_Ring{suf}"], "chest")
+
+    # ---- upper arm mechanical sleeve
+    u0, u1 = S + udir * 0.12, E - udir * 0.06
+    u_ctrl = [u0, u0.lerp(u1, 0.5) + V((0.0, 0.0, 0.03)), u1]
+    u_pts = U.resample_polyline(U.catmull_rom(u_ctrl, 8), 21)
+    u_fr = U.frames_along(u_pts, (0, 1, 0))
+    upper = ribbed_tube(f"UpperArm{suf}", u_pts, lambda t: 0.30 * (1.0 - 0.10 * t), 4, MAT['metal_dark'],
+                        sides=18, ref_side=(0, 1, 0), frames=u_fr, weight=upper_bone, amp=0.075)
+    # silver hydraulic rod riding the upper arm
+    rod_a = S + udir * 0.20 + V((0, 0, 0.29)) + V((0, 0, 0.0))
+    rod_b = E - udir * 0.10 + V((0, 0, 0.24))
+    U.cylinder_between(f"UpperArm_Rod{suf}", rod_a, rod_b, 0.060, MAT['metal_silver'], sides=12)
+    U.set_weight(bpy.data.objects[f"UpperArm_Rod{suf}"], upper_bone)
+    U.cylinder_between(f"UpperArm_RodSleeve{suf}", rod_a, rod_a.lerp(rod_b, 0.45), 0.088, MAT['metal_mid'], sides=12)
+    U.set_weight(bpy.data.objects[f"UpperArm_RodSleeve{suf}"], upper_bone)
+    for k, t in enumerate((0.28, 0.62, 0.88)):
+        P, (T, B, N) = sample_frame_at(u_pts, u_fr, t)
+        rr = 0.30 * (1.0 - 0.10 * t) + 0.012
+        loop = [P + N * math.cos(TAU * a / 22) * rr + B * math.sin(TAU * a / 22) * rr for a in range(22)]
+        band = U.tube_loop(f"UpperArm_Band{suf}_{k}", loop, 0.036, 8, MAT['metal_mid'] if k == 1 else MAT['pink_trim'], axis_hint=T)
+        U.set_weight(band, upper_bone)
+
+    # ---- elbow gear assembly
+    ngear = V((0.06, s * 0.50, 0.865)).normalized()
+    G = E + ngear * 0.055
+    gu, gv, gn = basis_from_z(ngear)
+    gear_pts2d = []
+    teeth = 14
+    r_in, r_out = 0.465, 0.585
+    for k in range(teeth):
+        a0 = TAU * k / teeth
+        for da, rr in [(-0.150, r_in), (-0.075, r_in), (-0.042, r_out), (0.042, r_out), (0.075, r_in), (0.150, r_in)]:
+            a = a0 + da
+            gear_pts2d.append((math.cos(a) * rr, math.sin(a) * rr))
+    gear = U.extrude_polygon(f"ElbowGear{suf}", gear_pts2d, G, gu, gv, 0.20, MAT['metal_dark'], center2d=(0, 0))
+    U.bevel(gear, width=0.02, segments=2, angle=0.45)
+    U.set_weight(gear, fore_bone)
+    g = U.cylinder_between(f"ElbowGearHub{suf}", G - ngear * 0.14, G + ngear * 0.23, 0.21, MAT['metal_mid'], sides=20)
+    U.set_weight(g, fore_bone)
+    cap = U.cylinder_between(f"ElbowGearHubCap{suf}", G + ngear * 0.225, G + ngear * 0.27, 0.13, MAT['glow_pink_soft'], sides=18)
+    U.set_weight(cap, fore_bone)
+    U.set_weight(U.torus(f"ElbowGearOuterRing{suf}", G + ngear * 0.112, ngear, 0.435, 0.042, MAT['metal_mid'], sides=28, rsegs=9), fore_bone)
+    U.set_weight(U.torus(f"ElbowGearPinkRing{suf}", G + ngear * 0.118, ngear, 0.305, 0.038, MAT['glow_pink_soft'], sides=26, rsegs=9), fore_bone)
+    face_c = G + ngear * 0.128
+    for k in range(8):
+        a0 = TAU * k / 8 + math.pi / 8
+        path2 = []
+        for j in range(7):
+            u = j / 6
+            r = U.lerp(0.115, 0.405, u)
+            ang = a0 + 0.42 * u ** 1.25
+            path2.append((r * math.cos(ang), r * math.sin(ang)))
+        pts3 = [face_c + gu * x + gv * y for x, y in path2]
+        ribbon_on_path(f"ElbowGear_Petal{suf}_{k}", pts3, [ngear] * 7, [0.028, 0.062, 0.080, 0.082, 0.066, 0.042, 0.012], 0.038,
+                       MAT['glow_pink_soft'], embed=0.012, weight=fore_bone)
+    U.set_weight(U.extrude_polygon(f"ElbowGear_Center{suf}", [(0.105 * math.cos(TAU * k / 6), 0.105 * math.sin(TAU * k / 6)) for k in range(6)],
+                                   G + ngear * 0.242, gu, gv, 0.05, MAT['metal_dark'], center2d=(0, 0)), fore_bone)
+    # inner bearing ring behind gear
+    U.set_weight(U.torus(f"ElbowGearBearing{suf}", E + ngear * 0.01, udir.cross(ngear).normalized() if udir.cross(ngear).length > 0.1 else V((0, 1, 0)), 0.31, 0.09, MAT['metal_mid'], sides=22, rsegs=9), upper_bone)
+
+    # ---- forearm core
+    fctrl = forearm_ctrl(s)
+    f_pts = U.resample_polyline(U.catmull_rom(fctrl, 10), 33)
+    f_fr = U.frames_along(f_pts, (0, 1, 0))
+
+    def core_sec(t, i):
+        r = core_radius_fore(i / 32)
+        return U.superellipse_section(18, r, r, 2.05)
+    core = U.loft_along(f"Forearm_Core{suf}", f_pts, core_sec, MAT['metal_dark'], frames=f_fr)
+    U.set_weight(core, fore_bone)
+    # exposed hydraulic piston along the inner side
+    ppts = [P - f_fr[i][2] * 0.095 for i, P in enumerate(f_pts[4:-2])]
+    ribbed_tube(f"Forearm_PistonSleeve{suf}", ppts[:10], 0.080, 6, MAT['metal_mid'], sides=12, ref_side=(0, 1, 0), weight=fore_bone, amp=0.02)
+    U.tube_along(f"Forearm_PistonRod{suf}", ppts[9:], 0.055, 12, MAT['metal_silver'], ref_side=(0, 1, 0), weight=fore_bone)
+    # braided hoses on the open inner side
+    for hi, (on, ob, rr, ribs) in enumerate([(-0.205, 0.115, 0.050, 16), (-0.195, -0.14, 0.044, 14)]):
+        hpts = []
+        for i, P in enumerate(f_pts):
+            T, B, N = f_fr[i]
+            hpts.append(P + N * on + B * ob)
+        hpts = U.resample_polyline(hpts, 25)
+        ribbed_tube(f"Forearm_Hose{suf}_{hi}", hpts, rr, ribs, MAT['rubber'], sides=9, ref_side=(0, 1, 0), weight=fore_bone, amp=0.10)
+        for j, idx in enumerate((0, len(hpts) - 1)):
+            cap = U.uv_sphere(f"Forearm_HoseCap{suf}_{hi}_{j}", hpts[idx], rr * 1.45, MAT['metal_brass'], segs=12, rings=8, scale=(1, 1, 0.75))
+            U.set_weight(cap, fore_bone)
+
+    # ---- overlapping partial armor bracers with pink rim binding
+    ranges = [(0.035, 0.365, 0.030, 0.120), (0.315, 0.655, 0.020, 0.105), (0.605, 0.955, 0.012, 0.095)]
+    b_scale_t = [0.0, 0.075, 0.17, 0.29, 0.43, 0.57, 0.72, 0.835, 0.915, 0.962, 1.0]
+    b_scale_v = [0.82, 0.94, 1.00, 1.018, 1.035, 1.05, 1.07, 1.095, 1.11, 1.06, 0.92]
+    for bi, (u0, u1, clear_n, clear_b) in enumerate(ranges):
+        pts = subcurve_t(f_pts, u0, u1, 13)
+        fr = U.frames_along(pts, (0, 1, 0))
+
+        def bracer_point(uu, a, lift=1.0):
+            idx = max(0.0, min(1.0, uu)) * (len(pts) - 1)
+            i0 = min(len(pts) - 2, int(idx))
+            k = idx - i0
+            P = pts[i0].lerp(pts[i0 + 1], k)
+            T = fr[i0][0].lerp(fr[i0 + 1][0], k).normalized()
+            B = fr[i0][1].lerp(fr[i0 + 1][1], k).normalized()
+            N = fr[i0][2].lerp(fr[i0 + 1][2], k).normalized()
+            gu_ = U.lerp(u0, u1, uu)
+            cr = core_radius_fore(gu_)
+            sc = U.piecewise(b_scale_t, b_scale_v, uu) * lift
+            rn_ = (cr + clear_n) * sc
+            rb_ = (cr + clear_b) * sc
+            exp = 2.0 / 2.45
+            ca, sa = math.cos(a), math.sin(a)
+            n = math.copysign(abs(ca) ** exp, ca) * rn_
+            b = math.copysign(abs(sa) ** exp, sa) * rb_
+            if ca > 0:
+                n *= 1.0 + 0.08 * ca ** 3
+            return P + N * n + B * b, T, N, B
+
+        us = [0.0, 0.06, 0.13, 0.22, 0.34, 0.47, 0.60, 0.72, 0.82, 0.89, 0.94, 0.975, 1.0]
+        rings = []
+        for uu in us:
+            outer = []
+            for seg in range(15):
+                a = U.lerp(-2.24, 2.24, seg / 14)
+                P, T, N, B = bracer_point(uu, a)
+                outer.append(P)
+            inner = []
+            for seg in reversed(range(15)):
+                a = U.lerp(-2.24, 2.24, seg / 14)
+                P_out, T, N, B = bracer_point(uu, a)
+                gu_ = U.lerp(u0, u1, uu)
+                cr = core_radius_fore(gu_)
+                sc = U.piecewise(b_scale_t, b_scale_v, uu)
+                exp = 2.0 / 2.45
+                ca, sa = math.cos(a), math.sin(a)
+                rn_ = (cr + clear_n) * sc - 0.062
+                rb_ = (cr + clear_b) * sc - 0.062
+                n = math.copysign(abs(ca) ** exp, ca) * max(0.04, rn_)
+                b = math.copysign(abs(sa) ** exp, sa) * max(0.04, rb_)
+                if ca > 0:
+                    n *= 1.0 + 0.08 * ca ** 3
+                # use center of forearm at this station
+                idx = max(0.0, min(1.0, uu)) * (len(pts) - 1)
+                i0 = min(len(pts) - 2, int(idx))
+                Pc = pts[i0].lerp(pts[i0 + 1], idx - i0)
+                inner.append(Pc + N * n + B * b)
+            rings.append(outer + inner)
+        bracer = U.loft_rings(f"Forearm_Bracer{suf}_{bi}", rings, MAT['carapace'])
+        U.set_weight(bracer, fore_bone)
+        # pink distal rim
+        arc_pts = []
+        for seg in range(21):
+            a = U.lerp(-2.24, 2.24, seg / 20)
+            p, T, N, B = bracer_point(0.932, a, lift=1.018)
+            arc_pts.append(p)
+        axis_t = fr[10][0]
+        rim = U.tube_along(f"Forearm_BracerRim{suf}_{bi}", arc_pts, 0.032, 8, MAT['pink_trim'],
+                           frames=U.frames_along(arc_pts, axis_t))
+        U.set_weight(rim, fore_bone)
+        # pink rails along both long edges
+        for ei, ae in enumerate((-2.24, 2.24)):
+            edge = []
+            for j in range(13):
+                uu = U.lerp(0.06, 0.925, j / 12)
+                p, T, N, B = bracer_point(uu, ae, lift=1.015)
+                edge.append(p)
+            rail = U.tube_along(f"Forearm_BracerRail{suf}_{bi}_{ei}", edge,
+                                lambda t: 0.018 + 0.020 * math.sin(math.pi * t) ** 0.5, 8, MAT['pink_trim'],
+                                ref_side=(0, 1, 0))
+            U.set_weight(rail, fore_bone)
+
+    # ---- wrist
+    wb = U.uv_sphere(f"Wrist_Ball{suf}", W, 0.33, MAT['metal_dark'], segs=20, rings=14)
+    U.set_weight(wb, fore_bone)
+    wdir = (H - W).normalized()
+    U.set_weight(U.torus(f"Wrist_PinkRing{suf}", W + wdir * 0.03, wdir, 0.325, 0.055, MAT['pink_trim'], sides=24, rsegs=9), fore_bone)
+
+    # ---- pincer palm
+    ppts = U.resample_polyline(U.catmull_rom([W, W.lerp(H, 0.5) + V((0.03, 0, 0.03)), H], 8), 15)
+    pfr = U.frames_along(ppts, (0, 1, 0))
+
+    def palm_sec(t, i):
+        r = U.piecewise([0.0, 0.25, 0.62, 0.88, 1.0], [0.30, 0.39, 0.45, 0.42, 0.34], t)
+        return U.superellipse_section(22, r * 1.03, r * 0.93, 2.40)
+    palm = U.loft_along(f"Claw_Palm{suf}", ppts, palm_sec, MAT['carapace_dark'], frames=pfr)
+    U.set_weight(palm, palm_bone)
+    Ppm, (Tpm, Bpm, Npm) = sample_frame_at(ppts, pfr, 0.55)
+    loop = [Ppm + Npm * math.cos(TAU * k / 24) * 0.455 + Bpm * math.sin(TAU * k / 24) * 0.425 for k in range(24)]
+    U.set_weight(U.tube_loop(f"Claw_PalmCollar{suf}", loop, 0.045, 8, MAT['pink_trim'], axis_hint=Tpm), palm_bone)
+    # palm dorsal spur
+    Psp, (Tsp, Bsp, Nsp) = sample_frame_at(ppts, pfr, 0.42)
+    cone_tooth(f"Claw_PalmSpur{suf}", Psp + Nsp * 0.40, (Nsp * 0.85 - Tsp * 0.3), 0.38, 0.13, MAT['carapace'], sides=10, weight=palm_bone)
+    # hinge axle
+    hinge = U.cylinder_between(f"Claw_Hinge{suf}", H + V((0, -s * 0.42, 0)), H + V((0, s * 0.42, 0)), 0.175, MAT['metal_dark'], sides=20)
+    U.set_weight(hinge, palm_bone)
+    for hy, tag in ((s * 0.415, 'A'), (-s * 0.415, 'B')):
+        cap = U.cylinder_between(f"Claw_HingeCap{tag}{suf}", H + V((0, hy - s * 0.04, 0)), H + V((0, hy + s * 0.04, 0)), 0.215, MAT['metal_mid'], sides=18)
+        U.set_weight(cap, palm_bone)
+        U.set_weight(U.torus(f"Claw_HingeRing{tag}{suf}", H + V((0, hy + s * 0.045, 0)), V((0, 1, 0)), 0.185, 0.040, MAT['pink_trim'], sides=22, rsegs=8), palm_bone)
+
+    # ---- pincer fingers
+    fc = finger_curves(s)
+    bnames = {
+        "outer": ['claw_outer_01' + suf, 'claw_outer_02' + suf],
+        "inner": ['claw_inner_01' + suf, 'claw_inner_02' + suf],
+    }
+    rn_t = [0.0, 0.10, 0.25, 0.45, 0.64, 0.80, 0.91, 0.97, 1.0]
+    rn_v = [0.265, 0.34, 0.40, 0.40, 0.33, 0.23, 0.135, 0.064, 0.012]
+    for kind in ("outer", "inner"):
+        curve = fc[kind]
+        frames = U.frames_along(curve, (0, 1, 0))
+        if kind == "inner":
+            # flip B and N so +N is always the convex (outer) edge and -N the concave cutting edge
+            frames = [(T, -B, -N) for (T, B, N) in frames]
+
+        def blade_sec(t, idx, _rn_t=rn_t, _rn_v=rn_v):
+            tt = idx / 40.0
+            rn = U.piecewise(_rn_t, _rn_v, tt)
+            return U.blade_section(18, rn, rn * 0.57)
+        wfn = chain_weight_from_curve(curve, bnames[kind], 0.11)
+        blade = U.loft_along(f"Claw_{kind.capitalize()}{suf}", curve, blade_sec, MAT['claw'], frames=frames)
+        U.set_weight(blade, wfn)
+        # convex dorsal ridge
+        kpts = []
+        for i in range(26):
+            tt = U.lerp(0.015, 0.965, i / 25)
+            P, (T, B, N) = sample_frame_at(curve, frames, tt)
+            rn = U.piecewise(rn_t, rn_v, tt)
+            kpts.append(P + N * (rn * 0.97))
+        ridge = U.tube_along(f"Claw_{kind.capitalize()}Ridge{suf}", kpts,
+                             lambda t: 0.012 + 0.040 * math.sin(math.pi * t) ** 0.62, 9, MAT['claw'],
+                             ref_side=(0, 1, 0), weight=chain_weight_from_curve(kpts, bnames[kind], 0.11))
+        # serrated teeth along concave gap edge (both fingers unified using flipped frames)
+        for k in range(10):
+            tt = U.lerp(0.105, 0.895, k / 9)
+            P, (T, B, N) = sample_frame_at(curve, frames, tt)
+            rn = U.piecewise(rn_t, rn_v, tt)
+            rb_ = rn * 0.57
+            base = P - N * (rn * 0.66) + B * (-s * rb_ * 0.45)
+            direction = (N * (-0.86) + B * (-s * 0.28) + T * 0.24).normalized()
+            env = math.sin(math.pi * min(1.0, max(0.0, (tt - 0.05) / 0.90)) ** 0.9)
+            length = 0.165 + 0.235 * env + 0.018 * math.sin(k * 2.3)
+            radius = 0.050 + 0.062 * env
+            tooth = cone_tooth(f"Claw_{kind.capitalize()}Tooth{suf}_{k}", base, direction, length, radius, MAT['teeth'], sides=8)
+            U.set_weight(tooth, wfn(base))
+
+
+for s in (1, -1):
+    build_arm(s)

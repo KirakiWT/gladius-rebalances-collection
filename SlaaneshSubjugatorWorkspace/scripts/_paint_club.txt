@@ -1,0 +1,62 @@
+def tile_club():
+    W = H = 512
+    S = 2
+    W2, H2 = W * S, H * S
+    u = (np.arange(W2, dtype=np.float32) + 0.5) / W2
+    v = (np.arange(H2, dtype=np.float32) + 0.5) / H2
+    a = (v * 2.0 - 1.0) * CLUB_AMAX
+    U, A = np.meshgrid(u, a)
+    rgb = np.zeros((H2, W2, 3), dtype=np.float32)
+    alpha = np.zeros((H2, W2), dtype=np.float32)
+
+    # base collar (u ~ 0.11)
+    ulip = 0.110 + 0.020 * np.cos(3.0 * A) + 0.010 * np.cos(5.0 * A + 0.6)
+    lip = np.exp(-((U - ulip) / 0.028) ** 2) * (U < 0.20)
+    # scalloped front rim near u ~ 0.86
+    urim = 0.865 + 0.026 * np.cos(3.0 * A) + 0.014 * np.cos(5.0 * A + 0.5)
+    wrim = 0.034 + 0.008 * np.cos(2.0 * A)
+    rim_d = U - urim
+    rim = smoothstep_np(-0.008, 0.006, rim_d + wrim) * (1.0 - smoothstep_np(0.000, 0.010, rim_d)) * (U > 0.72)
+    rim_hi = smoothstep_np(-0.012, -0.002, rim_d + wrim * 0.55) * (1.0 - smoothstep_np(-0.004, 0.002, rim_d + wrim * 0.55)) * (U > 0.74)
+    # side edge bindings
+    side = smoothstep_np(CLUB_AMAX - 0.095, CLUB_AMAX - 0.050, np.abs(A)) * smoothstep_np(0.09, 0.13, U) * (1.0 - smoothstep_np(0.84, 0.90, U))
+    # crest stripe along the top centreline (A ~ 0)
+    crest = np.exp(-(A / 0.105) ** 2) * smoothstep_np(0.125, 0.155, U) * (1.0 - smoothstep_np(0.79, 0.83, U))
+
+    rgb, alpha = compose(rgb, alpha, PINK_LO, lip * 0.40)
+    rgb, alpha = compose(rgb, alpha, PINK, lip * 0.94)
+    rgb, alpha = compose(rgb, alpha, PINK_LO, rim * 0.35)
+    rgb, alpha = compose(rgb, alpha, PINK, rim * 0.96)
+    rgb, alpha = compose(rgb, alpha, PINK_HI, rim_hi * 0.50)
+    rgb, alpha = compose(rgb, alpha, PINK, side * 0.92)
+    rgb, alpha = compose(rgb, alpha, PINK, crest * 0.96)
+    # crest highlight line + edge shadow
+    crest_hi = np.exp(-(A / 0.032) ** 2) * smoothstep_np(0.15, 0.18, U) * (1.0 - smoothstep_np(0.76, 0.80, U))
+    rgb, alpha = compose(rgb, alpha, PINK_HI, crest_hi * 0.38)
+
+    # painted rivets along the crest and the front rim
+    def PX(uu, aa):
+        return (uu * W2, (aa / CLUB_AMAX * 0.5 + 0.5) * H2)
+
+    def draw_rivets(dr, r_px, fill=255):
+        for uu in np.linspace(0.18, 0.75, 6):
+            cx, cy = PX(uu, 0.0)
+            dr.ellipse([cx - r_px, cy - r_px, cx + r_px, cy + r_px], fill=fill)
+        for aa in np.linspace(-1.45, 1.45, 9):
+            uu = 0.865 + 0.026 * math.cos(3.0 * aa) + 0.014 * math.cos(5.0 * aa + 0.5) - 0.105
+            cx, cy = PX(uu, aa)
+            dr.ellipse([cx - r_px, cy - r_px, cx + r_px, cy + r_px], fill=fill)
+
+    m_riv_d = mask_from_draw(W2, H2, lambda dr: draw_rivets(dr, 0.0105 * W2), W, H)
+    m_riv = mask_from_draw(W2, H2, lambda dr: draw_rivets(dr, 0.0060 * W2), W, H)
+
+    rgb_s = np.asarray(Image.fromarray(to_u8(rgb), 'RGB').resize((W, H), Image.LANCZOS), dtype=np.float32)
+    alpha_s = np.asarray(Image.fromarray(to_u8(alpha * 255.0), 'L').resize((W, H), Image.LANCZOS), dtype=np.float32) / 255.0
+    rgb, alpha = rgb_s.copy(), alpha_s.copy()
+    rgb, alpha = compose(rgb, alpha, PLUM, m_riv_d * 0.55)
+    rgb, alpha = compose(rgb, alpha, PINK_PALE * 0.92, m_riv * 0.85)
+    n = smooth_noise(W, H, 22, 37)
+    rgb *= (0.92 + 0.16 * n)[..., None]
+    return rgb, alpha
+
+
