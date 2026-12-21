@@ -42,9 +42,10 @@
 				<influenceUpkeep base="2.5"/> <!-- %influenceUpkeep base tier=6 factor=1 -->
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="1"/>
+				<damage mul="-0.5"/>
 				<strengthDamage base="1"/> <!-- %strengthDamage base strength=4 -->
 				<!-- <meleeInitiative base="2"/> -->
-				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
+				<moraleMax base="4"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="3"/>
 				<oreCost base="20.0"/> <!-- %oreCost base tier=6 factor=0.5 -->
 				<productionCost base="42.0"/> <!-- %productionCost base tier=6 factor=1 -->
