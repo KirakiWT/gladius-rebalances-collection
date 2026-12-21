@@ -71,7 +71,7 @@
 		<modifier visible="0">
 			<effects>
 				<armor 				base="9"/> 
-				<hitpointsMax 		base="200.0"/> 
+				<hitpointsMax 		base="80.0"/> 
 				<meleeAccuracy 		base="8"/> 
 				<meleeAttacks 		base="3"/>
 				<oreUpkeep 			base="32.0"/> 
@@ -180,9 +180,7 @@
 		<trait name="SuperHeavy"/>
 
 		<trait name="Titan"/>
-		<trait name="ChaosDaemons_MT/QuestorDread"/>
 		<trait name="ChaosSpaceMarines/GlamourOfSlaanesh"/>
-		<trait name="ChaosSpaceMarines/QuicksilverThrone"/>
 		<trait name="Unique"/>
 
 	</traits>

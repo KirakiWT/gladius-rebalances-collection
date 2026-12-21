@@ -19,14 +19,13 @@
 			<effects>
 				<attacks add="2"/>
 				<rangedArmorPenetration add="6"/> <!-- %rangedArmorPenetration add armorPiercing=2 -->
-				<rangedDamage add="20"/> <!-- %rangedDamage add strength=10 -->
+				<rangedDamage add="4"/> <!-- %rangedDamage add strength=10 -->
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
 	</modifiers>
 	<target rangeMax="3"/>
 	<traits>
-		<trait name="LargeBlast"/>
 		<trait name="DestroyerWeapon"/>
 		<trait name="HeavyWeapon"/>
 		<trait name="TwinLinked"/>
