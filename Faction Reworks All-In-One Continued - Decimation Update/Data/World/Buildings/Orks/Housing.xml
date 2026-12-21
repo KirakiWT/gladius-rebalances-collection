@@ -3,19 +3,19 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<productionCost base="30"/>
+				<productionCost base="48"/>
 				<oreCost base="60"/>
 				<populationRequired base="2"/>
 				<slotsRequired base="2"/>
-				<energyUpkeep add="2"/>
+				<energyUpkeep add="3"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
 
-				<populationLimit add="6"/>
+				<populationLimit add="10"/>
 
-				<production add="4"/>
+				<production add="6"/>
 
 
 			</effects>
