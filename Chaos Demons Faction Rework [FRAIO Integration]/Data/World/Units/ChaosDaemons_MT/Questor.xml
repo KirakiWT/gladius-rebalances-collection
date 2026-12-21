@@ -71,13 +71,13 @@
 		<modifier visible="0">
 			<effects>
 				<armor 				base="9"/> 
-				<hitpointsMax 		base="80.0"/> 
+				<hitpointsMax 		base="106.666667"/> 
 				<meleeAccuracy 		base="8"/> 
 				<meleeAttacks 		base="3"/>
 				<oreUpkeep 			base="32.0"/> 
 				<oreCost 			base="740.0"/> 
 				<moraleMax 			base="12"/> 
-				<movementMax 		base="3"/>
+				<movementMax 		base="2"/>
 				<productionCost 	base="60"/>
 				<rangedAccuracy 	base="8"/> 
 				<strengthDamage 	base="12"/>
@@ -174,7 +174,7 @@
 
 	<traits>
 
-		<trait name="MoveThroughCover"/>
+		<trait name="ChaosSpaceMarines/MarkOfSlaanesh"/>
 		<trait name="Vehicle"/>
 		<trait name="Walker"/>
 		<trait name="SuperHeavy"/>
