@@ -1,0 +1,43 @@
+{
+  "name": "armor_inpaint_d56",
+  "prompt_id": "c55525a8-c3e0-4693-a4bc-cae307c39ef9",
+  "seconds": 29.13,
+  "wall_seconds": 29.32,
+  "raw": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\_work\\inpaint_d56\\armor_inpaint_d56.raw.png",
+  "final": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\out\\armor_inpaint_d56.png",
+  "workflow": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\_work\\inpaint_d56\\armor_inpaint_d56.workflow.json",
+  "input_ref": "armor_trials_768/armor_trials_768_source_crop_inpaint.png",
+  "mask_ref": "armor_trials_768/armor_trials_768_mask_armor_inpaint.png",
+  "params": {
+    "seed": 912001,
+    "steps": 26,
+    "cfg": 3.6,
+    "sampler": "er_sde",
+    "scheduler": "simple",
+    "denoise": 0.56
+  },
+  "mask_core_px": 252911,
+  "gains": [
+    {
+      "gain": 0.9160483042981123,
+      "raw_mean": 0.29541322588920593,
+      "ref_mean": 0.2486562728881836,
+      "raw_std": 0.14708080887794495,
+      "ref_std": 0.13473312556743622
+    },
+    {
+      "gain": 0.8476416536254641,
+      "raw_mean": 0.23420611023902893,
+      "ref_mean": 0.2109997570514679,
+      "raw_std": 0.1526256948709488,
+      "ref_std": 0.12937189638614655
+    },
+    {
+      "gain": 1.013130574690116,
+      "raw_mean": 0.12429418414831161,
+      "ref_mean": 0.14404186606407166,
+      "raw_std": 0.08773880451917648,
+      "ref_std": 0.08889086544513702
+    }
+  ]
+}

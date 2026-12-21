@@ -1,0 +1,87 @@
+{
+  "mesh": "Combined",
+  "uv": "AtlasUV",
+  "unit": "PlagueBurstCrawler",
+  "faction": "ChaosDaemons_MT",
+  "scale": 15,
+  "curve": "smooth",
+  "extra_bones": [
+    "bp_main_cannon_top",
+    "mkr_main_cannon_barrel_inside_01",
+    "mkr_main_cannon_barrel_inside_02",
+    "mkr_main_cannon_barrel",
+    "mkr_main_cannon_barrel_above_01",
+    "mkr_main_cannon_barrel_above_02",
+    "aim_horizontal_right",
+    "aim_vertical_right",
+    "mkr_right_bile_thrower",
+    "mkr_right_lascannon",
+    "mkr_right_bile_thrower_exhaust",
+    "mkr_right_tube_drip_02",
+    "mkr_right_tube_drip_01",
+    "mkr_right_barrel_drip_02",
+    "mkr_right_barrel_drip_01",
+    "aim_horizontal_left",
+    "aim_vertical_left",
+    "mkr_left_lascannon",
+    "mkr_left_bile_thrower_exhaust",
+    "mkr_left_bile_thrower",
+    "mkr_left_tube_drip_01",
+    "mkr_left_tube_drip_02",
+    "mkr_left_barrel_drip_01",
+    "mkr_left_barrel_drip_02",
+    "mkr_front_autocannon",
+    "mkr_front_gun",
+    "marker_icon",
+    "marker_chest_front",
+    "mkr_trackdust_r_03",
+    "mkr_trackdust_r_02",
+    "mkr_trackdust_r_01",
+    "mkr_trackdust_l_03",
+    "mkr_trackdust_l_02",
+    "mkr_trackdust_l_01",
+    "mkr_bottom_mid",
+    "mkr_bottom_front",
+    "mkr_bottom_back"
+  ],
+  "clips": {
+    "Idle": {
+      "action": "idle",
+      "slot": "OBSkeleton"
+    },
+    "Move": {
+      "action": "Move",
+      "slot": "OBArmature"
+    },
+    "MoveBegin": {
+      "action": "MoveBegin",
+      "slot": "OBArmature"
+    },
+    "MoveEnd": {
+      "action": "MoveEnd",
+      "slot": "OBArmature"
+    },
+    "Attack": {
+      "action": "Attack",
+      "slot": "OBArmature"
+    },
+    "Die": {
+      "action": "die",
+      "slot": "OBSkeleton"
+    }
+  },
+  "bridges": {},
+  "textures": {
+    "format": "DXT1",
+    "mips": true,
+    "include": true,
+    "Diffuse": "@model/Retexture Testing/textures/PlagueBurstCrawler_base_4096.png",
+    "Normal": "@model/Porting/PlagueBurstCrawler_normal_2048.png",
+    "SIC": "@model/Porting/PlagueBurstCrawler_sic_2048.png",
+    "sic_min": 0,
+    "sic_gain": 100,
+    "flip": false,
+    "z": false,
+    "pack": false
+  }
+}

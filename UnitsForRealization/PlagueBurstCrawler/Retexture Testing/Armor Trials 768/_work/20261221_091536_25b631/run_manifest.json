@@ -1,0 +1,71 @@
+{
+  "tool_version": "1.1.0",
+  "run_id": "20261221_091536_25b631",
+  "started_at": "2026-12-21T09:15:36+03:00",
+  "finished_at": "2026-12-21T09:18:42+03:00",
+  "base_url": "http://127.0.0.1:8188",
+  "spec_file": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\spec.json",
+  "out_dir": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\out",
+  "work_dir": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\_work\\20261221_091536_25b631",
+  "jobs": [
+    {
+      "name": "armor_bold_d48",
+      "op": "refine",
+      "input": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\source_crop.png",
+      "status": "success",
+      "param": {
+        "seed": 912001,
+        "steps": 24,
+        "cfg": 3.5,
+        "sampler": "er_sde",
+        "scheduler": "simple",
+        "denoise": 0.48,
+        "resize_max": 768,
+        "color_match": "meanstd",
+        "preserve_black": true
+      },
+      "upscale": null,
+      "output": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\out\\armor_bold_d48.png",
+      "stages": [
+        {
+          "kind": "refine",
+          "prompt_id": "cb526dca-d84d-4e8c-8a24-0ff8d9ea1c26",
+          "seconds": 184.42,
+          "graph": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\_work\\20261221_091536_25b631\\armor_bold_d48.refine.workflow.json",
+          "raw": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\_work\\20261221_091536_25b631\\armor_bold_d48.refine.raw.png",
+          "input_ref": "texture_studio/20261221_091536_25b631_armor_bold_d48_refine_in.png"
+        }
+      ],
+      "error": null,
+      "input_sha256": "36aeadef1dfe7f2ad3a0a90395e70a7df1e304091b85f3459531da951835f73f",
+      "resize_dims": [
+        768,
+        768
+      ],
+      "resize_effective": false,
+      "intermediate": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\_work\\20261221_091536_25b631\\armor_bold_d48.refine.raw.png",
+      "output_size": [
+        768,
+        768
+      ],
+      "output_sha256": "f790fee46d9dd56741fa3bf8b2d0134a43eaaa1d7b8eba6700d50ac07dd1993c",
+      "postprocess": {
+        "size": [
+          768,
+          768
+        ],
+        "color_match": "meanstd",
+        "preserve_black": true,
+        "applied": true
+      }
+    }
+  ],
+  "sheet": {
+    "path": "C:\\Users\\Tinacia\\Documents\\Proxy Studios\\Gladius\\ModsProjection\\gladius-rebalances-collection\\UnitsForRealization\\PlagueBurstCrawler\\Retexture Testing\\Armor Trials 768\\out\\contact_sheet.png",
+    "items": 1,
+    "columns": 2,
+    "width": 1072,
+    "height": 636,
+    "sha256": "965f472ee2d581474f0498f8e561d67ebc52459629ad6f7ff17d405e62604526"
+  }
+}

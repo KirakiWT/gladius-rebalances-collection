@@ -1,0 +1,119 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "moss_image_sft_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+      "type": "moss_image"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "texture_studio/20261221_091536_25b631_armor_bold_d48_refine_in.png"
+    }
+  },
+  "5": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Extreme close-up texture of battle-damaged Chaos Space Marine tank armor: thick weathered mustard-yellow and dirty olive enamel paint heavily chipping and flaking away, exposing raw corroded steel and gunmetal underneath. Deep orange-brown rust blooms, crusty corrosion, pitted pockmarks, blistered peeling paint edges, gouges, scratches, soot, oil streaks and dried grime. Crisp readable material separation between matte chalky painted armor and glossy bare scraped metal with bright steel highlights on rivets and worn edges. Preserve the exact layout, plate outlines, raised borders, rivets, panel seams, dark gaps and silhouettes; restyle surface materials only. Grimdark hand-painted miniature texture, highly detailed, sharp focus, dramatic micro-contrast, top-down flat texture map.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "changed layout, moved panels, changed silhouettes, extra plates, extra symbols, text, letters, runes, watermark, signature, blurry, low detail, smooth plastic, flat untextured colors, uniform color, subtle change, soft focus, oversaturated neon, cartoon, anime, frame, border, artifacts",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "VAEEncodeTiled",
+    "inputs": {
+      "pixels": [
+        "4",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 16,
+      "temporal_overlap": 4
+    }
+  },
+  "8": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 912001,
+      "steps": 24,
+      "cfg": 3.5,
+      "sampler_name": "er_sde",
+      "scheduler": "simple",
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "6",
+        0
+      ],
+      "latent_image": [
+        "7",
+        0
+      ],
+      "denoise": 0.48
+    }
+  },
+  "9": {
+    "class_type": "VAEDecodeTiled",
+    "inputs": {
+      "samples": [
+        "8",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "tile_size": 256,
+      "overlap": 64,
+      "temporal_size": 16,
+      "temporal_overlap": 4
+    }
+  },
+  "10": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "9",
+        0
+      ],
+      "filename_prefix": "texture_studio/20261221_091536_25b631/armor_bold_d48_refine"
+    }
+  }
+}
