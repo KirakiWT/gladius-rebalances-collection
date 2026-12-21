@@ -13,7 +13,7 @@
 	<weapons>
 		<weapon name="ChaosDaemons_MT/PlagueburstMortar">
 			<model>
-				<projectileWeapon muzzleBone="mkr_main_cannon_barrel" fireInterval="1.0" effectFaceWeight="0"/>
+				<projectileWeapon muzzleBone="mkr_main_cannon_barrel" fireInterval="1.0" effectFaceWeight="1"/>
 			</model>
 		</weapon>
 		<weapon name="ChaosDaemons_MT/PlagueburstEntropyCannon">
@@ -39,10 +39,10 @@
 				<movementMax base="4"/>
 				<productionCost base="54"/>
 				<rangedAccuracy base="8"/>
-				<foodCost base="60"/>
-				<energyCost base="60"/>
-				<foodUpkeep base="3"/>
-				<energyUpkeep base="3"/>
+				<foodCost base="40"/>
+				<oreCost base="80"/>
+				<foodUpkeep base="2"/>
+				<oreUpkeep base="4"/>
 			</effects>
 		</modifier>
 	</modifiers>
