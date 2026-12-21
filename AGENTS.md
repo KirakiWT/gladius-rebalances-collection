@@ -1,19 +1,20 @@
-# Gladius Project Instructions
+# Gladius project instructions
 
-## Project scope
-- Read [Documentation/README.md](Documentation/README.md) for active packages and workflow. Open other references as needed. Preserve vanilla references and legacy packages unless explicitly requested.
-- For stylized text / text-logo requests use the protected ComfyUI generator via `D:\AI\ToolsForUse\ComfyUI\Stylized_Texts.md` (route: `D:\AI\ToolsForUse\README.md` → `ComfyUI\README.md` → `Stylized_Texts.md`); do not rebuild or edit the canonical workflow.
-- For ComfyUI workflows read `D:\AI\ToolsForUse\ComfyUI\Approved_Workflows.md` before creating/editing/deleting/reusing workflows and follow its policy (permanent approved workflows cannot be deleted; changes only after user confirmation via `question` + `approved_workflows.py update`; ask via `question` before promoting).
-- ToolsForUse: existing verified tools, templates, approved snapshots, tests and docs are stable — do not overwrite, rewrite or restructure them without explicit user permission; new tasks use new files/tools or separate versions. For toolkit extension read `D:\AI\ToolsForUse\STANDARDS.md`, follow the general→specific link tree, update `meta\catalog.json` and run `meta\verify_toolkit.py`; fix an existing tool only after confirming a concrete defect with the user, with tests and a focused regression check.
+Read [Documentation/README.md](Documentation/README.md) once for current packages and delivery. Check Git root, branch, revision and existing changes. Keep the pre-edit revision for validation and sync. Preserve unrelated work, vanilla, reference packages, imports and legacy data.
 
 ## Investigation
-- Verify the requested outcome against active IDs and effective values. If a mismatch leaves materially different gameplay choices, use `question` before the affected edit. Explain the difference and recommend an option. Ask in chat if the tool is unavailable. Continue independent work.
-- For Gladius edits, inspect with `D:\AI\ToolsForUse\bin\gladius_inspect.py` (`unit`, `weapon`, `trait`, `--traits`, `diff`); use `gladius_weapon_clone.py --apply` for unit-specific copies of shared weapons; after edits run `gladius_validate.py` and `gladius_inspect.py diff` (route: `D:\AI\ToolsForUse\bin\README.md`).
-- Search relevant directories once per related batch. Reuse valid evidence. Consult official documents and shipped XML before targeted disassembly. Reuse cached symbols instead of reparsing Gladius.pdb.
+- Confirm IDs, enabled layers, effective values and exclusions. Ask about ambiguous gameplay or approach choices before the affected edit; when several approaches, formats or scope options are plausible, use `question` instead of guessing. Follow the project reference links selectively. Check shipped examples and official docs before targeted symbol searches. Cache evidence per game build.
+- From TOOLS_ROOT read README.md → bin/README.md. Pass --repo explicitly. Compare lib/layers.json with the current project. Use the same ordered --root set for inspection, cloning and validation of a given scope. Include all dependencies and only requested optional packages. Inspect competing definitions, extensions, patch counts and shared consumers. The inspector alone does not simulate the loader.
+- Inspect via gladius_inspect.py find/unit/weapon/trait. For one consumer of a shared weapon preview gladius_weapon_clone.py first. Apply only the reviewed plan. Follow production, prerequisites, targeting, stacking and expiry. Check EN/RU and avoid duplicating card statistics. For assets verify references, filenames, actual format and affected plus unaffected examples.
 
-## Validation
-- Check intended and unaffected cases against the latest request. Follow the project verification steps and review the final diff. Separate documented, inferred and in-game results.
+## Asset-only edits
+- For requests limited to file format/compression, scale, icon or path changes, do not open Blender or Texturing UV/material workflows unless requested. Inspect DDS headers with files/asset_probe.py or a small header check, convert only the requested files, and verify format, dimensions, mip count, alpha and decoded-content preservation.
+- Game binaries explicitly recognize DDS DXT1, DXT3 and DXT5; do not assume BC7 or other DX10 formats work without runtime evidence. Confirm the target codec or ask one narrow question if the request is ambiguous.
+- When validating changes that include DDS files, pass only changed XML files to gladius_validate.py (it reports .dds paths as unsupported file); check textures with asset_probe.py. Ignore unrelated uncommitted user files such as AGENTS.md line-ending warnings when scoping validation.
 
-## Implementation and delivery
-- Preserve unrelated work. Do not deploy intermediate changes. Follow project delivery instructions. Publish changes to `main`.
-- For every Gladius change, update both the repository package and its live copy in the game's `Mods` folder (`C:\Users\Tinacia\Documents\Proxy Studios\Gladius\Mods\<package>`); mirror added, modified, and deleted files, verify copied hashes, and leave unrelated or engine-generated files untouched.
+## Verification and delivery
+- Run gladius_validate.py and gladius_inspect.py diff against the saved base. Read warnings and skipped checks. Check deletions and new files separately. Review the final Git diff. Report static evidence, inference and fresh-game tests separately.
+- For gameplay package changes prepare both repository and live Mods copies. Resolve GLADIUS_MODS explicitly and use files/README.md → mirror_sync.py per package. Scope the plan to owned changes, preserve generated assets and verify hashes after copying. No live sync for documentation alone. If a location, deployment permission or runtime is unavailable report the pending step. Never deploy intermediate files.
+- Follow Documentation/README.md for delivery. Publish to main only when authorized. Otherwise provide the changed paths in a ZIP plus a deletion list. Never push unrelated changes.
+
+For recurring gaps, follow the global proposal rule and TOOLS_ROOT/STANDARDS.md → Tool proposals and acceptance. Use `question` before agent-initiated permanent extensions. Keep project details here and reusable rules in the toolkit.
