@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Weapons/DeathRay">
+	<model>
+		<projectileWeapon fireInterval="1.0"
+				fireSound="Weapons/EarthshakerCannon"
+				fireSoundCount="3"
+				muzzleFlashesBlueprint="Effects/CannonMuzzleFlashes"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="2"/>
+				<rangedArmorPenetration add="5"/> <!-- %rangedArmorPenetration add armorPiercing=2 -->
+				<rangedDamage add="4"/> <!-- %rangedDamage add strength=8 -->
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<target rangeMin="2" rangeMax="5"/>
+	<traits>
+		<trait name="Barrage"/>
+		<trait name="IgnoresCover"/>
+		<trait name="NoEscape"/>
+		<trait name="LargeBlast"/>
+		<trait name="Poisoned" rank="0"/>
+		<trait name="ChaosSpaceMarines/BlastDamage" requiredUpgrade="ChaosDaemons_MT/BlastDamage"/>
+	</traits>
+</weapon>

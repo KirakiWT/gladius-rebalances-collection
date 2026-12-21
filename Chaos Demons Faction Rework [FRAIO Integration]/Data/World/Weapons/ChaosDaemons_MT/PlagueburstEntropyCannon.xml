@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Weapons/RapidFireBattleCannon">
+	<model>
+		<beamWeapon fireInterval="1.0"
+				fireSound="Weapons/Lascannon"
+				fireSoundCount="6"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="1"/>
+				<rangedArmorPenetration add="7"/> <!-- %rangedArmorPenetration add armorPiercing=1 -->
+				<rangedDamage add="10"/> <!-- %rangedDamage add strength=9 -->
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<target rangeMax="3"/>
+	<traits>
+		<trait name="HeavyWeapon"/>
+		<trait name="ChaosSpaceMarines/LasDamage" requiredUpgrade="ChaosDaemons_MT/LasDamage"/>
+	</traits>
+</weapon>
