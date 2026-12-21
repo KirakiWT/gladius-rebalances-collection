@@ -375,6 +375,13 @@
 				<action animation="Units/AstraMilitarum/LordCommissarIdle"
 						sound="Actions/Construct"/>
 			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="30"/>
+					</effects>
+				</modifier>
+			</modifiers>
 			<beginTargets>
 				<target rangeMax="0">
 					<conditions>
