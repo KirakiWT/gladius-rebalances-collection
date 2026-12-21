@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit>
+	<model>
+		<unit mesh="Units/Orks/FeralAttackSquig"
+				material="Units/Orks/FeralAttackSquig"
+				idleAnimation="Units/Orks/FeralAttackSquigIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				scale="1 1 1"
+				bloodBone="Bone104"
+				walker="1"/>
+	</model>
+
+	<group size="3" rowSize="2" memberDeltaX="70" memberDeltaY="90"/>
+
+	<weapons>
+
+        <weapon name="SharpTeeth">
+			<model>
+				<weapon fireInterval="3"
+						fireSoundCount="0"/>
+			</model>
+		</weapon>
+
+	</weapons>
+	<modifiers>
+
+		<modifier visible="0">
+			<effects>
+
+				<armor base="2"/> 					
+				<hitpointsMax base="4.0"/> 			
+				<moraleMax base="8"/> 				
+				<movementMax base="3"/>
+
+				<meleeAccuracy base="8"/> 			
+				<meleeAttacks base="2"/>
+				<strengthDamage base="2"/>			
+				<rangedAccuracy base="4"/> 													
+
+				<foodCost base="10.0"/> 			
+				<productionCost base="12.0"/> 		
+				<foodUpkeep base="0.5"/> 	
+				<influenceUpkeep base="0.5"/> 		
+
+			</effects>
+		</modifier>
+
+	</modifiers>
+
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseInfantryScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+
+	<actions>
+		<attack>
+			<model>
+				<action	animation=                  "Units/Orks/FeralAttackSquigAttack"
+						beginFire="0.8"
+						endFire="1.8"
+						chargeAnimation=            "Units/Orks/FeralAttackSquigCharge"
+						chargeBeginFire="0.1"
+						chargeEndFire="1.4"
+						chargeDefenseAnimation=     "Units/Orks/FeralAttackSquigChargeDefense"
+						meleeAnimation=             "Units/Orks/FeralAttackSquigMelee"
+						meleeDefenseAnimation=      "Units/Orks/FeralAttackSquigMeleeDefense"
+						meleeBeginSwing="0.5"
+						meleeEndSwing="1.0"/>
+			</model>		
+		</attack>
+		<die>
+			<model>
+				<action animation=      "Units/Orks/FeralAttackSquigDie"
+						sound=          "Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="1.8"
+						voiceSound="Units/Orks/InfantryDie"
+						voiceSoundCount="5"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="1.0"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation=      "Units/Orks/FeralAttackSquigMove"
+						sound=          "Units/Orks/InfantryMove"
+						soundCount="4"/>
+			</model>
+		</move>
+
+	</actions>
+
+
+	<traits>
+
+		<trait name="Bosspole" requiredUpgrade="Orks/Bosspole"/>
+		<trait name="Orks/CreateOrkoidFungusOnDeath"/>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="Orks/ExtraInfantryArmour"/>
+		<trait name="FuriousCharge"/>
+		<trait name="Orks/MightMakesRight"/>
+		<trait name="MobRule"/>
+		<trait name="Orks/GreenTideHealing"/>
+		<trait name="OrkoidFungusBonusHealingRate" requiredUpgrade="Orks/OrkoidFungusBonusHealingRate"/>
+		<trait name="Orks/Scavenger"/>
+
+		<trait name="Exotic"/>
+	</traits>
+</unit>

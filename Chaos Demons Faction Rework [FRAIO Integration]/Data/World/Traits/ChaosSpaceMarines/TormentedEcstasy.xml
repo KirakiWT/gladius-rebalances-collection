@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" visibilityCategory="Weapon">
+	<onCombatOpponentModifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<self>
+						<attacking/>
+					</self>
+					<opponent>
+						<noAttacking/>
+						<noTrait name="Fortification"/>
+						<noTrait name="ChaosSpaceMarines/EcstaticTorment"/>
+						<noTrait name="Tyranids/SynapseLink"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<addTrait name="ChaosSpaceMarines/EcstaticTorment" duration="2"/>
+			</effects>
+		</modifier>
+	</onCombatOpponentModifiers>
+</trait>

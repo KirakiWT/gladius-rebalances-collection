@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon>
+	<model>
+		<weapon/>
+	</model>
+
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeAttacks base="3"/>
+				<meleeAccuracy min="12"/> 
+				<meleeArmorPenetration add="0"/> 
+				<strengthDamage base="2"/> 
+			</effects>
+		</modifier>
+	</modifiers>
+
+	<target rangeMax="1">
+		<conditions>
+			<unit>
+				<noTrait name="Flyer"/>
+				<noTrait name="Fortification"/>
+				<noTrait name="Vehicle"/>
+			</unit>
+		</conditions>
+	</target>
+
+	<traits>
+		<trait name="Melee"/>
+		<trait name="SistersOfBattle/MeleeWeaponBonus" requiredUpgrade="SistersOfBattle/MeleeWeaponBonus"/>
+	</traits>
+</weapon>

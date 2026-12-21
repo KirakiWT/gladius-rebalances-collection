@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit>
+	<model>
+		<unit mesh="Units/ChaosSpaceMarines/Questor"
+				material="Units/ChaosSpaceMarines/Questor"
+				idleAnimation="Units/AstraMilitarum/ScoutSentinelIdle0"
+				idleAnimationCount="1"
+				normalWeight="0.1"
+				scale="1.3 1.3 1.3"
+				syncMovementSounds="1"
+				explosionsBone="HullBone"
+				walker="1"/>
+	</model>
+	<group size="1" rowSize="1" memberDeltaX="64" memberDeltaY="110"/>
+	<weapons>
+
+
+		<weapon name="ChaosSpaceMarines/InfernoBolter">
+			<model>
+				<projectileWeapon 
+					muzzleBone=	".InfernoBolterMuzzle0"/>
+			</model>
+		</weapon>
+
+		<weapon 
+			name="ChaosSpaceMarines/DoomSiren" 
+			slotName="ChaosSpaceMarines/DoomSiren"
+			enabled="0">
+			<model>
+				<beamWeapon 
+					muzzleBone=	".DoomSirenMuzzle0"/>
+			</model>
+		</weapon>	
+
+		<weapon 
+			name="ChaosSpaceMarines/TormentorCannon" 
+			slotName="ChaosSpaceMarines/TormentorCannon"
+			count="2"
+			enabled="0">
+			<model>
+				<beamWeapon 
+					mesh=		"Weapons/ChaosSpaceMarines/TormentorCannon"
+					material=	"Weapons/SpaceMarines/FortressOfRedemptionTurret"
+					bone=		"HullBone"
+					muzzleBone=	".TormentorMuzzle"
+					muzzleCount="2"/>
+			</model>
+		</weapon>		
+
+		<weapon 
+			name="ChaosSpaceMarines/PsiPulseGenerator" 
+			slotName="ChaosSpaceMarines/PsiPulseGenerator"
+			count="2"
+			enabled="0">
+			<model>
+				<beamWeapon 
+					mesh=		"Weapons/ChaosSpaceMarines/PsiPulseGenerator"
+					material=	"Weapons/SpaceMarines/FortressOfRedemptionTurret"
+					bone=		"HullBone"
+					muzzleBone=	".PsiPulseGeneratorMuzzle"
+					muzzleCount="2"/>
+			</model>
+		</weapon>
+
+		<weapon name="Stomp" slotName="Stomp" enabled="0"/>
+
+	</weapons>
+
+
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor 				base="9"/> 
+				<hitpointsMax 		base="200.0"/> 
+				<meleeAccuracy 		base="8"/> 
+				<meleeAttacks 		base="3"/>
+				<oreUpkeep 			base="32.0"/> 
+				<oreCost 			base="740.0"/> 
+				<moraleMax 			base="12"/> 
+				<movementMax 		base="3"/>
+				<productionCost 	base="72.0"/> 
+				<rangedAccuracy 	base="8"/> 
+				<strengthDamage 	base="12"/>
+
+
+			</effects>
+		</modifier>
+	</modifiers>
+
+
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseVehiclesScore base="2.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+
+
+	<actions>
+		<attack>
+			<model>
+				<action
+						animation="Units/AstraMilitarum/ScoutSentinelAttack"
+						beginFire="0.25" endFire="2.9"/>
+			</model>				
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/AstraMilitarum/ScoutSentinelDie"
+						sound="Units/LargeVehicleDie"
+						soundCount="3"
+						soundDelay="0.45"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="0.75"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/AstraMilitarum/ScoutSentinelMove"
+						sound="Units/AstraMilitarum/ScoutSentinelMove"
+						soundCount="1"/>
+			</model>				
+		</move>
+
+
+
+		<useWeapon 
+				cooldown="1"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				weaponSlotName="ChaosSpaceMarines/TormentorCannon">
+			<model>
+				<action	animation="Units/AstraMilitarum/ScoutSentinelAttack"
+						beginFire="0.25"
+						endFire="2.9"/>
+			</model>
+		</useWeapon>
+
+		<useWeapon 
+				cooldown="4"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				weaponSlotName="ChaosSpaceMarines/DoomSiren">
+			<model>
+				<action	animation="Units/AstraMilitarum/ScoutSentinelAttack"
+						beginFire="0.25"
+						endFire="2.9"/>
+			</model>
+		</useWeapon>
+
+		<useWeapon 
+				cooldown="1"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				weaponSlotName="ChaosSpaceMarines/PsiPulseGenerator">
+			<model>
+				<action	animation="Units/AstraMilitarum/ScoutSentinelAttack"
+						beginFire="0.25"
+						endFire="2.9"/>
+			</model>
+		</useWeapon>
+
+		<stomp 	consumedActionPoints="0"
+				cooldown="1"
+				requiredActionPoints="0"
+				weaponSlotName="Stomp"/>
+
+	</actions>
+
+
+	<traits>
+
+		<trait name="MoveThroughCover"/>
+		<trait name="Vehicle"/>
+		<trait name="Walker"/>
+		<trait name="SuperHeavy"/>
+
+		<trait name="Titan"/>
+		<trait name="ChaosSpaceMarines/GlamourOfSlaanesh"/>
+		<trait name="ChaosSpaceMarines/QuicksilverThrone"/>
+		<trait name="Unique"/>
+
+	</traits>
+</unit>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff">
+
+	<perTurnModifiers endure="0">
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="Fortification"/>
+					<noTrait name="Steadfast"/>
+				</unit>
+			</conditions>
+			<effects>
+				<morale add="-3"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<noTrait name="Fortification"/>
+					<noTrait name="Steadfast"/>
+				</unit>
+			</conditions>
+			<effects>
+				<damage mul="0.17"/>
+				<movementMax add="1"/>
+				<damageTaken mul="0.33"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	
+</trait>

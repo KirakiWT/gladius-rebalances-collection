@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit>
+	<model>		
+		<unit mesh="Units/SistersOfBattle/SistersRhino"
+				material="Units/SistersOfBattle/SistersRhino"
+				idleAnimation="Units/ChaosSpaceMarines/ChaosRhinoIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				scale="0.9 0.9 0.9"
+				explosionsBone="Bone001"
+				uvAnimated="0"/>
+	</model>
+	<group size="1" rowSize="2" memberDeltaX="100" memberDeltaY="110"/>
+
+	<weapons>
+		<weapon name="StormBolter">
+			<model>
+				<projectileWeapon 
+						muzzleBone=".Muzzle" 
+						muzzleCount="2"
+						effectFaceWeight="0"/>
+			</model>
+		</weapon>
+
+		<weapon name="SistersOfBattle/SanctifiedSpikes" slotName="SistersOfBattle/SanctifiedSpikes" enabled="1"/>
+
+	</weapons>
+
+
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="7"/> 					
+				<cargoSlots base="6"/> 				
+				<hitpointsMax base="24.0"/> 		
+				<moraleMax base="10"/> 				
+				<movementMax base="4"/>
+				<productionCost base="30.0"/> 		
+				<rangedAccuracy base="8"/> 			
+				<requisitionsUpkeep base="1.5"/> 	
+				<requisitionsCost base="30.0"/> 	
+			</effects>
+		</modifier>
+	</modifiers>
+	
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseVehiclesScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action animation="Units/ChaosSpaceMarines/ChaosRhinoAttack"
+						beginFire="0.75"
+						endFire="2.67"
+						chargeBeginFire="0.1"
+						chargeEndFire="1.5"/>
+			</model>	
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/ChaosSpaceMarines/ChaosRhinoDie"
+						sound="Units/MediumVehicleDie"
+						soundCount="3"
+						soundDelay="0.1"
+						voiceSound="Units/ChaosSpaceMarines/VehicleDie"
+						voiceSoundCount="3"/>
+			</model>		
+		</die>
+		<move>
+			<model>
+				<action animation="Units/ChaosSpaceMarines/ChaosRhinoMove"
+						sound="Units/SpaceMarines/TankMove"
+						soundCount="3"/>
+			</model>		
+		</move>
+
+
+		<destroyerBlades cooldown="1"
+				weaponSlotName="SistersOfBattle/SanctifiedSpikes"
+				visible="0">
+			<model>
+			</model>
+		</destroyerBlades>	
+
+		<createSmokeScreen cooldown="10"
+				icon="Traits/SmokeScreen"
+				requiredUpgrade="SistersOfBattle/SmokeLauncher">
+			<model>
+				<action sound="Actions/SmokeScreen"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addFeature duration="3" name="SmokeScreen"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</createSmokeScreen>
+
+	</actions>
+
+
+	<traits>
+		<trait name="SistersOfBattle/ShieldOfFaith"/>
+		<trait name="SistersOfBattle/MartyrSpirit"/>
+		<trait name="SistersOfBattle/OathOfFaith"/>
+		<trait name="DozerBlade" 					requiredUpgrade="SistersOfBattle/DozerBlade"/>
+		<trait name="ExtraVehicleArmour" 			requiredUpgrade="SistersOfBattle/ExtraVehicleArmour"/>	
+		<trait name="Tank"/>
+		<trait name="Transport"/>
+		<trait name="Vehicle"/>
+
+		<trait name="MobileCommand"/>
+		<trait name="AssaultVehicle"/>
+	</traits>
+</unit>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Buff" visibilityCategory="Weapon">
+	<onCombatOpponentModifiers>
+		<modifier>
+			<conditions>
+				<encounter>
+					<self>
+						<attacking/>
+					</self>
+					<opponent>
+						<noAttacking/>
+						<noTrait name="ChaosSpaceMarines/Psychotic"/>
+					</opponent>
+				</encounter>
+			</conditions>
+			<effects>
+				<addTrait name="ChaosSpaceMarines/Psychotic" duration="3"/>
+			</effects>
+		</modifier>
+	</onCombatOpponentModifiers>
+</trait>

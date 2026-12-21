@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon>
+	<model>
+		<beamWeapon 
+				fireSound="Weapons/HaywireBlaster"
+		 		fireSoundCount="4"
+		 		beamsBlueprint="Effects/HeavyArcBeams"
+				beamsEmitterBlueprint="Effects/FrazzleEmitter"
+				muzzleFlashesBlueprint="Effects/PlasmaMuzzleFlashes"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks 				add="1"/>
+				<rangedArmorPenetration add="2"/> 
+				<rangedDamage 			add="2"/> 
+				<strengthDamage 		base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<target rangeMax="3"/>
+	<traits>
+		<trait name="Assault"/>
+		<trait name="PsychicLash"/>
+		<trait name="PsychicPower"/>
+		<trait name="ChaosSpaceMarines/PsychicAssault"/>
+	</traits>
+</weapon>

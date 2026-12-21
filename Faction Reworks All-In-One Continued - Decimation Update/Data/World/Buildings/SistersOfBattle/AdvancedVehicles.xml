@@ -34,7 +34,8 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-		<produceUnit unit="SistersOfBattle/Immolator"/>
+		<produceUnit unit="SistersOfBattle/SistersRhino"/>
+		<produceUnit unit="SistersOfBattle/Immolator" requiredUpgrade="SistersOfBattle/Immolator"/>
 		<produceUnit unit="SistersOfBattle/Mortifier" requiredUpgrade="SistersOfBattle/Mortifier"/>
 		<produceUnit unit="SistersOfBattle/Castigator" requiredUpgrade="SistersOfBattle/Castigator"/>
 		<produceUnit unit="SistersOfBattle/Exorcist" requiredUpgrade="SistersOfBattle/Exorcist"/>
