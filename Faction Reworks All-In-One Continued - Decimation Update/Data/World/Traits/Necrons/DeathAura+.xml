@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff"
+		stacking="1">
+	<perTurnModifiers endure="0">
+		<modifier>
+			<conditions>
+				<unit>
+					<enemy/>
+					<noTrait name="Flyer"/>
+				</unit>
+			</conditions>
+			<effects>
+				<weaponDamage weapon="DeathAura+"/>
+			</effects>
+		</modifier>
+	</perTurnModifiers>
+</trait>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<building>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<productionCost base="60"/>
+				<oreCost base="90"/>
+				<populationRequired base="3"/>
+				<slotsRequired base="3"/>
+				<energyUpkeep add="5"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<effects>
+				<production add="12"/>
+				<influence add="14"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseHeroesProductionScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<produceUnit unit="Necrons/Deceiver+"/>
+		<produceUnit unit="Necrons/Nightbringer+"/>
+	</actions>
+</building>

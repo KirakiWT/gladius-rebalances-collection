@@ -23,6 +23,11 @@
 				<projectileWeapon muzzleBone="DoubleMuzzle" muzzleCount="2" fireInterval="0.5"/>
 			</model>
 		</weapon>
+		<weapon name="CloseCombatWeapon">
+			<model>
+				<weapon fireInterval="10.0"/>
+			</model>
+		</weapon>
 	</weapons>
 	<modifiers>
 		<modifier visible="0">
@@ -118,5 +123,6 @@
 		<trait name="Orks/Scavenger"/>
 		<trait name="Pinning"/>
 		<trait name="Orks/GretchinElusive" requiredUpgrade="Orks/GretchinElusive"/>
+		<trait name="Swarms"/>
 	</traits>
 </unit>

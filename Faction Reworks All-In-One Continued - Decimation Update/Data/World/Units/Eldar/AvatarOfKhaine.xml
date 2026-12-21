@@ -33,8 +33,7 @@
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<oreCost base="60.0"/> <!-- %oreCost base tier=9 factor=0.5 -->
 				<energyCost base="60.0"/> <!-- %oreCost base tier=9 factor=0.5 -->
-				<energyUpkeep base="2.0"/> <!-- %foodUpkeep base tier=9 factor=1 -->
-				<oreUpkeep base="2.0"/> <!-- %foodUpkeep base tier=9 factor=1 -->
+				<energyUpkeep base="6"/>
 				<levelMax base="9"/>
 				<hitpointsMax base="30.0"/> <!-- %hitpointsMax base toughness=6 wounds=5 -->
 				<influenceCost base="240.0"/> <!-- %influenceCost base tier=9 factor=1.5 -->

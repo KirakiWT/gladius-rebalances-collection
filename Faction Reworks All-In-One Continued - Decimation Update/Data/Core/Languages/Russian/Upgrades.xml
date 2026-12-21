@@ -170,8 +170,8 @@
 	<entry name="Tyranids/Haruspex" value="&lt;string name='Units/Tyranids/Haruspex'/&gt;"/>
 	<entry name="Tyranids/HaruspexDescription" value="&lt;string name='Units/Tyranids/HaruspexDescription'/&gt;"/>
 	<entry name="Tyranids/HaruspexFlavor" value="&lt;string name='Units/Tyranids/HaruspexFlavor'/&gt;"/>
-	<entry name="Tyranids/HiveTyrant" value="Храм Разума Улья"/>
-	<entry name="Tyranids/HiveTyrantDescription" value="Открывает строительство храма. Здесь можно вывести Тирана Улья. Храм занимает 3 строительные ячейки и требует 3 жителей."/>
+	<entry name="Tyranids/HiveTyrant" value="Капиллярная башня"/>
+	<entry name="Tyranids/HiveTyrantDescription" value="Открывает строительство Капиллярной башни. Здесь можно вывести Тирана Улья. Башня занимает 3 строительные ячейки и требует 3 жителей."/>
 	<entry name="Tyranids/HiveTyrantFlavor" value="&lt;string name='Units/Tyranids/HiveTyrantFlavor'/&gt;"/>
 	<entry name="Tyranids/HiveGuard" value="&lt;string name='Units/Tyranids/HiveGuard'/&gt;"/>
 	<entry name="Tyranids/HiveGuardDescription" value="&lt;string name='Units/Tyranids/HiveGuardDescription'/&gt;&lt;br/&gt;&lt;br/&gt;Это подразделение можно производить в Выводковом узле."/>
@@ -1091,4 +1091,7 @@
 	<entry name="AdeptusMechanicus/XenotechVault" value="Хранилище ксенотехнологий"/>
 	<entry name="AdeptusMechanicus/XenotechVaultDescription" value="Производит исследования и влияние. На гробнице некронов выработка обоих ресурсов удваивается."/>
 	<entry name="AdeptusMechanicus/XenotechVaultFlavor" value="Магосы запечатывают находки в стазисных камерах. Иногда изнутри доносится стук."/>
+	<entry name="Necrons/Temple" value="Храм К'тан"/>
+	<entry name="Necrons/TempleDescription" value="Открывает строительство храма. Призывает Осколок Аза'города и Осколок Мепет'рана. Занимает 3 строительные ячейки и требует 3 жителя."/>
+	<entry name="Necrons/TempleFlavor" value="&lt;string name='Buildings/Necrons/TempleFlavor'/&gt;"/>
 </language>

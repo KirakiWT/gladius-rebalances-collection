@@ -50,7 +50,6 @@
 	<strategyModifiers>
 		<modifier>
 			<effects>
-				<increaseColonizersScore base="1.0"/>
 				<increaseSupportScore base="1.0"/>
 			</effects>
 		</modifier>
@@ -85,23 +84,6 @@
 						soundCount="4"/>
 			</model>		
 		</move>
-		<foundCity>
-			<model>
-				<action sound="Actions/FoundCity"
-						animation="Units/Orks/MekBuild"/>
-			</model>
-			<modifiers>
-				<modifier visible="0">
-					<effects>
-						<influenceCost base="40"/>
-						<oreCost base="15"/>
-						<foodCost base="15"/>
-						<energyCost base="15"/>
-
-					</effects>
-				</modifier>
-			</modifiers>
-		</foundCity>
 		<clearTileUnitAbility cooldown="1"
 				icon="Actions/ClearTile"
 				name="ClearTile">

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon icon="Weapons/Baleblast">
+	<model>
+		<beamWeapon fireSound="Weapons/MoltenBeam"
+				fireSoundCount="3"
+					beamsBlueprint="Effects/WarpBlastBurst"
+				beamsEmitterBlueprint="Effects/WarpBlastBurstEmitter"
+				muzzleFlashesBlueprint="Effects/WarpBlastMuzzleFlashes"
+				muzzleFlashesEmitterBlueprint="Effects/WarpBlastMuzzleFlashesEmitter"
+				effectFaceWeight="1.0"
+				effectScale="2.0"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="3"/>
+				<accuracy min="12" max="12"/>
+				<rangedArmorPenetration add="8"/> <!-- %rangedArmorPenetration add armorPiercing=3 -->
+				<rangedDamage add="3"/> <!-- %rangedDamage add strength=6 -->
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<target rangeMax="2"/>
+	<traits>
+		<trait name="Necrons/BlastDamage" requiredUpgrade="Necrons/BlastDamage"/>
+		<trait name="IgnoresCover"/>
+		<trait name="NoEscape"/>
+		<trait name="LargeBlast"/>
+		<trait name="Haywire"/>
+		<trait name="Blinding"/>
+		<trait name="Pinning"/>
+		<trait name="Necrons/CosmicTerror+"/>
+	</traits>
+</weapon>

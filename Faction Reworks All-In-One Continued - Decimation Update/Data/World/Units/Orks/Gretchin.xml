@@ -46,6 +46,7 @@
 		<modifier>
 			<effects>
 				<increaseInfantryScore base="1.0"/>
+				<increaseColonizersScore base="1.0"/>
 			</effects>
 		</modifier>
 	</strategyModifiers>
@@ -85,6 +86,22 @@
 						soundCount="4"/>
 			</model>
 		</move>
+		<foundCity>
+			<model>
+				<action sound="Actions/FoundCity"
+						animation="Units/AdeptusMechanicus/SkitariiMarshalAbility"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="40"/>
+						<oreCost base="15"/>
+						<foodCost base="15"/>
+						<energyCost base="15"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</foundCity>
 		<ereWeGo consumedActionPoints="0"
 				consumedMovement="0"
 				cooldown="5"
@@ -123,5 +140,6 @@
 		<trait name="OrkoidFungusBonusHealingRate" requiredUpgrade="Orks/OrkoidFungusBonusHealingRate"/>
 		<trait name="Orks/Scavenger"/>
 		<trait name="Orks/GretchinElusive" requiredUpgrade="Orks/GretchinElusive"/>
+		<trait name="Swarms"/>
 	</traits>
 </unit>

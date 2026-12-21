@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" rankMax="2">
+	<modifiers>
+		<modifier>
+			<conditions>
+				<unit>
+					<enemy/>
+					<noTrait name="Vehicle"/>
+					<noTrait name="Fortification"/>
+				</unit>
+			</conditions>
+			<effects>
+				<accuracy addMin="-1" addMax="-3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

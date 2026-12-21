@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Debuff" rankMax="2">
+	<modifiers>
+		<modifier>
+			<effects>
+				<movementMax mulMin="-0.25" mulMax="-0.75"/>
+				<biomassUpkeep mulMin="0.15" mulMax="0.45"/>
+				<foodUpkeep mulMin="0.15" mulMax="0.45"/>
+				<oreUpkeep mulMin="0.15" mulMax="0.45"/>
+				<requisitionsUpkeep mulMin="0.15" mulMax="0.45"/>
+				<energyUpkeep mulMin="0.15" mulMax="0.45"/>
+				<influenceUpkeep mulMin="0.15" mulMax="0.45"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
