@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<unit>
+<unit icon="Units/Orks/FeralAttackSquig">
 	<model>
 		<unit mesh="Units/Orks/FeralAttackSquig"
 				material="Units/Orks/FeralAttackSquig"
@@ -12,7 +12,7 @@
 				walker="1"/>
 	</model>
 
-	<group size="10" rowSize="5" memberDeltaX="56" memberDeltaY="72"/>
+	<group size="10" rowSize="4" memberDeltaX="56" memberDeltaY="72"/>
 
 	<weapons>
 		<weapon name="SquigBomb">
@@ -27,7 +27,7 @@
 				<armor base="1"/>
 				<hitpointsMax base="0.5"/>
 				<moraleMax base="10"/>
-				<movementMax base="3"/>
+				<movementMax base="4"/>
 
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="1"/>
@@ -93,6 +93,7 @@
 
 	<traits>
 		<trait name="Suicider"/>
+		<trait name="Orks/Expendable"/>
 		<trait name="Bosspole" requiredUpgrade="Orks/Bosspole"/>
 		<trait name="Orks/CreateOrkoidFungusOnDeath"/>
 		<trait name="ExtraInfantryArmour" requiredUpgrade="Orks/ExtraInfantryArmour"/>

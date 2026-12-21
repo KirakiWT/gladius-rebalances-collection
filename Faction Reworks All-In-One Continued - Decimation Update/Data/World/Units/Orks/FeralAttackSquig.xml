@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<unit>
+<unit icon="Units/Orks/FeralAttackSquig">
 	<model>
 		<unit mesh="Units/Orks/FeralAttackSquig"
 				material="Units/Orks/FeralAttackSquig"
@@ -7,12 +7,12 @@
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
-				scale="1 1 1"
+				scale="1.4 1.4 1.4"
 				bloodBone="Bone104"
 				walker="1"/>
 	</model>
 
-	<group size="16" rowSize="4" memberDeltaX="70" memberDeltaY="90"/>
+	<group size="3" rowSize="3" memberDeltaX="98" memberDeltaY="126"/>
 
 	<weapons>
 
@@ -30,7 +30,7 @@
 			<effects>
 
 				<armor base="3"/>
-				<hitpointsMax base="1.5"/>
+				<hitpointsMax base="13.333333333333334"/>
 				<moraleMax base="10"/>
 				<movementMax base="3"/>
 
@@ -107,6 +107,7 @@
 		<trait name="ExtraInfantryArmour" requiredUpgrade="Orks/ExtraInfantryArmour"/>
 		<trait name="FuriousCharge"/>
 		<trait name="Orks/MightMakesRight"/>
+		<trait name="MonstrousCreature"/>
 		<trait name="MobRule"/>
 		<trait name="Orks/GreenTideHealing"/>
 		<trait name="OrkoidFungusBonusHealingRate" requiredUpgrade="Orks/OrkoidFungusBonusHealingRate"/>

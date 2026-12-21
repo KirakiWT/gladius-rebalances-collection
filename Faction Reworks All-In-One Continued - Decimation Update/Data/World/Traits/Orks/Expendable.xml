@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait category="Buff">
+	<modifiers>
+		<modifier>
+			<effects>
+				<moraleLossFactorPerAllyInArea add="-1"/>
+				<deathMorale max="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

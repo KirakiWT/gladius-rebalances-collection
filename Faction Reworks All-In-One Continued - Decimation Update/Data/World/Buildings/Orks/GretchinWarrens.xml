@@ -32,12 +32,12 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
+		<produceUnit unit="Orks/SquigBomb"/>
 		<produceUnit unit="Orks/Gretchin"/>
 		<produceUnit unit="Orks/GretchinDouble"/>
 		<produceUnit unit="Orks/GretchinShotgun" requiredUpgrade="Orks/Tankbusta"/>
 		<produceUnit unit="Orks/GretchinSniper"/>
 		<produceUnit unit="Orks/GretchinKommando" requiredUpgrade="Orks/Kommando"/>
-		<produceUnit unit="Orks/SquigBomb"/>
 		<produceUnit unit="Orks/Megagrot" requiredUpgrade="Orks/Meganob"/>
 	</actions>
 	<traits>
