@@ -640,10 +640,10 @@
 	<entry name="SniperDescription" value="Повышает урон на 100% и бронебойность на 4 против пехоты и монструозных существ."/>
 	<entry name="SniperFlavor" value="Снайперское оружие—это высокоточный инструмент, используемый для выявления слабых мест цели."/>
 	<entry name="AstraMilitarum/ExpandedRanksGuard" value="Расширенные ряды гвардейцев"/>
-	<entry name="AstraMilitarum/ExpandedRanksGuardDescription" value="Укрепляет мораль гвардейцев."/>
+	<entry name="AstraMilitarum/ExpandedRanksGuardDescription" value="Укрепляет мораль гвардейцев и увеличивает численность их отделений."/>
 	<entry name="AstraMilitarum/ExpandedRanksGuardFlavor" value="По указу Департаменто Муниторум полкам разрешено расширить свои ряды. Больше тел — больше огня, больше веры и меньше вопросов."/>
 	<entry name="AstraMilitarum/ExpandedRanksScions" value="Расширенные ряды Темпестус Сционов"/>
-	<entry name="AstraMilitarum/ExpandedRanksScionsDescription" value="Повышает мораль Темпестус Сционов на 2."/>
+	<entry name="AstraMilitarum/ExpandedRanksScionsDescription" value="Увеличивает размер отделения Темпестус Сционов на 1 и мораль на 2."/>
 	<entry name="AstraMilitarum/ExpandedRanksScionsFlavor" value="По указу Департаменто Муниторум полкам разрешено расширить свои ряды. Больше тел — больше огня, больше веры и меньше вопросов."/>
 	<entry name="Burn" value="Гори!"/>
 	<entry name="BurnDescription" value="Наносит урон пламенем каждый ход."/>
@@ -1062,4 +1062,13 @@
 	<entry name="Exotic" value="Экзотика"/>
 	<entry name="ExoticDescription" value="Ограничивает количество подразделений этого типа до двух."/>
 	<entry name="ExoticFlavor" value="Гладиус практически отрезан от галактики; придётся довольствоваться тем, что удалось найти на этой разорённой планете."/>
+	<entry name="AstraMilitarum/Granadelaunchers" value="Гранатомёты"/>
+	<entry name="AstraMilitarum/GranadelaunchersDescription" value="Даёт подразделению возможность стрелять осколочными гранатами на расстоянии и увеличивает размер отделения на 1."/>
+	<entry name="AstraMilitarum/GranadelaunchersFlavor" value="Массовые, надёжные и проверенные войной гранатомёты придают обычному гвардейцу весомый аргумент: несколько точно положенных гранат способны разметать мешки с песком, очистить траншею и переломить ход перестрелки."/>
+	<entry name="AstraMilitarum/MoreSoldiers!Guard" value="Больше солдат!"/>
+	<entry name="AstraMilitarum/MoreSoldiers!GuardDescription" value="Дополнительно увеличивает размер отделения гвардейцев ещё на 2."/>
+	<entry name="AstraMilitarum/MoreSoldiers!GuardFlavor" value="Линия сломалась? Ставь новую! Больше солдат, больше стволов — утопим еретика в массе имперской плоти!"/>
+	<entry name="AstraMilitarum/MoreSoldiers!" value="Больше солдат!"/>
+	<entry name="AstraMilitarum/MoreSoldiers!Description" value="Увеличивает размер отделения всей пехоты на 1, кроме противотанковых орудий."/>
+	<entry name="AstraMilitarum/MoreSoldiers!Flavor" value="Линия сломалась? Ставь новую! Больше солдат, больше стволов — утопим еретика в массе имперской плоти!"/>
 </language>

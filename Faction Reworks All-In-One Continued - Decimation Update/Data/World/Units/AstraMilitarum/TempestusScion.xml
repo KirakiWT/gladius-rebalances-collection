@@ -217,7 +217,9 @@
 		<trait name="AstraMilitarum/ForestFighter"/>
 		<trait name="AstraMilitarum/CityFighter"/>
 
+		<trait name="AstraMilitarum/Granadelaunchers" requiredUpgrade="AstraMilitarum/Granadelaunchers"/>
 		<trait name="AstraMilitarum/ExpandedRanksScions" requiredUpgrade="AstraMilitarum/ExpandedRanks"/>
+		<trait name="AstraMilitarum/MoreSoldiers!" requiredUpgrade="AstraMilitarum/MoreSoldiers!"/>
 
 	</traits>
 </unit>
