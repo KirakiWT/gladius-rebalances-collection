@@ -42,7 +42,7 @@
 				<oreUpkeep base="2.0"/> <!-- %oreUpkeep base tier=6 factor=1 -->
 				<oreCost base="40.0"/> <!-- %oreCost base tier=6 factor=1 -->
 				<moraleMax base="8"/> <!-- %moraleMax base leadership=7 -->
-				<movementMax base="4"/>
+				<movementMax base="5"/>
 				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="4"/> <!-- %rangedAccuracy base ballisticSkill=2 -->
 				<strengthDamage base="3"/> <!-- %strengthDamage base strength=6 -->
@@ -139,6 +139,7 @@
 		<trait name="Orks/GreenTideHealing"/>
 		<trait name="Orks/Scavenger"/>
 		<trait name="Vehicle"/>
+		<trait name="Jetbike"/>
 
 		<trait name="OrkoidFungusBonusHealingRate" requiredUpgrade="Orks/OrkoidFungusBonusHealingRate"/>
 		<trait name="RedPaintJob" requiredUpgrade="Orks/RedPaintJob"/>
