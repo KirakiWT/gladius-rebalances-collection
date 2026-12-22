@@ -26,7 +26,7 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="1"/>
-				<hitpointsMax base="0.5"/>
+				<hitpointsMax base="1"/>
 				<moraleMax base="10"/>
 				<movementMax base="4"/>
 
@@ -92,6 +92,7 @@
 	</actions>
 
 	<traits>
+		<trait name="MoveThroughCover"/>
 		<trait name="Orks/Expendable"/>
 		<trait name="Bosspole" requiredUpgrade="Orks/Bosspole"/>
 		<trait name="Orks/CreateOrkoidFungusOnDeath"/>

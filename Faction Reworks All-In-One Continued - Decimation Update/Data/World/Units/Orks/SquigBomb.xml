@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<unit icon="Units/Orks/FeralAttackSquig">
+<unit icon="Units/Orks/SquigBomb">
 	<model>
 		<unit mesh="Units/Orks/SquigBomb"
 				material="Units/Orks/SquigBomb"
@@ -25,13 +25,13 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="1"/>
-				<hitpointsMax base="0.5"/>
+				<hitpointsMax base="1"/>
 				<moraleMax base="10"/>
 				<movementMax base="4"/>
 
 				<meleeAccuracy base="8"/>
 				<meleeAttacks base="1"/>
-				<strengthDamage base="2"/>
+				<strengthDamage base="1"/>
 				<rangedAccuracy base="4"/>
 
 				<foodCost base="10"/>
@@ -92,6 +92,7 @@
 	</actions>
 
 	<traits>
+		<trait name="MoveThroughCover"/>
 		<trait name="Suicider"/>
 		<trait name="Orks/Expendable"/>
 		<trait name="Bosspole" requiredUpgrade="Orks/Bosspole"/>
