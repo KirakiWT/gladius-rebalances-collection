@@ -47,6 +47,16 @@
 				<influenceCost base="240"/>
 			</effects>
 		</modifier>
+		<modifier visible="0">
+			<effects>
+				<damage mul="-0.3"/>
+			</effects>
+		</modifier>
+		<modifier visible="0" requiredUpgrade="Necrons/NightbringerAwakening">
+			<effects>
+				<damage mul="0.3"/>
+			</effects>
+		</modifier>
 	</modifiers>
 	<strategyModifiers>
 		<modifier>
@@ -193,7 +203,7 @@
 				</selfTarget>
 			</beginTargets>
 		</returnToTheShadows>
-		<genericUnitAbility name="Necrons/DeathAura+"
+		<genericUnitAbility name="Necrons/DeathAura+" requiredUpgrade="Necrons/NightbringerAwakening"
 				icon="Traits/Necrons/DeathAura+"
 				passive="1">
 			<perTurnProcessUseConditions>
@@ -357,10 +367,8 @@
 		<trait name="Fearless"/>
 		<trait name="Necrons/ImmuneToNaturalLaw"/>
 		<trait name="MonstrousCreature"/>
-		<trait name="MoveThroughCover"/>
-		<trait name="Relentless"/>
-		<trait name="Smash"/>
 		<trait name="Hero"/>
 		<trait name="Unique"/>
+		<trait name="Necrons/CtanRivalry"/>
 	</traits>
 </unit>

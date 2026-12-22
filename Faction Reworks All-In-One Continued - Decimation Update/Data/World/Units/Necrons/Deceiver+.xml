@@ -27,7 +27,7 @@
 				<oreCost base="60"/>
 				<energyCost base="60"/>
 				<energyUpkeep base="6"/>
-				<hitpointsMax base="50.0"/> <!-- %hitpointsMax base toughness=7 wounds=5 -->
+				<hitpointsMax base="30.0"/> <!-- %hitpointsMax base toughness=7 wounds=5 -->
 				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->
 				<meleeAttacks base="3"/>
 				<strengthDamage base="6"/> <!-- %strengthDamage base strength=8 -->
@@ -39,6 +39,11 @@
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<influenceCost base="240"/>
+			</effects>
+		</modifier>
+		<modifier visible="0" requiredUpgrade="Necrons/DeceiverAwakening">
+			<effects>
+				<hitpointsMax add="20.0"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -202,7 +207,7 @@
 			</beginTargets>
 		</returnToTheShadows>
 		<genericUnitAbility passive="1"
-				name="Necrons/GrandIllusion+"
+				name="Necrons/GrandIllusion+" requiredUpgrade="Necrons/DeceiverAwakening"
 				icon="Traits/Necrons/GrandIllusion+">
 			<beginTargets>
 				<selfTarget>
@@ -537,11 +542,9 @@
 		<trait name="Fearless"/>
 		<trait name="Necrons/ImmuneToNaturalLaw"/>
 		<trait name="MonstrousCreature"/>
-		<trait name="MoveThroughCover"/>
-		<trait name="Relentless"/>
 		<trait name="Necrons/Reality+"/>
-		<trait name="Smash"/>
 		<trait name="Hero"/>
 		<trait name="Unique"/>
+		<trait name="Necrons/CtanRivalry"/>
 	</traits>
 </unit>

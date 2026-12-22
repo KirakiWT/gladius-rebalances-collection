@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait alwaysVisible="1" category="Debuff" icon="Units/Necrons/TranscendentCtan">
+	<modifiers>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="12"/>
+				<oreUpkeep add="12"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="2" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="15"/>
+				<oreUpkeep add="15"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="3" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="15"/>
+				<oreUpkeep add="15"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="0">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+					<unitsInRange count="1" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="-12"/>
+				<oreUpkeep add="-12"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<unitsInRange count="1" range="0">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+					<unitsInRange count="2" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="-3"/>
+				<oreUpkeep add="-3"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>
