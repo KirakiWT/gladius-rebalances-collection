@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit icon="Units/Necrons/VoidDragon+">
+	<model>
+		<unit mesh="Units/Necrons/VoidDragon+"
+				material="Units/Necrons/VoidDragon+"
+				idleAnimation="Units/SistersOfBattle/SaintCelestineIdle"
+				idleAnimationCount="3"
+				idleContinuously="1"
+				normalWeight="0.1"
+				scale="1.7 1.7 1.7"
+				bloodBone="Chest"
+				walker="1"/>
+	</model>
+	<weapons>
+		<weapon name="VoidDragonSpearMelee+">
+			<model>
+				<powerWeapon fireInterval="10.0"/>
+			</model>
+		</weapon>
+		<weapon name="VoidDragonSpearRanged+">
+			<model>
+				<beamWeapon muzzleBone="Effect" fireInterval="0.1"/>
+			</model>
+		</weapon>
+		<weapon name="CanoptekTail+">
+			<model>
+				<weapon fireInterval="10.0"/>
+			</model>
+		</weapon>
+		<weapon name="TransdimensionalThunderboltTranscendent" slotName="TransdimensionalThunderboltTranscendent" enabled="0">
+			<model>
+				<beamWeapon muzzleBone="Effect"/>
+			</model>
+		</weapon>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="6"/> <!-- %armor base armor=4+ -->
+				<oreCost base="60"/>
+				<energyCost base="60"/>
+				<energyUpkeep base="6"/>
+				<hitpointsMax base="50.0"/> <!-- %hitpointsMax base toughness=7 wounds=5 -->
+				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->r
+				<meleeAttacks base="1"/>
+				<strengthDamage base="6"/> <!-- %strengthDamage base strength=8 -->
+				<!-- <meleeInitiative base="4"/> -->
+				<moraleMax base="12"/> <!-- %moraleMax base leadership=10 -->
+				<movementMax base="3"/>
+				<productionCost base="54.0"/> <!-- %productionCost base tier=9 factor=1 -->
+				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
+				<itemSlots base="6"/>
+				<levelMax base="9"/>
+				<influenceCost base="240"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseHeroesScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<attack>
+			<model>
+				<action	animation="Units/SistersOfBattle/SaintCelestineAttack"
+						beginFire="1.5"
+						endFire="2.3"
+						chargeAnimation="Units/SistersOfBattle/SaintCelestineCharge"
+						chargeBeginFire="0.4"
+						chargeEndFire="0.8"
+						meleeAnimation="Units/SistersOfBattle/SaintCelestineMelee"
+						meleeBeginSwing="0.43"
+						meleeEndSwing="0.53"/>
+			</model>
+		</attack>
+		<die>
+			<model>
+				<action animation="Units/SistersOfBattle/SaintCelestineDie0"
+						voiceSound="Units/Necrons/TranscendentCtanDie"
+						voiceSoundCount="2"
+						soundDelay="1.2"/>
+			</model>		
+		</die>
+		<idle>
+			<model>
+				<action animationSpeed="0.7"/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/SistersOfBattle/SaintCelestineMove"
+						sound="Units/SistersOfBattle/SaintCelestineMove"
+						soundCount="1"/>
+			</model>
+		</move>
+		<necrodermisRepair consumedActionPoints="0" consumedMovement="0"
+				cooldown="1"
+				name="Necrons/NecrodermisRepair"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Heal"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="60"/>
+					</effects>
+				</modifier>
+				<modifier requiredUpgrade="Necrons/NecrodermisRepair3">
+					<effects>
+						<cooldown max="0"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<conditions>
+				<unit>
+					<damaged/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<hitpoints add="6"/>
+									</effects>
+								</modifier>
+								<modifier requiredUpgrade="Necrons/NecrodermisRepair2">
+									<effects>
+										<hitpoints add="2"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</necrodermisRepair>
+		<auraOfFear passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" excludeRadius="0" radius="3">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Fear"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</auraOfFear>
+		<genericUnitAbility name="Necrons/WrithingWorldscape"
+				passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Necrons/WrithingWorldscape"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<hammerOfWrath consumedActionPoints="0" consumedMovement="0"
+				cooldown="3"
+				requiredUpgrade="Necrons/HammerOfWrath">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="HammerOfWrath" duration="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</hammerOfWrath>
+		<returnToTheShadows cooldown="3"
+				name="Necrons/PartSpiri"
+				icon="Actions/Necrons/PartSpiri"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0">
+			<model>
+				<action animation="Units/SistersOfBattle/SaintCelestineAbility"
+						sound="Actions/ReturnToTheShadows"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Necrons/PartSpiri"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</returnToTheShadows>
+		<transdimensionalThunderbolt weaponSlotName="TransdimensionalThunderboltTranscendent" cooldown="1"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0">
+			<model>
+				<action animation="Units/SistersOfBattle/SaintCelestineAttack"
+						beginFire="1.5"
+						endFire="2.3"/>
+			</model>
+		</transdimensionalThunderbolt>
+		<returnToTheShadows cooldown="3"
+				name="Necrons/Contrôle"
+				icon="Actions/Necrons/Contrôle"
+				levelUpPriority="0.15"
+				rank="-1"
+				rankMax="2"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0">
+			<model>
+				<action animation="Units/SistersOfBattle/SaintCelestineAbility"
+						sound="Actions/Omniscope"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="3">
+					<conditions>
+						<unit>
+							<enemy/>
+							<trait name="Vehicle"/>
+							<noTrait name="Hero"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<noTrait name="SuperHeavy"/>
+											<noTrait name="Transport"/>
+											<noTrait name="Hero"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait durationMin="2" durationMax="4" name="Enslaved" removeOnSourceDeath="1"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<unit match="Any">
+											<trait name="SuperHeavy"/>
+											<trait name="Transport"/>
+											<trait name="Hero"/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait durationMin="2" durationMax="4" name="Stunned" removeOnSourceDeath="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</returnToTheShadows>
+		<genericUnitAbility passive="1"
+				name="Necrons/Moléculaire"
+				icon="Traits/DistortScythe"
+				levelUpPriority="0.15"
+				rank="-1"
+				rankMax="2">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" excludeRadius="0" radius="3">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Necrons/Moléculaire"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility passive="1"
+				name="Necrons/VoltaicStorm"
+				icon="Actions/Necrons/VoltaicStorm"
+				levelUpPriority="0.15"
+				rank="-1"
+				rankMax="2">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Necrons/VoltaicStorm"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<ichorBlood cooldown="3"
+				name="Necrons/MatterAbsorption+"
+				icon="Actions/Necrons/MatterAbsorption+"
+				elite="1"
+				levelUpPriority="1"
+				rank="-1"
+				rankMax="0">
+			<model>
+				<action animation="Units/SistersOfBattle/SaintCelestineAbility"
+						sound="Actions/Dominate"/>
+			</model>
+			<conditions>
+				<unit>
+					<damaged/>
+				</unit>
+			</conditions>
+			<beginTargets>
+				<target rangeMax="6">
+					<conditions>
+						<unit>
+							<enemy/>
+							<trait name="Vehicle"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<hitpoints add="-25"/>
+										<addTrait duration="1" name="Stunned"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<hitpoints add="25"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ichorBlood>
+		<levelUp/>
+		<shop/>
+	</actions>
+	<traits>
+		<trait name="Necrons/AttackCityBonus" requiredUpgrade="Necrons/AttackCityBonus"/>
+		<trait name="Necrons/CtanNecrodermis"/>
+		<trait name="ExtraInfantryArmour" requiredUpgrade="Necrons/ExtraInfantryArmour"/>
+		<trait name="Fearless"/>
+		<trait name="Necrons/ImmuneToNaturalLaw"/>
+		<trait name="MonstrousCreature"/>
+		<trait name="MoveThroughCover"/>
+		<trait name="Relentless"/>
+		<trait name="Smash"/>
+		<trait name="Hero"/>
+		<trait name="Unique"/>
+	</traits>
+</unit>

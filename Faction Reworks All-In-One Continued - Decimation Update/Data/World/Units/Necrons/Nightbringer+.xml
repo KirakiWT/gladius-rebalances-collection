@@ -167,28 +167,6 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
-		<hammerOfWrath consumedActionPoints="0" consumedMovement="0"
-				cooldown="3"
-				requiredUpgrade="Necrons/HammerOfWrath">
-			<model>
-				<action sound="Actions/PsychicBuff"/>
-			</model>
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="HammerOfWrath" duration="1"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</hammerOfWrath>
 		<returnToTheShadows cooldown="3"
 				name="Necrons/PartSpiri"
 				icon="Actions/Necrons/PartSpiri"

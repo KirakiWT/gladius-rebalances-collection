@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon>
+	<model>
+		<weapon fireSound="Weapons/SingingSpearMelee"
+				fireSoundCount="3"/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<meleeArmorPenetration add="4"/> <!-- %meleeArmorPenetration add armorPiercing=- -->
+				<strengthDamage mul="2"/> <!-- %strengthDamage mul strength=0 -->
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="LargeBlast"/>
+		<trait name="Haywire"/>
+		<trait name="Melee"/>
+		<trait name="Necrons/MeleeDamage" requiredUpgrade="Necrons/MeleeDamage"/>
+	</traits>
+</weapon>
