@@ -9,7 +9,7 @@
 				normalWeight="0.1"
 				portraitFocusHeightModifier="160"
 				portraitZoomModifier="2"
-				scale="1.7 1.7 1.7"
+				scale="1.19 1.19 1.19"
 				bloodBone="Chest"
 				walker="1"/>
 	</model>
@@ -28,7 +28,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="6"/>
+				<armor base="0"/>
 				<oreCost base="60"/>
 				<energyCost base="60"/>
 				<energyUpkeep base="6"/>
@@ -570,7 +570,6 @@
 	<traits>
 		<trait name="Necrons/AttackCityBonus" requiredUpgrade="Necrons/AttackCityBonus"/>
 		<trait name="Necrons/CtanNecrodermis"/>
-		<trait name="ExtraInfantryArmour" requiredUpgrade="Necrons/ExtraInfantryArmour"/>
 		<trait name="Fearless"/>
 		<trait name="Necrons/ImmuneToNaturalLaw"/>
 		<trait name="MonstrousCreature"/>
