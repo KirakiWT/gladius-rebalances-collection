@@ -30,6 +30,17 @@
 			</model>
 		</weapon>
 
+		<weapon name="TankbustaBomb" slotName="TankbustaBomb2" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_L"/>
+			</model>
+		</weapon>
+
+		<weapon name="BurnaBottle" slotName="BurnaBottle" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_L"/>
+			</model>
+		</weapon>
 
 	</weapons>
 	<modifiers>
@@ -132,13 +143,30 @@
 			</model>
 		</throwGrenade>
 
+		<throwGrenade weaponSlotName="TankbustaBomb2" cooldown="5"
+				requiredUpgrade="Orks/DaBigAlphaKrump">
+			<model>
+				<action animation="Units/Orks/KommandoGrenade"
+						beginFire="1.87"/>
+			</model>
+		</throwGrenade>
+
+		<throwGrenade weaponSlotName="BurnaBottle" cooldown="5"
+				requiredUpgrade="Orks/BurnaBottle">
+			<model>
+				<action animation="Units/Orks/KommandoGrenade"
+						beginFire="1.87"/>
+			</model>
+		</throwGrenade>
+
 
 
 		<genericUnitAbility consumedActionPoints="0" 
 				consumedMovement="0"
 				cooldown="5"
 				name="Orks/DaBigAlphaKrump"
-				requiredActionPoints="0">
+				requiredActionPoints="0"
+				requiredUpgrade="Orks/DaBigAlphaKrump">
 			<model>
 				<action sound="Actions/PsychicBuff"/>
 			</model>
@@ -157,7 +185,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait name="Orks/DaBigAlphaKrump" duration="1"/>
+										<addTrait name="Orks/DaBigAlphaKrump" duration="2"/>
 									</effects>
 								</modifier>
 							</modifiers>

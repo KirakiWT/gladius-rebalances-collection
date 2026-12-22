@@ -15,7 +15,9 @@
 		<modifier>
 			<effects>
 				<rangedArmorPenetration add="0"/> <!-- %rangedArmorPenetration add armorPiercing=- -->
-				<rangedDamage add="1.5"/> <!-- %rangedDamage add strength=4 -->
+				<rangedDamage add="1"/> <!-- %rangedDamage add strength=4 -->
+				<additionalMembersHit add="2"/>
+				<rangedAccuracy min="8" max="8"/>
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
@@ -29,6 +31,5 @@
 		<trait name="Flame"/>
 		<trait name="IgnoresCover"/>
 		<trait name="NoEscape"/>
-		<trait name="Template"/>
 	</traits>
 </weapon>

@@ -117,11 +117,18 @@
 				</selfTarget>
 			</beginTargets>
 		</ereWeGo>
-		<throwGrenade weaponSlotName="BurnaBottle" cooldown="10">
+		<throwGrenade weaponSlotName="BurnaBottle" cooldown="10" requiredUpgrade="Orks/BurnaBottle">
 			<model>
 				<action animation="Units/Drukhari/ScourgeGrenade"
 						beginFire="1.56"/>
 			</model>
+			<modifiers>
+				<modifier requiredUpgrade="Orks/DaBigAlphaKrump">
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>
 		</throwGrenade>
 		<throwGrenade weaponSlotName="Stikkbomb" cooldown="10"
 				requiredUpgrade="Orks/Stikkbomb">
@@ -129,6 +136,13 @@
 				<action animation="Units/Drukhari/ScourgeGrenade"
 						beginFire="1.56"/>
 			</model>
+			<modifiers>
+				<modifier requiredUpgrade="Orks/DaBigAlphaKrump">
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>
 		</throwGrenade>
 		<throwGrenade weaponSlotName="TankbustaBomb" cooldown="10"
 				requiredUpgrade="Orks/TankbustaBomb">
@@ -136,6 +150,13 @@
 				<action animation="Units/Drukhari/ScourgeGrenade"
 						beginFire="1.56"/>
 			</model>
+			<modifiers>
+				<modifier requiredUpgrade="Orks/DaBigAlphaKrump">
+					<effects>
+						<cooldown add="-5"/>
+					</effects>
+				</modifier>
+			</modifiers>
 		</throwGrenade>
 		<jumpPack cooldown="3">
 			<model>

@@ -23,6 +23,11 @@
 				<grenadeWeapon muzzleBone="Hand_L"/>
 			</model>
 		</weapon>
+		<weapon name="BurnaBottle" slotName="BurnaBottle" enabled="0">
+			<model>
+				<grenadeWeapon muzzleBone="Hand_L"/>
+			</model>
+		</weapon>
 	</weapons>
 	<modifiers>
 		<modifier visible="0">
@@ -109,6 +114,13 @@
 		</ereWeGo>
 		<throwGrenade weaponSlotName="Stikkbomb" cooldown="10"
 				requiredUpgrade="Orks/Stikkbomb">
+			<model>
+				<action animation="Units/Orks/BurnaBoyGrenade"
+						beginFire="0.833333333333"/>
+			</model>
+		</throwGrenade>
+		<throwGrenade weaponSlotName="BurnaBottle" cooldown="10"
+				requiredUpgrade="Orks/BurnaBottle">
 			<model>
 				<action animation="Units/Orks/BurnaBoyGrenade"
 						beginFire="0.833333333333"/>
