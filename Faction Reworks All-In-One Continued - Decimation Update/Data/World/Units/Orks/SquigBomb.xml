@@ -40,6 +40,11 @@
 				<influenceUpkeep base="0.5"/>
 			</effects>
 		</modifier>
+		<modifier requiredUpgrade="Orks/SquigBombLimit">
+			<effects>
+				<typeLimit add="2"/>
+			</effects>
+		</modifier>
 	</modifiers>
 
 	<strategyModifiers>
@@ -103,7 +108,6 @@
 		<trait name="Orks/GreenTideHealing"/>
 		<trait name="OrkoidFungusBonusHealingRate" requiredUpgrade="Orks/OrkoidFungusBonusHealingRate"/>
 		<trait name="Orks/Scavenger"/>
-		<trait name="Orks/SquigBombLimit" requiredUpgrade="Orks/SquigBombLimit"/>
 		<trait name="Exotic"/>
 	</traits>
 </unit>
