@@ -627,7 +627,10 @@
 	<entry name="Eldar/FortuneDescription" value="Повышает неснижаемое сокращение урона союзного отряда."/>
 	<entry name="HallucinationDescription" value="Снижает число атак вражеского отряда."/>
 	<entry name="Orks/AntiFlyer" value="Воздушный бой"/>
-	<entry name="Orks/AntiFlyerDescription" value="Рядом с вражеской авиацией даёт свойство «Летающий» до первой атаки."/>
+	<entry name="Orks/AntiFlyerDescription" value="Рядом с вражеской авиацией даёт свойство «Летающий» и накладывает «Воздушный ближний бой» (−50% урона в ближнем бою) до первой атаки."/>
+	<entry name="Orks/Relentless" value="Безжалостный"/>
+	<entry name="Orks/RelentlessDescription" value="Позволяет подразделению игнорировать штрафы за тяжёлое, артиллерийское и залповое оружие."/>
+	<entry name="Orks/RelentlessFlavor" value="Понторезы не дают какой-то ходьбе испортить всю дакку — они просто продолжают палить!"/>
 	<entry name="Tyranids/SynapticVeil" value="Синаптическая завеса"/>
 	<entry name="Tyranids/SynapticVeilDescription" value="Союзники в зоне действия получают броню."/>
 	<entry name="Tyranids/PredatoryImpulse" value="Охотничий импульс"/>
@@ -661,7 +664,7 @@
 	<entry name="Tyranids/EndlessSwarmMergeGargoyle" value="Слияние роя"/>
 	<entry name="Tyranids/EndlessSwarmMergeGargoyleDescription" value="Соединяет этот отряд с выбранным союзным отрядом того же типа: выбранный отряд увеличивается в размере и получает трейт «Бесконечный рой», а этот отряд уничтожается. Оба отряда должны быть полностью здоровы. Нельзя выбрать отряд, уже имеющий трейт «Бесконечный рой»."/>
 	<entry name="Tyranids/AntiFlyer" value="Воздушный бой"/>
-	<entry name="Tyranids/AntiFlyerDescription" value="Рядом с вражеской авиацией даёт свойство «Летающий» до первой атаки."/>
+	<entry name="Tyranids/AntiFlyerDescription" value="Рядом с вражеской авиацией даёт свойство «Летающий» и накладывает «Воздушный ближний бой» (−50% урона в ближнем бою) до первой атаки."/>
 	<entry name="Tyranids/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 	<entry name="SistersOfBattle/EmperorsDome" value="Купол Императора"/>
 	<entry name="SistersOfBattle/EmperorsDomeDescription" value="Создаёт на плитке Святой Целестины и смежных плитках барьер, который повышает сокращение дистанционного урона."/>

@@ -1,6 +1,6 @@
 ---
 name: gladius-asset-dds
-description: Detailed procedure for Gladius asset-only DDS format, compression, scale, icon or path changes and verification. Load only for technical asset edits, not material/texture generation.
+description: Detailed procedure for Gladius technical asset inspection or modification (DDS format, compression, scale, icon or path). Load only for technical asset work, not material/texture generation.
 metadata:
   opencode/autoinvoke: false
 ---
@@ -8,13 +8,16 @@ metadata:
 # Gladius Asset / DDS Technical Edits
 
 Load this skill only after the project `AGENTS.md` activation condition applies:
-the request is limited to file format/compression, scale, icon or path changes.
+the request is limited to technical inspection or modification of asset file
+format/compression, scale, icon or path (including read-only DDS header/parameter
+checks).
 Do not load it for material/texture redesign, generated images, UV/atlas work or
 upscale workflows; those belong to the `texturing-workflow` skill. If unsure
-whether the request is a technical conversion or material/texture redesign, or
-if wording such as "compression", "packing" or "quality" could mean codec vs UV
-repack/resolution/content redesign, ask one narrow question via `question` first.
-Do not open Blender or Texturing UV/material workflows unless requested.
+whether the request is a technical conversion/inspection or material/texture
+redesign, or if wording such as "compression", "packing" or "quality" could mean
+codec vs UV repack/resolution/content redesign, ask one narrow question via
+`question` first. Do not open Blender or Texturing UV/material workflows unless
+requested.
 
 ## Format and probe
 

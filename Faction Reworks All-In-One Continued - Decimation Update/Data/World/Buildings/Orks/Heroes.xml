@@ -36,11 +36,11 @@
 		</modifier>
 	</strategyModifiers>
 	<actions>
-		<produceUnit unit="Orks/FeralAttackSquig"/>
+		<produceUnit unit="Orks/FeralAttackSquig" requiredUpgrade="Orks/FeralAttackSquig"/>
 
 		<produceUnit unit="Orks/Warboss"/>
 
-		<produceUnit unit="Orks/FlashGitz"/>
+		<produceUnit unit="Orks/FlashGitz" requiredUpgrade="Orks/FlashGitz"/>
 
 		<produceUnit unit="Orks/GargantuanSquiggoth" requiredUpgrade="Orks/GargantuanSquiggoth"/>
 	</actions>

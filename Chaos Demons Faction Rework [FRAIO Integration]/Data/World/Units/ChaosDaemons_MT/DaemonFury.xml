@@ -56,12 +56,12 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<armor base="3"/>
+				<armor base="2"/>
 				<energyUpkeep base="0.75"/>
 				<oreUpkeep base="0.75"/>
 				<energyCost base="15"/>
 				<oreCost base="15"/>
-				<hitpointsMax base="3"/>
+				<hitpointsMax base="2.4"/>
 				<meleeAccuracy base="6"/>
 				<meleeAttacks base="2"/>
 
@@ -98,7 +98,7 @@
 						soundCount="4"/>
 			</model>
 		</move>
-		<jumpPack name="ChaosDaemons_MT/DaemonFuryFlight" icon="Units/ChaosDaemons_MT/DaemonFury" cooldown="3">
+		<jumpPack name="ChaosDaemons_MT/DaemonFuryFlight" icon="Actions/JumpPack" cooldown="3">
 			<model>
 				<action animation="Units/ChaosDaemons_MT/DaemonFury/DaemonFuryFly"
 						sound="Units/Tyranids/HiveTyrantMove"
@@ -117,7 +117,7 @@
 					<areas>
 						<area affects="Unit">
 							<modifiers>
-								<modifier requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
+								<modifier visible="0" requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
 									<conditions>
 										<unit>
 											<trait name="ChaosDaemons_MT/Khorne"/>
@@ -127,7 +127,7 @@
 										<addTrait duration="1" name="ChaosDaemons_MT/HammerOfWrath/Khorne"/>
 									</effects>
 								</modifier>
-								<modifier requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
+								<modifier visible="0" requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
 									<conditions>
 										<unit>
 											<trait name="ChaosDaemons_MT/Tzeentch"/>
@@ -137,7 +137,7 @@
 										<addTrait duration="1" name="ChaosDaemons_MT/HammerOfWrath/Tzeentch"/>
 									</effects>
 								</modifier>
-								<modifier requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
+								<modifier visible="0" requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
 									<conditions>
 										<unit>
 											<trait name="ChaosDaemons_MT/Slaanesh"/>
@@ -147,7 +147,7 @@
 										<addTrait duration="1" name="ChaosDaemons_MT/HammerOfWrath/Slaanesh"/>
 									</effects>
 								</modifier>
-								<modifier requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
+								<modifier visible="0" requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
 									<conditions>
 										<unit>
 											<trait name="ChaosDaemons_MT/Nurgle"/>
@@ -157,7 +157,7 @@
 										<addTrait duration="1" name="ChaosDaemons_MT/HammerOfWrath/Nurgle"/>
 									</effects>
 								</modifier>
-								<modifier requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
+								<modifier visible="0" requiredUpgrade="ChaosDaemons_MT/HammerOfWrath">
 									<conditions>
 										<unit>
 											<trait name="ChaosDaemons_MT/Undivided"/>
@@ -459,6 +459,7 @@
 									<effects>
 										<addTrait name="Flyer" duration="1"/>
 										<addTrait name="ChaosDaemons_MT/Flyer" duration="1"/>
+										<addTrait name="AerialMelee" duration="1"/>
 									</effects>
 								</modifier>
 							</modifiers>

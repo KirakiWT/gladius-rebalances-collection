@@ -909,7 +909,10 @@
 	<entry name="Eldar/FortuneDescription" value="Increases an allied unit’s invulnerable damage reduction."/>
 	<entry name="HallucinationDescription" value="Reduces the number of attacks made by the enemy unit."/>
 	<entry name="Orks/AntiFlyer" value="Aerial Combat"/>
-	<entry name="Orks/AntiFlyerDescription" value="While adjacent to an enemy flyer, gain Flyer until the first attack."/>
+	<entry name="Orks/AntiFlyerDescription" value="While adjacent to an enemy flyer, gain Flyer and Aerial Melee (-50% melee damage) until the first attack."/>
+	<entry name="Orks/Relentless" value="Relentless"/>
+	<entry name="Orks/RelentlessDescription" value="Allows this unit to ignore the penalties for heavy, ordnance and salvo weapons."/>
+	<entry name="Orks/RelentlessFlavor" value="Da Gitz don't let a bit o' movin' slow down da dakka — dey just keep blastin'!"/>
 	<entry name="Tyranids/SynapticVeil" value="Synaptic Veil"/>
 	<entry name="Tyranids/SynapticVeilDescription" value="Allies in the area gain armor."/>
 	<entry name="Tyranids/PredatoryImpulse" value="Predatory Impulse"/>
@@ -943,7 +946,7 @@
 	<entry name="AerialRecon" value="Airborne Reconnaissance"/>
 	<entry name="AerialReconDescription" value="Reveals all tiles in the area."/>
 	<entry name="Tyranids/AntiFlyer" value="Aerial Combat"/>
-	<entry name="Tyranids/AntiFlyerDescription" value="While adjacent to an enemy flyer, gain Flyer until the first attack."/>
+	<entry name="Tyranids/AntiFlyerDescription" value="While adjacent to an enemy flyer, gain Flyer and Aerial Melee (-50% melee damage) until the first attack."/>
 	<entry name="Tyranids/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 	<entry name="SistersOfBattle/EmperorsDome" value="Emperor's Dome"/>
 	<entry name="SistersOfBattle/EmperorsDomeDescription" value="Creates a barrier on the tile of Saint Celestine and adjacent tiles that increases the ranged damage reduction."/>
