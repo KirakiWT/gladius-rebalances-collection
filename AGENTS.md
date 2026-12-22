@@ -1,27 +1,30 @@
 # Gladius project instructions
 
-Read [Documentation/README.md](Documentation/README.md) once for current packages and delivery. Check Git root, branch, revision and existing changes. Keep the pre-edit revision for validation and sync. Preserve unrelated work, vanilla, reference packages, imports and legacy data.
+## Project context
 
-## Investigation
-- Confirm IDs, enabled layers, effective values and exclusions. Follow the global `question` threshold (including its explicit-no-questions exception); for low-risk ambiguity take the minimal interpretation and record the assumption and effective result. Check shipped examples and official docs before targeted symbol searches; cache evidence per game build.
-- For relative numeric changes identify the baseline and effective result; if baseline/interpretation materially changes behavior use the global `question` threshold, else record the formula and effective value. When copying stats/traits/actions/effects from a template, verify each against stated purpose and explicit exclusions: contradictory behavior is not copied even if present in the template (e.g. no `Suicider` or self-damage/explosion on a requested non-exploding/non-suicidal unit). Explicit purpose overrides generic "same stats" wording.
-- From TOOLS_ROOT read README.md -> bin/README.md. Pass `--repo` explicitly before the subcommand. Compare lib/layers.json with the current project. Use the same ordered `--root` set for inspection, cloning and validation of a given scope; include all dependencies and only requested optional packages. Inspect competing definitions, extensions, patch counts and shared consumers. The inspector alone does not simulate the loader.
-- Inspect via gladius_inspect.py find/unit/weapon/trait. For one consumer of a shared weapon preview gladius_weapon_clone.py first. Apply only the reviewed plan. Follow production, prerequisites, targeting, stacking and expiry. Check EN/RU and avoid duplicating card statistics. For assets verify references, filenames, actual format and affected plus unaffected examples.
-- Read large XML, localization or documentation selectively: print only selected IDs, attributes, counts or samples, never whole multi-KB files. If a complete read or edit is genuinely unavoidable and multi-agent mode is explicitly active, delegate it per the global multi-agent rules and keep only its bounded summary. Gladius localization files contain raw `<string .../>` markup that ElementTree rejects; validate them with gladius_validate.py or targeted regex instead of strict XML parsing.
-- When engine behavior is undocumented, check shipped examples/docs first, then targeted Gladius.exe PDB symbols/disassembly via `TOOLS_ROOT`; record the mechanism and evidence. When the working tree has unrelated changes, run gladius_validate.py and gladius_inspect.py diff against the saved base on your owned files with the full ordered root set, then review unrelated diffs/warnings separately.
+- Read `Documentation/README.md` once for packages, layers and delivery. Before edits check Git root, branch and working tree. Save the base revision for validation/sync. Preserve vanilla, references, imports and legacy data.
+- Consult toolkit `$env:TOOLS_ROOT\bin\README.md`; toolkit CLIs live under `$env:TOOLS_ROOT\bin\`, shared helpers under `$env:TOOLS_ROOT\lib\`. Pass `--repo` before subcommands. Compare `$env:TOOLS_ROOT\lib\layers.json` with the project. Use identical ordered `--root` arguments for inspection, cloning and validation, including dependencies and only requested optional packages.
 
-## Asset-only edits
-- Activation (`gladius-asset-dds`): for requests limited to technical inspection or modification of asset file format/compression (codec), scale, icon or path, including read-only DDS header/parameter checks, load `gladius-asset-dds` by exact ID before inspecting or editing. Do not open Blender or Texturing UV/material workflows unless requested. If unsure whether this is technical asset work or a material/texture workflow, call `question` first.
+## Gameplay and layers
 
-## Verification and delivery
-- Run gladius_validate.py and gladius_inspect.py diff against the saved base. Read warnings and skipped checks; repository-only root sets without vanilla Video textures normally warn about missing vanilla Actions/Weapons icons (see bin/README), while custom icons and all other references must still be verified. Check deletions and new files separately. Review the final Git diff. Report static evidence, inference and fresh-game tests separately.
-- Apply the global Validation standard: static checks (gladius_validate.py, gladius_inspect.py diff, asset_probe.py, XML/hash/diff and existing project tests) run automatically as safe validation. Launching the game, opening live Blender/ComfyUI, extra GPU generations and other consent-gated checks are offered proactively via `question` when an immediate decision is needed or as a concise offer in the final handoff; live sync already authorized by the task includes its mirror_sync verification automatically.
-- Activation (`gladius-live-sync`): live sync requires explicit user/task authorization and is not implied by gameplay edits alone. If authorized, load `gladius-live-sync` by exact ID before planning, backing up or applying live sync. If delivered without sync authorization, state that live Mods copies remain pending and offer to sync. If authorization, target or scope is unclear, ask via `question` and report pending.
-- Delivery ZIPs: following repository convention, task-created ZIP archives in the repo root are tracked delivery artifacts; when commit/push is requested, include only this task's ZIP(s), never unrelated archives or user files.
-- Follow Documentation/README.md for delivery. Publish to main only when authorized. Otherwise provide changed paths in a ZIP plus a deletion list. Never push unrelated changes.
+- Confirm IDs, enabled layers, effective values, exclusions, competing definitions, extensions, patch counts and shared consumers. Use `gladius_inspect.py` (find/unit/weapon/trait); it cannot simulate the loader and does not apply `.xml.ext`/`.xml.patch` overrides (it lists them as explicit overrides). For single-consumer changes to shared weapons, preview `gladius_weapon_clone.py` and apply only the reviewed plan.
+- Trace production, prerequisites, targeting, stacking and expiry. Record baseline, formula and effective result for relative changes. Exclude template behavior conflicting with explicit purpose or exclusions. Align EN/RU without repeating card stats.
+- Check shipped examples/docs first. For consequential unresolved behavior, investigate `Gladius.exe` PDB symbols/disassembly via `TOOLS_ROOT`. Record mechanism and evidence.
 
-## Mixed files and partial commits
-- Check `git status --porcelain` before staging; preserve unrelated staged/unstaged work. Use `git add .` only when every changed path belongs to this task; otherwise stage explicit owned paths and never `git add` a mixed file containing foreign edits.
-- For mixed content or pre-existing staged files, build the commit from an owned-only content blob and/or temporary `GIT_INDEX_FILE` based on HEAD; verify `git diff --cached` shows only owned changes, commit, then refresh only owned paths in the real index (`git reset HEAD -- <owned paths>`) and verify unrelated staged entries/hunks remain intact.
+## Asset workflows
 
-Keep project details here and reusable rules in the toolkit.
+- Load `gladius-asset-dds` before technical asset-only tasks (format, compression, scale, icons, paths), including read-only DDS checks. Clarify ambiguity with texture/material work per global rules. Avoid Blender and UV/material workflows unless requested.
+- Verify references, filenames and actual formats with relevant checks including `asset_probe.py`.
+
+## Validation
+
+- For XML/gameplay changes, run `gladius_validate.py` (scoped to changed XML with `--files`) and `gladius_inspect.py diff` against the saved base with full ordered roots. Patch XPath matches are checked only when `lxml` is available; otherwise the validator warns and reports no match verification. Isolate task files and review unrelated changes/warnings separately. Check additions, deletions and final Git diff. Distinguish static findings, inference and fresh-game tests.
+- For DDS/icon/overlay changes, follow `gladius-asset-dds` and verify formats and assets with `asset_probe.py`; `gladius_validate.py` reports `.dds` paths as unsupported when passed via `--files` and otherwise does not select non-XML changes. Verify both `Icons/Units` and `Icons/Overlay` paths where relevant.
+- Validate localization containing raw `<string .../>` via Gladius validator or targeted regex. ElementTree may reject it.
+- Missing vanilla Video textures can explain vanilla Actions/Weapons icon warnings. Verify custom icons and all other references.
+
+## Delivery and live sync
+
+- Follow `Documentation/README.md`. Publish `main` only if authorized. Otherwise ZIP changed/added repository paths and list deletions. Include task-created root ZIPs in commits. Never commit or push unrelated changes.
+- Before staging check `git status --porcelain`. Stage only owned changes. Verify proposed commit contents with `git diff --cached` in the commit index before committing. Verify commit, index and working tree against initial state, preserving unrelated staged and unstaged hunks even within mixed files.
+- Gameplay edits never imply live sync. For deployable changes without authorization, report pending Mods sync and offer it. Clarify uncertain authorization, target or scope before proceeding. Once authorized, load `gladius-live-sync` before planning, backup or execution. Include `mirror_sync` verification.
