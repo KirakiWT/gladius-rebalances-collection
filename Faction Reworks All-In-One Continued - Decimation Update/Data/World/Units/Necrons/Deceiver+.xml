@@ -14,11 +14,6 @@
 				walker="1"/>
 	</model>
 	<weapons>
-		<weapon name="CloseCombatWeapon">
-			<model>
-				<powerWeapon fireInterval="10.0"/>
-			</model>
-		</weapon>
 		<weapon name="CosmicInsanity+" slotName="CosmicInsanity+" enabled="0">
 			<model>
 				<beamWeapon muzzleBone="Hand_R" fireInterval="0.5"/>

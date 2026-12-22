@@ -16,13 +16,13 @@
 			<effects>
 				<attacks add="1"/>
 				<rangedArmorPenetration add="6"/> <!-- %rangedArmorPenetration add armorPiercing=-3 -->
-				<rangedDamage add="5.33"/> <!-- 16 / 3 -->
+				<rangedDamage add="16"/> <!-- %rangedDamage add strength=10 -->
 				<strengthDamage base="0"/>
 				<lifeStealFactor add="0.1"/>
 			</effects>
 		</modifier>
 	</modifiers>
-	<target rangeMax="3"/>
+	<target rangeMin="2" rangeMax="3"/>
 	<traits>
 		<trait name="Assault"/>
 		<trait name="Witchfire"/>
