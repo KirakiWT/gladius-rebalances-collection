@@ -296,7 +296,7 @@
 										</unit>
 									</conditions>
 									<effects>
-										<addTrait duration="3" name="Necrons/Crawling+" removeOnSourceDeath="1"/>
+										<addTrait duration="1" name="Necrons/Crawling+" removeOnSourceDeath="1"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -310,7 +310,7 @@
 				icon="Traits/Necrons/Incarnate+"
 				levelUpPriority="0.1"
 				rank="-1"
-				rankMax="2">
+				rankMax="0">
 			<model>
 				<action animation="Units/Drukhari/MandrakeAbility"
 						bone="Chest"
@@ -319,7 +319,7 @@
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit" excludeRadius="0" radius="2">
+						<area affects="Unit" excludeRadius="0" radius="1">
 							<modifiers>
 								<modifier>
 									<conditions>
@@ -337,7 +337,7 @@
 				</selfTarget>
 			</beginTargets>
 		</mindWar>
-		<whirlingDeath cooldown="8"
+		<ichorBlood cooldown="8"
 				name="Necrons/Fatality+"
 				icon="Traits/Necrons/Fatality+"
 				elite="1"
@@ -350,48 +350,26 @@
 						sound="Actions/CrucibleOfMalediction"/>
 			</model>
 			<beginTargets>
-				<selfTarget>
+				<target rangeMax="3">
+					<conditions>
+						<unit>
+							<enemy/>
+						</unit>
+					</conditions>
 					<areas>
-						<area affects="Unit" excludeRadius="0" radius="3">
+						<area affects="Unit">
 							<modifiers>
 								<modifier>
-									<conditions>
-										<unit>
-											<enemy/>
-										</unit>
-									</conditions>
 									<effects>
-										<hitpoints add="-8"/>
-									</effects>
-								</modifier>
-								<modifier visible="0">
-									<conditions>
-										<unit>
-											<enemy/>
-											<trait name="Necrons/Incarnate+"/>
-										</unit>
-									</conditions>
-									<effects>
-										<hitpoints add="-5"/>
-									</effects>
-								</modifier>
-								<modifier visible="0">
-									<conditions>
-										<unit>
-											<enemy/>
-											<trait name="Necrons/Crawling+"/>
-										</unit>
-									</conditions>
-									<effects>
-										<addTrait duration="3" name="Necrons/Fatality+"/>
+										<hitpointsFactorFromMax add="-0.5"/>
 									</effects>
 								</modifier>
 							</modifiers>
 						</area>
 					</areas>
-				</selfTarget>
+				</target>
 			</beginTargets>
-		</whirlingDeath>
+		</ichorBlood>
 		<levelUp/>
 		<shop/>
 	</actions>
