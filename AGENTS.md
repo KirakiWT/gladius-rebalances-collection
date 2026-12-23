@@ -33,3 +33,8 @@
 - Follow `Documentation/README.md`. Publish `main` only if authorized. Otherwise ZIP changed/added repository paths and list deletions. Include task-created root ZIPs in commits. Never commit or push unrelated changes.
 - Before staging check `git status --porcelain`. Stage only owned changes. Verify proposed commit contents with `git diff --cached` in the commit index before committing. Verify commit, index and working tree against initial state, preserving unrelated staged and unstaged hunks even within mixed files.
 - Gameplay edits never imply live sync. For deployable changes without authorization, report pending Mods sync and offer it. Clarify uncertain authorization, target or scope before proceeding. Once authorized, load `gladius-live-sync` before planning, backup or execution. Include `mirror_sync` verification.
+
+## Live testing
+
+- Load hidden skill `gladius-live-testing` only when the user explicitly activates it with «Работай в режиме живой тестировки» (or an unambiguous equivalent) and wants the running game driven for QA. It stays inactive otherwise.
+- The phrase authorizes UI automation of the game, not save overwrites, settings/mods changes, multiplayer or closing unrelated apps; those still need explicit consent via `question`. Verify the live Mods match the revision under test, protect saves and keep screenshots to a single display.
