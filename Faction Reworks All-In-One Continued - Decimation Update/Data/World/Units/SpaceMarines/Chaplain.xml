@@ -110,33 +110,11 @@
 		</move>
 
 
-		<ritesOfWar passive="1" levelUpPriority="0.1" rank="-1" rankMax="2">			
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Tile" radius="1">
-							<modifiers>
-								<modifier>
-
-				
-
-									<effects>
-										<addTrait name="RitesOfWar"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</ritesOfWar>
-
-
-
-		<canticlesOfWrath cooldown="3"
-				requiredActionPoints="0"
-				consumedActionPoints="0"
-				consumedMovement="0"
+		<ritesOfWar cooldown="3"
+				levelUpPriority="0.1"
+				requiredActionPoints="1"
+				consumedActionPoints="1"
+				consumedMovement="1"
 				rank="-1"
 				rankMax="2">
 			<model>
@@ -155,9 +133,47 @@
 										</unit>
 									</conditions>
 									<effects>
+										<addTrait duration="1" name="RitesOfWar"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</ritesOfWar>
+
+
+
+		<canticlesOfWrath cooldown="3"
+				requiredActionPoints="1"
+				consumedActionPoints="1"
+				consumedMovement="1"
+				rank="-1"
+				rankMax="2">
+			<model>
+				<action animation="Units/SpaceMarines/ChaplainCanticlesOfWrath"
+						sound="Actions/MysticBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radius="3">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+										</unit>
+									</conditions>
+									<effects>
 										<morale addMin="2" addMax="6"/>
 									</effects>
 								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit" radius="1">
+							<modifiers>
 								<modifier>
 									<conditions>
 										<unit>
@@ -184,9 +200,9 @@
 		cooldownMax="3"
 		cooldownMin="5"
 				name="SpaceMarines/FortressOfWill"
-				requiredActionPoints="0"
-				consumedActionPoints="0"
-				consumedMovement="0"
+				requiredActionPoints="1"
+				consumedActionPoints="1"
+				consumedMovement="1"
 				rank="-1"
 				rankMax="2"
 				levelUpPriority="1">
@@ -238,6 +254,9 @@
 		<orationOfRestoration cooldown="5"
 				elite="1"
 				levelUpPriority="1"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
 				rank="-1"
 				rankMax="0">
 			<model>
@@ -313,7 +332,6 @@
 		<trait name="LastStand" requiredUpgrade="SpaceMarines/LastStand"/>
 		<trait name="Relentless"/>
 		<trait name="Rosarius"/>
-		<trait name="TerminatorArmour"/>
 		<trait name="Zealot"/>
 		<trait name="SpaceMarines/ValiantDefendersOfMankind" requiredUpgrade="SpaceMarines/ValiantDefendersOfMankind"/>
 	</traits>

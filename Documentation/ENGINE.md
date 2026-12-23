@@ -39,6 +39,10 @@ Source: shipped `Documents/English/Modding/ModdingGuide.md`, `ModdingReference.m
 - If a unit T-poses while idle, check `model/unit`. For a single clip, set `idleAnimationCount="1"` explicitly and point `idleAnimation` to the exact clip name without its extension (e.g. `Units/Tau/KrootShaperIdle`).
 - Portrait framing: smaller `portraitZoomModifier` gives more space, `portraitFocusHeightModifier` shifts focus. Frame still pose/Idle0 with weapons first. Model child `<portraitIdleZoom animation="…" modifier="…"/>` adjusts one clip, easing at the first/last eighth.
 
+## Engine pitfalls
+
+- Do not put tile-dependent unit conditions (`unitsInRange`, etc.) on attributes evaluated for temporary units (upkeep, costs, production hints). `ProduceUnit::getHint` builds a temporary `Unit` on a placeholder `Tile` without a grid index; a positive-range `UnitsInRangeCondition::matchesUnit` reaches `Tile::buildNeighborsInRange` and crashes with an access violation. Keep such conditions out of static traits read by hints; apply the trait on-map through a hidden passive action (`<genericUnitAbility passive="1" visible="0">` with `<addTrait>`) or use a tile-independent condition. Temporary hints hold the world temporary-entity lock, so `Actions::refreshPassiveTraits` skips passive actions there while real on-map units still receive the trait. Check production and building tooltips in game after adding any map-dependent trait.
+
 ## Verify and publish
 
 - 1.19 rejects previously tolerated malformed XML. Check the first relevant line in `<user data>/Logs/Gladius.log` and `Gladius.error.log` when present. Check path/case, priorities, patch matches, missing bases and unknown factory types.

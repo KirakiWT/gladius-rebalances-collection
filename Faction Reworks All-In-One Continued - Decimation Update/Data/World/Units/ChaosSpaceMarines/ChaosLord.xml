@@ -178,9 +178,14 @@
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit">
+						<area affects="Unit" radius="3">
 							<modifiers>
 								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+										</unit>
+									</conditions>
 									<effects>
 										<addTrait name="ChaosSpaceMarines/DarkGlory"/>
 									</effects>
@@ -233,6 +238,7 @@
 
 		<trait name="ChaosSpaceMarines/ChampionOfChaos"/>
 		<trait name="ChaosSpaceMarines/LeaderOfChaos"/>
+		<trait name="ChaosSpaceMarines/UnholyHalo"/>
 	
 		<trait name="Fearless"/>
 		<trait name="ChaosSpaceMarines/GiftOfMutation" requiredUpgrade="ChaosSpaceMarines/GiftOfMutation"/>

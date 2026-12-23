@@ -11,6 +11,11 @@
 - Trace production, prerequisites, targeting, stacking and expiry. Record baseline, formula and effective result for relative changes. Exclude template behavior conflicting with explicit purpose or exclusions. Align EN/RU without repeating card stats.
 - Check shipped examples/docs first. For consequential unresolved behavior, investigate `Gladius.exe` PDB symbols/disassembly via `TOOLS_ROOT`. Record mechanism and evidence.
 
+## Balance request conventions
+
+- In user requests, «базовое хп» / base HP means total base hit points for the whole squad, not per-model `hitpointsMax`. Convert the requested squad total to per-model `hitpointsMax base` by dividing by the unit `<group size>` (for example, 20 total HP for 4 models -> `base="5.0"`) and account for known squad HP modifiers. Use per-model HP only when the user explicitly asks for «хп на один юнит» / HP per model.
+- Before applying any unusual or extreme balance value, calculate the effective unit result (per-model value × group size × modifiers), compare it with neighboring units and ask the user first if the literal request would produce an absurd total. Record baseline, formula and effective result in the report.
+
 ## Asset workflows
 
 - Load `gladius-asset-dds` before technical asset-only tasks (format, compression, scale, icons, paths), including read-only DDS checks. Clarify ambiguity with texture/material work per global rules. Avoid Blender and UV/material workflows unless requested.

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trait visible="0">
+	<modifiers>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<trait name="Necrons/CtanRivalry"/>
+					<unitsInRange count="1" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="24"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<trait name="Necrons/CtanRivalry"/>
+					<unitsInRange count="2" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="30"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<trait name="Necrons/CtanRivalry"/>
+					<unitsInRange count="3" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="30"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<trait name="Necrons/CtanRivalry"/>
+					<unitsInRange count="1" range="0">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+					<unitsInRange count="1" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="-24"/>
+			</effects>
+		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<unit>
+					<trait name="Necrons/CtanRivalry"/>
+					<unitsInRange count="1" range="0">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+					<unitsInRange count="2" range="100">
+						<allied/>
+						<trait name="Necrons/CtanRivalry"/>
+					</unitsInRange>
+				</unit>
+			</conditions>
+			<effects>
+				<energyUpkeep add="-6"/>
+			</effects>
+		</modifier>
+	</modifiers>
+</trait>

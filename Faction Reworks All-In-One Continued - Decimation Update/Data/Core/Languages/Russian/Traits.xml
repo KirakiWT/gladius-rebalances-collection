@@ -830,7 +830,7 @@
 	<entry name="MachineEmpathy2Description" value="Продвинутая доктрина: техника и укрепления восстанавливают по 3 очка здоровья за ход. Остальные подразделения восстанавливают по 1 очку здоровья за ход."/>
 	<entry name="MachineEmpathy2Flavor" value="“Уподобься Хищнику. Пусть твоя душа будет бронирована Верой и следует путём Послушания. Она преодолеет все препятствия и будет вооружена тремя великими благодатями—Усердие, Долг и Чистота.”&lt;br/&gt;—традиционные Имперские молитвы, неизвестный источник"/>
 	<entry name="SpaceMarines/FortressOfWill" value="Крепость воли"/>
-	<entry name="SpaceMarines/FortressOfWillDescription" value="На 2 хода повышает броню всех союзных подразделений в радиусе 2 клеток."/>
+	<entry name="SpaceMarines/FortressOfWillDescription" value="Повышает броню союзных подразделений в области действия."/>
 	<entry name="SpaceMarines/FortressOfWillFlavor" value="Пусть клинок еретика сломается о щит нашей веры! Пусть когти ксеноса не найдут опоры в нашей решимости! Мы — избранные Императора, и Его воля — наша броня!"/>
 	<entry name="SpaceMarines/LastStand" value="Продвинутая доктрина: последний рубеж активен!"/>
 	<entry name="SpaceMarines/LastStandDescription" value="При гибели отряда Космодесанта ближайшие космодесантники получают +1 к точности, +1 к броне и +10% к урону."/>
@@ -853,6 +853,9 @@
 	<entry name="SpaceMarines/Gathering4" value="Сбор"/>
 	<entry name="SpaceMarines/Gathering4Description" value="Повышает производство руды, исследований и влияния."/>
 	<entry name="SpaceMarines/Gathering4Flavor" value="Повышает производство руды, исследований и влияния."/>
+	<entry name="SpaceMarines/FortressOfRedemptionHarvest" value="Сбор Крепости"/>
+	<entry name="SpaceMarines/FortressOfRedemptionHarvestDescription" value="Повышает ресурсы, которые Крепость Искупления собирает с соседних особых ресурсных особенностей."/>
+	<entry name="SpaceMarines/FortressOfRedemptionHarvestFlavor" value="Кузни и погрузочные отсеки Крепости работают без отдыха, извлекая куда больше из окрестных месторождений."/>
 	<entry name="SpaceMarines/Razortwin" value="Рейзортвин"/>
 	<entry name="SpaceMarines/RazortwinDescription" value="Если рядом находится другой Razorback, оба получают 33% игнорирования снижения дистанционного урона."/>
 	<entry name="SpaceMarines/RazortwinFlavor" value="Находящиеся рядом Razorback могут связать духи машин и развернуть святой шквал болтерного огня, делая укрытия бесполезными."/>
@@ -1080,4 +1083,7 @@
 	<entry name="Necrons/CtanRivalry" value="Соперничество осколков К’тан"/>
 	<entry name="Necrons/CtanRivalryDescription" value="Учитываются союзные осколки К’тан в радиусе 100 клеток, включая этот. Один платит обычное содержание, при двух оно возрастает в 5 раз, при трёх — в 10 раз. Трансцендентный К’тан не учитывается."/>
 	<entry name="Necrons/CtanRivalryFlavor" value="Осколки некогда пожирали друг друга и не забыли этого."/>
+	<entry name="ChaosSpaceMarines/UnholyHalo" value="Нечестивый нимб"/>
+	<entry name="ChaosSpaceMarines/UnholyHaloDescription" value="Варп-защита снижает получаемый урон."/>
+	<entry name="ChaosSpaceMarines/UnholyHaloFlavor" value="Знак благосклонности Хаоса окружает лорда завесой варпа."/>
 </language>

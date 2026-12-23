@@ -535,8 +535,26 @@
 		</scout>
 		<levelUp/>
 		<shop/>
+		<genericUnitAbility name="Necrons/CtanRivalry" passive="1" visible="0" icon="Units/Necrons/TranscendentCtan">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Necrons/CtanRivalryUpkeep"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 	</actions>
 	<traits>
+		<trait name="Necrons/CtanRivalry"/>
 		<trait name="Necrons/AttackCityBonus" requiredUpgrade="Necrons/AttackCityBonus"/>
 		<trait name="Necrons/CtanNecrodermis"/>
 		<trait name="Fearless"/>
@@ -545,6 +563,5 @@
 		<trait name="Necrons/Reality+"/>
 		<trait name="Hero"/>
 		<trait name="Unique"/>
-		<trait name="Necrons/CtanRivalry"/>
 	</traits>
 </unit>

@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <upgrade position="7" icon="Traits/Orks/BonusEliteProduction">
+	<requiredUpgrades>
+		<upgrade name="Orks/Heroes"/>
+		<upgrade name="Orks/AdvancedVehicles"/>
+	</requiredUpgrades>
 	<strategyModifiers>
 		<modifier>
 			<effects>

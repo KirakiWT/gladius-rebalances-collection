@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2348" viewBox="0 0 2048 2348">
+  <rect width="2048" height="2348" fill="#ffffff"/>
+  <g transform="translate(1024 839) scale(718.5)" fill="#000000">
+    <!-- ring -->
+    <path fill-rule="evenodd" d="M 0.5627 0 A 0.5627 0.5627 0 1 1 -0.5627 0 A 0.5627 0.5627 0 1 1 0.5627 0 Z
+                                     M 0.4816 0 A 0.4816 0.4816 0 1 0 -0.4816 0 A 0.4816 0.4816 0 1 0 0.4816 0 Z"/>
+
+    <!-- 4 cardinal barbed arrows + inward spikes (drawn along +X, rotated by 90deg steps) -->
+    <g id="cardinal">
+      <!-- shaft -->
+      <rect x="0.54" y="-0.0418" width="0.22" height="0.0836"/>
+      <!-- barbed arrowhead -->
+      <polygon points="1.000,0 0.7199,0.1351 0.7469,0.0418 0.7469,-0.0418 0.7199,-0.1351"/>
+      <!-- inward spike -->
+      <polygon points="0.2408,0 0.500,0.0508 0.500,-0.0508"/>
+    </g>
+    <use href="#cardinal" transform="rotate(90)"/>
+    <use href="#cardinal" transform="rotate(180)"/>
+    <use href="#cardinal" transform="rotate(270)"/>
+
+    <!-- 4 diagonal double-ended spikes crossing the ring -->
+    <g id="diagonal">
+      <!-- outward half -->
+      <polygon points="0.7248,0 0.5221,0.0528 0.5221,-0.0528"/>
+      <!-- inward half -->
+      <polygon points="0.3071,0 0.5221,0.0614 0.5221,-0.0614"/>
+    </g>
+    <use href="#diagonal" transform="rotate(45)"/>
+    <use href="#diagonal" transform="rotate(135)"/>
+    <use href="#diagonal" transform="rotate(225)"/>
+    <use href="#diagonal" transform="rotate(315)"/>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="normal" font-size="299" fill="#000000" text-anchor="middle">
+    <text x="1024" y="1863">Chaos</text>
+    <text x="1024" y="2233">Daemons</text>
+  </g>
+</svg>

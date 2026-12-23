@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<upgrade position="1" icon="Units/Orks/SquigBomb">
+<upgrade position="2" icon="Units/Orks/SquigBomb">
+	<requiredUpgrades>
+		<upgrade name="Orks/AttackSquig"/>
+	</requiredUpgrades>
 </upgrade>

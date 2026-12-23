@@ -7,9 +7,9 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<attacks add="2"/>
-				<rangedArmorPenetration add="4"/> <!-- %rangedArmorPenetration add armorPiercing=3 -->
-				<rangedDamage add="2"/> <!-- %rangedDamage add strength=4 -->
+				<attacks add="1"/>
+				<rangedArmorPenetration add="3"/> <!-- %rangedArmorPenetration add armorPiercing=3 -->
+				<rangedDamage add="1.3"/> <!-- %rangedDamage add strength=4 -->
 				<strengthDamage base="0"/>
 			</effects>
 		</modifier>
@@ -18,5 +18,6 @@
 	<traits>
 		<trait name="ChaosSpaceMarines/BoltDamage" requiredUpgrade="ChaosSpaceMarines/BoltDamage"/>
 		<trait name="BoltWeapon"/>
+		<trait name="RapidFire"/>
 	</traits>
 </weapon>

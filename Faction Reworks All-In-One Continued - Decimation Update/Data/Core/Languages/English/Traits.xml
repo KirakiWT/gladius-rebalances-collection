@@ -1332,7 +1332,7 @@
 
 
 	<entry name="SpaceMarines/FortressOfWill" value="Fortress of Will"/>
-	<entry name="SpaceMarines/FortressOfWillDescription" value="Increases the armor of all allied units in a 2-tile radius for 2 turns"/>
+	<entry name="SpaceMarines/FortressOfWillDescription" value="Increases the armor of allied units in the area."/>
 	<entry name="SpaceMarines/FortressOfWillFlavor" value="Let the heretic's blade break upon the aegis of our faith! Let the xenos' claws find no purchase in our resolve! We are the Emperor's chosen, and His will is our armor!"/>
 
 	<entry name="SpaceMarines/LastStand" value="Advanced Doctrine: Last Stand Active!"/>
@@ -1362,6 +1362,10 @@
 	<entry name="SpaceMarines/Gathering4" value="Gathering"/>
 	<entry name="SpaceMarines/Gathering4Description" value="Increase ore, research and influence"/>
 	<entry name="SpaceMarines/Gathering4Flavor" value="Increase ore, research and influence"/>
+
+	<entry name="SpaceMarines/FortressOfRedemptionHarvest" value="Fortress Harvest"/>
+	<entry name="SpaceMarines/FortressOfRedemptionHarvestDescription" value="Increases the resources the Fortress of Redemption harvests from adjacent special resource features."/>
+	<entry name="SpaceMarines/FortressOfRedemptionHarvestFlavor" value="The Fortress's forges and loading bays work without rest, drawing far more from the surrounding resource sites."/>
 
 	<entry name="SpaceMarines/Razortwin" value="Razortwin"/>
 	<entry name="SpaceMarines/RazortwinDescription" value="If adjacent to another Razorback, both gain 33% ranged damage reduction bypass."/>
@@ -1619,4 +1623,7 @@
 	<entry name="Necrons/CtanRivalry" value="C’tan Shard Rivalry"/>
 	<entry name="Necrons/CtanRivalryDescription" value="Counts allied C’tan Shards within 100 tiles, including this one. A lone shard pays normal upkeep, two pay 5 times as much, three pay 10 times as much. The Transcendent C’tan is not counted."/>
 	<entry name="Necrons/CtanRivalryFlavor" value="The shards once devoured each other and have not forgotten."/>
+	<entry name="ChaosSpaceMarines/UnholyHalo" value="Unholy Halo"/>
+	<entry name="ChaosSpaceMarines/UnholyHaloDescription" value="A warp ward reduces incoming damage."/>
+	<entry name="ChaosSpaceMarines/UnholyHaloFlavor" value="A mark of Chaos favour shrouds the lord in the warp."/>
 </language>
