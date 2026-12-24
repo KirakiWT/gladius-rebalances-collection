@@ -41,6 +41,11 @@
 				<influenceUpkeep base="0.5"/>
 			</effects>
 		</modifier>
+		<modifier requiredUpgrade="Orks/AttackSquigLimit">
+			<effects>
+				<typeLimit add="2"/>
+			</effects>
+		</modifier>
 	</modifiers>
 
 	<strategyModifiers>

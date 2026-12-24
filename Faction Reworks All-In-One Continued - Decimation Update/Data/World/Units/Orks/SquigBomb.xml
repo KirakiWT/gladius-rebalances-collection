@@ -12,7 +12,7 @@
 				walker="1"/>
 	</model>
 
-	<group size="10" rowSize="4" memberDeltaX="56" memberDeltaY="72"/>
+	<group size="8" rowSize="4" memberDeltaX="56" memberDeltaY="72"/>
 
 	<weapons>
 		<weapon name="SquigBomb">
@@ -35,9 +35,10 @@
 				<rangedAccuracy base="4"/>
 
 				<foodCost base="10"/>
-				<productionCost base="12"/>
-				<foodUpkeep base="0.5"/>
-				<influenceUpkeep base="0.5"/>
+				<energyCost base="10"/>
+				<productionCost base="24"/>
+				<energyUpkeep base="1"/>
+				<influenceUpkeep base="1"/>
 			</effects>
 		</modifier>
 		<modifier requiredUpgrade="Orks/SquigBombLimit">

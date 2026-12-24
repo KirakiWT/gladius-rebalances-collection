@@ -11,7 +11,7 @@
 				bloodBone="Chest"
 				walker="1"/>
 	</model>
-	<group size="14" rowSize="5" memberDeltaX="50" memberDeltaY="50"/>
+	<group size="9" rowSize="5" memberDeltaX="50" memberDeltaY="50"/>
 	<weapons>
 		<weapon name="GretchinPistol">
 			<model>
@@ -28,15 +28,15 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="0"/> <!-- %armor base armor=4+ -->
-				<foodCost base="7.5"/> <!-- %foodCost base tier=6 factor=0.5 -->
-				<foodUpkeep base="0.75"/> <!-- %foodUpkeep base tier=6 factor=1 -->
+				<foodCost base="5"/> <!-- %foodCost base tier=6 factor=0.5 -->
+				<foodUpkeep base="0.5"/> <!-- %foodUpkeep base tier=6 factor=1 -->
 				<hitpointsMax base="1.0"/> <!-- %hitpointsMax base toughness=3 wounds=3 -->
-				<influenceUpkeep base="0.75"/> <!-- %influenceUpkeep base tier=6 factor=2 -->
+				<influenceUpkeep base="0.5"/> <!-- %influenceUpkeep base tier=6 factor=2 -->
 				<meleeAttacks base="1"/>
 				<strengthDamage base="0.5"/> <!-- %strengthDamage base strength=3 -->
 				<moraleMax base="3"/> <!-- %moraleMax base leadership=9 -->
 				<movementMax base="3"/>
-				<productionCost base="20.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<productionCost base="12"/> <!-- %productionCost base tier=6 factor=1 -->
 				<meleeAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
 				<rangedAccuracy base="6"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
 			</effects>
