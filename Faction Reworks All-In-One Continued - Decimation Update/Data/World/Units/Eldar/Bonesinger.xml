@@ -260,11 +260,27 @@
 							<type name="Eldar/Wraithlord"/>
 							<type name="Eldar/Wraithknight"/>
 						</unit>
+						<unit>
+							<noTrait name="Titan"/>
+						</unit>
+						<unit match="Any">
+							<enemy/>
+							<actionPoints greater="0"/>
+						</unit>
 					</conditions>
 					<areas>
 						<area affects="Unit">
 							<modifiers>
 								<modifier>
+									<conditions>
+										<unit>
+											<noTrait name="Titan"/>
+										</unit>
+										<unit match="Any">
+											<enemy/>
+											<actionPoints greater="0"/>
+										</unit>
+									</conditions>
 									<effects>
 										<addTrait duration="1" name="Stunned"/>
 										<hitpoints mul="-0.16"/>
@@ -274,6 +290,7 @@
 									<conditions>
 										<unit>
 											<allied/>
+											<actionPoints greater="0"/>
 										</unit>
 									</conditions>
 									<effects>
