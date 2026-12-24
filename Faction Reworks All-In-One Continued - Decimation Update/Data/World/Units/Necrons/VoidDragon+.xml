@@ -27,7 +27,7 @@
 				<weapon fireInterval="10.0"/>
 			</model>
 		</weapon>
-		<weapon name="TransdimensionalThunderboltTranscendent" slotName="TransdimensionalThunderboltTranscendent" enabled="0">
+		<weapon name="TransdimensionalThunderboltVoidDragon+" slotName="TransdimensionalThunderboltVoidDragon+" enabled="0">
 			<model>
 				<beamWeapon muzzleBone="Effect"/>
 			</model>
@@ -40,7 +40,7 @@
 				<oreCost base="60"/>
 				<energyCost base="60"/>
 				<energyUpkeep base="6"/>
-				<hitpointsMax base="50.0"/> <!-- %hitpointsMax base toughness=7 wounds=5 -->
+				<hitpointsMax base="30.0"/> <!-- %hitpointsMax base toughness=7 wounds=5 -->
 				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->r
 				<meleeAttacks base="1"/>
 				<strengthDamage base="6"/> <!-- %strengthDamage base strength=8 -->
@@ -174,11 +174,12 @@
 			</beginTargets>
 		</auraOfFear>
 		<genericUnitAbility name="Necrons/WrithingWorldscape"
-				passive="1">
+				passive="1"
+				requiredUpgrade="Necrons/VoidDragonAwakening">
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Tile" radius="1" excludeRadius="0">
+						<area affects="Tile" radius="3" excludeRadius="0">
 							<modifiers>
 								<modifier>
 									<effects>
@@ -217,10 +218,10 @@
 				</selfTarget>
 			</beginTargets>
 		</returnToTheShadows>
-		<transdimensionalThunderbolt weaponSlotName="TransdimensionalThunderboltTranscendent" cooldown="1"
+		<transdimensionalThunderbolt weaponSlotName="TransdimensionalThunderboltVoidDragon+" cooldown="3"
 				requiredActionPoints="0"
 				consumedActionPoints="0"
-				consumedMovement="0">
+				consumedMovement="1">
 			<model>
 				<action animation="Units/SistersOfBattle/SaintCelestineAttack"
 						beginFire="1.5"

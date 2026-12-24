@@ -904,7 +904,7 @@
 	<entry name="DryadShieldDescription" value="Увеличивает броню Высокой Дриады и соседних союзных отрядов."/>
 	<entry name="DaemonPath" value="Путь демона"/>
 	<entry name="DaemonPathDescription" value="Снижает получаемый урон в ближнем бою на 50%."/>
-	<entry name="SistersOfBattle/SaintlyBlessingsDescription" value="Повышает сокращение урона в ближнем бою."/>
+	<entry name="SistersOfBattle/SaintlyBlessingsDescription" value="Даёт этому отряду и соседним союзникам сокращение урона в ближнем бою и +24% урона в ближнем бою."/>
 	<entry name="SistersOfBattle/WarHymnDescription" value="Повышает ближние атаки на 24% / 48% / 72%."/>
 	<entry name="RoarOfWrath" value="Яростный Рёв"/>
 	<entry name="RoarOfWrathDescription" value="Вражеский отряд сбит с толку рёвом."/>
@@ -1089,4 +1089,13 @@
 	<entry name="Eldar/BoneGrowth" value="Костяное зарастание"/>
 	<entry name="Eldar/BoneGrowthDescription" value="Уплотняет врайт-костяную броню отряда, повышая его броню, но замедляя его передвижение и лишая его возможности действовать."/>
 	<entry name="Eldar/BoneGrowthFlavor" value="Костопев заставляет врайт-кость разрастаться, словно живую кору."/>
+	<entry name="SpaceMarines/HealingSurgeArmor" value="&lt;string name='Actions/HealingSurge'/&gt;"/>
+	<entry name="SpaceMarines/HealingSurgeArmorDescription" value="Повышает броню."/>
+	<entry name="SpaceMarines/HealingSurgeArmorFlavor" value="&lt;string name='Actions/HealingSurgeFlavor'/&gt;"/>
+	<entry name="SpaceMarines/PsychicExposure" value="Психическая брешь"/>
+	<entry name="SpaceMarines/PsychicExposureDescription" value="Увеличивает получаемый урон в ближнем бою."/>
+	<entry name="SpaceMarines/PsychicExposureFlavor" value="Разум библиария находит трещину в обороне врага."/>
+	<entry name="Necrons/IronWill+" value="&lt;string name='Actions/IronWill'/&gt;"/>
+	<entry name="Necrons/IronWill+Description" value="Даёт неснижаемое сокращение дистанционного урона ценой снижения наносимого урона."/>
+	<entry name="Necrons/IronWill+Flavor" value="&lt;string name='Actions/IronWillFlavor'/&gt;"/>
 </language>

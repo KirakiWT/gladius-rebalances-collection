@@ -125,6 +125,7 @@
 		</jumpPack>
 		<miraculousIntervention beginOnDisappear="1"
 				cooldown="10"
+				requiredUpgrade="SistersOfBattle/SaintCelestineAwakening"
 				name="SistersOfBattle/MiraculousIntervention"
 				passive="1">
 			<model>
@@ -258,9 +259,6 @@
 				consumedActionPoints="0"
 				consumedMovement="0"
 				requiredActionPoints="0"
-				levelUpPriority="1"
-				rank="-1"
-				rankMax="0"
 				name="SistersOfBattle/TheEmperorsVengeance">
 			<model>
 				<action animation="Units/SistersOfBattle/SaintCelestineAbility"
@@ -297,7 +295,8 @@
 				levelUpPriority="0.3"
 				rank="-1"
 				rankMax="0"
-				name="SistersOfBattle/EmperorsDome">
+				name="SistersOfBattle/EmperorsDome"
+				icon="Actions/TelekineDome">
 			<model>
 				<action animation="Units/SistersOfBattle/SaintCelestineAbility"
 						sound="Actions/PsychicBuff"/>

@@ -8,12 +8,12 @@
 				</unit>
 			</conditions>
 			<effects>
-				<meleeDamageReduction add="0.24"/>
+				<meleeDamageReduction addMin="0.08" addMax="0.24"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
-				<lifeStealFactor add="0.3"/>
+				<lifeStealFactor addMin="0.1" addMax="0.3"/>
 			</effects>
 		</modifier>
 	</modifiers>

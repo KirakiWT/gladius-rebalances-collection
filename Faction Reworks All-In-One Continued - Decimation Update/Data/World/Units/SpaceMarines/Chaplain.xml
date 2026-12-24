@@ -112,9 +112,9 @@
 
 		<ritesOfWar cooldown="3"
 				levelUpPriority="0.1"
-				requiredActionPoints="1"
-				consumedActionPoints="1"
-				consumedMovement="1"
+				requiredActionPoints="0"
+				consumedActionPoints="0"
+				consumedMovement="0"
 				rank="-1"
 				rankMax="2">
 			<model>
@@ -275,6 +275,106 @@
 										</unit>
 									</conditions>
 									<effects>
+										<removeTrait name="AdeptusMechanicus/Armorbane"/>
+										<removeTrait name="AdeptusMechanicus/Crippled"/>
+										<removeTrait name="AdeptusMechanicus/GuldiresOrison"/>
+										<removeTrait name="AdeptusMechanicus/HighVoltage"/>
+										<removeTrait name="AdeptusMechanicus/RadSaturation"/>
+										<removeTrait name="AdeptusMechanicus/Shroudpsalm1"/>
+										<removeTrait name="AdeptusMechanicus/VoicesInTheCode"/>
+										<removeTrait name="Animosity"/>
+										<removeTrait name="AstraMilitarum/AntiTank+"/>
+										<removeTrait name="AstraMilitarum/BarbedWire+"/>
+										<removeTrait name="Blighted"/>
+										<removeTrait name="Blind"/>
+										<removeTrait name="Broken"/>
+										<removeTrait name="Burning"/>
+										<removeTrait name="ChaosSpaceMarines/Afflicted"/>
+										<removeTrait name="ChaosSpaceMarines/BlightedDaemon"/>
+										<removeTrait name="ChaosSpaceMarines/DirgeCaster"/>
+										<removeTrait name="ChaosSpaceMarines/LasherTendrils"/>
+										<removeTrait name="ChaosSpaceMarines/MalevolentLocus"/>
+										<removeTrait name="ChaosSpaceMarines/MindBreakingMutations"/>
+										<removeTrait name="ChaosSpaceMarines/ShatterDefences"/>
+										<removeTrait name="ChaosSpaceMarines/Shattered"/>
+										<removeTrait name="ChaosSpaceMarines/SkullsquirmBlight"/>
+										<removeTrait name="ClusterMines"/>
+										<removeTrait name="Concussion"/>
+										<removeTrait name="DevilStung"/>
+										<removeTrait name="Drukhari/AnimusVitae"/>
+										<removeTrait name="Drukhari/Blind"/>
+										<removeTrait name="Drukhari/IWantThisForMyCollection"/>
+										<removeTrait name="Drukhari/NoEscape"/>
+										<removeTrait name="Drukhari/PainEngine"/>
+										<removeTrait name="Eldar/Doom"/>
+										<removeTrait name="Eldar/Impaled"/>
+										<removeTrait name="Eldar/Jinx"/>
+										<removeTrait name="Eldar/MindWar"/>
+										<removeTrait name="Eldar/Prey"/>
+										<removeTrait name="Fear"/>
+										<removeTrait name="GetsHot"/>
+										<removeTrait name="Hallucination"/>
+										<removeTrait name="Illuminated"/>
+										<removeTrait name="Immobilized"/>
+										<removeTrait name="Misfortune"/>
+										<removeTrait name="Necrons/Crawling+"/>
+										<removeTrait name="Necrons/Crippled"/>
+										<removeTrait name="Necrons/DeathAura+"/>
+										<removeTrait name="Necrons/Deception+"/>
+										<removeTrait name="Necrons/DestructionProtocols"/>
+										<removeTrait name="Necrons/EndlessSwarm"/>
+										<removeTrait name="Necrons/GravityPulse"/>
+										<removeTrait name="Necrons/Incarnate+"/>
+										<removeTrait name="Necrons/Misdirection+"/>
+										<removeTrait name="Necrons/Moléculaire"/>
+										<removeTrait name="Necrons/TargetRelayed"/>
+										<removeTrait name="Necrons/WrithingWorldscape"/>
+										<removeTrait name="Neutral/BrimstoneHorrors"/>
+										<removeTrait name="Orks/DaOtherPoizon"/>
+										<removeTrait name="Orks/DaPoizon"/>
+										<removeTrait name="Orks/DaPoizonBlindness"/>
+										<removeTrait name="Orks/Krumpify"/>
+										<removeTrait name="Pinned"/>
+										<removeTrait name="PsychneueinInfestation"/>
+										<removeTrait name="RoarOfWrath"/>
+										<removeTrait name="Shaken"/>
+										<removeTrait name="SistersOfBattle/Agony"/>
+										<removeTrait name="SistersOfBattle/KnightParry"/>
+										<removeTrait name="SistersOfBattle/Quarry"/>
+										<removeTrait name="SistersOfBattle/RighteousJudgement"/>
+										<removeTrait name="Slowed"/>
+										<removeTrait name="SoulBlazed"/>
+										<removeTrait name="SpaceMarines/HellblasterOverheat"/>
+										<removeTrait name="SpaceMarines/ObjurationMechanicum"/>
+										<removeTrait name="SpaceMarines/PsychicExposure"/>
+										<removeTrait name="SpaceMarines/RepulsorField"/>
+										<removeTrait name="SpaceMarines/ThunderstrikeTarget"/>
+										<removeTrait name="Stunned"/>
+										<removeTrait name="Tau/Crippled"/>
+										<removeTrait name="Tau/HolophotonCountermeasures"/>
+										<removeTrait name="Tau/KrootShaperSurge"/>
+										<removeTrait name="Tau/KrootSurge"/>
+										<removeTrait name="Tau/SubvertCity"/>
+										<removeTrait name="Tau/TargetAcquired"/>
+										<removeTrait name="Tyranids/BroodleechInfestation"/>
+										<removeTrait name="Tyranids/CityDamage"/>
+										<removeTrait name="Tyranids/Corrosion"/>
+										<removeTrait name="Tyranids/DiffusionField"/>
+										<removeTrait name="Tyranids/ExploitWeaknesses"/>
+										<removeTrait name="Tyranids/GraspingTail"/>
+										<removeTrait name="Tyranids/IndescribableHorror"/>
+										<removeTrait name="Tyranids/InstinctiveBehaviourFeed"/>
+										<removeTrait name="Tyranids/InstinctiveBehaviourHunt"/>
+										<removeTrait name="Tyranids/InstinctiveBehaviourLurk"/>
+										<removeTrait name="Tyranids/Lacerations"/>
+										<removeTrait name="Tyranids/NeuralStatic"/>
+										<removeTrait name="Tyranids/Paroxysm"/>
+										<removeTrait name="Tyranids/PsychologicalSabotageTarget"/>
+										<removeTrait name="Tyranids/ShadowInTheWarp"/>
+										<removeTrait name="Tyranids/SingularPurpose"/>
+										<removeTrait name="Tyranids/SynapticCollapse"/>
+										<removeTrait name="Weakened"/>
+										<removeTrait name="WireWeed"/>
 										<hitpoints add="6"/>
 										<addTrait duration="2" name="OrationOfRestoration"/>
 									</effects>
@@ -330,7 +430,6 @@
 
 		<trait name="Hero"/>
 		<trait name="LastStand" requiredUpgrade="SpaceMarines/LastStand"/>
-		<trait name="Relentless"/>
 		<trait name="Rosarius"/>
 		<trait name="Zealot"/>
 		<trait name="SpaceMarines/ValiantDefendersOfMankind" requiredUpgrade="SpaceMarines/ValiantDefendersOfMankind"/>

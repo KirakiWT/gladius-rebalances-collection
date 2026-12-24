@@ -21,6 +21,15 @@
 						fireInterval="0.5"/>
 			</model>
 		</weapon>
+		<weapon name="SpaceMarines/PowerSwordCaptainShock" slotName="PowerStrikeSword" enabled="0">
+			<model>
+				<powerWeapon effectBoundingVolume="Blade"
+						mesh="Weapons/SpaceMarines/RelicBlade"
+						material="Weapons/SpaceMarines/RelicBlade"
+						bone="RightHand"
+						fireInterval="0.5"/>
+			</model>
+		</weapon>
 		<weapon name="BoltPistol">
 			<model>
 				<projectileWeapon mesh="Weapons/SpaceMarines/CaptainBoltPistol"
@@ -103,7 +112,7 @@
 				icon="Actions/PowerStrike"
 				rank="-1"
 				rankMax="2"
-				weaponSlotName="PowerSword">
+				weaponSlotName="PowerStrikeSword">
 			<model>
 				<action chargeAnimation="Units/SpaceMarines/CaptainPowerStrikeCharge"
 						meleeAnimation="Units/SpaceMarines/CaptainPowerStrikeMelee"
@@ -143,6 +152,7 @@
 								<modifier>
 									<effects>
 										<hitpointsFactorFromMax addMin="0.2" addMax="0.6"/>
+										<addTrait duration="1" name="SpaceMarines/HealingSurgeArmor"/>
 									</effects>
 								</modifier>
 							</modifiers>

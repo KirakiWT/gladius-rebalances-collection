@@ -39,7 +39,7 @@
 				<influenceCost base="240.0"/> <!-- %influenceCost base tier=9 factor=1.5 -->
 				<itemSlots base="6"/>
 				<meleeAccuracy base="12"/> <!-- %meleeAccuracy base weaponSkill=10 -->
-				<meleeAttacks base="5"/>
+				<meleeAttacks base="4"/>
 				<strengthDamage base="3"/> <!-- %strengthDamage base strength=6 -->
 				<!-- <meleeInitiative base="10"/> -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
@@ -47,6 +47,21 @@
 				
 				<productionCost base="54.0"/> <!-- %productionCost base tier=9 factor=1 -->
 				<rangedAccuracy base="12"/> <!-- %rangedAccuracy base ballisticSkill=10 -->
+			</effects>
+		</modifier>
+		<modifier visible="0" requiredUpgrade="Eldar/AvatarAwakening">
+			<effects>
+				<meleeAttacks add="1"/>
+			</effects>
+		</modifier>
+		<modifier visible="0" requiredUpgrade="Eldar/AvatarAwakening">
+			<conditions>
+				<weapon>
+					<trait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<damageReturnFactor add="0.20"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -139,7 +154,7 @@
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Tile" radius="2">
+						<area affects="Tile" radius="1">
 							<modifiers>
 								<modifier>
 									<effects>
@@ -165,7 +180,7 @@
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Tile" radius="2">
+						<area affects="Tile" radius="1">
 							<modifiers>
 								<modifier>
 									<effects>

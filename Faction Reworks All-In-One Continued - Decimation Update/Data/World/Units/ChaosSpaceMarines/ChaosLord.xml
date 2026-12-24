@@ -204,11 +204,12 @@
 				rankMax="0"
 				weaponSlotName="ThunderHammer">
 			<model>
-				<action chargeAnimation="Units/ChaosSpaceMarines/ChaosLordAbilityCharge"
-						meleeAnimation="Units/ChaosSpaceMarines/ChaosLordAbilityMelee"
+				<action chargeAnimation="Units/ChaosSpaceMarines/ChaosLordCharge"
+						chargeBeginFire="0.33"
+						chargeEndFire="1.33"
+						meleeAnimation="Units/ChaosSpaceMarines/ChaosLordMelee"
 						meleeBeginSwing="0.5"
-						meleeEndSwing="0.67"
-						bone="Bone001"/>
+						meleeEndSwing="0.67"/>
 			</model>
 			<modifiers>
 				<modifier>

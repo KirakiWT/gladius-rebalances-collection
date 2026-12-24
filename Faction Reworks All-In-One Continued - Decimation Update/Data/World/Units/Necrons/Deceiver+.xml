@@ -43,7 +43,7 @@
 		</modifier>
 		<modifier visible="0" requiredUpgrade="Necrons/DeceiverAwakening">
 			<effects>
-				<hitpointsMax add="20.0"/>
+				<hitpointsMax add="10.0"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -152,24 +152,6 @@
 				</selfTarget>
 			</beginTargets>
 		</auraOfFear>
-		<genericUnitAbility name="Necrons/WrithingWorldscape"
-				passive="1">
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Tile" radius="1" excludeRadius="0">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="Necrons/WrithingWorldscape"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</genericUnitAbility>
 		<useWeapon weaponSlotName="CosmicInsanity+"
 				requiredActionPoints="0"
 				consumedActionPoints="0"
@@ -180,32 +162,6 @@
 						endFire="2.5"/>
 			</model>
 		</useWeapon>
-		<returnToTheShadows cooldown="3"
-				name="Necrons/PartSpiri"
-				icon="Actions/Necrons/PartSpiri"
-				requiredActionPoints="0"
-				consumedActionPoints="0"
-				consumedMovement="0">
-			<model>
-				<action animation="Units/SistersOfBattle/SaintCelestineAbility"
-						sound="Actions/ReturnToTheShadows"/>
-			</model>
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait duration="1" name="Necrons/PartSpiri"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</returnToTheShadows>
 		<genericUnitAbility passive="1"
 				name="Necrons/GrandIllusion+" requiredUpgrade="Necrons/DeceiverAwakening"
 				icon="Traits/Necrons/GrandIllusion+">
@@ -241,7 +197,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait name="IronWill"/>
+										<addTrait name="Necrons/IronWill+"/>
 									</effects>
 								</modifier>
 							</modifiers>

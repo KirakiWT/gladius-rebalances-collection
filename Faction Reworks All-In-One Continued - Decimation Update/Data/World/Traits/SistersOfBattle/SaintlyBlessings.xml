@@ -12,5 +12,18 @@
 				<meleeDamageReduction addMin="0.08" addMax="0.24"/>
 			</effects>
 		</modifier>
+		<modifier>
+			<conditions>
+				<unit>
+					<allied/>
+				</unit>
+				<weapon>
+					<trait name="Melee"/>
+				</weapon>
+			</conditions>
+			<effects>
+				<damage mul="0.24"/>
+			</effects>
+		</modifier>
 	</modifiers>
 </trait>

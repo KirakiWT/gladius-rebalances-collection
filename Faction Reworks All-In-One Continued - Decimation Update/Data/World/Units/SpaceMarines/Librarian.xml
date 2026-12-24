@@ -189,9 +189,7 @@
 			</beginTargets>
 		</shockwave>
 		<levitate cooldownMin="3"
-				cooldownMax="1"
-				rank="-1"
-				rankMax="2">
+				cooldownMax="1">
 			<model>
 				<action animation="Units/SpaceMarines/LibrarianLevitate"
 						sound="Actions/Levitate"/> 
@@ -262,6 +260,39 @@
 
 			</modifiers>
 		</orbitalDeployment>
+		<genericUnitAbility cooldown="3"
+				name="SpaceMarines/PsychicExposure"
+				icon="Traits/Misfortune"
+				levelUpPriority="0.15"
+				psychicPower="1"
+				rank="-1"
+				rankMax="2">
+			<beginTargets>
+				<target rangeMax="3">
+					<conditions>
+						<unit>
+							<enemy/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<unit>
+											<enemy/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="1" name="SpaceMarines/PsychicExposure"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 		<levelUp/>
 		<shop/>
 	</actions>
