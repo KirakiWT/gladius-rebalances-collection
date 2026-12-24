@@ -8,5 +8,15 @@
 			<meleeDamageReduction add="0.25"/>
 			</effects>
 		</modifier>
+		<modifier visible="0">
+			<conditions>
+				<player>
+					<upgrade name="ChaosDaemons_MT/BloodVigil"/>
+				</player>
+			</conditions>
+			<effects>
+				<meleeOverwatch add="1"/>
+			</effects>
+		</modifier>
 	</modifiers>
 </trait>
