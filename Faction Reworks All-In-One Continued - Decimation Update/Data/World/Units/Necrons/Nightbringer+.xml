@@ -188,6 +188,25 @@
 		<genericUnitAbility name="Necrons/DeathAura+" requiredUpgrade="Necrons/NightbringerAwakening"
 				icon="Traits/Necrons/DeathAura+"
 				passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="1" excludeRadius="0">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Necrons/DeathAura+"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="Necrons/DeathAuraVisual" visible="0" requiredUpgrade="Necrons/NightbringerAwakening"
+				icon="Traits/Necrons/DeathAura+"
+				passive="1">
 			<perTurnProcessUseConditions>
 				<unit>
 					<trait name="Unique"/>
@@ -196,15 +215,6 @@
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit" radius="1" excludeRadius="0">
-							<modifiers>
-								<modifier>
-									<effects>
-										<hitpointsFactorFromMax add="-0.1"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
 						<area affects="Tile" radius="1">
 							<modifiers>
 								<modifier visible="0">
