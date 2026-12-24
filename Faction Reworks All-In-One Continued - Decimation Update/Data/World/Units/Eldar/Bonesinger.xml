@@ -113,9 +113,12 @@
 			</beginTargets>
 		</repair>
 		<genericUnitAbility cooldown="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
 				costScalesWithCities="1"
 				icon="Actions/Eldar/WebwayRedoubt"
-				name="Eldar/BonesingerFoundCity">
+				name="Eldar/BonesingerFoundCity"
+				requiredActionPoints="0">
 			<model>
 				<action animation="Units/Eldar/BonesingerAbility"
 						sound="Actions/WebwayRedoubt"/>
