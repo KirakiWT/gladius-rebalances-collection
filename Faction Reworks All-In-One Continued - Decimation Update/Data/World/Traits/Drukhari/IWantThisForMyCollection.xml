@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait category="Debuff">
-	<perTurnModifiers endure="0">
+<trait category="Debuff" rankMax="2">
+	<modifiers>
 		<modifier>
 			<effects>
 				<armor addMin="-2" addMax="-6"/>
 			</effects>
 		</modifier>
-	</perTurnModifiers>
+	</modifiers>
 <onUnitDisappearedModifiers>
 		<modifier>
 			<effects>
