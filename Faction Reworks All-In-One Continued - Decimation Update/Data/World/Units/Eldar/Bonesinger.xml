@@ -260,8 +260,9 @@
 							<type name="Eldar/Wraithlord"/>
 							<type name="Eldar/Wraithknight"/>
 						</unit>
-						<unit>
+						<unit match="Any">
 							<noTrait name="Titan"/>
+							<allied/>
 						</unit>
 						<unit match="Any">
 							<enemy/>
