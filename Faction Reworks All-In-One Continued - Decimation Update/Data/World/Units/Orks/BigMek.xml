@@ -117,6 +117,42 @@
 				</selfTarget>
 			</beginTargets>
 		</genericUnitAbility>
+		<genericUnitAbility name="Orks/HijackVehicle"
+				icon="Actions/Dominate"
+				cooldown="10"
+				consumedActionPoints="1"
+				requiredActionPoints="1">
+			<model>
+				<action sound="Actions/Dominate"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit>
+							<enemy/>
+							<hitpointsFraction less="0.4"/>
+							<noTrait name="Fortification"/>
+							<noTrait name="Headquarters"/>
+						</unit>
+						<unit match="Any">
+							<trait name="Vehicle"/>
+							<trait name="Vehicle1"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<changePlayer/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 		<ereWeGo consumedActionPoints="0"
 				consumedMovement="0"
 				cooldown="5"
