@@ -111,8 +111,10 @@
 							<allied/>
 							<damaged/>
 						</unit>
-						<unit>
+						<unit match="Any">
 							<trait name="Vehicle"/>
+							<type name="Eldar/VaulsWrathSupportBattery"/>
+							<type name="Eldar/MobileVaulsWrathSupportBattery"/>
 						</unit>
 					</conditions>
 					<areas>
@@ -256,6 +258,8 @@
 					<conditions>
 						<unit match="Any">
 							<trait name="Vehicle"/>
+							<type name="Eldar/VaulsWrathSupportBattery"/>
+							<type name="Eldar/MobileVaulsWrathSupportBattery"/>
 							<type name="Eldar/Wraithblade"/>
 							<type name="Eldar/Wraithlord"/>
 							<type name="Eldar/Wraithknight"/>
