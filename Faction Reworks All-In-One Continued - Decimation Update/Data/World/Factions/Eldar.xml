@@ -335,51 +335,7 @@
 
 
 
-		<webwayRedoubt cooldown="1"
-				costScalesWithCities="1"
-				name="Eldar/WebwayRedoubt"
-				requiredUpgrade="Eldar/WebwayRedoubt">
-			<modifiers>
-				<modifier visible="0">
-					<effects>
-						<influenceCost base="60"/>
-						<oreCost base="30"/>
-						<foodCost base="30"/>
 
-					</effects>
-				</modifier>
-			</modifiers>
-			<beginTargets>
-				<target rangeMax="-1">
-					<conditions>
-						<unit>
-							<affiliate/>
-							<type name="Eldar/WebwayGate"/>
-						</unit>
-					</conditions>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<removeUnit/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Tile">
-							<modifiers>
-								<modifier>
-									<effects>
-										<foundCity/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</target>
-			</beginTargets>
-		</webwayRedoubt>
 
 
 

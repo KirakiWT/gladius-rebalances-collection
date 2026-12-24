@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit icon="Units/Eldar/Bonesinger">
+	<model>
+		<unit mesh="Units/Eldar/Bonesinger"
+				material="Units/Eldar/Bonesinger"
+				idleAnimation="Units/Eldar/BonesingerIdle"
+				idleAnimationCount="1"
+				idleContinuously="1"
+				normalWeight="0.1"
+				scale="2 2 2"
+				bloodBone="bip01 spine2"
+				walker="1"/>
+	</model>
+	<group size="3" rowSize="3" memberDeltaX="70" memberDeltaY="70"/>
+	<weapons>
+	</weapons>
+	<modifiers>
+		<modifier visible="0">
+			<effects>
+				<armor base="4"/>
+				<foodUpkeep base="1.5"/>
+				<foodCost base="20.0"/>
+				<oreCost base="20.0"/>
+				<hitpointsMax base="3.0"/>
+				<moraleMax base="9"/>
+				<movementMax base="3"/>
+				<productionCost base="39.0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<strategyModifiers>
+		<modifier>
+			<effects>
+				<increaseColonizersScore base="1.0"/>
+				<increaseSupportScore base="1.0"/>
+			</effects>
+		</modifier>
+	</strategyModifiers>
+	<actions>
+		<die>
+			<model>
+				<action animation="Units/Eldar/BonesingerDie"
+						sound="Units/MediumUnarmoredDie"
+						soundCount="4"
+						soundDelay="0.4"
+						voiceSound="Units/Eldar/MaleInfantryDie"
+						voiceSoundCount="10"/>
+			</model>
+		</die>
+		<idle>
+			<model>
+				<action/>
+			</model>
+		</idle>
+		<move>
+			<model>
+				<action animation="Units/Eldar/BonesingerMove"
+						sound="Units/AstraMilitarum/InfantryMove"
+						soundCount="4"/>
+			</model>
+		</move>
+		<clearTileUnitAbility cooldown="1"
+				icon="Actions/ClearTile"
+				name="ClearTile">
+			<model>
+				<action animation="Units/Eldar/BonesingerAbility"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions/>
+					<areas/>
+				</target>
+			</beginTargets>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="5"/>
+						<oreCost base="5"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</clearTileUnitAbility>
+		<repair cooldown="1"
+				icon="Actions/Repair"
+				name="Eldar/BonesingerRepair">
+			<model>
+				<action animation="Units/Eldar/BonesingerAbility"
+						sound="Actions/Heal"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<unit>
+							<allied/>
+							<damaged/>
+						</unit>
+						<unit>
+							<trait name="Vehicle"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<hitpoints add="8"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</repair>
+		<genericUnitAbility cooldown="1"
+				costScalesWithCities="1"
+				icon="Actions/Eldar/WebwayRedoubt"
+				name="Eldar/BonesingerFoundCity">
+			<model>
+				<action animation="Units/Eldar/BonesingerAbility"
+						sound="Actions/WebwayRedoubt"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="60"/>
+						<oreCost base="30"/>
+						<foodCost base="30"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<affiliate/>
+							<type name="Eldar/WebwayGate"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<removeUnit/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<foundCity/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility cooldown="10"
+				icon="Units/Eldar/WebwayGate"
+				name="Eldar/RevealWebwayGate"
+				requiredUpgrade="Eldar/RevealWebwayGate">
+			<model>
+				<action animation="Units/Eldar/BonesingerAbility"
+						sound="Actions/ActivateWebwayGate"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="240"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1">
+					<conditions>
+						<tile>
+							<noFeatureCategory name="Resource"/>
+							<noFeatureCategory name="WireWeed"/>
+							<land/>
+							<noEnemyCity/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="Eldar/WebwayGate"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<gateOfInfinity cooldown="10"
+				icon="Actions/GateOfInfinity"
+				name="Eldar/BonesingerTeleport">
+			<model>
+				<action animation="Units/Eldar/BonesingerAbility"
+						sound="Actions/GateOfInfinity"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="10"/>
+					</effects>
+				</modifier>
+			</modifiers>
+		</gateOfInfinity>
+		<genericUnitAbility cooldown="3"
+				consumedActionPoints="1"
+				consumedMovement="0"
+				icon="Traits/Eldar/AsuryaniArchitects"
+				name="Eldar/BoneGrowth"
+				requiredActionPoints="1">
+			<model>
+				<action animation="Units/Eldar/BonesingerAbility"
+						sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit match="Any">
+							<trait name="Vehicle"/>
+							<type name="Eldar/Wraithblade"/>
+							<type name="Eldar/Wraithlord"/>
+							<type name="Eldar/Wraithknight"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Stunned"/>
+										<hitpoints mul="-0.05"/>
+									</effects>
+								</modifier>
+								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+										</unit>
+									</conditions>
+									<effects>
+										<addTrait duration="2" name="Eldar/BoneGrowth"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+	</actions>
+	<traits>
+		<trait name="Eldar/InfantryDefensivUpgrade" requiredUpgrade="Eldar/InfantryDefensivUpgrade"/>
+		<trait name="Eldar/InfantryOffensivUpgrade" requiredUpgrade="Eldar/InfantryOffensivUpgrade"/>
+		<trait name="Eldar/InfantryDefensivUpgrade2" requiredUpgrade="Eldar/AdvancedDefensivUpgrade"/>
+		<trait name="Eldar/InfantryOffensivUpgrade2" requiredUpgrade="Eldar/AdvancedOffensivUpgrade"/>
+		<trait name="Eldar/BattleFocus"/>
+		<trait name="Fleet"/>
+		<trait name="Psyker"/>
+		<trait name="Eldar/SpiritPreservation"/>
+	</traits>
+</unit>

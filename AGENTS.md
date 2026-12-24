@@ -24,6 +24,7 @@
 ## Validation
 
 - For XML/gameplay changes, run `gladius_validate.py` (scoped to changed XML with `--files`) and `gladius_inspect.py diff` against the saved base with full ordered roots. Patch XPath matches are checked only when `lxml` is available; otherwise the validator warns and reports no match verification. Isolate task files and review unrelated changes/warnings separately. Check additions, deletions and final Git diff. Distinguish static findings, inference and fresh-game tests.
+- Keep inspection and validation output bounded: write full JSON/XML/diffs to the task temp directory and read only changed IDs, counts, warning summaries and bounded samples. Filter long icon, consumer and localization lists; do not echo full language files. Reuse saved scan/export/validation artifacts instead of rerunning unchanged checks, and batch checks at logical checkpoints.
 - For DDS/icon/overlay changes, follow `gladius-asset-dds` and verify formats and assets with `asset_probe.py`; `gladius_validate.py` reports `.dds` paths as unsupported when passed via `--files` and otherwise does not select non-XML changes. Verify both `Icons/Units` and `Icons/Overlay` paths where relevant.
 - Validate localization containing raw `<string .../>` via Gladius validator or targeted regex. ElementTree may reject it.
 - Missing vanilla Video textures can explain vanilla Actions/Weapons icon warnings. Verify custom icons and all other references.
