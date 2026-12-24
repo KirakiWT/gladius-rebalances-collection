@@ -393,47 +393,6 @@
 
 
 
-		<genericPlayerAbility icon="Units/Eldar/WebwayGate"
-				cooldown="10"
-				requiredUpgrade="Eldar/RevealWebwayGate"
-				interfaceSound="Actions/ActivateWebwayGate"
-				name="Eldar/RevealWebwayGate">
-			<modifiers>
-				<modifier visible="0">
-					<effects>
-						<influenceCost base="240"/>
-					</effects>
-				</modifier>
-			</modifiers>
-			<beginTargets>
-				<target rangeMax="-1">
-					<conditions>
-						<tile>
-							<noFeatureCategory name="Resource"/>
-							<noFeatureCategory name="WireWeed"/>
-							<land/>
-							<noEnemyCity/>
-							<noUnit/>
-							<noFeature name="GravityWaves"/>
-						</tile>
-					</conditions>
-					<areas>
-						<area affects="Tile">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addUnit name="Eldar/WebwayGate"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Unit">
-						</area>
-					</areas>
-				</target>
-			</beginTargets>
-		</genericPlayerAbility>
-
 
 	
 
