@@ -94,10 +94,14 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<influenceCost base="40"/>
-						<oreCost base="15"/>
-						<foodCost base="15"/>
-						<energyCost base="15"/>
+						<influenceCost base="60"/>
+						<oreCost base="60"/>
+					</effects>
+				</modifier>
+				<modifier requiredUpgrade="Orks/BigMove">
+					<effects>
+						<influenceCost mul="-0.5"/>
+						<oreCost mul="-0.5"/>
 					</effects>
 				</modifier>
 			</modifiers>

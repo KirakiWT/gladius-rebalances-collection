@@ -102,15 +102,13 @@
 				<modifier visible="0">
 					<effects>
 						<influenceCost base="80"/>
-						<oreCost base="40"/>
-						<foodCost base="40"/>
+						<oreCost base="80"/>
 					</effects>
 				</modifier>
 				<modifier requiredUpgrade="ChaosSpaceMarines/ChaosRising">
 					<effects>
 						<influenceCost mul="-0.5"/>
 						<oreCost mul="-0.5"/>
-						<foodCost mul="-0.5"/>
 					</effects>
 				</modifier>
 			</modifiers>

@@ -84,8 +84,14 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<biomassCost base="30"/>
-						<influenceCost base="30"/>
+						<biomassCost base="40"/>
+						<influenceCost base="40"/>
+					</effects>
+				</modifier>
+				<modifier requiredUpgrade="Tyranids/CityCost">
+					<effects>
+						<biomassCost mul="-0.5"/>
+						<influenceCost mul="-0.5"/>
 					</effects>
 				</modifier>
 			</modifiers>
