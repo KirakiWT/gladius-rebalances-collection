@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item icon="Items/PsyberRaven">
+	<actions>
+		<genericUnitAbility passive="1">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Psyker"/>
+										<addTrait name="Items/PsyberRaven"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<!-- Copy of the Weirdboy's Frazzle. Its target range already includes the raven's +1. -->
+		<crucibleOfMalediction cooldown="1"
+				name="Items/Discharge"
+				icon="Items/PsyberRaven"
+				psychicPower="1">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<modifiers>
+				<modifier>
+					<effects>
+						<attacks addMin="0" addMax="2"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="3" lineOfSight="1">
+					<conditions>
+						<unit>
+							<enemy/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<weaponDamage weapon="Discharge"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</crucibleOfMalediction>
+	</actions>
+	<modifiers>
+		<modifier>
+			<effects>
+				<influenceCost base="160"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<traits>
+		<trait name="Artefact"/>
+	</traits>
+</item>
