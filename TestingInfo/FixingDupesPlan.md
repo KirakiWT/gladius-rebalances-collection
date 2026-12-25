@@ -50,10 +50,10 @@ git switch -c dupe-cleanup
 # 3. Базовая валидация ДО изменений (сохранить вывод)
 python "$env:TOOLS_ROOT\bin\gladius_validate.py" --repo "<путь к репозиторию>" `
   --root "ORIGINAL VANILLA FILES" `
-  --root "Faction Reworks All-In-One Continued - Decimation Update\Data" `
-  --root "Chaos Demons Faction Rework [FRAIO Integration]\Data" `
-  --root "Faction Reworks More Items and Artifacts Integration\Data" `
-  --root "Faction Reworks - Heroes of Legend Integration\Data" > validation-before.txt
+  --root "Factions Redux\Data" `
+  --root "Factions Redux - Chaos Demons Faction Rework\Data" `
+  --root "Factions Redux - More Items and Artifacts Rework\Data" `
+  --root "Factions Redux - Heroes of Legend Integration\Data" > validation-before.txt
 ```
 
 Порядок `--root` должен совпадать с порядком загрузки (см. `$env:TOOLS_ROOT\lib\layers.json`: vanilla → base → daemons → items; аддон Heroes добавляется последним и только если он включён). Если порядок другой, команда даст ложные ошибки.
@@ -68,11 +68,11 @@ git archive -o "D:\Temp\gladius-before-dupe-cleanup.zip" HEAD
 ## 3. Батч 1: чистое удаление (6 юнитов)
 
 Все файлы находятся в базовом моде:
-`Faction Reworks All-In-One Continued - Decimation Update\Data\World\Units\<Фракция>\<Файл>.xml`.
+`Factions Redux\Data\World\Units\<Фракция>\<Файл>.xml`.
 В ванили этих файлов нет, поэтому удаление не требует «пустых переопределений».
 
 ```powershell
-$units = "Faction Reworks All-In-One Continued - Decimation Update\Data\World\Units"
+$units = "Factions Redux\Data\World\Units"
 Remove-Item -LiteralPath "$units\SpaceMarines\TacticalSpaceMarine1.xml"
 Remove-Item -LiteralPath "$units\Necrons\Warrior1.xml"
 Remove-Item -LiteralPath "$units\Necrons\CanoptekSpyder1.xml"
@@ -96,7 +96,7 @@ Remove-Item -LiteralPath "$units\Tau\FireWarriorBreacher1.xml"
 
 Найти строки:
 ```powershell
-Get-ChildItem -LiteralPath "Faction Reworks All-In-One Continued - Decimation Update\Data\Core\Languages" -Recurse -Filter Units.xml |
+Get-ChildItem -LiteralPath "Factions Redux\Data\Core\Languages" -Recurse -Filter Units.xml |
   Select-String -Pattern 'name="(SpaceMarines/TacticalSpaceMarine1|Necrons/Warrior1|Necrons/CanoptekSpyder1|Drukhari/Wrack1|Tau/FireWarrior1|Tau/FireWarriorBreacher1)'
 ```
 Удалять только найденные строки `<entry …/>` целиком, не задевая соседние записи. Если ключа нет в языке — ничего не делать.
@@ -114,7 +114,7 @@ Get-ChildItem -LiteralPath "<репозиторий>" -Recurse -File -Include *.
 ```powershell
 python "$env:TOOLS_ROOT\bin\gladius_validate.py" --repo "<путь к репозиторию>" `
   --since HEAD --root "ORIGINAL VANILLA FILES" `
-  --root "Faction Reworks All-In-One Continued - Decimation Update\Data"
+  --root "Factions Redux\Data"
 ```
 
 Коммит:
@@ -131,7 +131,7 @@ Cleanup: remove unused duplicate units (TacticalSpaceMarine1, Warrior1, Canoptek
 **Почему.** Обе версии сейчас производятся: `Wyche` в здании Infantry, `Wyche1` в Heroes. Это один и тот же отряд с почти одинаковыми статами; копия не нужна.
 
 **Шаг 1.** В файле
-`Faction Reworks All-In-One Continued - Decimation Update\Data\World\Buildings\Drukhari\Heroes.xml`, строка 60:
+`Factions Redux\Data\World\Buildings\Drukhari\Heroes.xml`, строка 60:
 ```xml
 <produceUnit unit="Drukhari/Wyche1"/>
 ```
@@ -146,7 +146,7 @@ Cleanup: remove unused duplicate units (TacticalSpaceMarine1, Warrior1, Canoptek
 
 **Шаг 4.** Проверить, что `Wyche` не задублирован в одном здании:
 ```powershell
-Get-ChildItem -LiteralPath "Faction Reworks All-In-One Continued - Decimation Update\Data\World\Buildings\Drukhari" -Filter *.xml |
+Get-ChildItem -LiteralPath "Factions Redux\Data\World\Buildings\Drukhari" -Filter *.xml |
   Select-String -Pattern 'unit="Drukhari/Wyche"'
 ```
 Должно быть по одной строке в Infantry и Heroes (или только там, где задумано).
@@ -162,7 +162,7 @@ Get-ChildItem -LiteralPath "Faction Reworks All-In-One Continued - Decimation Up
 **Почему.** Обе версии полностью идентичны по статам (16 HP, броня 0, те же черты). Вторая ветка существует только чтобы отличить «призванного» ужаса, но для нейтралов это ничего не меняет.
 
 **Шаг 1.** В файле
-`Faction Reworks All-In-One Continued - Decimation Update\Data\World\Traits\Neutral\SplitHorrors.xml`
+`Factions Redux\Data\World\Traits\Neutral\SplitHorrors.xml`
 второй `<modifier>` (с условием `<trait name="Summon"/>`) целиком удалить: после слияния он дублирует первый. Либо, если хочется сохранить структуру, заменить в нём
 ```xml
 <addUnit name="Neutral/SummonedBlueHorror" consumedAction="0" consumedMovement="0"/>
@@ -207,7 +207,7 @@ Get-ChildItem -LiteralPath "Faction Reworks All-In-One Continued - Decimation Up
 **Вариант A (консервативный, рекомендую):** оставить копию, переименовать в `VenomSummoned` и оставить слабый профиль. Предмет за 80 влияния не должен выдавать полноценный боевой транспорт.
 
 **Вариант B (стандартизация):** в
-`Faction Reworks More Items and Artifacts Integration\Data\World\Items\Transport.xml`
+`Factions Redux - More Items and Artifacts Rework\Data\World\Items\Transport.xml`
 заменить
 ```xml
 <addUnit name="Drukhari/VenomCopy" consumedAction="0" consumedMovement="0"/>
@@ -252,13 +252,13 @@ Get-ChildItem -LiteralPath "<репозиторий>" -Recurse -File -Include *.
 # 2. Валидация
 python "$env:TOOLS_ROOT\bin\gladius_validate.py" --repo "<репозиторий>" `
   --root "ORIGINAL VANILLA FILES" `
-  --root "Faction Reworks All-In-One Continued - Decimation Update\Data" `
-  --root "Chaos Demons Faction Rework [FRAIO Integration]\Data" `
-  --root "Faction Reworks More Items and Artifacts Integration\Data"
+  --root "Factions Redux\Data" `
+  --root "Factions Redux - Chaos Demons Faction Rework\Data" `
+  --root "Factions Redux - More Items and Artifacts Rework\Data"
 
 # 3. Diff
 git diff --stat
-git diff -- "Faction Reworks All-In-One Continued - Decimation Update/Data/World/Buildings/Drukhari/Heroes.xml"
+git diff -- "Factions Redux/Data/World/Buildings/Drukhari/Heroes.xml"
 ```
 
 ### 6.1 Матрица тестов в игре
@@ -343,4 +343,4 @@ Buildings/ChaosDaemons_MT/Tzeentch.xml            -> ChaosDaemons_MT/BlueHorror
 | 11 | `Neutral/BlueHorror` | Раскол в нейтральном лагере и спавн дикой природы |
 | 12 | `Drukhari/Venom` | Производство в Vehicles не задето переименованием копии |
 
-Дополнительно: проверить сейв до и после изменений и загрузку игры с включёнными AIO + Demons + Items + Heroes.
+Дополнительно: проверить сейв до и после изменений и загрузку игры с включёнными Factions Redux + Demons + Items + Heroes.

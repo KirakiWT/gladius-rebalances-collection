@@ -7,10 +7,9 @@
 | Layer | Package root |
 |---|---|
 | V, read-only vanilla | `ORIGINAL VANILLA FILES` |
-| A, all vanilla faction edits (including Chaos Space Marines) | `Faction Reworks All-In-One Continued - Decimation Update` |
-| D, Chaos Daemons only, depends on A | `Chaos Demons Faction Rework [FRAIO Integration]` |
-| I, item add-on | `Faction Reworks More Items and Artifacts Integration` |
-| S, only when requested | `Faction Reworks - Suppressive Neutrals Addon` |
+| A, all vanilla faction edits (including Chaos Space Marines) | `Factions Redux` |
+| D, Chaos Daemons only, depends on A | `Factions Redux - Chaos Demons Faction Rework` |
+| I, item add-on | `Factions Redux - More Items and Artifacts Rework` |
 
 V stores folders directly. Mods use `Data/`. D is a separate faction. `NeutralsPackReference` is read-only reference. Leave legacy daemon packages, imports and other mods outside scope unless named. Inspect art paths and references as needed. Change models, animations, meshes, video or other assets only when requested.
 

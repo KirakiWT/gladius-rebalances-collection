@@ -18,7 +18,7 @@ Do not rename an exported `.xml` animation to `.anm`. That only changes the file
 
 ## Why the Chaos Demons mod contains .anm files
 
-The repository's **Chaos Demons Faction [FRAIO Integration]** package includes compiled animation files, for example:
+The repository's **Factions Redux - Chaos Demons Faction Rework** package includes compiled animation files, for example:
 
 - `Data/Video/Animations/Units/Reinforcements_MT/Belakor/Idle0.anm`
 - `Data/Video/Animations/Units/Reinforcements_MT/Belakor/Die.anm`
@@ -115,7 +115,7 @@ The corresponding source XML files in this add-on currently declare `frameRate="
 
 **Timing caution:** merely changing the XML header from 24 to 30 is not a safe final fix. It makes the same frame samples play at a shorter duration. Since these clips are currently authored/exported at 24 fps, preserve their real-time duration when converting/resampling them to 30 fps. Re-sample the animated pose over time or retime the keyframe sequence appropriately before export, then review playback and the `beginFire` / `endFire` window in game. The existing bolter clip has 17 frames at 24 fps, so its fire window should be revisited after a correctly timed 30 fps export.
 
-**Additional log context:** the dependency mod `Faction Reworks All-In-One Eradication Integrated` is listed under Disabled for this run, even though the Fallen Battle Sisters add-on expects it. Enable All-In-One above this add-on for integration testing. The fallback-icon warnings are secondary to the fatal animation assertion. The `Marked content corrupt` line appears after the crash and is a consequence of the crash-handling configuration, not its root cause.
+**Additional log context:** the dependency mod `Factions Redux` is listed under Disabled for this run, even though the Fallen Battle Sisters add-on expects it. Enable Factions Redux above this add-on for integration testing. The fallback-icon warnings are secondary to the fatal animation assertion. The `Marked content corrupt` line appears after the crash and is a consequence of the crash-handling configuration, not its root cause.
 
 No animation or mesh asset files were modified by this log review.
 
@@ -131,14 +131,14 @@ Assertion "boneID != -1" failed
 
 The unit XML had `bloodBone="bip01 spine"`. The supplied animation exports contain `bip01 spine1` as a named bone (bone ID 29), while the exact `bip01 spine` string is not present in those animation exports. The unit XML now uses `bip01 spine1` for both `bloodBone` and `explosionsBone`. This is grounded in the exported animation skeleton, but the next in-game spawn must confirm that the mesh resolves this name.
 
-The same log shows **Faction Reworks All-In-One Eradication Integrated** disabled and the Fallen Battle Sisters add-on enabled. Enable All-In-One above this add-on so its Abominator's Genelab integration is active.
+The same log shows **Factions Redux** disabled and the Fallen Battle Sisters add-on enabled. Enable Factions Redux above this add-on so its Abominator's Genelab integration is active.
 
 The log also records non-fatal missing resource warnings for the unit icon and the three runtime DDS textures (Diffuse, Normal, SIC). These are separate from the fatal `Blood.cpp` assertion.
 
 
 
-## Log clarification: Workshop All-In-One is enabled
+## Log clarification: Workshop Factions Redux is enabled
 
-In the latest `Logs(4).zip`, the local folder copy `Mods/Faction Reworks All-In-One Eradication Integrated` appears in `Mods/Disabled`, but a separate Workshop item `steamapps/workshop/content/489630/3841700987` appears as `Mod enabled`. The user confirms this Workshop item is the same All-In-One version. The log therefore does **not** establish that All-In-One is completely disabled; the earlier diagnosis conflated the disabled local duplicate with the enabled Workshop copy. The local Fallen Battle Sisters mod is also shown as enabled.
+In the latest `Logs(4).zip`, the local folder copy `Mods/Factions Redux` appears in `Mods/Disabled`, but a separate Workshop item `steamapps/workshop/content/489630/3841700987` appears as `Mod enabled`. The user confirms this Workshop item is the same Factions Redux version. The log therefore does **not** establish that Factions Redux is completely disabled; the earlier diagnosis conflated the disabled local duplicate with the enabled Workshop copy. The local Fallen Battle Sisters mod is also shown as enabled.
 
 The persistent spawn failure is independent of that load-order interpretation: the stack trace fails in `Blood::Blood` with `boneID != -1`. The current `bloodBone="bip01 spine1"` remains unverified against the actual mesh Armature. Animation track names alone cannot prove mesh-bone lookup will succeed. Use the Blender Armature-name inspection documented in `BLENDER_BONE_REFERENCES.md`; do not guess another name or statically parse the large mesh XML.

@@ -1,23 +1,23 @@
 # Fallen Battle Sisters for Chaos — test add-on
 
-Adds one six-model Fallen Battle Sisters squad to **Chaos Space Marines**. This is an independent add-on for the repository's **Faction Reworks All-In-One Eradication Integrated** package. It does not replace or edit any existing mod files.
+Adds one six-model Fallen Battle Sisters squad to **Chaos Space Marines**. This is an independent add-on for the repository's **Factions Redux** package. It does not replace or edit any existing mod files.
 
 ## Gameplay integration
 
 - Unit ID: `ChaosSpaceMarines/FallenBattleSister`
 - Unlock: Chaos Space Marines Infantry branch, technology position 4; requires `ChaosSpaceMarines/Infantry`
-- Production: adds a `produceUnit` entry to both `Cult.xml.ext` and `Heroes.xml.ext` because All-In-One gives both building IDs the displayed name “Cult of Chaos”
+- Production: adds a `produceUnit` entry to both `Cult.xml.ext` and `Heroes.xml.ext` because Factions Redux gives both building IDs the displayed name “Cult of Chaos”
 - Squad size: 6
 - Unit and technology icon: both explicitly reference the existing `Units/SistersOfBattle/SaintCelestine` resource
-- Combat profile: copied from the All-In-One Battle Sister definition (armour, health, accuracy, melee profile, morale, movement and production value)
+- Combat profile: copied from the Factions Redux Battle Sister definition (armour, health, accuracy, melee profile, morale, movement and production value)
 - Weapons: Battle Sister `Boltgun` plus the generic Gladius `CloseCombatWeapon` slot
-- Sounds: reuses the All-In-One Battle Sister infantry movement and death sounds
+- Sounds: reuses the Factions Redux Battle Sister infantry movement and death sounds
 - Permanent Chaos Space Marine statuses: `ChaosSpaceMarines/ChampionOfChaos` and `ChaosSpaceMarines/LeaderOfChaos`
 - CSM economy conversion: Battle Sister Requisition cost/upkeep are represented as 20 Food + 20 Ore and 2 Food upkeep, since Chaos Space Marines do not use the Sororitas Requisition economy
 
 ### Melee implementation note
 
-The All-In-One Seraphim unit does not declare a separate named melee weapon in its `<weapons>` block; its melee behaviour is represented by the unit melee statline. This test unit adds the engine's generic `CloseCombatWeapon` slot and points its melee action to the supplied `attack_melee.xml` clip. The Battle Sister melee stat values are retained as requested.
+The Factions Redux Seraphim unit does not declare a separate named melee weapon in its `<weapons>` block; its melee behaviour is represented by the unit melee statline. This test unit adds the engine's generic `CloseCombatWeapon` slot and points its melee action to the supplied `attack_melee.xml` clip. The Battle Sister melee stat values are retained as requested.
 
 ## Model and animation resources
 
@@ -50,7 +50,7 @@ The material definition already refers to the Diffuse, Normal and SIC resource n
 
 ## Load order and testing
 
-In the Gladius mod list, place **Faction Reworks All-In-One above this add-on** and **Fallen Battle Sisters for Chaos below it**. The add-on extends the All-In-One `ChaosSpaceMarines/Cult` and `ChaosSpaceMarines/Heroes` buildings to register Fallen Battle Sisters (both display as “Cult of Chaos”), and extends `ChaosSpaceMarines/AdvancedInfantry` to register Fallen Canoness in the Hall of the Everchosen.
+In the Gladius mod list, place **Factions Redux above this add-on** and **Fallen Battle Sisters for Chaos below it**. The add-on extends the Factions Redux `ChaosSpaceMarines/Cult` and `ChaosSpaceMarines/Heroes` buildings to register Fallen Battle Sisters (both display as “Cult of Chaos”), and extends `ChaosSpaceMarines/AdvancedInfantry` to register Fallen Canoness in the Hall of the Everchosen.
 
 This is a test build and has **not** been tested in-game. Confirm mesh compilation, animation playback, muzzle/bone names, animation event timings, production availability, texture appearance and localization in a local match. English and Russian localization is supplied through partial `Units.xml`, `Upgrades.xml` and `Traits.xml` files under each language folder. Core language `.xml.ext` sidecars are intentionally not used.
 
@@ -71,12 +71,12 @@ One timing item remains for in-game/Blender review: the bolter clip reports 17 f
 
 ## Latest startup log finding
 
-The 2026-11-19 startup log reports a fatal engine assertion `frameRate == 30` for all five Fallen Battle Sister animation clips. Their current source XML headers use 24 fps. Re-export all five animations from Blender with the Proxy Studios exporter at 30 fps, preserving intended clip duration; do not just rename XML to ANM or blindly change the header. See [ANIMATION_FORMAT_AND_PATHS.md](ANIMATION_FORMAT_AND_PATHS.md) for the log diagnosis and safe re-export checklist. The required All-In-One dependency was disabled in the reported run and should be enabled above this add-on during testing.
+The 2026-11-19 startup log reports a fatal engine assertion `frameRate == 30` for all five Fallen Battle Sister animation clips. Their current source XML headers use 24 fps. Re-export all five animations from Blender with the Proxy Studios exporter at 30 fps, preserving intended clip duration; do not just rename XML to ANM or blindly change the header. See [ANIMATION_FORMAT_AND_PATHS.md](ANIMATION_FORMAT_AND_PATHS.md) for the log diagnosis and safe re-export checklist. The required Factions Redux dependency was disabled in the reported run and should be enabled above this add-on during testing.
 
 
 ## Production building
 
-Fallen Battle Sisters are registered in both `Cult.xml.ext` and `Heroes.xml.ext`: All-In-One assigns the same localized name, **Cult of Chaos / Культ Хаоса**, to two internal building IDs (`ChaosSpaceMarines/Cult` and `ChaosSpaceMarines/Heroes`). Their production is gated by the tier-IV `ChaosSpaceMarines/FallenBattleSister` technology. Fallen Canoness is registered in `AdvancedInfantry.xml.ext` for the **Hall of the Everchosen**; her position-5 technology requires both `ChaosSpaceMarines/FallenBattleSister` and `ChaosSpaceMarines/AdvancedInfantry`. The latest log records the local All-In-One folder as disabled but also records an enabled Workshop item at `steamapps/workshop/content/489630/3841700987`; the user confirms that enabled Workshop item is the same All-In-One version. The Workshop dependency was therefore active in that run.
+Fallen Battle Sisters are registered in both `Cult.xml.ext` and `Heroes.xml.ext`: Factions Redux assigns the same localized name, **Cult of Chaos / Культ Хаоса**, to two internal building IDs (`ChaosSpaceMarines/Cult` and `ChaosSpaceMarines/Heroes`). Their production is gated by the tier-IV `ChaosSpaceMarines/FallenBattleSister` technology. Fallen Canoness is registered in `AdvancedInfantry.xml.ext` for the **Hall of the Everchosen**; her position-5 technology requires both `ChaosSpaceMarines/FallenBattleSister` and `ChaosSpaceMarines/AdvancedInfantry`. The latest log records the local Factions Redux folder as disabled but also records an enabled Workshop item at `steamapps/workshop/content/489630/3841700987`; the user confirms that enabled Workshop item is the same Factions Redux version. The Workshop dependency was therefore active in that run.
 
 
 ## Fallen Canoness
@@ -84,4 +84,4 @@ Fallen Battle Sisters are registered in both `Cult.xml.ext` and `Heroes.xml.ext`
 - Unit ID: `ChaosSpaceMarines/FallenCanoness`
 - Unlock: technology position 5, matching `ChaosSpaceMarines/AdvancedInfantry`; requires both `ChaosSpaceMarines/FallenBattleSister` and `ChaosSpaceMarines/AdvancedInfantry`
 - Production: `AdvancedInfantry.xml.ext` adds the unit to the **Hall of the Everchosen**
-- The Canoness receives the All-In-One Hall of the Everchosen defensive and offensive research bonuses.
+- The Canoness receives the Factions Redux Hall of the Everchosen defensive and offensive research bonuses.

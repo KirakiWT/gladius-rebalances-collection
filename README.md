@@ -1,15 +1,14 @@
 # Warhammer 40,000: Gladius — Faction Rebalance Collection
 
-This repository contains the integrated faction reworks (AIO), the Chaos Daemons Rework add-on for AIO, and vanilla game files for comparison. The XML in each package records its implementation.
+This repository contains the integrated faction reworks (Factions Redux), the Chaos Daemons Rework add-on for Factions Redux, and vanilla game files for comparison. The XML in each package records its implementation.
 
 ## Repository map
 
 | Directory or file | Role |
 |---|---|
-| [Faction Reworks All-In-One Continued - Decimation Update](./Faction%20Reworks%20All-In-One%20Continued%20-%20Decimation%20Update/) | **Main baseline package.** The integrated mod. Its Data tree contains the current game definitions and supporting package data. Use its XML as the baseline when comparing faction mechanics and balance. |
-| [Chaos Demons Faction Rework [FRAIO Integration]](./Chaos%20Demons%20Faction%20Rework%20%5BFRAIO%20Integration%5D/) | **Active Chaos Daemons add-on.** Requires AIO and adds a separate playable faction. |
-| [Faction Reworks - Suppressive Neutrals Addon](./Faction%20Reworks%20-%20Suppressive%20Neutrals%20Addon/) | Neutral unit add-on. |
-| [Faction Reworks More Items and Artifacts Integration](./Faction%20Reworks%20More%20Items%20and%20Artifacts%20Integration/) | Item add-on for AIO. |
+| [Factions Redux](./Factions%20Redux/) | **Main baseline package.** The integrated mod. Its Data tree contains the current game definitions and supporting package data. Use its XML as the baseline when comparing faction mechanics and balance. |
+| [Factions Redux - Chaos Demons Faction Rework](./Factions%20Redux%20-%20Chaos%20Demons%20Faction%20Rework/) | **Active Chaos Daemons add-on.** Requires Factions Redux and adds a separate playable faction. |
+| [Factions Redux - More Items and Artifacts Rework](./Factions%20Redux%20-%20More%20Items%20and%20Artifacts%20Rework/) | Item add-on for Factions Redux. |
 | [ORIGINAL VANILLA FILES](./ORIGINAL%20VANILLA%20FILES/) | **Reference only.** Original game Core and World data for comparisons. These files are not a mod package and should not replace modded files. |
 | Fallen Battle Sisters for Chaos | Outside the scope of the faction rebalance collection; ignored by this project documentation. |
 | [Documentation](./Documentation/) | Project map, modding workflow, XML reference. |
@@ -23,22 +22,22 @@ A few values from the Rework package:
 - Its starting units are one Chaos Cultist, one Chaos Space Marine, and Be'lakor.
 - The Chaos Daemons Headquarters building adds 17 Loyalty and 6 each of Energy, Food, Influence, Ore, Research, and Population Limit.
 
-See the [faction definition](./Chaos%20Demons%20Faction%20Rework%20%5BFRAIO%20Integration%5D/Data/World/Factions/ChaosDaemons_MT.xml) and the [Headquarters definition](./Chaos%20Demons%20Faction%20Rework%20%5BFRAIO%20Integration%5D/Data/World/Buildings/ChaosDaemons_MT/Headquarters.xml) for the current values.
+See the [faction definition](./Factions%20Redux%20-%20Chaos%20Demons%20Faction%20Rework/Data/World/Factions/ChaosDaemons_MT.xml) and the [Headquarters definition](./Factions%20Redux%20-%20Chaos%20Demons%20Faction%20Rework/Data/World/Buildings/ChaosDaemons_MT/Headquarters.xml) for the current values.
 
 The Rework package's `SteamID.txt` records Workshop item **3846439337**. [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846439337)
 
 ## How the packages relate
 
-- The AIO folder is the required integrated foundation and main comparison point.
-- Chaos Daemons is maintained as a separate faction add-on with its own XML definitions and faction-specific balance data; it relies on the AIO environment and is not a standalone package.
+- The Factions Redux folder is the required integrated foundation and main comparison point.
+- Chaos Daemons is maintained as a separate faction add-on with its own XML definitions and faction-specific balance data; it relies on the Factions Redux environment and is not a standalone package.
 - ORIGINAL VANILLA FILES is used only to check what the original game files contain.
-- Chaos Space Marines in AIO and Chaos Daemons in the separate package are different factions; do not treat their names or XML as interchangeable.
+- Chaos Space Marines in Factions Redux and Chaos Daemons in the separate package are different factions; do not treat their names or XML as interchangeable.
 
 ## Documentation and verification
 
 - [Documentation](./Documentation/README.md) is the entry point for the project map, workflow, and XML reference.
 - [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) records the earlier Chaos Daemons package as of 21 November 2026.
-- [AIO Necron XML reference](./Faction%20Reworks%20All-In-One%20Continued%20-%20Decimation%20Update/design_document.txt) records a small selection of Necron implementation details checked against the AIO XML.
+- [Factions Redux Necron XML reference](./Factions%20Redux/design_document.txt) records a small selection of Necron implementation details checked against the Factions Redux XML.
 
 When documenting a mechanic, inspect its current XML in the relevant package. Do not use old investigation notes, chat logs, proposed changes, or historical design text as proof of current implementation. XML declarations record configuration. Test in-game when the effect depends on undocumented engine semantics.
 

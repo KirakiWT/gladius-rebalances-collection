@@ -67,7 +67,7 @@ The previous `bip01 spine` value was not found as an exact bone name in the supp
 
 ## Production building
 
-The unit is already registered in `Data/World/Buildings/ChaosSpaceMarines/Infantry.xml.ext`. The building ID `ChaosSpaceMarines/Infantry` is localized by All-In-One as **Abominator's Genelab**. Its `produceUnit` entry is gated by the tier-IV `ChaosSpaceMarines/FallenBattleSister` upgrade. The latest log shows All-In-One disabled, so enable that mod above this add-on when testing production.
+The unit is already registered in `Data/World/Buildings/ChaosSpaceMarines/Infantry.xml.ext`. The building ID `ChaosSpaceMarines/Infantry` is localized by Factions Redux as **Abominator's Genelab**. Its `produceUnit` entry is gated by the tier-IV `ChaosSpaceMarines/FallenBattleSister` upgrade. The latest log shows Factions Redux disabled, so enable that mod above this add-on when testing production.
 
 The same log contains non-fatal missing texture warnings for the three runtime DDS maps and missing unit/upgrade GUI icons. These are separate from the fatal blood-bone assertion.
 

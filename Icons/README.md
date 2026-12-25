@@ -7,10 +7,10 @@
 | Источник | Путь | DDS |
 |---|---|---|
 | Ванильная игра | `E:\SteamLibrary\steamapps\common\Warhammer 40000 Gladius - Relics of War\Data\Video\Textures\Icons\Units` | 326 |
-| Faction Reworks All-In-One Fixed + Eradication Integrated | `...\Data\Video\Textures\Icons\Units` | 42 |
-| Chaos Demons Faction Rework [FRAIO Integration] | `...\Data\Video\Textures\Icons\Units` | 49 |
+| Factions Redux | `...\Data\Video\Textures\Icons\Units` | 42 |
+| Factions Redux - Chaos Demons Faction Rework | `...\Data\Video\Textures\Icons\Units` | 49 |
 
-Итого 414 уникальных PNG. Совпадающие пути модов имеют приоритет над ванилью. Два таких переопределения (`AstraMilitarum/DevilDog.dds`, `Necrons/CanoptekScarab.dds`) побайтно совпадают с ванильными файлами. Корневой `Guardsman.dds` из FRAIO отнесён к `Астра-Милитарум`; он также совпадает с ванильным `AstraMilitarum/Guardsman.dds`.
+Итого 414 уникальных PNG. Совпадающие пути модов имеют приоритет над ванилью. Два таких переопределения (`AstraMilitarum/DevilDog.dds`, `Necrons/CanoptekScarab.dds`) побайтно совпадают с ванильными файлами. Корневой `Guardsman.dds` из Factions Redux отнесён к `Астра-Милитарум`; он также совпадает с ванильным `AstraMilitarum/Guardsman.dds`.
 
 В коллекцию включены только основные иконки из `Icons/Units`. `Icons/Overlay/Units` — отдельные накладки интерфейса, они не являются иконками юнитов и не включены. Иконки действий, зданий, черт, оружия и фракций также не включены.
 

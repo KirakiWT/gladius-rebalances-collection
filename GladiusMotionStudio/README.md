@@ -70,7 +70,7 @@
 
 ### Проверенные примеры в репозитории KirakiWT/gladius-rebalances-collection
 
-Изучена ревизия a2c04ceeb1a87c26cb011f9f6f42a583b2f09f3f. В ORIGINAL VANILLA FILES/World/Units проверены Eldar/Ranger.xml (3), Tau/Pathfinder.xml (3), Necrons/CanoptekSpyder.xml (4), SpaceMarines/Chaplain.xml (5), Tau/GunDrone.xml (1 с точным именем GunDroneIdle0). У Chaplain отдельная настройка портрета ссылается на ChaplainIdle4. В Chaos Demons Faction Rework [FRAIO Integration]/Data/World/Units/ChaosDaemons_MT/Bloodthirster.xml указан префикс Units/Reinforcements_MT/Bloodthirster/Idle и количество 4. В Video/Animations/Units/Reinforcements_MT/Bloodthirster этой сборки проверены заголовки Idle0.anm, Idle1.anm, Idle2.anm, Idle3.anm. Утилита по-прежнему выдаёт исходные XML.
+Изучена ревизия a2c04ceeb1a87c26cb011f9f6f42a583b2f09f3f. В ORIGINAL VANILLA FILES/World/Units проверены Eldar/Ranger.xml (3), Tau/Pathfinder.xml (3), Necrons/CanoptekSpyder.xml (4), SpaceMarines/Chaplain.xml (5), Tau/GunDrone.xml (1 с точным именем GunDroneIdle0). У Chaplain отдельная настройка портрета ссылается на ChaplainIdle4. В Factions Redux - Chaos Demons Faction Rework/Data/World/Units/ChaosDaemons_MT/Bloodthirster.xml указан префикс Units/Reinforcements_MT/Bloodthirster/Idle и количество 4. В Video/Animations/Units/Reinforcements_MT/Bloodthirster этой сборки проверены заголовки Idle0.anm, Idle1.anm, Idle2.anm, Idle3.anm. Утилита по-прежнему выдаёт исходные XML.
 
 ## Изменения 2.1
 

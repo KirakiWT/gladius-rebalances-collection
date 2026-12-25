@@ -1,9 +1,9 @@
-# Design Review: Chaos Demons Faction Rework [FRAIO Integration]
+# Design Review: Factions Redux - Chaos Demons Faction Rework
 
 Версия документа: 1 (Задача 1 — план и аудит баланса), 22.11.2026
-Рабочая папка: `Chaos Demons Faction Rework [FRAIO Integration]`
-Референс баланса: `Faction Reworks All-In-One Fixed + Eradication Integrated`
-Сравниваемая старая версия: `Chaos Demons Faction [FRAIO Integration]` (не менялась)
+Рабочая папка: `Factions Redux - Chaos Demons Faction Rework`
+Референс баланса: `Factions Redux`
+Сравниваемая старая версия: `Factions Redux - Chaos Demons Faction Rework` (не менялась)
 
 > Достоверность. Здесь три уровня: **[К]** — прочитано в файлах и проверено, **[Р]** — расчёт по формулам из описаний игры (приблизительный), **[?]** — гипотеза, нужна проверка в игре. Все `.md` внутри модов не использовались. Модельные xml (video, meshes, animations) не открывались.
 
