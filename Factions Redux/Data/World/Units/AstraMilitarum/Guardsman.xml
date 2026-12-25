@@ -199,6 +199,90 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
+		<genericUnitAbility name="AstraMilitarum/BuildBarbedWire" icon="Actions/AstraMilitarum/BarbedWire" cooldown="5"
+				requiredUpgrade="AstraMilitarum/DigTrenches">
+			<model>
+				<action animation="Units/AstraMilitarum/GuardsmanIdle"
+						sound="Actions/Construct"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<oreCost base="10"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMin="1" rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeatureCategory name="Resource"/>
+							<noFeatureCategory name="WireWeed"/>
+							<noFeatureCategory name="Building"/>
+							<land/>
+							<noFeature name="Outpost"/>
+							<noFeature name="Trench"/>
+							<noFeature name="AstraMilitarum/Fortifications"/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addFeature name="BarbedWire+"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="AstraMilitarum/BuildAntiTank" icon="Actions/AstraMilitarum/AntiTank+" cooldown="5"
+				requiredUpgrade="AstraMilitarum/DigTrenches">
+			<model>
+				<action animation="Units/AstraMilitarum/GuardsmanIdle"
+						sound="Actions/Construct"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<oreCost base="10"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMin="1" rangeMax="1">
+					<conditions>
+						<tile>
+							<noUnit/>
+							<noFeatureCategory name="Resource"/>
+							<noFeatureCategory name="WireWeed"/>
+							<noFeatureCategory name="Building"/>
+							<land/>
+							<noFeature name="Outpost"/>
+							<noFeature name="Trench"/>
+							<noFeature name="AstraMilitarum/Fortifications"/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addFeature name="AntiTank+"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 		<genericUnitAbility name="BuildFortifications" icon="Features/Trench" cooldown="10"
 				requiredUpgrade="AstraMilitarum/BuildFortifications">
 			<model>
