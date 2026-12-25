@@ -1,29 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item>
 	<actions>
-		<genericUnitAbility
-				name="Items/AugurArray"
-				cooldown="2"
-				requiredActionPoints="0"
-				consumedActionPoints="0"
-				consumedMovement="0">
-			<model>
-				<action animation=""
-						sound="Actions/Scan"/>
-			</model>
+		<genericUnitAbility passive="1"
+				name="Items/AugurArray">
 			<beginTargets>
 				<selfTarget>
 					<areas>
-						<area affects="Unit" radius="2">
+						<area affects="Tile" radius="2">
 							<modifiers>
 								<modifier>
-									<conditions>
-										<unit>
-											<allied/>
-										</unit>
-									</conditions>
 									<effects>
-										<addTrait duration="1" name="Items/AugurArray"/>
+										<addTrait name="Items/AugurArray"/>
 									</effects>
 								</modifier>
 							</modifiers>
