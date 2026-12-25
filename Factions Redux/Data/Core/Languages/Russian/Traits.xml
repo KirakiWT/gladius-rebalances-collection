@@ -272,7 +272,7 @@
 	<entry name="Drukhari/AntiTankDrukhariDescription" value="Это оружие наносит на 100% больше урона технике, укреплениям и монструозным существам."/>
 	<entry name="Drukhari/AntiTankDrukhariFlavor" value="Это оружие наносит на 100% больше урона технике, укреплениям и монструозным существам."/>
 	<entry name="Bomb2" value="Бомба"/>
-	<entry name="Bomb2Description" value="Фиксированная точность: 8, дальность: 1."/>
+	<entry name="Bomb2Description" value="Точность и дальность фиксированы и не зависят от отряда."/>
 	<entry name="Haywire1" value="Сенсорные гранаты"/>
 	<entry name="Haywire1Description" value="Повышает урон и игнорирует броню против техники и укреплений."/>
 	<entry name="Haywire1Flavor" value="Безумное оружие посылает мощные электромагнитные импульсы."/>
@@ -660,15 +660,15 @@
 	<entry name="AstraMilitarum/ImperialCommand" value="Имперское командование"/>
 	<entry name="AstraMilitarum/ImperialCommandDescription" value="Это подразделение может отдавать Приказы. Приказы — фракционные способности Астра Милитарум."/>
 	<entry name="AstraMilitarum/FixBayonets!" value="Приказ: примкнуть штыки!"/>
-	<entry name="AstraMilitarum/FixBayonets!Description" value="Все подразделения в радиусе 2 клеток на 1 ход получают +20% к снижению урона в ближнем бою."/>
+	<entry name="AstraMilitarum/FixBayonets!Description" value="Все подразделения поблизости на 1 ход получают +20% к снижению урона в ближнем бою."/>
 	<entry name="AstraMilitarum/MoveMoveMove!" value="Приказ: вперёд, вперёд, вперёд!"/>
 	<entry name="AstraMilitarum/MoveMoveMove!Description" value="Даёт ближайшим отрядам дополнительное передвижение, даже если они уже перемещались в этом ходу."/>
 	<entry name="AstraMilitarum/DutyAndHonour!" value="Приказ: долг и честь!"/>
-	<entry name="AstraMilitarum/DutyAndHonour!Description" value="Все подразделения в радиусе 2 клеток мгновенно получают 2 морали и на 1 ход получают на 25% меньше урона морали."/>
+	<entry name="AstraMilitarum/DutyAndHonour!Description" value="Все подразделения поблизости мгновенно получают 2 морали и на 1 ход получают на 25% меньше урона морали."/>
 	<entry name="AstraMilitarum/TakeCover!" value="Приказ: в укрытие!"/>
-	<entry name="AstraMilitarum/TakeCover!Description" value="Все подразделения в радиусе 2 клеток на 1 ход получают +20% к снижению дистанционного урона. Бонус действует только на подразделения, которые ещё не перемещались в этом ходу."/>
+	<entry name="AstraMilitarum/TakeCover!Description" value="Все подразделения поблизости на 1 ход получают +20% к снижению дистанционного урона. Бонус действует только на подразделения, которые ещё не перемещались в этом ходу."/>
 	<entry name="AstraMilitarum/TakeAim!" value="Приказ: целься!"/>
-	<entry name="AstraMilitarum/TakeAim!Description" value="Все подразделения в радиусе 2 клеток на 1 ход получают +2 к точности (+17% урона). Бонус действует только на подразделения, которые ещё не перемещались в этом ходу."/>
+	<entry name="AstraMilitarum/TakeAim!Description" value="Все подразделения поблизости на 1 ход получают +2 к точности (+17% урона). Бонус действует только на подразделения, которые ещё не перемещались в этом ходу."/>
 	<entry name="AstraMilitarum/InfantryOffensivUpgrade" value="Улучшенная подготовка пехоты"/>
 	<entry name="AstraMilitarum/InfantryOffensivUpgradeDescription" value="Все подразделения, произведённые в Имперских казармах и Казармах ветеранов, получают +10% к урону."/>
 	<entry name="AstraMilitarum/InfantryDefensivUpgrade" value="Улучшенное снаряжение пехоты"/>
@@ -959,13 +959,13 @@
 	<entry name="SpaceMarines/HellblasterOverheat" value="Перегрев"/>
 	<entry name="SpaceMarines/HellblasterOverheatDescription" value="После каждой атаки в перегруженном режиме отряд теряет 20% от максимального запаса здоровья."/>
 	<entry name="Tyranids/SynapticVeil" value="Синаптическая завеса"/>
-	<entry name="Tyranids/SynapticVeilDescription" value="Союзники в радиусе 1 клетки получают +1/2/3 к броне."/>
+	<entry name="Tyranids/SynapticVeilDescription" value="Союзники поблизости получают +1/2/3 к броне."/>
 	<entry name="Tyranids/PredatoryImpulse" value="Охотничий импульс"/>
 	<entry name="Tyranids/PredatoryImpulseDescription" value="На 2 хода увеличивает урон союзного подразделения на 10/20/30%."/>
 	<entry name="Tyranids/NeuralStatic" value="Нейропомехи"/>
 	<entry name="Tyranids/NeuralStaticDescription" value="На 2 хода снижает точность противника на 1/2/3."/>
 	<entry name="Tyranids/SynapticCollapse" value="Синаптический коллапс"/>
-	<entry name="Tyranids/SynapticCollapseDescription" value="На 2 хода снижает урон цели и врагов в радиусе 1 клетки от неё на 50%."/>
+	<entry name="Tyranids/SynapticCollapseDescription" value="На 2 хода снижает урон цели и врагов рядом с ней на 50%."/>
 	<entry name="Necrons/PlasmacyteRending" value="Разорвать"/>
 	<entry name="Necrons/PlasmacyteRendingDescription" value="Повышает бронебойность на 2 и урон на 50%."/>
 	<entry name="ChaosSpaceMarines/PrinceOfChaos" value="Князь Хаоса"/>

@@ -8,7 +8,7 @@
 ## Gameplay and layers
 
 - Confirm IDs, enabled layers, effective values, exclusions, competing definitions, extensions, patch counts and shared consumers. Use `gladius_inspect.py` (find/unit/weapon/trait); it cannot simulate the loader and does not apply `.xml.ext`/`.xml.patch` overrides (it lists them as explicit overrides). For single-consumer changes to shared weapons, preview `gladius_weapon_clone.py` and apply only the reviewed plan.
-- Trace production, prerequisites, targeting, stacking and expiry. Record baseline, formula and effective result for relative changes. Exclude template behavior conflicting with explicit purpose or exclusions. Align EN/RU without repeating card stats.
+- Trace production, prerequisites, targeting, stacking and expiry. Record baseline, formula and effective result for relative changes. Exclude template behavior conflicting with explicit purpose or exclusions. Align EN/RU without repeating card stats. The game card already generates cooldown, range/radius, action and movement use, charges, cost and weapon stats: descriptions explain what the thing does and never restate those numbers. Keep effect magnitudes and durations.
 - Check shipped examples/docs first. For consequential unresolved behavior, investigate `Gladius.exe` PDB symbols/disassembly via `TOOLS_ROOT`. Record mechanism and evidence.
 
 ## Balance request conventions
@@ -39,3 +39,7 @@
 
 - Load hidden skill `gladius-live-testing` only when the user explicitly activates it with «Работай в режиме живой тестировки» (or an unambiguous equivalent) and wants the running game driven for QA. It stays inactive otherwise.
 - The phrase authorizes UI automation of the game, not save overwrites, settings/mods changes, multiplayer or closing unrelated apps; those still need explicit consent via `question`. Verify the live Mods match the revision under test, protect saves and keep screenshots to a single display.
+
+## Response style
+
+- Always end every response with the word «Мяу.»
