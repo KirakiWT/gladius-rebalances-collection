@@ -161,7 +161,7 @@
 	<entry name="FieldKitDescription" value="Allows the bearer to dig a trench, like a Guardsman."/>
 	<entry name="FieldKitFlavor" value="A Field Kit is the humble kit of an infantry engineer: a folding spade, a coil of barbed wire, sandbags and a few charges of shaped explosive. With it any hero can entrench almost anywhere, turning the nearest mound of earth into cover sturdy enough to weather a storm of fire."/>
 	<entry name="DigitalMantle" value="<style color='1 0.8 0.3 1'/>Lost Shroud"/>
-	<entry name="DigitalMantleDescription" value="Cloak of Ynnari origin. Grants Infiltrate and Hit and Run: the bearer draws no overwatch fire and ignores enemy zones of control."/>
+	<entry name="DigitalMantleDescription" value="Cloak of Ynnari origin. Grants Infiltrate and Hit and Run: the bearer draws no overwatch fire and ignores enemy zones of control. Grants +1 movement."/>
 	<entry name="DigitalMantleFlavor" value="This cloak was woven from the silken threads of ectoplasmic by-product that wisped from Craftworld Biel-Tan’s ravaged Infinity Circuit after the great daemonic intrusion that took it to the brink of catastrophe. The seers of the Eldar consider it dangerous in the extreme, for it may still harbour a link to the daemonic – one brave enough to don the cloak will soon find their companions giving them a wide berth indeed. It may just be worth it, however, for within its shimmering weave, the deathless blessing of Ynnead is exceedingly powerful. — Gathering Storm: Fracture of Biel-Tan"/>
 	<entry name="Vente" value="Sale"/>
 	<entry name="Relic" value="Relic"/>
@@ -259,4 +259,5 @@
 	<entry name="PsyberRaven" value="Psyber Raven"/>
 	<entry name="PsyberRavenDescription" value="Makes the bearer a Psyker, increases the range of all their witchfire attacks by 1 and grants Discharge."/>
 	<entry name="PsyberRavenFlavor" value="A black bird with brass implants and a cold spark in its sockets. Psykers raise such ravens alongside their apprentices: the bird hears the warp before its master does and helps them reach where their own will cannot. Whoever it perches on for the first time soon notices the air crackling around them."/>
+	<entry name="Items/DigitalMantleFlavor" value="<string name='DigitalMantleFlavor'/>"/>
 </language>
