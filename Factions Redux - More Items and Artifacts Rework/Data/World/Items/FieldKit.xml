@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<item icon="Actions/Trench">
+<item icon="Items/FieldKit">
 	<actions>
 		<genericUnitAbility name="Items/FieldKit"
-				icon="Actions/Trench"
-				cooldown="5">
+				icon="Items/FieldKit"
+				charges="1">
 			<model>
 				<action sound="Actions/Construct"/>
 			</model>

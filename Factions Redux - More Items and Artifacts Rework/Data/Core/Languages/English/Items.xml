@@ -39,18 +39,6 @@
 	<entry name="Talos" value="Valcoran's medical pack"/>
 	<entry name="TalosDescription" value="Very powerful medical kit that requires a cooldown."/>
 	<entry name="TalosFlavor" value="This medical pack belonged to the former apothecary Talos Valcoran of the Night Lords Legion before his prophetic gifts disrupted his duties. Although he had a narthecium to heal his peers or to harvest the progenoid glands, he still had a medical pack that was as practical as it was effective. Unlike many astartes, once again renegades, Talos respected the qualities of his serfs and cared for them. His main serf, Septimus, would have died had it not been for his master's surgery. Although practical and very effective, it takes some time to be able to use it again."/>
-	<entry name="SacrificeATK" value="Slaanesh ritual tattoo"/>
-	<entry name="SacrificeATKDescription" value="Sacrifices one member of the selected allied squad. Only that squad gains +30% attacks for 1 turn. Cannot target heroes, vehicles or fortifications."/>
-	<entry name="SacrificeATKFlavor" value="If there's one thing the lord of excess loves, it's pain. Obviously, if it is possible to make someone around you suffer, that is even better. Hit him, bruise him and when his laughter stops you will receive the blessing of zeal and creativity to further slay your enemies."/>
-	<entry name="SacrificeDMG" value="Khorne ritual tattoo"/>
-	<entry name="SacrificeDMGDescription" value="Sacrifices one member of the selected allied squad. Only that squad gains +30% damage for 1 turn. Cannot target heroes, vehicles or fortifications."/>
-	<entry name="SacrificeDMGFlavor" value="Worshiping Khorne takes courage and perseverance. However, patience is not necessarily the most common quality of the dark god. That's why it's best to shed blood as soon as possible, even in its ranks. Blood for the Blood God ! Skulls for the Skull Throne !"/>
-	<entry name="SacrificePRES" value="Tzeentch ritual tattoo"/>
-	<entry name="SacrificePRESDescription" value="Sacrifices one member of the selected allied squad. Only that squad gains +3 accuracy for 1 turn. Cannot target heroes, vehicles or fortifications."/>
-	<entry name="SacrificePRESFlavor" value="In exchange for a sacrifice of your troops, the dark god can be magnanimous. Your weapons will adapt to your morphology by marrying your limbs. Your eyes will see what really should be. And your projectiles will spit more projectiles themselves. Honor the god of change and receive his relentless and deadly efficiency."/>
-	<entry name="SacrificePV" value="Nurgle's ritual tattoo"/>
-	<entry name="SacrificePVDescription" value="Sacrifices one member of the selected allied squad. Only that squad gains +30% Feel No Pain damage reduction for 1 turn. Cannot target heroes, vehicles or fortifications."/>
-	<entry name="SacrificePVFlavor" value="A little blood and complete faith in Grandfather can see your troops through the worst of assaults. Taste the festering flesh, share it and receive the blessings of Nurgle. Before long, your bodies will change and adapt. You will no longer feel pain or fear. Instead, you will be a bulwark of bloated flesh that will poison your enemies. Glory to the pestilence!"/>
 	<entry name="Infiltration" value="Camouflage cloth"/>
 	<entry name="InfiltrationDescription" value="Canvas that thwarts enemy surveillance"/>
 	<entry name="InfiltrationFlavor" value="More effective than regular camouflage cloths and capes, this equipment is widely adaptable and composed of numerous micro-lenses intended to create a semblance of natural camouflage. Although imperfect, this camouflage allows troops to reach the enemy and strike first. This recent creation of the Mechanicus is however very expensive and cannot be deployed for an entire army."/>
@@ -100,9 +88,9 @@
 	<entry name="TusakhDescription" value="Ceremonial dagger that increases the morale of its bearer."/>
 	<entry name="TusakhFlavor" value="Tu'Sakh Khan was the Imperial Guard Commander of the 2nd Attilan Rough Riders Regiment who was known as being particularly cunning and bold, with an almost preternatural ability to find the perfect time and place to strike. On his death bed, he dictated that his ornate dagger be gifted to an ally as a gesture of respect, and over the decades since this gifting has become tradition, with each owner presenting the dagger to a fellow commander upon arrival at a new war zone. — Omnis Bibliotheca"/>
 	<entry name="Edit" value="Edict of Nikaea"/>
-	<entry name="EditDescription" value="Sacred scroll that grants temporary protection against warp energy to troops in the area."/>
+	<entry name="EditDescription" value="Sacred scroll: for 1 turn grants allied troops within 1 tile 25% protection against warp energy."/>
 	<entry name="EditFlavor" value="This scroll originates from the Council of Nikaea also known as the Trial of Magnus the Red, Primarch of the Thousand Sons. This edict was drawn up before the heresy by the Emperor and proclaimed by Malcador the Sigilite in order to put an end to the activities of the Librarius present within the Chapters of the Adeptus Astartes. None of the Emperor's chosen ones would be able to use the powers of the Warp. Although the edict is no longer in force, every scroll copied contains an ounce of power that should temporarily diminish the powers of enemy psykers. But this may just be a legend."/>
-	<entry name="Plastron" value="<style color='1 0.8 0.3 1'/>Zanaris Breastplate"/>
+	<entry name="Plastron" value="<style color='1 0.3 0.3 1'/>Zanaris Breastplate"/>
 	<entry name="PlastronDescription" value="Breastplate of relic power armor that improves health, armor, attacks, and movement of its wearer."/>
 	<entry name="PlastronFlavor" value="The Chapter of the Silver Templars fought selflessly during the Plague Wars, where the presence of their genetic ancestors pushed them to heights of heroism, and offered many victories. It was during this conflict, on the planet Espandor, that Chapter Master Zanaris forced his way through the opposing ranks at the head of his inexorable cohort. After reaching the heart of the enemy contagion, he attacked the foul Demon Prince at its source. As the Chapter Master's sword hacked the enemy to pieces and banished them to the warp, Zanaris and his brethren were covered in the creature's innards. The foul fluids gnawed at ceramite and flesh, but Zanaris was miraculously spared. It seems that the Chapter Master's courage and mental toughness were tied to his armor's loyal machine spirit and the latter's determination to protect its wielder. This bond of protection has endured to this day, and extends to anyone who dons the Armor of Zanaris. — Omnis Bibliotheca"/>
 	<entry name="Ange" value="Icons of the Angel"/>
@@ -121,9 +109,9 @@
 	<entry name="AugurArrayDescription" value="Item that grants the user and nearby allies accuracy and ranged damage reduction bypass. It also grants one additional range against flying units."/>
 	<entry name="AugurArrayFlavor" value="A marvel of Imperial sensor-craft, the Augur Array is a lattice of crystal lenses and datalink wafers that sweeps the sky and reads the hum of incoming fire. Those who stand beneath its watchful gaze find their aim steadied and the veil of distant fire drawn back."/>
 	<entry name="CameleolineCloak" value="Cameleoline Cloak"/>
-	<entry name="CameleolineCloakDescription" value="Item that grants the infiltrate and hit-and-run traits. Allowing the unit to ignore overwatch and zones of control."/>
+	<entry name="CameleolineCloakDescription" value="Grants Infiltrate, Hit and Run and +1 movement: the bearer draws no overwatch fire and ignores enemy zones of control."/>
 	<entry name="FlakstormAutolauncher" value="Flakstorm Autolauncher"/>
-	<entry name="FlakstormAutolauncherDescription" value="Damages all adjacent enemy units. Particularly effective against poorly armoured, flying, or numerous, units."/>
+	<entry name="FlakstormAutolauncherDescription" value="Single use: damages all adjacent enemy units. Particularly effective against poorly armoured, flying, or numerous units."/>
 	<entry name="GravHarness" value="Grav Harness"/>
 	<entry name="GravHarnessDescription" value="Item that grants the skimmer trait and a short jump."/>
 	<entry name="PsyberHawk" value="Psyber Hawk"/>
@@ -136,7 +124,7 @@
 	<entry name="AlcoolDescription" value="Alcoholic drink capable of restoring a significant amount of morale."/>
 	<entry name="AlcoolFlavor" value="The proud and loyal drink of the Imperium, amasec can be found everywhere, but the most impressive vintages end up in the hands of officers or influential people. It is an alcoholic drink that is not devoid of a certain nobility and will delight any connoisseur. It will make it possible to forget the vagaries of war and to afford a moment of introspection. The Commissariat prohibits the consumption of alcohol on the front in order to avoid a decrease in the precision of the troops on the field."/>
 	<entry name="EditB" value="Edict of Nikaea"/>
-	<entry name="EditBDescription" value="Sacred scroll that grants temporary protection against warp energy to troops in the area."/>
+	<entry name="EditBDescription" value="Sacred scroll: for 1 turn grants allied troops within 1 tile 25% protection against warp energy."/>
 	<entry name="EditBFlavor" value="This scroll originates from the Council of Nikaea also known as the Trial of Magnus the Red, Primarch of the Thousand Sons. This edict was drawn up before the heresy by the Emperor and proclaimed by Malcador the Sigilite in order to put an end to the activities of the Librarius present within the Chapters of the Adeptus Astartes. None of the Emperor's chosen ones would be able to use the powers of the Warp. Although the edict is no longer in force, every scroll copied contains an ounce of power that should temporarily diminish the powers of enemy psykers. But this may just be a legend."/>
 	<entry name="EverburningBronzesPassive" value="<style color='1 0.3 0.3 1'/>«Everburning Bronzes»"/>
 	<entry name="EverburningBronzesPassiveDescription" value="Item that grants the bearer an additional action point and 3 movement points when it kills, for as long as it is able."/>
@@ -166,16 +154,16 @@
 	<entry name="BiomassReservoirDescription" value="Tyranid bio-artifact that increases the hero's biomass reserve, allowing one additional bio-adaptation slot to be sustained."/>
 	<entry name="BiomassReservoirFlavor" value="The Biomass Reservoir is grown from the dense chitinous tissue and synaptic nodes of a Norn Crown. Grafted into the body of a hero of the hive, it serves as a living store of nutrients—enough to sustain one additional bio-adaptation without starving the rest of the organism."/>
 	<entry name="Multitool" value="<style color='1 0.8 0.3 1'/>Multitool"/>
-	<entry name="MultitoolDescription" value="Universal repair tool. Restores 24 hitpoints to an adjacent allied vehicle or fortification."/>
+	<entry name="MultitoolDescription" value="Universal repair tool. Restores 24 hitpoints to an adjacent allied vehicle, fortification or cyborg (Adeptus Mechanicus troops, Orks with cybork implants)."/>
 	<entry name="MultitoolFlavor" value="The Multitool is the faithful companion of Tech-Priests and field engineers alike, assembled from countless interchangeable heads, plasma cutters and servo-manipulators. In skilled hands a single compact case replaces an entire workshop: it patches the armour of a Chimera, tunes the servos of a Sentinel and rebuilds breached fortifications under fire. They say the only tool it lacks is the patience to explain to infantry that vehicles should be repaired before they catch fire."/>
 	<entry name="MiniatureForceField" value="<style color='1 0.8 0.3 1'/>Miniature Force Field"/>
 	<entry name="MiniatureForceFieldDescription" value="Active ability (free action, 3-turn cooldown): grants the bearer 50% ranged invulnerable damage reduction for 1 turn."/>
 	<entry name="MiniatureForceFieldFlavor" value="The Miniature Force Field is a Jokaero creation that packs a full protective field generator into a casing no larger than a signet ring. The device is not built for sustained operation: it flares only at the crucial instant, deflecting a volley aside before cooling for a long while. Those fortunate enough to wear such a talisman say that in the decisive second they hear only a thin, mosquito-like whine—and watch enemy shells dissolve into a shimmering haze."/>
 	<entry name="FieldKit" value="Field Kit"/>
-	<entry name="FieldKitDescription" value="Allows the bearer to dig a trench on a tile within range 1, like a Guardsman. Costs 10 ore."/>
+	<entry name="FieldKitDescription" value="Single-use kit: allows the bearer to dig a trench on a tile within range 1, like a Guardsman. Costs 10 ore."/>
 	<entry name="FieldKitFlavor" value="A Field Kit is the humble kit of an infantry engineer: a folding spade, a coil of barbed wire, sandbags and a few charges of shaped explosive. With it any hero can entrench almost anywhere, turning the nearest mound of earth into cover sturdy enough to weather a storm of fire."/>
 	<entry name="DigitalMantle" value="<style color='1 0.8 0.3 1'/>Lost Shroud"/>
-	<entry name="DigitalMantleDescription" value="Cloak of Ynnari origin which increases the armor and the damage received by demons with each victim."/>
+	<entry name="DigitalMantleDescription" value="Cloak of Ynnari origin. Grants Infiltrate and Hit and Run: the bearer draws no overwatch fire and ignores enemy zones of control."/>
 	<entry name="DigitalMantleFlavor" value="This cloak was woven from the silken threads of ectoplasmic by-product that wisped from Craftworld Biel-Tan’s ravaged Infinity Circuit after the great daemonic intrusion that took it to the brink of catastrophe. The seers of the Eldar consider it dangerous in the extreme, for it may still harbour a link to the daemonic – one brave enough to don the cloak will soon find their companions giving them a wide berth indeed. It may just be worth it, however, for within its shimmering weave, the deathless blessing of Ynnead is exceedingly powerful. — Gathering Storm: Fracture of Biel-Tan"/>
 	<entry name="Vente" value="Sale"/>
 	<entry name="Relic" value="Relic"/>
@@ -193,13 +181,13 @@
 	<entry name="OYDescription" value="An orb of Ynnari origin that spreads deadly psychic gas and clouds the senses."/>
 	<entry name="OYFlavor" value="This large, rune-inscribed orb is filled with the psychic gossamer of Ynnead’s all-constraining net. When hurled at the ground, it bursts open in a cloud of glittering thread. Much as the monofilament wire of a Warp Spider Aspect Warrior’sdeath spinner slices effortlessly through armour, flesh and bone, the shining filaments of the soulsnare cut through the animating spirit. Those standing nearby collapse in crumpled heaps, their bodies no more than lifeless clay as their spirits howl in anguish. Truly it is said that to stand in the path of the Ynnari is to risk an eternity of pain. — Gathering Storm: Fracture of Biel-Tan"/>
 	<entry name="ElixirB" value="Intoxicating Elixir"/>
-	<entry name="ElixirBDescription" value="Restores 50% hitpoints, grants +4 morale and applies Intoxicating Elixir for 2 turns, increasing damage taken by 100%."/>
+	<entry name="ElixirBDescription" value="Restores 50% hitpoints, grants +6 morale and applies Intoxicating Elixir for 2 turns, increasing damage taken by 100%."/>
 	<entry name="ElixirBFlavor" value="This stimulant increases health regeneration and galvanizes, but it causes crippling pain that is a real pleasure for both you and your enemies. It is difficult to establish the origin of such a fluid, some believe that its brewing emanates from the master fleshcrafters of Commoragh, others imagine that it draws its source from the pleasure gardens of Slaanesh and the last affirm that it was the blood of the demon-primarch Fulgrim. Strangely this stimulant is widely used in the ranks of the renegades of the Emperor's Children."/>
 	<entry name="Sceau" value="Purity seal"/>
 	<entry name="SceauDescription" value="Grants +25% maximum morale for 2 turns."/>
 	<entry name="SceauFlavor" value="These seals are offered to the most deserving elements, it is a reward of choice for veterans. They are applied to armor and will persist until its wearer perishes in battle. For the astartes, there are also the oaths of the moment which promote pledges and unity within the brotherhood."/>
 	<entry name="Bayonette" value="Tanith War-Knife"/>
-	<entry name="BayonetteDescription" value="Blade that deals immediate damage to the target and causes bleeding."/>
+	<entry name="BayonetteDescription" value="A knife strike against an adjacent non-flying enemy: deals damage at once and causes bleeding that hits on its next turn. Costs no action points, 3 turn cooldown."/>
 	<entry name="BayonetteFlavor" value="The people of Tanith practiced an effective but unusual style of fighting using a one foot blade of steel, aka Straight Silver. Can be used both for hand-to-hand combat or as a bayonet on a firearm, it is a weapon not to be underestimated. The Imperium has won many battles where overwhelmed soldiers have been able to break through enemy lines with a furious charge. This practice is mainly used by the regiment of the First and Only of Tanith."/>
 	<entry name="Engramme" value="Puretide Engram Chip"/>
 	<entry name="EngrammeDescription" value="Device that allows you to move after an action."/>
@@ -211,7 +199,7 @@
 	<entry name="FauxDescription" value="Melee attacks gain +50% life steal and +1 armor penetration."/>
 	<entry name="FauxFlavor" value="It is said that Ultep the Divider fought thousands of duels, without ever being defeated. He is one of the greatest heroes of the Novokh venerated to this day by the warrior cults of the dynasty. Only the raw power of a ravaging C'tan finally tore Ultep's metallic body to atoms, but his Blood Scythe survived him. Forged from an alloy of blood-sucking starmetals, this blade can, with a single cut, siphon a torrent of blood out of its opponent's body. — Omnis Bibliotheca"/>
 	<entry name="Endurance" value="Medallion Crimson"/>
-	<entry name="EnduranceDescription" value="Increases the level of an allied non-hero unit within range 1 by 1 and removes its influence and research gain from experience. Cannot target the bearer or heroes. 2 charges."/>
+	<entry name="EnduranceDescription" value="Raises the level of an adjacent allied non-hero unit by one; that unit no longer gains influence or research from experience. Cannot target the bearer. 2 charges."/>
 	<entry name="EnduranceFlavor" value="Only soldiers who have survived mortal wounds can hope to receive the Medallion Crimson. In general, because of their numerous wounds, these soldiers benefit from bionic improvements to compensate for their handicap. This award, though of lesser honour, remains the culmination of a survivor's career."/>
 	<entry name="Jumelles" value="Divas binoculars"/>
 	<entry name="JumellesDescription" value="Binoculars that increase the bearer's sight range by 1 and grant the Scout ability."/>
@@ -241,7 +229,7 @@
 	<entry name="EtoileDescription" value="Grants an allied non-hero unit within 1 tile +3 levels and +1 maximum squad size. Single use.Each medal can be awarded once per unit. The two medals stack."/>
 	<entry name="EtoileFlavor" value="The Star of Terra is the highest possible award that an Imperial soldier can obtain in his or her own lifetime. It is awarded by the High Lords of Terra to a select few individuals for conspicuous gallantry and intrepidity at the risk of his or her life above and beyond the call of duty. Notable recipients of the Star of Terra are Sergeant Lukas Bastonne of Cadia and Sly Marbo of the Catachan Jungle Fighters, who is a multiple recipient. — Imperial Guard Codex"/>
 	<entry name="Honourifica" value="Honourifica Imperialis"/>
-	<entry name="HonourificaDescription" value="Grants an allied non-hero unit within 1 tile +1 maximum squad size. Single use.Each medal can be awarded once per unit. The two medals stack."/>
+	<entry name="HonourificaDescription" value="Decorates an adjacent allied non-hero unit: +1 maximum squad size. Once per unit. Single use."/>
 	<entry name="HonourificaFlavor" value="The Honourifica Imperialis covers a broad class of gallantry medals. These are bestowed within each segmentum so this example would be more properly called the Obscuras Honourifica. The bearer of an Honourifica is a genuine hero of the Imperium and will enjoy the highest regard of his comrades and superiors. — Imperial Guard Codex"/>
 	<entry name="Splitter" value="<style color='1 0.8 0.3 1'/>God-Splitter"/>
 	<entry name="SplitterDescription" value="Melee attacks gain +6 armor penetration against all targets."/>
@@ -270,4 +258,5 @@
 	<entry name="Transport" value="Abandoned vehicle"/>
 	<entry name="TransportDescription" value="Creates a Drukhari Venom. Consumable. (Model will be added later.)"/>
 	<entry name="TransportFlavor" value="It is not uncommon to come across abandoned vehicles, either because the craft was not dropped in the right place or simply because its crew died as a result of a clash. However, the vehicle is still in good enough condition to be used. Whether it is to serve as fire support for the infantry or to quickly evacuate an area, this machine will make you happy."/>
+	<entry name="CameleolineCloakFlavor" value="Cameleoline threads drink in the colour and shadow of the surrounding stone, so a motionless scout melts into the ruins two paces from the foe. Such cloaks are issued to Tanith ghosts and sniper scouts; old soldiers say a good cloak outlives three owners, while a careless owner does not outlive one night."/>
 </language>

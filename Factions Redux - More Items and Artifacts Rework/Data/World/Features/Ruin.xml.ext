@@ -1,0 +1,1300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drop weights by rarity: a repeated entry is one more share of the roll.
+     Total copies per item (including the one in Ruin.xml for vanilla items): white 39, blue 6, purple 2, gold 3, red 2.
+     Resources and units are repeated too so items keep their former share of all rewards. -->
+<feature>
+	<rewards>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<biomass amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<energy amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<food amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<influence amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<ore amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<requisitions amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<research amount="20" amountVariation="5"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AdeptusMechanicus/SkitariiVanguard"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="AstraMilitarum/Guardsman"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="ChaosSpaceMarines/ChaosCultist"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Drukhari/KabaliteWarrior"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Eldar/Guardian"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Necrons/Warrior"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/Artefacts/VaulSentry"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Neutral/KrootHound"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="Orks/Boy"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SistersOfBattle/BattleSister"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="SpaceMarines/TacticalSpaceMarine"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tau/FireWarrior"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<unit type="Tyranids/Termagant"/>
+		<!-- White -->
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="ArmaplasBracers"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="BlindGrenade"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="CombatStimulant"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="Edit"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="EntropicLocum"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FieldKit"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="FoodFungus"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="OmniScope"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="PoweredBolas"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="RecoveryPackage"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="Sceau"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<item type="TemporaryShield"/>
+		<!-- Uncommon -->
+		<item type="AdamantiumWeaveVest"/>
+		<item type="AdamantiumWeaveVest"/>
+		<item type="AdamantiumWeaveVest"/>
+		<item type="AdamantiumWeaveVest"/>
+		<item type="AdamantiumWeaveVest"/>
+		<item type="AmasecB"/>
+		<item type="AmasecB"/>
+		<item type="AmasecB"/>
+		<item type="AmasecB"/>
+		<item type="AmasecB"/>
+		<item type="AmasecB"/>
+		<item type="Ange"/>
+		<item type="Ange"/>
+		<item type="Ange"/>
+		<item type="Ange"/>
+		<item type="Ange"/>
+		<item type="Ange"/>
+		<item type="Arkhan"/>
+		<item type="Arkhan"/>
+		<item type="Arkhan"/>
+		<item type="Arkhan"/>
+		<item type="Arkhan"/>
+		<item type="Arkhan"/>
+		<item type="Bayonette"/>
+		<item type="Bayonette"/>
+		<item type="Bayonette"/>
+		<item type="Bayonette"/>
+		<item type="Bayonette"/>
+		<item type="Bayonette"/>
+		<item type="BlightGrenade"/>
+		<item type="BlightGrenade"/>
+		<item type="BlightGrenade"/>
+		<item type="BlightGrenade"/>
+		<item type="BlightGrenade"/>
+		<item type="Book"/>
+		<item type="Book"/>
+		<item type="Book"/>
+		<item type="Book"/>
+		<item type="Book"/>
+		<item type="Book"/>
+		<item type="ConcealedWeaponSystem"/>
+		<item type="ConcealedWeaponSystem"/>
+		<item type="ConcealedWeaponSystem"/>
+		<item type="ConcealedWeaponSystem"/>
+		<item type="ConcealedWeaponSystem"/>
+		<item type="ElixirB"/>
+		<item type="ElixirB"/>
+		<item type="ElixirB"/>
+		<item type="ElixirB"/>
+		<item type="ElixirB"/>
+		<item type="ElixirB"/>
+		<item type="EnduranceImplant"/>
+		<item type="EnduranceImplant"/>
+		<item type="EnduranceImplant"/>
+		<item type="EnduranceImplant"/>
+		<item type="EnduranceImplant"/>
+		<item type="Engramme"/>
+		<item type="Engramme"/>
+		<item type="Engramme"/>
+		<item type="Engramme"/>
+		<item type="Engramme"/>
+		<item type="Engramme"/>
+		<item type="FlakstormAutolauncher"/>
+		<item type="FlakstormAutolauncher"/>
+		<item type="FlakstormAutolauncher"/>
+		<item type="FlakstormAutolauncher"/>
+		<item type="FlakstormAutolauncher"/>
+		<item type="FlakstormAutolauncher"/>
+		<item type="Fumigène"/>
+		<item type="Fumigène"/>
+		<item type="Fumigène"/>
+		<item type="Fumigène"/>
+		<item type="Fumigène"/>
+		<item type="Fumigène"/>
+		<item type="GravHarness"/>
+		<item type="GravHarness"/>
+		<item type="GravHarness"/>
+		<item type="GravHarness"/>
+		<item type="GravHarness"/>
+		<item type="GravHarness"/>
+		<item type="Infiltration"/>
+		<item type="Infiltration"/>
+		<item type="Infiltration"/>
+		<item type="Infiltration"/>
+		<item type="Infiltration"/>
+		<item type="Infiltration"/>
+		<item type="Kurnous"/>
+		<item type="Kurnous"/>
+		<item type="Kurnous"/>
+		<item type="Kurnous"/>
+		<item type="Kurnous"/>
+		<item type="Kurnous"/>
+		<item type="LaurelsOfCommand"/>
+		<item type="LaurelsOfCommand"/>
+		<item type="LaurelsOfCommand"/>
+		<item type="LaurelsOfCommand"/>
+		<item type="LaurelsOfCommand"/>
+		<item type="LightningGauntlet"/>
+		<item type="LightningGauntlet"/>
+		<item type="LightningGauntlet"/>
+		<item type="LightningGauntlet"/>
+		<item type="LightningGauntlet"/>
+		<item type="LunettedeLarkin"/>
+		<item type="LunettedeLarkin"/>
+		<item type="LunettedeLarkin"/>
+		<item type="LunettedeLarkin"/>
+		<item type="LunettedeLarkin"/>
+		<item type="LunettedeLarkin"/>
+		<item type="ManCatcher"/>
+		<item type="ManCatcher"/>
+		<item type="ManCatcher"/>
+		<item type="ManCatcher"/>
+		<item type="ManCatcher"/>
+		<item type="Munitionexplosive"/>
+		<item type="Munitionexplosive"/>
+		<item type="Munitionexplosive"/>
+		<item type="Munitionexplosive"/>
+		<item type="Munitionexplosive"/>
+		<item type="Munitionexplosive"/>
+		<item type="OD"/>
+		<item type="OD"/>
+		<item type="OD"/>
+		<item type="OD"/>
+		<item type="OD"/>
+		<item type="OD"/>
+		<item type="Orbe"/>
+		<item type="Orbe"/>
+		<item type="Orbe"/>
+		<item type="Orbe"/>
+		<item type="Orbe"/>
+		<item type="Orbe"/>
+		<item type="PoweredGauntlet"/>
+		<item type="PoweredGauntlet"/>
+		<item type="PoweredGauntlet"/>
+		<item type="PoweredGauntlet"/>
+		<item type="PoweredGauntlet"/>
+		<item type="PsyberHawk"/>
+		<item type="PsyberHawk"/>
+		<item type="PsyberHawk"/>
+		<item type="PsyberHawk"/>
+		<item type="PsyberHawk"/>
+		<item type="PsyberHawk"/>
+		<item type="SC"/>
+		<item type="SC"/>
+		<item type="SC"/>
+		<item type="SC"/>
+		<item type="SC"/>
+		<item type="SC"/>
+		<item type="SacraB"/>
+		<item type="SacraB"/>
+		<item type="SacraB"/>
+		<item type="SacraB"/>
+		<item type="SacraB"/>
+		<item type="SacraB"/>
+		<item type="StunGrenade"/>
+		<item type="StunGrenade"/>
+		<item type="StunGrenade"/>
+		<item type="StunGrenade"/>
+		<item type="StunGrenade"/>
+		<item type="Talos"/>
+		<item type="Talos"/>
+		<item type="Talos"/>
+		<item type="Talos"/>
+		<item type="Talos"/>
+		<item type="Talos"/>
+		<item type="Transport"/>
+		<item type="Transport"/>
+		<item type="Transport"/>
+		<item type="Transport"/>
+		<item type="Transport"/>
+		<item type="Transport"/>
+		<item type="Tusakh"/>
+		<item type="Tusakh"/>
+		<item type="Tusakh"/>
+		<item type="Tusakh"/>
+		<item type="Tusakh"/>
+		<item type="Tusakh"/>
+		<item type="UltraWidebandAuspex"/>
+		<item type="UltraWidebandAuspex"/>
+		<item type="UltraWidebandAuspex"/>
+		<item type="UltraWidebandAuspex"/>
+		<item type="UltraWidebandAuspex"/>
+		<item type="VolcanisShroud"/>
+		<item type="VolcanisShroud"/>
+		<item type="VolcanisShroud"/>
+		<item type="VolcanisShroud"/>
+		<item type="VolcanisShroud"/>
+		<item type="Vox"/>
+		<item type="Vox"/>
+		<item type="Vox"/>
+		<item type="Vox"/>
+		<item type="Vox"/>
+		<item type="Vox"/>
+		<item type="Wulfen"/>
+		<item type="Wulfen"/>
+		<item type="Wulfen"/>
+		<item type="Wulfen"/>
+		<item type="Wulfen"/>
+		<item type="Wulfen"/>
+		<item type="ZoatHideJerkin"/>
+		<item type="ZoatHideJerkin"/>
+		<item type="ZoatHideJerkin"/>
+		<item type="ZoatHideJerkin"/>
+		<item type="ZoatHideJerkin"/>
+		<!-- Artefact -->
+		<item type="Arlequin"/>
+		<item type="Arlequin"/>
+		<item type="AugurArray"/>
+		<item type="AugurArray"/>
+		<item type="AxeOfBlindFury"/>
+		<item type="Baiser"/>
+		<item type="Baiser"/>
+		<item type="BatteriedeVaul"/>
+		<item type="BatteriedeVaul"/>
+		<item type="BiomassReservoir"/>
+		<item type="BiomassReservoir"/>
+		<item type="CameleolineCloak"/>
+		<item type="CameleolineCloak"/>
+		<item type="DimensionalKey"/>
+		<item type="DuskBlade"/>
+		<item type="Echec"/>
+		<item type="Echec"/>
+		<item type="Endurance"/>
+		<item type="Endurance"/>
+		<item type="Epaulière"/>
+		<item type="Epaulière"/>
+		<item type="FaolchusWing"/>
+		<item type="ForbiddenKnowledge"/>
+		<item type="Foreusedemagma"/>
+		<item type="Foreusedemagma"/>
+		<item type="GWB"/>
+		<item type="GWB"/>
+		<item type="Grimoire"/>
+		<item type="Grimoire"/>
+		<item type="Honourifica"/>
+		<item type="Honourifica"/>
+		<item type="Ignatus"/>
+		<item type="Ignatus"/>
+		<item type="InfluEXP"/>
+		<item type="InfluEXP"/>
+		<item type="JokaeroDigitalWeapon"/>
+		<item type="Jumelles"/>
+		<item type="Jumelles"/>
+		<item type="MEN"/>
+		<item type="MEN"/>
+		<item type="Mastiff"/>
+		<item type="Mastiff"/>
+		<item type="Mekarmure"/>
+		<item type="Mekarmure"/>
+		<item type="MourningBladeOfLazaerek"/>
+		<item type="Norne"/>
+		<item type="Norne"/>
+		<item type="OY"/>
+		<item type="OY"/>
+		<item type="Onagre"/>
+		<item type="Onagre"/>
+		<item type="Orbe+"/>
+		<item type="Orbe+"/>
+		<item type="PresentdeNurgle"/>
+		<item type="PresentdeNurgle"/>
+		<item type="RechEXP"/>
+		<item type="RechEXP"/>
+		<item type="Rosarius"/>
+		<item type="Rosarius"/>
+		<item type="ScrollsOfMagnus"/>
+		<item type="Servocrane"/>
+		<item type="Servocrane"/>
+		<item type="SightlessHelm"/>
+		<item type="TantalisingIcon"/>
+		<item type="TauSupportImplant"/>
+		<item type="TauSupportImplant"/>
+		<item type="Tutélaire"/>
+		<item type="Tutélaire"/>
+		<item type="UncreatorGauntlet"/>
+		<item type="Voile"/>
+		<item type="Voile"/>
+		<!-- Relic -->
+		<item type="Abysse"/>
+		<item type="Abysse"/>
+		<item type="Abysse"/>
+		<item type="AegisHarness"/>
+		<item type="AegisHarness"/>
+		<item type="Contrôle"/>
+		<item type="Contrôle"/>
+		<item type="Contrôle"/>
+		<item type="DigitalMantle"/>
+		<item type="DigitalMantle"/>
+		<item type="DigitalMantle"/>
+		<item type="Etoile"/>
+		<item type="Etoile"/>
+		<item type="Etoile"/>
+		<item type="Faux"/>
+		<item type="Faux"/>
+		<item type="Faux"/>
+		<item type="Hache"/>
+		<item type="Hache"/>
+		<item type="Hache"/>
+		<item type="Larme"/>
+		<item type="Larme"/>
+		<item type="Larme"/>
+		<item type="MiniatureForceField"/>
+		<item type="MiniatureForceField"/>
+		<item type="MiniatureForceField"/>
+		<item type="Multitool"/>
+		<item type="Multitool"/>
+		<item type="Multitool"/>
+		<item type="Oeil"/>
+		<item type="Oeil"/>
+		<item type="Oeil"/>
+		<item type="Splitter"/>
+		<item type="Splitter"/>
+		<item type="Splitter"/>
+		<item type="Tableau"/>
+		<item type="Tableau"/>
+		<item type="Tableau"/>
+		<item type="Transpositium"/>
+		<item type="Transpositium"/>
+		<item type="Transpositium"/>
+		<item type="Uldanorethi"/>
+		<item type="Uldanorethi"/>
+		<item type="Uldanorethi"/>
+		<!-- Mythic -->
+		<item type="EverburningBronzes"/>
+		<item type="EverburningBronzes"/>
+		<item type="Plastron"/>
+		<item type="Plastron"/>
+		<item type="SphereOfImmortality"/>
+		<item type="SphereOfImmortality"/>
+		<item type="Technomitre"/>
+		<item type="Technomitre"/>
+	</rewards>
+</feature>

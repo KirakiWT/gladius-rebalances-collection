@@ -1,39 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item>
 	<actions>
-		<genericUnitAbility cooldown="3"
+		<laurelsOfCommand cooldown="3"
 				consumedActionPoints="0"
 				consumedMovement="0"
-				icon="Items/SacrificePRES"
+				icon="Items/LaurelsOfCommand"
 				requiredActionPoints="0">
 			<model>
-				<action sound="Actions/ChaosEliteBuff"/>
+				<action sound="Actions/MysticBuff"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="1">
-					<conditions>
-						<unit>
-							<allied/>
-							<noTrait name="Hero"/>
-							<noTrait name="Fortification"/>
-							<noTrait name="Vehicle"/>
-						</unit>
-					</conditions>
+				<selfTarget>
 					<areas>
-						<area affects="Unit">
+						<area affects="Unit" radius="3">
 							<modifiers>
 								<modifier>
+									<conditions>
+										<unit>
+											<allied/>
+										</unit>
+									</conditions>
 									<effects>
-										<groupSize add="-1"/>
-										<addTrait duration="1" name="Items/SacrificePRES"/>
+										<morale add="3"/>
 									</effects>
 								</modifier>
 							</modifiers>
 						</area>
 					</areas>
-				</target>
+				</selfTarget>
 			</beginTargets>
-		</genericUnitAbility>
+		</laurelsOfCommand>
 	</actions>
 	<modifiers>
 		<modifier>

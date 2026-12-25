@@ -11,6 +11,7 @@
 									<effects>
 										<addTrait name="Infiltrate"/>
 										<addTrait name="HitAndRun"/>
+										<addTrait name="Items/CameleolineCloak"/>
 									</effects>
 								</modifier>
 							</modifiers>
@@ -23,11 +24,11 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<influenceCost base="80"/>
+				<influenceCost base="160"/>
 			</effects>
 		</modifier>
 	</modifiers>
 	<traits>
-		<trait name="Uncommon"/>
+		<trait name="Artefact"/>
 	</traits>
 </item>

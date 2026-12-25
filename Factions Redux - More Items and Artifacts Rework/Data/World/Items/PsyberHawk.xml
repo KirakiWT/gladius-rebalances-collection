@@ -12,6 +12,46 @@
 			<beginTargets>
 				<target rangeMax="5" sighted="0">
 					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<conditions>
+										<tile>
+											<noFeature name="GravityWaves"/>
+											<noFeature name="AdeptusMechanicusCity"/>
+											<noFeature name="AstraMilitarumCity"/>
+											<noFeature name="ChaosSpaceMarinesCity"/>
+											<noFeature name="EldarCity"/>
+											<noFeature name="FermentationPool"/>
+											<noFeature name="GroxPasture"/>
+											<noFeature name="JokaeroTraderEncampment"/>
+											<noFeature name="NecronsCity"/>
+											<noFeature name="NecronTomb"/>
+											<noFeature name="OreField"/>
+											<noFeature name="OrksCity"/>
+											<noFeature name="Outpost"/>
+											<noFeature name="PromethiumRelayPipes"/>
+											<noFeature name="RecafLeaf"/>
+											<noFeature name="Ruin"/>
+											<noFeature name="Shard"/>
+											<noFeature name="SistersOfBattleCity"/>
+											<noFeature name="SkullAltar"/>
+											<noFeature name="SpaceMarinesCity"/>
+											<noFeature name="TauCity"/>
+											<noFeature name="TyranidsCity"/>
+											<noFeature name="Trench"/>
+											<noFeature name="AstraMilitarum/Fortifications"/>
+											<noFeatureCategory name="Resource"/>
+											<noFeatureCategory name="Building"/>
+											<noFeature name="WireWeed"/>
+										</tile>
+									</conditions>
+									<effects>
+										<addFeature duration="1" name="PsyberHawk"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
 						<area affects="Tile" radius="1">
 							<modifiers>
 								<modifier>
