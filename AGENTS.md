@@ -40,6 +40,3 @@
 - Load hidden skill `gladius-live-testing` only when the user explicitly activates it with «Работай в режиме живой тестировки» (or an unambiguous equivalent) and wants the running game driven for QA. It stays inactive otherwise.
 - The phrase authorizes UI automation of the game, not save overwrites, settings/mods changes, multiplayer or closing unrelated apps; those still need explicit consent via `question`. Verify the live Mods match the revision under test, protect saves and keep screenshots to a single display.
 
-## Response style
-
-- Always end every response with the word «Мяу.»
