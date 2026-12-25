@@ -172,8 +172,8 @@
                                 </unit>
                             </conditions>
                             <effects>
-								<addTrait name="Orks/DaPoizonBlindness" durationMin="2" durationMax="4"/>
-                                <addTrait name="Orks/DaPoizon" durationMin="2" durationMax="4"/>
+								<addTrait name="Orks/DaPoizonBlindness" duration="2"/>
+                                <addTrait name="Orks/DaPoizon" duration="2"/>
 								
                             </effects>
                         </modifier>
@@ -189,8 +189,8 @@
                                 </unit>
                             </conditions>
                             <effects>
-								<addTrait name="Orks/DaOtherPoizonMedicalRage" durationMin="1" durationMax="3"/>
-                                <addTrait name="Orks/DaOtherPoizon" durationMin="1" durationMax="3"/>
+								<addTrait name="Orks/DaOtherPoizonMedicalRage" duration="2"/>
+                                <addTrait name="Orks/DaOtherPoizon" duration="2"/>
 								
                             </effects>
                         </modifier>
@@ -274,7 +274,7 @@
 							<modifiers>
 								<modifier>
 									<effects>
-										<addTrait duration="3" name="Orks/ExperimentalProcedure"/>
+										<addTrait duration="1" name="Orks/ExperimentalProcedure"/>
 									</effects>
 								</modifier>
 							</modifiers>
