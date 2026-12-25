@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<patches>
-	<append xpath="/unit/actions/pulseAccelerator/beginTargets/target/conditions/weapon[@match='Any'][type[@name='PulseRifle']]">
-		<type name="PulseCarbine+"/>
-	</append>
-</patches>
