@@ -510,35 +510,6 @@
 			</beginTargets>
 		</installSupportSystem>
 
-<installSupportSystem cooldown="0"
-				name="Tau/VelocityTracker"
-				requiredUpgrade="Tau/VelocityTracker">
-			<model>
-				<action sound="Actions/InstallSupportSystem"/>
-			</model>
-			<beginTargets>
-				<target rangeMax="-1">
-					<conditions>
-						<unit>
-							<allied/>
-							<supportSystemSlots greater="0"/>
-							<noTrait name="Tau/VelocityTracker"/>
-						</unit>
-					</conditions>
-					<areas>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="Tau/VelocityTracker"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</target>
-			</beginTargets>
-		</installSupportSystem>
 
 
 

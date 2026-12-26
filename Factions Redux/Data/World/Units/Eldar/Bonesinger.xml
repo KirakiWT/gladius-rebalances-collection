@@ -307,47 +307,6 @@
 				</target>
 			</beginTargets>
 		</genericUnitAbility>
-		<genericUnitAbility cooldown="3"
-				icon="Units/Eldar/VaulsWrathSupportBattery"
-				name="Eldar/SummonMobileVaulsWrathSupportBattery">
-			<model>
-				<action animation="Units/Eldar/BonesingerAbility"
-						sound="Actions/PsychicBuff"/>
-			</model>
-			<beginTargets>
-				<target rangeMax="1">
-					<conditions>
-						<tile>
-							<land/>
-							<noUnit/>
-							<noFeature name="GravityWaves"/>
-						</tile>
-					</conditions>
-					<areas>
-						<area affects="Tile">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addUnit name="Eldar/MobileVaulsWrathSupportBattery"
-												consumedAction="0"
-												consumedMovement="0"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-						<area affects="Unit">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait duration="3" name="Summon"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</target>
-			</beginTargets>
-		</genericUnitAbility>
 	</actions>
 	<traits>
 		<trait name="Eldar/InfantryDefensivUpgrade" requiredUpgrade="Eldar/InfantryDefensivUpgrade"/>
