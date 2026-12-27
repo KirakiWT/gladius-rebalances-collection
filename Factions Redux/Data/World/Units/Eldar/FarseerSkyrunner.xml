@@ -31,7 +31,7 @@
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<hitpointsMax base="12"/>
-				<influenceCost base="160"/>
+				<influenceCost base="120"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->
@@ -40,11 +40,10 @@
 				<!-- <meleeInitiative base="5"/> -->
 				<moraleMax base="12"/> <!-- %moraleMax base leadership=9 -->
 				<movementMax base="5"/>
-				<productionCost base="48"/>
+				<productionCost base="42"/>
 				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
-				<oreUpkeep base="4"/>
-				<oreCost base="40"/>
-				<energyCost base="40"/>
+				<oreUpkeep base="3"/>
+				<oreCost base="60"/>
 			</effects>
 		</modifier>
 	</modifiers>

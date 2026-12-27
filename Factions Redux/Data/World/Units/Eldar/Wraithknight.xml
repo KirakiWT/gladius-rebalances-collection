@@ -34,6 +34,7 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
+				<meleeArmorPenetration add="6"/> <!-- kept from the removed Smash trait -->
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<energyCost base="80.0"/> <!-- %energyCost base tier=10 factor=0.5 -->
 				<hitpointsMax base="56.0"/> <!-- %hitpointsMax base toughness=7 wounds=7 -->
@@ -186,13 +187,11 @@
 
 
 		<trait name="Fearless"/>
-		<trait name="FeelNoPain"/>
 		<trait name="Gargantuan"/>
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Relentless"/>
 		<trait name="Eldar/Scattershield"/>
-		<trait name="Smash"/>
 		<trait name="Strikedown"/>
 		<trait name="Eldar/SpiritPreservation"/>
 	</traits>

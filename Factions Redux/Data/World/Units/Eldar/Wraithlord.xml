@@ -38,6 +38,8 @@
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<energyCost base="40.0"/> <!-- %energyCost base tier=8 factor=0.5 -->
 				<hitpointsMax base="36.0"/> <!-- %hitpointsMax base toughness=8 wounds=3 -->
+				<itemSlots base="6"/>
+				<levelMax base="9"/>
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="2"/>
 				<oreCost base="40.0"/> <!-- %oreCost base tier=8 factor=0.5 -->
@@ -54,7 +56,7 @@
 	<strategyModifiers>
 		<modifier>
 			<effects>
-				<increaseInfantryScore base="1.0"/>
+				<increaseHeroesScore base="1.0"/>
 			</effects>
 		</modifier>
 	</strategyModifiers>
@@ -152,6 +154,51 @@
 				</selfTarget>
 			</beginTargets>
 		</hammerOfWrath>		
+		<genericUnitAbility cooldown="8"
+				name="Eldar/WraithlordHonorGuard"
+				icon="Units/Eldar/Wraithblade"
+				rank="-1"
+				rankMax="0"
+				elite="1"
+				levelUpPriority="1">
+			<model>
+	<action animation="Units/Eldar/WraithlordAttack"
+						sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMax="1">
+					<conditions>
+						<tile>
+							<land/>
+							<noUnit/>
+							<noFeature name="GravityWaves"/>
+						</tile>
+					</conditions>
+					<areas>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addUnit name="Eldar/Wraithblade" consumedAction="0" consumedMovement="0" levelMin="6"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="5" name="Summon"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<levelUp/>
+		<shop/>
 	</actions>
 	<traits>
 		
@@ -161,6 +208,7 @@
 
 
 		<trait name="Fearless"/>
+		<trait name="Hero"/>
 		<trait name="MonstrousCreature"/>
 		<trait name="MoveThroughCover"/>
 		<trait name="Relentless"/>
