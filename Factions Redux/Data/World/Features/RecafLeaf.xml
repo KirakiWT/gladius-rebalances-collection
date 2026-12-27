@@ -39,6 +39,26 @@
 		<modifier>
 			<conditions>
 				<player>
+					<faction name="SpaceMarines"/>
+				</player>
+			</conditions>
+			<effects>
+				<influence mul="0.1"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
+					<faction name="SistersOfBattle"/>
+				</player>
+			</conditions>
+			<effects>
+				<influence mul="0.1"/>
+			</effects>
+		</modifier>
+		<modifier>
+			<conditions>
+				<player>
 					<faction name="Necrons"/>
 				</player>
 			</conditions>
