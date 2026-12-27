@@ -36,13 +36,13 @@
 
 	
 
-	<produceUnit unit="Eldar/Wraithlord"/>
+	<produceUnit unit="Eldar/Wraithlord" requiredUpgrade="Eldar/Wraithlord"/>
 
 
 
 	<produceUnit unit="Eldar/Wraithknight" requiredUpgrade="Eldar/Wraithknight"/>
 
-	<produceUnit unit="Eldar/Wraithblade" requiredUpgrade="Eldar/Wraithblade"/>
+	<produceUnit unit="Eldar/Wraithblade"/>
 	<produceUnit unit="Eldar/WarWalker" requiredUpgrade="Eldar/WarWalker"/>
 
 

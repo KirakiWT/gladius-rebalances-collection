@@ -36,6 +36,7 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
+				<influenceCost base="180.0"/>
 				<energyCost base="40.0"/> <!-- %energyCost base tier=8 factor=0.5 -->
 				<hitpointsMax base="36.0"/> <!-- %hitpointsMax base toughness=8 wounds=3 -->
 				<itemSlots base="6"/>
@@ -154,6 +155,94 @@
 				</selfTarget>
 			</beginTargets>
 		</hammerOfWrath>		
+		<genericUnitAbility name="Eldar/AncestralWisdom"
+				icon="Actions/Drukhari/Overlord"
+				passive="1"
+				rank="-1"
+				rankMax="2">
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Unit" radiusMin="1" radiusMax="3">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait name="Eldar/AncestralWisdom"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="Eldar/CallOfTheFallen"
+				icon="Actions/Drukhari/SplinteredGenius"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				cooldownMin="8"
+				cooldownMax="4"
+				rank="-1"
+				rankMax="2">
+			<model>
+				<action animation="Units/Eldar/WraithlordAttack"
+						sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<target rangeMin="1" rangeMax="3">
+					<conditions>
+						<unit>
+							<faction name="Eldar"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<actionPoints add="1"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
+		<genericUnitAbility name="Eldar/WraithboneRenewal"
+				icon="Traits/Eldar/SpiritPreservation"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				requiredActionPoints="0"
+				cooldown="3"
+				rank="-1"
+				rankMax="2">
+			<model>
+				<action sound="Actions/PsychicBuff"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<conditions>
+						<unit>
+							<hitpointsFraction less="0.5"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<hitpoints addMin="3.6" addMax="10.8"/>
+										<addTrait duration="1" name="Eldar/WraithboneRenewal"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</genericUnitAbility>
 		<genericUnitAbility cooldown="8"
 				name="Eldar/WraithlordHonorGuard"
 				icon="Units/Eldar/Wraithblade"
