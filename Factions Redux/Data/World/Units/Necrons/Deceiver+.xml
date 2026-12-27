@@ -91,7 +91,7 @@
 			</model>
 		</move>
 		<necrodermisRepair consumedActionPoints="0" consumedMovement="0"
-				cooldown="1"
+				cooldown="5"
 				name="Necrons/NecrodermisRepair"
 				requiredActionPoints="0">
 			<model>
@@ -103,9 +103,9 @@
 						<influenceCost base="60"/>
 					</effects>
 				</modifier>
-				<modifier requiredUpgrade="Necrons/NecrodermisRepair3">
+				<modifier requiredUpgrade="Necrons/NecrodermisRepair4">
 					<effects>
-						<cooldown max="0"/>
+						<cooldown add="-2"/>
 					</effects>
 				</modifier>
 			</modifiers>
@@ -355,20 +355,20 @@
 						sound="Actions/ChaosEliteBuff"/>
 			</model>
 			<beginTargets>
-				<selfTarget>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<noTrait name="Vehicle"/>
+							<noTrait name="Fortification"/>
+							<noTrait name="Transport"/>
+							<noTrait name="Hero"/>
+							<enemy/>
+						</unit>
+					</conditions>
 					<areas>
-						<area affects="Unit" radius="1" excludeRadius="0">
+						<area affects="Unit">
 							<modifiers>
 								<modifier>
-									<conditions>
-										<unit>
-											<noTrait name="Vehicle"/>
-											<noTrait name="Fortification"/>
-											<noTrait name="Transport"/>
-											<noTrait name="Hero"/>
-											<enemy/>
-										</unit>
-									</conditions>
 									<effects>
 										<addTrait durationMin="1" durationMax="3" name="Enslaved" removeOnSourceDeath="1"/>
 									</effects>
@@ -376,7 +376,7 @@
 							</modifiers>
 						</area>
 					</areas>
-				</selfTarget>
+				</target>
 			</beginTargets>
 		</returnToTheShadows>
 		<returnToTheShadows cooldown="6"

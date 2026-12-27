@@ -78,7 +78,7 @@
 			</model>
 		</move>
 		<necrodermisRepair consumedActionPoints="0" consumedMovement="0"
-				cooldown="1"
+				cooldown="5"
 				name="Necrons/NecrodermisRepair"
 				requiredActionPoints="0">
 			<model>
@@ -90,9 +90,9 @@
 						<influenceCost base="60"/>
 					</effects>
 				</modifier>
-				<modifier requiredUpgrade="Necrons/NecrodermisRepair3">
+				<modifier requiredUpgrade="Necrons/NecrodermisRepair4">
 					<effects>
-						<cooldown max="0"/>
+						<cooldown add="-2"/>
 					</effects>
 				</modifier>
 			</modifiers>
