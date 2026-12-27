@@ -12,14 +12,9 @@
 		</modifier>
 		<modifier>
 			<effects>
-				
-
-				<energy add="2"/>
-
-				<populationLimit add="2"/>
-
 				<production add="6"/>
-	
+				<food add="2"/>
+				<loyalty add="2"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -57,13 +52,13 @@
 			</modifiers>
 		</rapidRise>
 
-		<produceUnit unit="Drukhari/Wyche"/>
 
 		<produceUnit unit="Drukhari/Wrack" requiredUpgrade="Drukhari/Wrack"/>
 
 		<produceUnit unit="Drukhari/Haemonculus" requiredUpgrade="Drukhari/Haemonculus"/>
 
 		<produceUnit unit="Drukhari/Cronos" requiredUpgrade="Drukhari/Cronos"/>
+		<produceUnit unit="Drukhari/Talos" requiredUpgrade="Drukhari/Talos"/>
 		
 	
 

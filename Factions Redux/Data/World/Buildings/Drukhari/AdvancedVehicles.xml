@@ -7,19 +7,14 @@
 				<oreCost base="80"/>
 				<populationRequired base="2"/>
 				<slotsRequired base="2"/>
-				<energyUpkeep add="2"/>
-				<oreUpkeep add="2"/>
+				<energyUpkeep add="4"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
-
-				<energy add="4"/>
-			
-				<ore add="4"/>
-
 				<production add="12"/>
-				
+				<ore add="4"/>
+				<research add="4"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -63,6 +58,7 @@
 		<produceUnit unit="Drukhari/Talos" requiredUpgrade="Drukhari/Talos"/>
 
 		<produceUnit unit="Drukhari/VoidravenBomber" requiredUpgrade="Drukhari/VoidravenBomber"/>
+		<produceUnit unit="Drukhari/RazorwingJetfighter" requiredUpgrade="Drukhari/RazorwingJetfighter"/>
 		
 		<produceUnit unit="Drukhari/Tantalus" requiredUpgrade="Drukhari/Tantalus"/>
 
