@@ -676,14 +676,14 @@
 	<entry name="Tyranids/ClearTileDescription" value="Очищает плитку от ползучей проволоки, оркоидного грибка, святых мест, имперских руин и леса, по одной за раз."/>
 
 	<entry name="Eldar/PathfinderVolley" value="Метка смерти"/>
-	<entry name="Eldar/PathfinderVolleyDescription" value="Отмечает противника как добычу, ослабляя его защиту от дистанционного урона; союзник, убивший цель, получает очки движения."/>
+	<entry name="Eldar/PathfinderVolleyDescription" value="Отмечает противника как добычу, увеличивая получаемый им урон; союзник, убивший цель, получает очки движения."/>
 	<entry name="Eldar/PathfinderDread" value="Незримая охотница"/>
 	<entry name="Eldar/PathfinderDreadDescription" value="Союзная пехота получает сокращение урона нечувствительностью к боли."/>
 	<entry name="Eldar/PathfinderShot" value="Смертельная точность"/>
 	<entry name="Eldar/PathfinderShotDescription" value="Точный выстрел из длинной винтовки."/>
 	<entry name="Eldar/PathfinderShotProperties" value="&lt;icon texture='GUI/Bullet'/&gt;Сквозное пробитие: выстрел не требует прямой видимости цели."/>
-	<entry name="Eldar/PathfinderWeaponSwitch" value="Переключение оружий"/>
-	<entry name="Eldar/PathfinderWeaponSwitchDescription" value="Переключает стиль стрельбы на «Быстрые выстрелы» на 1 ход, после чего возвращает «Прицельный огонь»."/>
+	<entry name="Eldar/PathfinderWeaponSwitch" value="Тройной залп"/>
+	<entry name="Eldar/PathfinderWeaponSwitchDescription" value="Выстрел тремя залпами, который поражает больше моделей, но менее точен. Точность растёт с уровнем навыка."/>
 	<entry name="Eldar/PathfinderWeaponSwitchFlavor" value="Выверенный прицел или шквал выстрелов — выбор за охотником."/>
 	<entry name="Eldar/PathfinderHeadhunting" value="Охота за головами"/>
 	<entry name="Eldar/PathfinderHeadhuntingDescription" value="Пассивно. После убийства вражеского отряда персонаж восстанавливает очко действия и очко перемещения."/>
@@ -757,7 +757,7 @@
 	<entry name="Eldar/BonesingerTeleport" value="Телепорт"/>
 	<entry name="Eldar/BonesingerTeleportDescription" value="Телепортируется на любую исследованную плитку."/>
 	<entry name="Eldar/BoneGrowth" value="Костяное зарастание"/>
-	<entry name="Eldar/BoneGrowthDescription" value="Оглушает технику, врайт-костяные конструкции и батареи поддержки и отнимает часть их текущих очков здоровья. При применении на союзника на время уплотняет его врайт-костяную броню, но замедляет его передвижение и лишает его возможности действовать. Титаны невосприимчивы к оглушению и потере здоровья, но союзные Титаны всё ещё могут получить «Костяное зарастание». Целью могут быть только союзники, ещё не потратившие очко действия."/>
+	<entry name="Eldar/BoneGrowthDescription" value="Оглушает вражескую технику, врайт-костяные конструкции и батареи поддержки. При применении на союзника повышает его броню."/>
 	<entry name="Eldar/BoneGrowthFlavor" value="Костопев заставляет врайт-кость разрастаться, словно живую кору: она сковывает сочленения и наращивает броню, одновременно сжимая цель."/>
 	<entry name="Eldar/SummonMobileVaulsWrathSupportBattery" value="Призыв мобильной батареи поддержки Ярость Ваула"/>
 	<entry name="Eldar/SummonMobileVaulsWrathSupportBatteryDescription" value="Призывает временную мобильную батарею поддержки Ярость Ваула."/>

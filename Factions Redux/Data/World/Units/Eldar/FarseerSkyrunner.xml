@@ -31,7 +31,7 @@
 			<effects>
 				<armor base="8"/> <!-- %armor base armor=3+ -->
 				<hitpointsMax base="12"/>
-				<influenceCost base="180"/>
+				<influenceCost base="160"/>
 				<itemSlots base="6"/>
 				<levelMax base="9"/>
 				<meleeAccuracy base="10"/> <!-- %meleeAccuracy base weaponSkill=5 -->
@@ -42,8 +42,7 @@
 				<movementMax base="5"/>
 				<productionCost base="48"/>
 				<rangedAccuracy base="10"/> <!-- %rangedAccuracy base ballisticSkill=5 -->
-				<energyUpkeep base="2"/>
-				<oreUpkeep base="2"/>
+				<oreUpkeep base="4"/>
 				<oreCost base="40"/>
 				<energyCost base="40"/>
 			</effects>

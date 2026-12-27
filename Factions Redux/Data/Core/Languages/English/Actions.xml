@@ -958,14 +958,14 @@
 	<entry name="Tyranids/ClearTileDescription" value="Clears the tile of wire weed, orkoid fungus, holy sites, imperial ruins, and forests, one at a time."/>
 
 	<entry name="Eldar/PathfinderVolley" value="Death Mark"/>
-	<entry name="Eldar/PathfinderVolleyDescription" value="Marks an enemy unit as Prey, weakening its ranged defenses and rewarding the ally that kills it with movement."/>
+	<entry name="Eldar/PathfinderVolleyDescription" value="Marks an enemy as prey, increasing the damage it takes; an ally that kills the target gains movement."/>
 	<entry name="Eldar/PathfinderDread" value="Unseen Hunter"/>
 	<entry name="Eldar/PathfinderDreadDescription" value="Allied infantry gain Feel No Pain damage reduction."/>
 	<entry name="Eldar/PathfinderShot" value="Deadly Precision"/>
 	<entry name="Eldar/PathfinderShotDescription" value="Fires a precise shot from the long rifle."/>
 	<entry name="Eldar/PathfinderShotProperties" value="&lt;icon texture='GUI/Bullet'/&gt;Penetrating Shot: does not require line of sight to the target."/>
-	<entry name="Eldar/PathfinderWeaponSwitch" value="Weapon Switch"/>
-	<entry name="Eldar/PathfinderWeaponSwitchDescription" value="Switches to Firing Style: Rapid Fire for 1 turn, then returns to Firing Style: Aimed Fire."/>
+	<entry name="Eldar/PathfinderWeaponSwitch" value="Triple Volley"/>
+	<entry name="Eldar/PathfinderWeaponSwitchDescription" value="Fires three bursts that hit more models but are less accurate. Accuracy improves with the skill level."/>
 	<entry name="Eldar/PathfinderWeaponSwitchFlavor" value="A steady aim or a storm of shots — the choice belongs to the hunter."/>
 	<entry name="Eldar/PathfinderHeadhunting" value="Headhunting"/>
 	<entry name="Eldar/PathfinderHeadhuntingDescription" value="Passive. After killing an enemy unit, restores an action point and a movement point."/>
@@ -1039,7 +1039,7 @@
 	<entry name="Eldar/BonesingerTeleport" value="Teleport"/>
 	<entry name="Eldar/BonesingerTeleportDescription" value="Teleports to any explored tile."/>
 	<entry name="Eldar/BoneGrowth" value="Bone Growth"/>
-	<entry name="Eldar/BoneGrowthDescription" value="Stuns vehicles, wraithbone constructs and support batteries and drains part of their current hit points. If used on an ally, thickens its wraithbone armor for a time, but slows its movement and prevents it from acting. Titans are immune to the stun and hit point drain, but allied Titans can still receive Bone Growth. Only allies that have not spent their action can be targeted."/>
+	<entry name="Eldar/BoneGrowthDescription" value="Stuns enemy vehicles, wraithbone constructs and support batteries. When used on an ally, increases its armor."/>
 	<entry name="Eldar/BoneGrowthFlavor" value="The Bonesinger coaxes the wraithbone to grow like living bark, locking joints and thickening armour even as it chokes the target."/>
 	<entry name="Eldar/SummonMobileVaulsWrathSupportBattery" value="Summon Mobile Vaul’s Wrath Support Battery"/>
 	<entry name="Eldar/SummonMobileVaulsWrathSupportBatteryDescription" value="Summons a temporary Mobile Vaul’s Wrath Support Battery."/>

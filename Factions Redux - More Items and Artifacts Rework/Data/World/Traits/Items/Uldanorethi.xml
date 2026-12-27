@@ -1,18 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <trait visibilityCategory="Unit" category="Buff" icon="Items/Uldanorethi">
 	<modifiers>
-		<modifier>
-			<conditions>
-				<weapon match="Any">
-					<noTrait name="Melee"/>
-				</weapon>
-			</conditions>
-			<effects>
-				<additionalMembersHit add="2"/>
-				<rangedAccuracy mul="0.33"/>
-			</effects>
-		</modifier>
-		<!-- Range is separate: witchfire attacks must not get it. -->
+		<!-- Ranged non-witchfire weapons only. -->
 		<modifier>
 			<conditions>
 				<weapon>
@@ -21,6 +10,8 @@
 				</weapon>
 			</conditions>
 			<effects>
+				<additionalMembersHit add="1"/>
+				<rangedAccuracy mul="0.33"/>
 				<rangeMax add="1"/>
 			</effects>
 		</modifier>

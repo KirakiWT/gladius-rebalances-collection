@@ -42,16 +42,16 @@
 			<effects>
 				<armor base="6"/> <!-- %armor base armor=4+ -->
 				<foodUpkeep base="2"/> <!-- %foodUpkeep base tier=6 factor=1 -->
-				<foodCost base="25.0"/> <!-- %foodCost base tier=6 factor=0.5 -->
+				<foodCost base="20.0"/> <!-- %foodCost base tier=6 factor=0.5 -->
 				<hitpointsMax base="4.5"/> <!-- %hitpointsMax base toughness=3 wounds=1 -->
 				<meleeAccuracy base="8"/> <!-- %meleeAccuracy base weaponSkill=4 -->
 				<meleeAttacks base="1.5"/>
 				<!-- <meleeInitiative base="3"/> -->
-				<oreCost base="25.0"/> <!-- %oreCost base tier=6 factor=0.5 -->
+				<oreCost base="20.0"/> <!-- %oreCost base tier=6 factor=0.5 -->
 				<strengthDamage base="1"/> <!-- %strengthDamage base strength=3 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
-				<movementMax base="4"/>
-				<productionCost base="39.0"/> <!-- %productionCost base tier=6 factor=1 -->
+				<movementMax base="3"/>
+				<productionCost base="36.0"/> <!-- %productionCost base tier=6 factor=1 -->
 				<rangedAccuracy base="4"/> <!-- %rangedAccuracy base ballisticSkill=4 -->
 			</effects>
 		</modifier>
@@ -117,23 +117,6 @@
 				</modifier>
 			</modifiers>
 		</webwayTravel>
-		<auraOfFear passive="1">
-			<beginTargets>
-				<selfTarget>
-					<areas>
-						<area affects="Tile" excludeRadius="0" radius="1">
-							<modifiers>
-								<modifier>
-									<effects>
-										<addTrait name="Fear"/>
-									</effects>
-								</modifier>
-							</modifiers>
-						</area>
-					</areas>
-				</selfTarget>
-			</beginTargets>
-		</auraOfFear>
 		<warShout consumedActionPoints="0" 
 				consumedMovement="0"
 				cooldown="3"

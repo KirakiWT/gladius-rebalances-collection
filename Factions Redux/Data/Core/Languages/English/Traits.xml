@@ -1547,12 +1547,9 @@
 	<entry name="Eldar/PathfinderDread" value="Unseen Hunter"/>
 	<entry name="Eldar/PathfinderDreadDescription" value="Allied infantry gain Feel No Pain damage reduction."/>
 	<entry name="Eldar/Prey" value="Prey"/>
-	<entry name="Eldar/PreyDescription" value="Reduces ranged damage reduction. Any allied unit that kills this unit gains movement points."/>
+	<entry name="Eldar/PreyDescription" value="Increases damage taken. Any ally that kills this unit gains movement."/>
 	<entry name="Eldar/PathfinderHeadhunting" value="Headhunting"/>
 	<entry name="Eldar/PathfinderHeadhuntingDescription" value="After killing an enemy unit, restores an action point and a movement point."/>
-	<entry name="Eldar/PathfinderRapidFire" value="Firing Style: Rapid Fire"/>
-	<entry name="Eldar/PathfinderRapidFireDescription" value="Temporary firing style: more attacks, but lower armour penetration and accuracy."/>
-	<entry name="Eldar/PathfinderRapidFireFlavor" value="A storm of shots is worth little without a steady hand."/>
 	<entry name="SistersOfBattle/LightOfTheEmperorSeraphim" value="<string name='Actions/SistersOfBattle/LightOfTheEmperor'/>"/>
 	<entry name="SistersOfBattle/LightOfTheEmperorSeraphimDescription" value="<string name='Actions/SistersOfBattle/LightOfTheEmperorDescription'/>"/>
 	<entry name="SistersOfBattle/LightOfTheEmperorSeraphimFlavor" value="<string name='Actions/SistersOfBattle/LightOfTheEmperorFlavor'/>"/>
@@ -1628,7 +1625,7 @@
 	<entry name="ChaosSpaceMarines/UnholyHaloDescription" value="A warp ward reduces incoming damage."/>
 	<entry name="ChaosSpaceMarines/UnholyHaloFlavor" value="A mark of Chaos favour shrouds the lord in the warp."/>
 	<entry name="Eldar/BoneGrowth" value="Bone Growth"/>
-	<entry name="Eldar/BoneGrowthDescription" value="Thickens wraithbone armour around the unit, increasing its armor but slowing its movement and preventing it from acting."/>
+	<entry name="Eldar/BoneGrowthDescription" value="Thickened wraithbone plating increases the unit’s armor."/>
 	<entry name="Eldar/BoneGrowthFlavor" value="The Bonesinger coaxes the wraithbone to grow like living bark."/>
 	<entry name="SpaceMarines/HealingSurgeArmor" value="&lt;string name='Actions/HealingSurge'/&gt;"/>
 	<entry name="SpaceMarines/HealingSurgeArmorDescription" value="Increases armour."/>

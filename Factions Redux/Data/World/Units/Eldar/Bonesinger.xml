@@ -18,13 +18,14 @@
 		<modifier visible="0">
 			<effects>
 				<armor base="7"/>
-				<foodUpkeep base="1.5"/>
+				<foodUpkeep base="1.0"/>
 				<foodCost base="20.0"/>
-				<oreCost base="20.0"/>
+				<energyCost base="20.0"/>
+				<energyUpkeep base="1.0"/>
 				<hitpointsMax base="4.242424242424243"/>
 				<moraleMax base="9"/>
 				<movementMax base="3"/>
-				<productionCost base="39.0"/>
+				<productionCost base="36.0"/>
 			</effects>
 		</modifier>
 	</modifiers>
@@ -200,7 +201,7 @@
 				</modifier>
 			</modifiers>
 			<beginTargets>
-				<target rangeMax="-1">
+				<target rangeMax="1">
 					<conditions>
 						<tile>
 							<noFeatureCategory name="Resource"/>
@@ -253,7 +254,7 @@
 						sound="Actions/PsychicBuff"/>
 			</model>
 			<beginTargets>
-				<target rangeMax="2">
+				<target rangeMax="1">
 					<conditions>
 						<unit match="Any">
 							<trait name="Vehicle"/>
@@ -279,22 +280,18 @@
 									<conditions>
 										<unit>
 											<noTrait name="Titan"/>
-										</unit>
-										<unit match="Any">
 											<enemy/>
-											<actionPoints greater="0"/>
 										</unit>
 									</conditions>
 									<effects>
 										<addTrait duration="1" name="Stunned"/>
-										<hitpoints mul="-0.16"/>
 									</effects>
 								</modifier>
 								<modifier>
 									<conditions>
 										<unit>
+											<noTrait name="Titan"/>
 											<allied/>
-											<actionPoints greater="0"/>
 										</unit>
 									</conditions>
 									<effects>

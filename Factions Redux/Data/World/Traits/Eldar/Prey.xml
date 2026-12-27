@@ -3,7 +3,7 @@
 	<modifiers>
 		<modifier>
 			<effects>
-				<rangedDamageReduction addMin="-0.17" addMax="-0.33"/>
+				<damageTaken mulMin="0.11" mulMax="0.33"/>
 			</effects>
 		</modifier>
 	</modifiers>
