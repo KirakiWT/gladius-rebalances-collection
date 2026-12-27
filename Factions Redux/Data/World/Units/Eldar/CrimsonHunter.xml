@@ -12,7 +12,7 @@
 				explosionsBone="BloodBone"/>
 	</model>
 	<weapons>
-		<weapon name="BrightLance" count="2">
+		<weapon name="CrimsonHunterBrightLance" count="2">
 			<model>
 				<beamWeapon muzzleBone="BrightLanceMuzzle" muzzleCount="2"
 						cycleMuzzles="0"/>
@@ -30,7 +30,7 @@
 				<armor base="6"/> <!-- %armor base armor=10/10/10 -->
 				<energyCost base="40.0"/> <!-- %energyCost base tier=8 factor=0.5 -->
 				<energyUpkeep base="4.0"/> <!-- %energyUpkeep base tier=8 factor=1 -->
-				<hitpointsMax base="24.0"/> <!-- %hitpointsMax base armor=10/10/10 wounds=3 -->
+				<hitpointsMax base="16.0"/> <!-- %hitpointsMax base armor=10/10/10 wounds=3 -->
 				<moraleMax base="10"/> <!-- %moraleMax base leadership=8 -->
 				<movementMax base="6"/>
 				<oreCost base="40.0"/> <!-- %oreCost base tier=8 factor=0.5 -->
@@ -139,6 +139,30 @@
 				</selfTarget>
 			</beginTargets>
 		</vectorDancer>
+		<scout icon="Actions/Scout" consumedActionPoints="0"
+				consumedMovement="0"
+				cooldown="3"
+				name="AerialRecon"
+				requiredActionPoints="0">
+			<model>
+				<action sound="Actions/Scan"/>
+			</model>
+			<beginTargets>
+				<selfTarget>
+					<areas>
+						<area affects="Tile" radius="5">
+							<modifiers>
+								<modifier>
+									<effects>
+										<reveal/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</selfTarget>
+			</beginTargets>
+		</scout>
 	</actions>
 	<traits>
 
