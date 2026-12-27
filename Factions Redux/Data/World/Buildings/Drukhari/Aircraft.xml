@@ -41,14 +41,8 @@
 			<modifiers>
 			<modifier>
 				<effects>
-					<influenceCost mul="1"/>
+					<influenceCost mul="0.5"/>
 				</effects>
-				</modifier>
-
-				<modifier requiredUpgrade="Drukhari/MachinesForSouls">
-					<effects>
-						<influenceCost mul="-1.15"/>
-					</effects>
 				</modifier>
 			</modifiers>
 		</rapidRise>

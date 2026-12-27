@@ -41,13 +41,13 @@
 			<modifiers>
 			<modifier>
 				<effects>
-					<influenceCost mul="2.0"/>
+					<influenceCost mul="0.5"/>
 				</effects>
 				</modifier>
 
 				<modifier requiredUpgrade="Drukhari/WarForSouls">
 					<effects>
-						<influenceCost mul="-2.0"/>
+						<influenceCost mul="-0.4"/>
 					</effects>
 				</modifier>
 			</modifiers>
