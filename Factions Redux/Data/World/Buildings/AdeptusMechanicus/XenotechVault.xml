@@ -3,17 +3,17 @@
 	<modifiers>
 		<modifier visible="0">
 			<effects>
-				<productionCost base="24"/>
-				<oreCost base="40"/>
-				<populationRequired base="1"/>
-				<slotsRequired base="1"/>
-				<energyUpkeep add="1"/>
+				<productionCost base="48"/>
+				<oreCost base="60"/>
+				<populationRequired base="2"/>
+				<slotsRequired base="2"/>
+				<energyUpkeep add="2"/>
 			</effects>
 		</modifier>
 		<modifier>
 			<effects>
-				<influence add="2"/>
-				<research add="4"/>
+				<influence add="6"/>
+				<research add="6"/>
 			</effects>
 		</modifier>
 		<modifier>
