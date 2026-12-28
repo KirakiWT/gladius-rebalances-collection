@@ -114,6 +114,21 @@
 					</effects>
 				</modifier>
 			</modifiers>
+			<endTargets>
+				<target>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Eldar/WebwayStrike"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</endTargets>
 		</webwayTravel>
 		<gateOfInfinity cooldown="10"
 				name="GateOfInfinity"
@@ -129,6 +144,21 @@
 					</effects>
 				</modifier>
 			</modifiers>
+			<endTargets>
+				<target>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<addTrait duration="1" name="Eldar/WebwayStrike"/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</endTargets>
 		</gateOfInfinity>
 		<hammerhand consumedActionPoints="0" 
 				consumedMovement="0"
