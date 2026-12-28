@@ -132,6 +132,56 @@
 				</target>
 			</beginTargets>
 		</repair>
+		<genericUnitAbility cooldown="1"
+				consumedActionPoints="0"
+				consumedMovement="0"
+				costScalesWithCities="1"
+				icon="Actions/Eldar/WebwayRedoubt"
+				name="Eldar/BonesingerFoundCity"
+				requiredActionPoints="0">
+			<model>
+				<action animation="Units/Eldar/BonesingerAbility"
+						sound="Actions/WebwayRedoubt"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="40"/>
+						<oreCost base="40"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="2">
+					<conditions>
+						<unit>
+							<affiliate/>
+							<type name="Eldar/WebwayGate"/>
+						</unit>
+					</conditions>
+					<areas>
+						<area affects="Unit">
+							<modifiers>
+								<modifier>
+									<effects>
+										<removeUnit/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+						<area affects="Tile">
+							<modifiers>
+								<modifier>
+									<effects>
+										<foundCity/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</genericUnitAbility>
 		<genericUnitAbility cooldown="10"
 				consumedActionPoints="0"
 				consumedMovement="0"
