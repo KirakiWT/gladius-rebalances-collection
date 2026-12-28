@@ -105,11 +105,7 @@
 			<modifiers>
 				<modifier visible="0">
 					<effects>
-						<influenceCost base="20"/>
-					</effects>
-				</modifier>
-				<modifier requiredUpgrade="Eldar/WebwayGateBonus2">
-					<effects>
+						<influenceCost base="40"/>
 						<consumedActionPoints max="0"/>
 					</effects>
 				</modifier>
@@ -141,6 +137,7 @@
 				<modifier visible="0">
 					<effects>
 						<influenceCost base="10"/>
+						<consumedActionPoints max="0"/>
 					</effects>
 				</modifier>
 			</modifiers>
