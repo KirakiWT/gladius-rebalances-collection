@@ -372,6 +372,45 @@
 				</target>
 			</beginTargets>
 		</activateWebwayGate>
+		<orbitalScan cooldown="4"
+				name="Drukhari/WebwayScan"
+				icon="Actions/OrbitalScan"
+				requiredUpgrade="Drukhari/WebwayScan">
+			<model>
+				<action sound="Actions/Scan"/>
+			</model>
+			<modifiers>
+				<modifier visible="0">
+					<effects>
+						<influenceCost base="10"/>
+					</effects>
+				</modifier>
+			</modifiers>
+			<beginTargets>
+				<target rangeMax="-1" sighted="0">
+					<conditions>
+						<player>
+							<faction name="Neutral"/>
+						</player>
+						<unit>
+							<type name="Eldar/WebwayGate"/>
+						</unit>
+					</conditions>
+
+					<areas>
+						<area affects="Tile" radius="2">
+							<modifiers>
+								<modifier>
+									<effects>
+										<reveal/>
+									</effects>
+								</modifier>
+							</modifiers>
+						</area>
+					</areas>
+				</target>
+			</beginTargets>
+		</orbitalScan>
 		<webwayRedoubt cooldown="1"
 				costScalesWithCities="1"
 				name="Drukhari/RaiderFortress"
