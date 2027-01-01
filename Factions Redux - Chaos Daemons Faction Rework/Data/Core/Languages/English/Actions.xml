@@ -2,9 +2,6 @@
 <language>
 
 
-	<entry name="ChaosDaemons_MT/AntiFlyer" value="Aerial Combat"/>
-	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="While adjacent to an enemy flyer, gain Flyer and Aerial Melee (-50% melee damage) until the first attack."/>
-	<entry name="ChaosDaemons_MT/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 
 	<entry name="ChaosDaemons_MT/CentreOfAttention" value="Centre of Attention"/>
 	<entry name="ChaosDaemons_MT/CentreOfAttentionDescription" value="Deals witchfire damage to adjacent enemies and stuns them."/>
@@ -57,9 +54,6 @@
 	<entry name="ChaosDaemons_MT/RancidVisitationsDescription" value="Summons Plaguebearers."/>
 	<entry name="ChaosDaemons_MT/RancidVisitationsFlavor" value="Chanting in a phlegm-choked drone, the daemon conjures forth a dense cloud of occluding corpse-gas and biting, blinding flies to engulf the enemy and leave them nauseated and reeling."/>
 
-	<entry name="ChaosDaemons_MT/WarpRiftTeleport" value="Warp Travel"/>
-	<entry name="ChaosDaemons_MT/WarpRiftTeleportDescription" value="Travels between allied headquarters, warp rifts, and Noctilith Crowns. Crowns require Warp Nexuses."/>
-	<entry name="ChaosDaemons_MT/WarpRiftTeleportFlavor" value="Daemonic legions tear through the fabric of realspace, malevolent entities flickering into being like phantasms from a nightmare. Worse still, as terror and panic take hold of their victims, so their mortal souls become ever easier prey for the entities pouring through from the warp."/>
 	
 
 	<entry name="ChaosDaemons_MT/DaemonicReinforcements" value="Daemonic Reinforcements"/>
@@ -272,27 +266,15 @@
 
 
 
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorne" value="Create Blood Territory"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneDescription" value="Creates Warp Territory, replacing territory of another god."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHero" value="Create Blood Territory"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHeroDescription" value="Creates Warp Territory, replacing territory of another god."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHeroFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentch" value="Create Flux Territory"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchDescription" value="Creates Warp Territory, replacing territory of another god. Requires the Mark of Tzeentch."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHero" value="Create Flux Territory"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHeroDescription" value="Creates Warp Territory, replacing territory of another god."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHeroFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaanesh" value="Create Excess Territory"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshDescription" value="Creates Warp Territory, replacing territory of another god."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHero" value="Create Excess Territory"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHeroDescription" value="Creates Warp Territory, replacing territory of another god."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHeroFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgle" value="Create Plague Territory"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleDescription" value="Creates Warp Territory, replacing territory of another god."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHero" value="Create Plague Territory"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroDescription" value="Creates Warp Territory, replacing territory of another god."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroFlavor" value="Where the warp bleeds into realspace, the will of a god takes root."/>
@@ -417,8 +399,6 @@
 	<entry name="ChaosDaemons_MT/RiteOfBloodDescription" value="Offers a sacrifice to Khorne to increase ore output and speed up light and heavy vehicle production."/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasure" value="<string name='Actions/ChaosSpaceMarines/RiteOfUnholyPleasure'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasureDescription" value="Offers a sacrifice to Slaanesh to increase the city’s influence output and loyalty."/>
-	<entry name="ChaosDaemons_MT/DaemonFuryFlight" value="Flight"/>
-	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Flies over obstacles and gains extra movement. Once researched, Hammer of Wrath activates on landing according to the unit’s mark."/>
 	<entry name="ChaosDaemons_MT/ThirstForAgony" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgony'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyDescription" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyDescription'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyFlavor" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyFlavor'/>"/>

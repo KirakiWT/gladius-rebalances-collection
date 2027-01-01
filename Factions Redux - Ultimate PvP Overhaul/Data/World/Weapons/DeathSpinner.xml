@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<weapon>
+	<model>
+		<projectileWeapon fireSound="Weapons/DeathSpinner"
+				fireSoundCount="4"
+				muzzleFlashesBlueprint="Effects/ShadowWeaverMuzzleFlashes"
+				muzzleFlashesEmitterBlueprint="Effects/ShurikenMuzzleFlashesEmitter"
+				directionalMuzzleFlashesBlueprint=""
+				projectilesBlueprint="Effects/ShadowWeaverProjectiles"
+				projectilesEmitterBlueprint="Effects/ShadowWeaverProjectilesEmitter"
+				explosionsBlueprint=""
+				smokeBlueprint=""/>
+	</model>
+	<modifiers>
+		<modifier>
+			<effects>
+				<attacks add="2"/>
+				<rangedArmorPenetration add="0"/>
+				<rangedDamage add="2"/>
+				<strengthDamage base="0"/>
+			</effects>
+		</modifier>
+	</modifiers>
+	<target rangeMax="1"/>
+	<traits>
+		<trait name="Eldar/AssaultWeaponBonus" requiredUpgrade="Eldar/AssaultWeaponBonus"/>
+		<trait name="Assault"/>
+		<trait name="Monofilament"/>
+		<trait name="Eldar/WarpSpiderFortificationPenalty"/>
+	</traits>
+</weapon>

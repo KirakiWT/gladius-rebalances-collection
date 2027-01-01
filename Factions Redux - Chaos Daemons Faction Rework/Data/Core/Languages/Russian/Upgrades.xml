@@ -6,9 +6,6 @@
 	<entry name="ChaosDaemons_MT/Screamer" value="<string name='Units/ChaosDaemons_MT/Screamer'/>"/>
 	<entry name="ChaosDaemons_MT/ScreamerDescription" value="<string name='Units/ChaosDaemons_MT/ScreamerDescription'/>"/>
 	<entry name="ChaosDaemons_MT/ScreamerFlavor" value="<string name='Units/ChaosDaemons_MT/ScreamerFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/Khorne" value="<string name='Buildings/ChaosDaemons_MT/Khorne'/>"/>
-	<entry name="ChaosDaemons_MT/KhorneDescription" value="<string name='Buildings/ChaosDaemons_MT/KhorneDescription'/>"/>
-	<entry name="ChaosDaemons_MT/KhorneFlavor" value="<string name='Buildings/ChaosDaemons_MT/KhorneFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/Slaanesh" value="<string name='Buildings/ChaosDaemons_MT/Slaanesh'/>"/>
 	<entry name="ChaosDaemons_MT/SlaaneshDescription" value="<string name='Buildings/ChaosDaemons_MT/SlaaneshDescription'/>"/>
 	<entry name="ChaosDaemons_MT/SlaaneshFlavor" value="<string name='Buildings/ChaosDaemons_MT/SlaaneshFlavor'/>"/>
@@ -96,21 +93,12 @@
 	<entry name="ChaosDaemons_MT/CityTier3" value="<string name='Upgrades/ChaosSpaceMarines/CityTier3'/>"/>
 	<entry name="ChaosDaemons_MT/CityTier3Description" value="<string name='Upgrades/ChaosSpaceMarines/CityTier3Description'/>"/>
 	<entry name="ChaosDaemons_MT/CityTier3Flavor" value="<string name='Upgrades/ChaosSpaceMarines/CityTier3Flavor'/>"/>
-	<entry name="ChaosDaemons_MT/ExtraInfantryArmour" value="Дисциплина отряда"/>
-	<entry name="ChaosDaemons_MT/ExtraInfantryArmourDescription" value="Пехота, герои и демоны без типа «Техника» получают +1 к броне."/>
-	<entry name="ChaosDaemons_MT/ExtraInfantryArmourFlavor" value="<string name='Upgrades/ChaosSpaceMarines/ExtraInfantryArmourFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/ExtraVehicleArmour" value="Усиленные корпуса"/>
 	<entry name="ChaosDaemons_MT/ExtraVehicleArmourDescription" value="Техника получает +1 к броне."/>
 	<entry name="ChaosDaemons_MT/ExtraVehicleArmourFlavor" value="<string name='Upgrades/ChaosSpaceMarines/ExtraVehicleArmourFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/HammerOfWrath" value="<string name='Upgrades/ChaosSpaceMarines/HammerOfWrath'/>"/>
-	<entry name="ChaosDaemons_MT/HammerOfWrathDescription" value="Дарует Гончим плоти, Бе'лакору, Кровавому Крушителю, Кровавому Писцу, Кровавому Мастеру, Древнему джаггернауту, Черепным Пушкам, Молотителям Душ и Псовому Сталкеру способность наносить более сокрушительные атаки. У Фурий и Ангелов ненависти эффект срабатывает после перелёта."/>
-	<entry name="ChaosDaemons_MT/HammerOfWrathFlavor" value="<string name='Upgrades/ChaosSpaceMarines/HammerOfWrathFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/LasDamage" value="<string name='Upgrades/ChaosSpaceMarines/LasDamage'/>"/>
 	<entry name="ChaosDaemons_MT/LasDamageDescription" value="<string name='Upgrades/ChaosSpaceMarines/LasDamageDescription'/>"/>
 	<entry name="ChaosDaemons_MT/LasDamageFlavor" value="<string name='Upgrades/ChaosSpaceMarines/LasDamageFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/MeleeDamage" value="<string name='Upgrades/ChaosSpaceMarines/MeleeDamage'/>"/>
-	<entry name="ChaosDaemons_MT/MeleeDamageDescription" value="<string name='Upgrades/ChaosSpaceMarines/MeleeDamageDescription'/>"/>
-	<entry name="ChaosDaemons_MT/MeleeDamageFlavor" value="<string name='Upgrades/ChaosSpaceMarines/MeleeDamageFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfBlood" value="<string name='Upgrades/ChaosSpaceMarines/RiteOfBlood'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfBloodDescription" value="<string name='Actions/ChaosDaemons_MT/RiteOfBloodDescription'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfBloodFlavor" value="<string name='Upgrades/ChaosSpaceMarines/RiteOfBloodFlavor'/>"/>
@@ -129,9 +117,6 @@
 
 
 
-	<entry name="ChaosDaemons_MT/DaemonicTerror" value="Демонический ужас"/>
-	<entry name="ChaosDaemons_MT/DaemonicTerrorDescription" value="Враги на вашей варп-территории получают урон каждый ход."/>
-	<entry name="ChaosDaemons_MT/DaemonicTerrorFlavor" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/NurgleFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/LocusOfUnstoppableFury" value="<string name='Actions/ChaosDaemons_MT/LocusOfUnstoppableFury'/>"/>
 	<entry name="ChaosDaemons_MT/LocusOfUnstoppableFuryDescription" value="<string name='Actions/ChaosDaemons_MT/LocusOfUnstoppableFuryDescription'/>"/>
 	<entry name="ChaosDaemons_MT/LocusOfUnstoppableFuryFlavor" value="<string name='Actions/ChaosDaemons_MT/LocusOfUnstoppableFuryFlavor'/>"/>
@@ -158,15 +143,6 @@
 	<entry name="ChaosDaemons_MT/LocusOfDelicateEviscerationFlavor" value="<string name='Actions/ChaosDaemons_MT/LocusOfDelicateEviscerationFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/LocusOfDamnation" value="Локус Проклятия"/>
 	<entry name="ChaosDaemons_MT/LocusOfDamnationDescription" value="Все Локусы также действуют на отряды Неразделённых, а их перезарядка сокращается до 1 хода."/>
-	<entry name="ChaosDaemons_MT/WarpRift" value="<string name='Actions/ChaosDaemons_MT/WarpRift'/>"/>
-	<entry name="ChaosDaemons_MT/WarpRiftDescription" value="<string name='Actions/ChaosDaemons_MT/WarpRiftDescription'/>"/>
-	<entry name="ChaosDaemons_MT/WarpRiftFlavor" value="<string name='Actions/ChaosDaemons_MT/WarpRiftFlavor'/>"/>
-	<entry name="ChaosDaemons_MT/WarpSurge" value="Варп-прилив"/>
-	<entry name="ChaosDaemons_MT/WarpSurgeDescription" value="Варп-путешествие ваших демонов больше не расходует очки передвижения или действия."/>
-	<entry name="ChaosDaemons_MT/WarpSurgeFlavor" value="Ветры варпа дуют с огромной силой, воодушевляя демонов и наделяя их сверхъестественной скоростью и свирепостью."/>
-	<entry name="ChaosDaemons_MT/CorruptRealspace" value="Развращение реального пространства"/>
-	<entry name="ChaosDaemons_MT/CorruptRealspaceDescription" value="Снижает на 25% содержание всех ресурсов у союзных юнитов на вашей варп-территории."/>
-	<entry name="ChaosDaemons_MT/CorruptRealspaceFlavor" value="Демоны инстинктивно чувствуют потребность осквернять и развращать каждый уголок реального пространства, чтобы лучше поддерживать свои потусторонние формы."/>
 	<entry name="ChaosDaemons_MT/Heralds" value="Вестники"/>
 	<entry name="ChaosDaemons_MT/HeraldsDescription" value="Позволяет нанимать вестников Тёмных Богов. В здании Слаанеш доступны Адская пленительница и Вестница Слаанеш."/>
 
@@ -187,14 +163,9 @@
 
 
 
-	<entry name="ChaosDaemons_MT/NoctilithCrown" value="<string name='Units/ChaosSpaceMarines/NoctilithCrown'/>"/>
-	<entry name="ChaosDaemons_MT/NoctilithCrownDescription" value="Позволяет культистам демонов строить Ноктилитовые короны."/>
-	<entry name="ChaosDaemons_MT/NoctilithCrownFlavor" value="<string name='Units/ChaosSpaceMarines/NoctilithCrownFlavor'/>"/>
 
 
 
-	<entry name="ChaosDaemons_MT/WarpNexuses" value="Узлы варпа"/>
-	<entry name="ChaosDaemons_MT/WarpNexusesDescription" value="Города и Ноктилитовые короны могут создавать варп-территорию дальше от себя. Короны становятся узлами варп-путешествия."/>
 	<entry name="ChaosDaemons_MT/WarpDominion" value="Владычество варпа"/>
 	<entry name="ChaosDaemons_MT/WarpDominionDescription" value="Ещё сильнее расширяет область создания варп-территории городов и Ноктилитовых корон."/>
 	<entry name="ChaosDaemons_MT/AdvancedVehicles" value="<string name='Buildings/ChaosDaemons_MT/AdvancedVehicles'/>"/>
@@ -265,7 +236,4 @@
 	<entry name="ChaosDaemons_MT/ChaosRising" value="Восхождение в Хаос"/>
 	<entry name="ChaosDaemons_MT/ChaosRisingDescription" value="Снижает стоимость основания новых городов на 50%."/>
 	<entry name="ChaosDaemons_MT/ChaosRisingFlavor" value="Чем тоньше завеса над Гладиусом, тем меньше жертв нужно, чтобы удержать новый разрыв открытым."/>
-	<entry name="ChaosDaemons_MT/BloodVigil" value="Кровавый дозор"/>
-	<entry name="ChaosDaemons_MT/BloodVigilDescription" value="Все отряды с меткой Кхорна получают дозор в ближнем бою."/>
-	<entry name="ChaosDaemons_MT/BloodVigilFlavor" value="Слуги Бога Крови не ждут приказа: всякий, кто подойдёт слишком близко, уже выбрал свою смерть."/>
 </language>

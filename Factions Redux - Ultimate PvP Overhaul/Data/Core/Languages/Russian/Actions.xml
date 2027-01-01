@@ -1,0 +1,824 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language>
+	<entry name="Orks/PickYaPoizon" value="Выбери свой ядок"/>
+	<entry name="Orks/PickYaPoizonDescription" value="На врагов накладывает периодический урон и снижает точность. На союзников накладывает мощный бонус к атакам ценой небольшого периодического самоурона."/>
+	<entry name="Orks/PickYaPoizonFlavor" value="Немножко яду ещё никому не вредило... ну, нам-то точно! Парни дерутся злее, когда боль начинает кусаться!"/>
+	<entry name="Orks/Krumpify" value="Крампнуть"/>
+	<entry name="Orks/KrumpifyDescription" value="Снижает наносимый целью урон и её движение, а также повышает получаемый ею урон."/>
+	<entry name="Orks/KrumpifyFlavor" value="«ВАААГХ! Щас я вас всех скукожу да размякчу! Бить будете как гроты, а ныть — как человеки!» Искривлённая зелёная энергия корёжит тело цели, сминая броню, ослабляя конечности и делая жертву ещё уязвимее для следующей порции побоев."/>
+	<entry name="Orks/DaBigZzap" value="Большой ззап"/>
+	<entry name="Orks/DaBigZzapDescription" value="Мощная атака по одной цели."/>
+	<entry name="Orks/DaBigZzapFlavor" value="С диким воплем и зелёным пламенем в глазах Чудила собирает весь ВАААГХ! в трескучий поток молний. Воздух рвётся с оглушительным грохотом, сырая психическая энергия плавит металл и обугливает плоть, оставляя лишь выжженные руины да запах озона. Для парней это просто ещё одна отличная шутка — громкая, яркая и очень-очень смертельная."/>
+	<entry name="Orks/MobUpYaGits" value="В кучу, парни!"/>
+	<entry name="Orks/MobUpYaGitsGeniusDescription" value="Даёт подразделению дополнительное очко действия на этот ход."/>
+	<entry name="Orks/MobUpYaGitsGeniusFlavor" value="Громовой рёв Военного босса прокатывается по полю боя и разжигает дикую ярость в каждом орке, который его слышит. Там, где прежде было просто насилие, теперь остаётся лишь чистый, неудержимый ВАААГХ!"/>
+	<entry name="Orks/DakkaDiscipline" value="Дисциплина дакки"/>
+	<entry name="Orks/DakkaDisciplineDescription" value="Повышает дистанционную точность всех ближайших орков. Военный босс получает ещё больший бонус к точности, превращаясь в грозного стрелка."/>
+	<entry name="Orks/DakkaDisciplineFlavor" value="Даже самый дикий орк дерётся лучше, когда Босс орёт ему в ухо: стреляй больше и целься прямее. Под глазом Военного босса каждый парень усваивает: больше дакки — всегда ответ. А сам Босс превращается в ходячий свинцовый ураган."/>
+	<entry name="Orks/DaMegaKrumpa" value="Мега-крампила"/>
+	<entry name="Orks/DaMegaKrumpaDescription" value="Повышает число атак в ближнем бою всех ближайших орков. Военный босс дополнительно получает точность в ближнем бою и становится самым крутым драчунишкой."/>
+	<entry name="Orks/DaMegaKrumpaFlavor" value="Когда Босс лезет в рубку, парни не могут не повторять за ним. Каждый мах, каждый удар, каждый взмах чоппы становится сильнее и злее. А пока Военный босс крушит ещё яростнее, пацаны превращаются в зелёную волну кулаков и чопп — крампя всё, до чего дотянутся!"/>
+	<entry name="Orks/BustHeads" value="Голова-Бюст"/>
+	<entry name="Orks/BustHeadsDescription" value="Снижает потерю морали всех ближайших орков. Военный босс дополнительно получает неуязвимость и снижение урона."/>
+	<entry name="Orks/BustHeadsFlavor" value="Когда парни начинают трусить, Босс напоминает им, пачиму драпать нельзя — обычно расколотив пару башок. Ничо так не возвращает орку боевой дух, как Босс, который крампит черепа и принимает все удары, даже не моргнув. Парни храбрее, а Босс — тока крепче!"/>
+	<entry name="Orks/ProphetOfTheWaaagh" value="Пророк Вааагх!"/>
+	<entry name="Orks/ProphetOfTheWaaaghDescription" value="Повышает движение и броню всех ближайших орков, а также увеличивает получение влияния при нанесении урона."/>
+	<entry name="Orks/ProphetOfTheWaaaghFlavor" value="“Я рука Горка и Морка, ани паслали мене разбудить Парней, штобы давить и убевать, патаму шта, Парни забыли, што ани для … Я ест полза Вааагх, и все миры гарят ат маей тяжолай поступи. Я военачальник Газкулл Мак Урук Трака и Я гаварю вам слава богов.”&lt;br/&gt;—Газкулл Мак Урук Трака, Орк Военачальник"/>
+	<entry name="Orks/DaBigAlphaKrump" value="Большой альфа-крамп"/>
+	<entry name="Orks/DaBigAlphaKrumpDescription" value="Повышает урон Коммандос. Способность можно использовать только в лесах или руинах имперских городов."/>
+	<entry name="Orks/DaBigAlphaKrumpFlavor" value="Коммандос подкрадываются поближе, лыбясь как сквиги в лавке зубов, — а когда Босс кивает, наваливаются все разом. Никакой стрельбы, никаких воплей — тока большая, злая, крампучая неожиданность, после которой остаются паникующие человеки да куча громких довольных орков."/>
+	<entry name="Tyranids/BioAdaptationRegeneration" value="Биоадаптация: регенерация"/>
+	<entry name="Tyranids/BioAdaptationRegenerationDescription" value="Подразделения с этой биоадаптацией восстанавливают здоровье каждый ход."/>
+	<entry name="Tyranids/BioAdaptationRegenerationFlavor" value="Разорванная плоть срастается с тошнотворной скоростью, а адаптивные клетки размножаются быстрее человеческого понимания. Раны, которые должны быть смертельными, становятся для совершенных организмов Разума Улья лишь мелким неудобством."/>
+	<entry name="Tyranids/BioAdaptationAdrenalGlands" value="Биоадаптация: адреналиновые железы"/>
+	<entry name="Tyranids/BioAdaptationAdrenalGlandsDescription" value="Подразделения с этой биоадаптацией получают дополнительное движение."/>
+	<entry name="Tyranids/BioAdaptationAdrenalGlandsFlavor" value="Адренальные железы насыщают тела своего хозяина химическими веществами, которые повышают метаболизм существа до гиперактивного безумного состояния."/>
+	<entry name="Tyranids/BioAdaptationToxinSacs" value="Биоадаптация: токсиновые мешки"/>
+	<entry name="Tyranids/BioAdaptationToxinSacsDescription" value="Подразделения с этой биоадаптацией получают дополнительный урон и число атак в ближнем бою."/>
+	<entry name="Tyranids/BioAdaptationToxinSacsFlavor" value="Эти паразитарные железы выделяют ужасную жидкость, которая покрывает когти и клыки Тиранид летальным разнообразием чужеродных ядов."/>
+	<entry name="Tyranids/BioAdaptationHunterWormHive" value="Биоадаптация: улей охотничьих червей"/>
+	<entry name="Tyranids/BioAdaptationHunterWormHiveDescription" value="Подразделения с этой биоадаптацией получают дополнительный дистанционный урон и число атак."/>
+	<entry name="Tyranids/BioAdaptationHunterWormHiveFlavor" value="Под хитиновыми пластинами гнездятся извивающиеся скопления хищных паразитов, чьи микроскопические чувства настроены на далёкую добычу. Когда существо стреляет, тысячи охотничьих червей безошибочно направляют каждый снаряд."/>
+	<entry name="Tyranids/BioAdaptationAcidicCarapace" value="Биоадаптация: кислотный панцирь"/>
+	<entry name="Tyranids/BioAdaptationAcidicCarapaceDescription" value="Подразделения с этой биоадаптацией получают дополнительную защиту в ближнем бою и наносят ответный урон атакующим их в ближнем бою."/>
+	<entry name="Tyranids/BioAdaptationAcidicCarapaceFlavor" value="Хитин этих тварей пропитан летучими кислотами, сочащимися из каждой трещины и сочленения. На каждый удар они отвечают брызгами едкой сукровицы, разъедающей плоть, сталь и керамит. Ударить такое существо — значит призвать собственную погибель."/>
+	<entry name="Tyranids/BioAdaptationSporeburstCarapace" value="Биоадаптация: споровзрывной панцирь"/>
+	<entry name="Tyranids/BioAdaptationSporeburstCarapaceDescription" value="Подразделения с этой биоадаптацией получают дополнительное снижение дистанционного урона. После получения урона их защита от дистанционных атак становится ещё сильнее, а ближайшие союзники также получают эту защиту."/>
+	<entry name="Tyranids/BioAdaptationSporeburstCarapaceFlavor" value="В панцирь вплетены спящие споровые мешки, выращенные из бесконечного арсенала симбиотических организмов Разума Улья. Под вражеским огнём они яростно лопаются, выбрасывая облака удушающих спор и рои дрейфующих мин. Поле боя быстро заволакивает пеленой, и прежде явная добыча превращается в смутный, движущийся ужас."/>
+	<entry name="Tyranids/BioAdaptationEnhancedSenses" value="Биоадаптация: усиленные чувства"/>
+	<entry name="Tyranids/BioAdaptationEnhancedSensesDescription" value="Подразделения с этой биоадаптацией получают увеличенный радиус обзора и дополнительную дистанционную точность."/>
+	<entry name="Tyranids/BioAdaptationEnhancedSensesFlavor" value="Сенсорные узлы зверя расцветают с чуждой точностью, замечая каждое движение, каждую вибрацию, каждый удар сердца добычи."/>
+	<entry name="Tyranids/BioAdaptationFleshHooks" value="Биоадаптация: плотские крюки"/>
+	<entry name="Tyranids/BioAdaptationFleshHooksDescription" value="Подразделения с этой биоадаптацией получают дополнительные атаки в ближнем бою и могут перемещаться после атаки."/>
+	<entry name="Tyranids/BioAdaptationFleshHooksFlavor" value="Из скрытых полостей в груди зверя вырываются мясистые крюки с острыми зазубринами. Эти органические кошки цепляются и за добычу, и за местность, с ужасающей силой втягивая тиранида в схватку. Немногие враги живут долго после того, как крюки находят цель."/>
+	<entry name="Tyranids/BioAdaptationCorrosiveStrikes" value="Биоадаптация: коррозионные удары"/>
+	<entry name="Tyranids/BioAdaptationCorrosiveStrikesDescription" value="Атаки подразделений с этой биоадаптацией накладывают заряд «Коррозии», снижающий броню цели. Атаки ближнего боя дополнительно накладывают заряд «Рваных ран», дополнительно снижая броню. У каждого заряда собственная длительность."/>
+	<entry name="Tyranids/BioAdaptationCorrosiveStrikesFlavor" value="Раздутые железы с гиперкислотной желчью покрывают каждый снаряд, коготь и хитиновый клинок твари. Там, где они кусают или разбрызгиваются, керамит вспучивается, сталь течёт словно воск, а броня добычи слой за слоем сползает прочь."/>
+	<entry name="Tyranids/BioAdaptationBroodleechHive" value="Биоадаптация: улей выводковых пиявок"/>
+	<entry name="Tyranids/BioAdaptationBroodleechHiveDescription" value="Подразделения с этой биоадаптацией накладывают периодический урон и эффект подавления, но имеют меньше очков здоровья."/>
+	<entry name="Tyranids/BioAdaptationBroodleechHiveFlavor" value="Ульи кровяных пиявок — раздутые узлы, кишащие выводковыми паразитами, которые извиваются прямо под панцирем существа. Когда носитель рвёт добычу, паразиты высыпаются наружу, зарываются в плоть и грызут её изнутри, распространяя боль и паралич. Но заражение имеет цену: постоянный голод отвратительных пассажиров истощает тело тиранида, делая его хрупче сородичей."/>
+	<entry name="Tyranids/BioAdaptationSwollenBioChambers" value="Высшая биоадаптация: раздутые биокамеры"/>
+	<entry name="Tyranids/BioAdaptationSwollenBioChambersDescription" value="Подразделения с этой биоадаптацией получают дополнительную дальность."/>
+	<entry name="Tyranids/BioAdaptationSwollenBioChambersFlavor" value="Эти гротескно раздутые органы наполнены летучими жидкостями и сжатыми спорами. При каждом судорожном выбросе раздувшиеся камеры швыряют живые боеприпасы гораздо дальше обычного, накрывая далёкую добычу бурей биоорганического огня."/>
+	<entry name="Tyranids/BioAdaptationGreaterRegeneration" value="Высшая биоадаптация: усиленная регенерация"/>
+	<entry name="Tyranids/BioAdaptationGreaterRegenerationDescription" value="Подразделения с этой биоадаптацией восстанавливают здоровье каждый ход и получают дополнительные максимальные очки здоровья."/>
+	<entry name="Tyranids/BioAdaptationGreaterRegenerationFlavor" value="Гиперактивные метаболические узлы и непрерывно делящаяся плоть за мгновения сшивают разорванные мышцы и затягивают зияющие раны. Даже тяжелейшие повреждения лишь питают неумолимое обновление — словно сам Разум Улья отказывается позволить организму умереть."/>
+	<entry name="Tyranids/BioAdaptationVampiricSymbiote" value="Высшая биоадаптация: вампирический симбионт"/>
+	<entry name="Tyranids/BioAdaptationVampiricSymbioteDescription" value="Подразделения с этой биоадаптацией получают похищение жизни оружием ближнего боя и повышенную точность в ближнем бою."/>
+	<entry name="Tyranids/BioAdaptationVampiricSymbioteFlavor" value="Вампирические симбионты кишат на когтях и клыках носителя — каждый похож на пиявку и жаждет тёплой сукровицы. Пока тиранид рвёт добычу, паразиты пьют досыта, возвращая жизненную силу зверю и вгоняя его в бешенство всё более точных ударов."/>
+	<entry name="Tyranids/AlphaWarrior" value="Альфа-воин"/>
+	<entry name="Tyranids/AlphaWarriorDescription" value="Повышает точность союзных тиранидов в радиусе действия. Воины-тираниды получают ещё больший бонус к точности."/>
+	<entry name="Tyranids/AlphaWarriorFlavor" value="“Думать, что Тираниды неразумные звери—серьезная ошибка. Когда вы сражаетесь с Тиранидами, вы сталкиваетесь не только с теми, кто стоит перед вами на поле битвы, но и с неисчислимыми тысячами существ, которые в это же самое время стремятся окружить вас, которые атакуют ваши вспомогательные подразделения и перерезают ваши линии снабжения.”&lt;br/&gt; — Марнеус Калгар, Магистр Ордена Ультрамаринов."/>
+	<entry name="Tyranids/AdaptiveBiology" value="Адаптивная биология"/>
+	<entry name="Tyranids/AdaptiveBiologyDescription" value="После первого получения урона повышает снижение урона «Нечувствительность к боли»."/>
+	<entry name="Tyranids/AdaptiveBiologyFlavor" value="Этот герой был создан, чтобы приспособиться к оружию, используемому нынешними защитниками мира."/>
+	<entry name="Tyranids/ScourgeOfTheBrood" value="Бич для выводка"/>
+	<entry name="Tyranids/ScourgeOfTheBroodDescription" value="Тиранид-прайм повышает свой урон и получает похищение жизни."/>
+	<entry name="Tyranids/ScourgeOfTheBroodFlavor" value="“Когда я взглянул в его мертвые черные глаза, я увидел страшный инстинкт, который он имел вместо души. За ним стояла стальная воля его лидера. Потом я почувствовал, как его прародитель холодно оценивает меня из пустоты. И, вглядываясь в самые глубокие уголки сознания пришельца, я понял, что могу описать это чувство только как ненасытный голод.”&lt;br/&gt; — Варрон Тигурий, Старший библиарий Ордена Ультрамаринов"/>
+	<entry name="Tyranids/BroodProgenitor" value="Выводок-предшественник"/>
+	<entry name="Tyranids/BroodProgenitorDescription" value="Повышает число атак ближайших термагантов, хормагантов и гаргулий."/>
+	<entry name="Tyranids/BroodProgenitorFlavor" value="“Этот Ужас, эта Мерзость имеет разум и цель, которая функционирует в невообразимом, галактическом масштабе, и всё что мы можем сделать, это попытаться остановить рой биоинженерных монстров, который действует инстинктивно. Мы дали имя этому Ужасу, чтобы смягчить наши страхи; мы называем это расой Тиранид, но если она вообще хоть что-то знает о нас, то только то, что мы Добыча.”&lt;br/&gt; — Инквизитор Жевак."/>
+	<entry name="Tyranids/DeployBroodHive" value="Развернуть выводковый улей"/>
+	<entry name="Tyranids/DeployBroodHiveDescription" value="Разворачивает Выводковый улей — укрепление, выполняющее функцию туннеля."/>
+	<entry name="Tyranids/MassIncubation" value="Массовая инкубация"/>
+	<entry name="Tyranids/MassIncubationDescription" value="Тервигон порождает массу подкреплений, исцеляя ближайшие подразделения и накладывая на них периодическое восстановление здоровья."/>
+	<entry name="Tyranids/MassIncubationFlavor" value="Если Тервигону это нужно, он может быстро породить весь выводок. Противники численно превосхолящие его, сосредоточившись на этом единственном противнике, могут внезапно оказаться в меньшинстве."/>
+	<entry name="Tyranids/BroodmothersGuard" value="Стража матки"/>
+	<entry name="Tyranids/BroodmothersGuardDescription" value="Выберите одно пехотное подразделение. Оно получает снижение урона «Нечувствительность к боли»."/>
+	<entry name="Tyranids/BroodmothersGuardFlavor" value="Матка заливает рой психическими импульсами, уплотняя плоть и притупляя боль, пока выводок не знает ничего, кроме выживания."/>
+	<entry name="Tyranids/OverlordsFury" value="Ярость повелителя"/>
+	<entry name="Tyranids/OverlordsFuryDescription" value="Тиран Улья получает дополнительное движение. После завершения перемещения он получает повышенное снижение урона и дополнительные атаки, если в радиусе действия врагов больше, чем союзников."/>
+	<entry name="Tyranids/OverlordsFuryFlavor" value="Тиран Улья бросается в самое сердце битвы, и инстинкты направляют каждый его удар. Чем больше врагов его окружает, тем смертоноснее становится натиск: когти и клыки рвут всех, кто противостоит рою."/>
+	<entry name="Eldar/AsuryaniWarborn" value="Рождённые войной Азуриани"/>
+	<entry name="Eldar/AsuryaniWarbornDescription" value="Путь Азуриани: повышает скорость производства на 33% и даёт союзным подразделениям на клетках города +1 к передвижению."/>
+	<entry name="Eldar/AsuryaniTranquility" value="Безмятежность Азуриани"/>
+	<entry name="Eldar/AsuryaniTranquilityDescription" value="Путь Азуриани: повышает производство исследований на 25%, скорость производства в Часовне Костопевцев на 25% и рост на 20%."/>
+	<entry name="Eldar/AsuryaniArrivals" value="Прибытие Азуриан"/>
+	<entry name="Eldar/AsuryaniArrivalsDescription" value="Путь Азуриани: повышает рост, производство пищи и скорость производства в Горниле Азуриана [пехотное здание]."/>
+	<entry name="Eldar/AsuryaniArrivalsFlavor" value="Идущие Путём Приветствия Азуриани направляют великие потоки переселенцев. Они ведут беженцев и паломников к убежищу, следя, чтобы новые жители нашли пищу и предназначение в новом доме."/>
+	<entry name="Eldar/AsuryaniAscendant" value="Возвышение Азуриани"/>
+	<entry name="Eldar/AsuryaniAscendantDescription" value="Путь Азуриани: повышает получение влияния на 25%, лояльность на 25% и рост на 20%."/>
+	<entry name="Eldar/AsuryaniAscendantFlavor" value="Путь Озарения привлекает мудрейших провидцев и хранителей знаний. Медитацией и изучением древних путей они раскрывают забытые тайны и направляют становление героев, предназначенных для величия."/>
+	<entry name="Eldar/AsuryaniForgehosts" value="Кузнечные воинства Азуриани"/>
+	<entry name="Eldar/AsuryaniForgehostsDescription" value="Путь Азуриани: повышает рост, производство руды и скорость производства в Великом проходе [здание техники]."/>
+	<entry name="Eldar/AsuryaniForgehostsFlavor" value="Идущие Путём Духа Кузни общаются с машинными душами техники и горнодобывающих механизмов. Их психическое прикосновение пробуждает дремлющий потенциал адамантия и призрачной кости."/>
+	<entry name="Eldar/AsuryaniFreewinds" value="Свободные ветры Азуриани"/>
+	<entry name="Eldar/AsuryaniFreewindsDescription" value="Путь Азуриани: повышает рост, производство энергии и скорость производства в Анклаве путников."/>
+	<entry name="Eldar/PychoReactiveArmor" value="Психореактивная броня"/>
+	<entry name="Eldar/PychoReactiveArmorDescription" value="Повышает броню."/>
+	<entry name="Eldar/PychoReactiveArmorFlavor" value="Психопроводящие волокна, вплетённые в призрачную кость, создают броню, которая думает вместе с носителем, меняя плотность и конфигурацию за микросекунды до удара."/>
+	<entry name="Eldar/StalkersGrace" value="Грация охотника"/>
+	<entry name="Eldar/StalkersGraceDescription" value="Даёт свойство «Безжалостный», позволяя подразделению игнорировать штрафы за тяжёлое, артиллерийское и залповое оружие."/>
+	<entry name="Eldar/StalkersGraceFlavor" value="Плавность движений и безупречное равновесие стирают для обученного воина разницу между лёгким и тяжёлым оружием."/>
+	<entry name="Eldar/VoidStrike" value="Пустотный Удар"/>
+	<entry name="Eldar/VoidStrikeDescription" value="Повышает игнорирование снижения дистанционного урона этого подразделения."/>
+	<entry name="Eldar/VoidStrikeFlavor" value="Древние техники проводят силу пустоты между звёздами, позволяя снарядам обходить даже самую мощную защиту."/>
+	<entry name="Eldar/CrackShot" value="Раскалывающий удар"/>
+	<entry name="Eldar/CrackShotDescription" value="Увеличивает дальность этого подразделения."/>
+	<entry name="Eldar/CrackShotFlavor" value="Совершенная настройка оружия и психическая концентрация позволяют Огненному Дракону протянуть смертоносное дыхание мельты к прежде недосягаемым целям."/>
+	<entry name="Eldar/RevealWebwayGate" value="Раскрыть врата Паутины"/>
+	<entry name="Eldar/RevealWebwayGateDescription" value="Создаёт новые постоянные врата Паутины."/>
+	<entry name="Eldar/ExpertHunter" value="Эксперт-охотник"/>
+	<entry name="Eldar/ExpertHunterDescription" value="Повышает урон по монструозным существам, технике и укреплениям."/>
+	<entry name="Eldar/ExpertHunterFlavor" value="Оружие Сияющих копий может быть только для ближнего боя, но их Звездные и Лазерные копья невероятно мощны. Поэтому они высматривают более крупные цели, ища их слабые места."/>
+	<entry name="Eldar/ReturnOfTheAeldari" value="Возвращение Эльдар"/>
+	<entry name="Eldar/ReturnOfTheAeldariDescription" value="Призывает подразделение варлоков."/>
+	<entry name="Eldar/Command" value="Приказ"/>
+	<entry name="Eldar/CommandDescription" value="Повышает снижение дистанционного урона союзных подразделений азуриани в зоне действия, а также защищает их от огня наблюдения."/>
+	<entry name="Eldar/CommandFlavor" value="Автархи идут по Пути Власти, и даже Экзархи святынь Аспекта подчиняются им. Автарх лично координирует огонь своей армии с помощью сигналов и связи, сочетая огневую мощь и движение, чтобы заманить врагов в хитроумные смертельные ловушки."/>
+	<entry name="Eldar/AutarchsAssault" value="Штурм Автарха"/>
+	<entry name="Eldar/AutarchsAssaultDescription" value="Повышает урон всех ближайших азуриани."/>
+	<entry name="Eldar/AutarchsAssaultFlavor" value="Автарх—мастер войны, проживший много жизней в каждом святилище Аспекта Эльдар. Каждая из его умелых атак является одновременно источником вдохновения для других Эльдар и уроком того, как вести войну наиболее эффективно."/>
+	<entry name="Eldar/JetBikeAssault" value="Атака на гравициклах"/>
+	<entry name="Eldar/JetBikeAssaultDescription" value="Призывает временное подразделение Сияющих Копий."/>
+	<entry name="Eldar/WarShoutDescription" value="Даёт Воющим Баньши возможность за влияние деморализовать соседних врагов."/>
+	<entry name="Eldar/KhaineAwakened" value="Пробуждение Кхейна"/>
+	<entry name="Eldar/KhaineAwakenedDescription" value="Повышает число атак в ближнем бою и снижение урона ближнего боя ближайших подразделений."/>
+	<entry name="Eldar/KhaineAwakenedFlavor" value="Пока Вопящий Рок взывает к крови, а Аватар пробуждается к войне, как и находящиеся поблизости Эльдар вынуждены совершать великие дела во имя его. Ничего не боясь, они, помешанные на боях, бросаются в рукопашную."/>
+	<entry name="Eldar/PresenceOfKhain" value="Присутствие Кхейна"/>
+	<entry name="Eldar/PresenceOfKhainDescription" value="Повышает число дистанционных атак и снижение дистанционного урона ближайших подразделений."/>
+	<entry name="Eldar/Impaled" value="Пронзить"/>
+	<entry name="Eldar/ImpaledDescription" value="Поражает врага Воющей Смертью, нанося урон и замедляя его."/>
+	<entry name="Eldar/GodOfWar" value="Бог войны"/>
+	<entry name="Eldar/GodOfWarDescription" value="Аватар получает огромный бонус к урону и похищение жизни."/>
+	<entry name="Eldar/WebwayScan" value="Сканирование Паутины"/>
+	<entry name="Eldar/WebwayScanDescription" value="Раскрывает область вокруг нейтральных врат Паутины."/>
+	<entry name="Drukhari/PainBrokers" value="Посредники боли"/>
+	<entry name="Drukhari/PainBrokersDescription" value="Тратит влияние, чтобы ускорить производство."/>
+	<entry name="Drukhari/PainBrokersFlavor" value="Боль — валюта рынков Комморры. Тот, кто торгует страданием, способен ускорить любую сделку — за обещание свежих криков."/>
+	<entry name="Drukhari/BloodForSouls" value="Кровь за души"/>
+	<entry name="Drukhari/BloodForSoulsDescription" value="Резко снижает стоимость «Посредников боли» для пехоты, делая их применение гораздо выгоднее."/>
+	<entry name="Drukhari/BloodForSoulsFlavor" value="В кварталах наёмников Комморры верность покупают валютой проклятых. Душами оплачивают клинки, а крики скрепляют договор."/>
+	<entry name="Drukhari/Hypex" value="Гипекс"/>
+	<entry name="Drukhari/HypexDescription" value="Боевой наркотик, обостряющий чувства и увеличивающий дальность подразделений. Доступен почти всем стрелковым подразделениям и стрелковой технике."/>
+	<entry name="Drukhari/HypexFlavor" value="Гайпекс заливает нервную систему синтетическими соединениями адреналина, расширяя зрачки и ускоряя нервные реакции, чтобы сохранять точность наведения на невозможных дистанциях."/>
+	<entry name="Drukhari/GraveLotus" value="Могильный лотос"/>
+	<entry name="Drukhari/GraveLotusDescription" value="Боевой наркотик, делающий тело выносливее и повышающий регенерацию и снижение урона. Доступен почти всей пехоте и монстрам."/>
+	<entry name="Drukhari/GraveLotusFlavor" value="Могильный лотос течёт по крови словно жидкая броня, притупляя боль и ускоряя восстановление клеток. То, что должно было убить, лишь ранит, а раны исчезают, словно дурные сны."/>
+	<entry name="Drukhari/Painbringer" value="Болеприноситель"/>
+	<entry name="Drukhari/PainbringerDescription" value="Боевой наркотик, ввергающий пользователя в неистовство и усиливающий его возможности в ближнем бою. Доступен почти всей пехоте ближнего боя и монстрам."/>
+	<entry name="Drukhari/PainbringerFlavor" value="Каждая доза «Несущих боль» топит разум в багровой ярости, заставляя опьянённых наркотиком делиться своей агонией клинком и кулаком."/>
+	<entry name="Drukhari/PainEngine" value="Машина боли"/>
+	<entry name="Drukhari/PainEngineDescription" value="Соседние вражеские подразделения теряют дистанционную точность."/>
+	<entry name="Drukhari/PainEngineFlavor" value="Истерзанная клетка души Машины боли шепчет безумие в соседние разумы, наполняя мысли врагов фантомной агонией и делая точную стрельбу невозможной."/>
+	<entry name="Drukhari/RevealWebwayGate" value="Раскрыть врата Паутины"/>
+	<entry name="Drukhari/RevealWebwayGateDescription" value="Создаёт новые постоянные врата Паутины."/>
+	<entry name="Drukhari/SirensCall" value="Порыв победы"/>
+	<entry name="Drukhari/SirensCallDescription" value="Снижает мораль врагов, одновременно исцеляя себя и ближайшие пехотные подразделения."/>
+	<entry name="Drukhari/SirensCallFlavor" value="Суккуб поёт песнь крови и славы; её голос становится маяком, зовущим жаждущих убийства ведьм присоединиться к резне с дикой радостью."/>
+	<entry name="Drukhari/IWantThisForMyCollection" value="Выпустить эксперименты"/>
+	<entry name="Drukhari/IWantThisForMyCollectionDescription" value="Ослабляет вражеское подразделение. Если оно погибает, пока эффект ещё действует, появляется постоянное подразделение враков."/>
+	<entry name="Drukhari/IWantThisForMyCollectionFlavor" value="Каждый образец даёт ценные сведения. Даже после смерти они служат великому замыслу Ковена."/>
+	<entry name="Drukhari/NoEscape" value="Отступление невозможно"/>
+	<entry name="Drukhari/NoEscapeDescription" value="Суккуб использует хлыст для дистанционной атаки, нанося урон и снижая точность и движение цели."/>
+	<entry name="Drukhari/NoEscapeFlavor" value="Превосходные воительницы арены, суккубы, умеют мучить своего врага и создавать для него иллюзию побега, прежде чем заманить в ловушку, чтобы все зрители насладились его страданиями и ложной надеждой."/>
+	<entry name="Drukhari/HonorGuard" value="Почётная гвардия"/>
+	<entry name="Drukhari/HonorGuardDescription" value="Призывает элитный отряд инкубов."/>
+	<entry name="Drukhari/HonorGuardFlavor" value="Воля Архонта абсолютна. По его приказу лучшие убийцы Комморры выходят из теней, и их клинки жаждут крови."/>
+	<entry name="Drukhari/CrucibleOfMalediction" value="Горнило проклятия"/>
+	<entry name="Drukhari/CrucibleOfMaledictionDescription" value="Особая дальнобойная атака с высокой бронебойностью. Эффективна против техники, укреплений и монструозных существ. Наносит урон по морали."/>
+	<entry name="Drukhari/CrucibleOfMaledictionFlavor" value="Гемункулы иронично зовут это необычное оружие «даром родичей», поскольку оно особенно опасно для их психически одарённых родичей из миров-кораблей. Каждое горнило содержит сущность замученных до смерти псайкеров. Когда эти духи высвобождают, они несутся по полю боя с какофонией криков, которая сводит с ума ближайших врагов."/>
+	<entry name="Drukhari/SplinteredGenius" value="Расколотый гений"/>
+	<entry name="Drukhari/SplinteredGeniusDescription" value="Даёт подразделению дополнительное очко действия на этот ход."/>
+	<entry name="Drukhari/SplinteredGeniusFlavor" value="Привычно невозмутимый вид этого архонта таит за собой истину развращённого ума: это поле битвы между двумя противоположностями. Его безжалостная садистская сторона только и ждёт подходящего повода — чужого страха, боли или слабости. Сорвавшись, этот архонт впадает в убийственную ярость и использует своих жертв для удовлетворения самых тёмных желаний, прежде чем вернуть себе царственное самообладание."/>
+	<entry name="Drukhari/AnimusVitae" value="Анимус Витэ"/>
+	<entry name="Drukhari/AnimusVitaeDescription" value="Наносит урон и восстанавливает архонту и ближайшим подразделениям здоровье в размере нанесённого урона."/>
+	<entry name="Drukhari/AnimusVitaeFlavor" value="В его хватке агония становится пищей. С каждым криком, вырванным из плоти, Анимус Витэ набирает силу — сосуд изысканной муки, питающий хозяина украденным дыханием умирающих."/>
+	<entry name="Drukhari/BridesOfDeath" value="Невесты смерти"/>
+	<entry name="Drukhari/BridesOfDeathDescription" value="Повышает урон в ближнем бою и броню этого подразделения и соседней пехоты друкари."/>
+	<entry name="Drukhari/BridesOfDeathFlavor" value="Суккуб не просто само совершенство во внешности, бою и садизме. Эти хореографы мучений также безупречно координируют свои культы ведьм и других друкари на поле боя."/>
+	<entry name="ChaosSpaceMarines/MarkOfKhorne" value="Знак Кхорна"/>
+	<entry name="ChaosSpaceMarines/MarkOfKhorneDescription" value="Посвящает отряд служению Кхорну."/>
+	<entry name="ChaosSpaceMarines/MarkOfKhorneFlavor" value="Знак Кхорна дарован только тем, чья безжалостная ярость и безграничная свирепость отдают уважение собственному Благословению Крови. Таким ученикам Кхорн дарует нечестивый гнев, который горит так же горячо, как и звезды."/>
+	<entry name="ChaosSpaceMarines/MarkOfNurgle" value="Знак Нургла"/>
+	<entry name="ChaosSpaceMarines/MarkOfNurgleDescription" value="Посвящает отряд служению Нурглу."/>
+	<entry name="ChaosSpaceMarines/MarkOfNurgleFlavor" value="Благословение Нургла проявляется не только как набор ядовитых язв и болезней, но и как нечеловеческое состояние организма, необходимое для их выживания."/>
+	<entry name="ChaosSpaceMarines/MarkOfSlaanesh" value="Знак Слаанеша"/>
+	<entry name="ChaosSpaceMarines/MarkOfSlaaneshDescription" value="Посвящает отряд служению Слаанеш: +50% урона по раненым целям (меньше половины здоровья)."/>
+	<entry name="ChaosSpaceMarines/MarkOfSlaaneshFlavor" value="У последователей Слаанеша чувства и реакции повышены до сверхъестественного уровня, чтобы впитывать экстремальные, многогранные возбудители на поле битвы. Воин, одаренный таким образом, будет двигаться со сверхъестественной грацией и скоростью, его клинок извивается, как язык змеи, когда он наслаждается уродливым зрелищем смерти."/>
+	<entry name="ChaosSpaceMarines/MarkOfTzeentch" value="Знак Тзинча"/>
+	<entry name="ChaosSpaceMarines/MarkOfTzeentchDescription" value="Посвящает отряд служению Тзинчу."/>
+	<entry name="ChaosSpaceMarines/MarkOfTzeentchFlavor" value="Те, кто посвятил себя Тзинчу, пользуются защитой и предвидением Магистра Обращения."/>
+	<entry name="ChaosSpaceMarines/SkullsquirmBlight" value="Чума корчащихся черепов"/>
+	<entry name="ChaosSpaceMarines/SkullsquirmBlightDescription" value="Каждый ход наносит урон смежной вражеской пехоте или монструозным существам."/>
+	<entry name="ChaosSpaceMarines/SkullsquirmBlightFlavor" value="Самый любимый дар Дедушки Нургла — микроскопические черви, весело пляшущие и в костном мозге, и в разуме. Их радостный пир несёт благословенное разложение всем, кто становится свидетелем их божественного голода."/>
+	<entry name="ChaosSpaceMarines/DaemonforgeBullets" value="Демоническая кузница — боеприпасы"/>
+	<entry name="ChaosSpaceMarines/DaemonforgeBulletsDescription" value="Демоническая машина жертвует собственной жизненной силой, чтобы увеличить дальность и игнорировать снижение дистанционного урона."/>
+	<entry name="ChaosSpaceMarines/DaemonforgeBulletsFlavor" value="С каждым содрогающимся залпом Кузнечный изверг сжигает частицы собственной демонической сущности, выплёвывая снаряды губительного пламени, которые с воем прорывают завесу и прошивают смертные укрепления словно пергамент."/>
+	<entry name="ChaosSpaceMarines/IconOfDespair" value="Икона Отчаяния"/>
+	<entry name="ChaosSpaceMarines/IconOfDespairDescription" value="Икона Нургла, отражающая урон ближнего боя обратно атакующим. Можно применить к подразделению с любой Меткой Хаоса."/>
+	<entry name="ChaosSpaceMarines/IconOfDespairFlavor" value="Эта икона окружена миазмами болезней и безнадежности, обращая мысли любых ближайших противников к ужасной и неизбежной смерти, которая их ожидает."/>
+	<entry name="ChaosSpaceMarines/IconOfExcess" value="Икона Невоздержанности"/>
+	<entry name="ChaosSpaceMarines/IconOfExcessDescription" value="Икона Слаанеша, позволяющая перемещаться после атаки. Можно применить к подразделению с любой Меткой Хаоса."/>
+	<entry name="ChaosSpaceMarines/IconOfExcessFlavor" value="Благословлённые милостью Тёмного Принца, воины танцуют в битве со смертоносной грацией. Каждый убийственный удар становится новым па в бесконечном прекрасном вальсе разрушения."/>
+	<entry name="ChaosSpaceMarines/IconOfFlame" value="Икона Пламени"/>
+	<entry name="ChaosSpaceMarines/IconOfFlameDescription" value="Икона Тзинча, защищающая подразделение от атак наблюдения. Можно применить к подразделению с любой Меткой Хаоса."/>
+	<entry name="ChaosSpaceMarines/IconOfFlameFlavor" value="Изменяющий Пути окутывает своих слуг слоями обмана и заблуждений. Вражеские орудия следят за призраками, пока истинная угроза наносит удар, скрытая завесой смятения."/>
+	<entry name="ChaosSpaceMarines/IconOfVengeance" value="Икона Мести"/>
+	<entry name="ChaosSpaceMarines/IconOfVengeanceDescription" value="Икона Хаоса, снижающая потерю морали подразделения. Можно применить к подразделению с любой Меткой Хаоса."/>
+	<entry name="ChaosSpaceMarines/IconOfVengeanceFlavor" value="Эти иконы ярко сияют Варпом, фокусируя вредоносные энергии Хаоса на тех, кто их носит, и подталкивают их к актам самоубийственной храбрости в их стремлении вырвать победу у приспешников Бога-трупа."/>
+	<entry name="ChaosSpaceMarines/IconOfWrath" value="Икона Гнева"/>
+	<entry name="ChaosSpaceMarines/IconOfWrathDescription" value="Икона Кхорна, повышающая число атак, если на соседних клетках врагов больше, чем союзников. Можно применить к подразделению с любой Меткой Хаоса."/>
+	<entry name="ChaosSpaceMarines/IconOfWrathFlavor" value="Кровь слаще всего льётся, когда врагов больше. Икона Бога Крови пробуждает первобытную ярость в окружённых воинах — каждый противник становится ещё одним черепом для трона."/>
+	<entry name="ChaosSpaceMarines/MindBreakingMutations" value="Сокрушающие разум мутации"/>
+	<entry name="ChaosSpaceMarines/MindBreakingMutationsDescription" value="Соседние вражеские подразделения теряют дистанционную точность."/>
+	<entry name="ChaosSpaceMarines/MindBreakingMutationsFlavor" value="Одно присутствие отродья ломает разум и заставляет дрожать руки. Воины, встречавшие демонов и ксеносов, сами начинают трепетать перед этим искорёженным порождением Хаоса."/>
+	<entry name="ChaosSpaceMarines/RiteOfBlood" value="Обряд войны"/>
+	<entry name="ChaosSpaceMarines/RiteOfBloodDescription" value="Приносит население в жертву Кхорну: повышает скорость производства в Инфернальном фабрикаторе (техника) и Одержимой адской башне (авиация и колоссальные подразделения), а также добычу руды в Невольничьих шахтах."/>
+	<entry name="ChaosSpaceMarines/RiteOfBloodFlavor" value="У Кхорна могут быть и другие черты—определенное благородство и простота войны—но его жажда смерти и крови перевешивает их намного. Обряды во имя него приносят не только его благословение, но и увеличивают скорость работы рабов, держа их в страхе, так как они могут быть следующими жертвами."/>
+	<entry name="ChaosSpaceMarines/RiteOfPestilence" value="Обряд Мора"/>
+	<entry name="ChaosSpaceMarines/RiteOfPestilenceDescription" value="Приносит население в жертву Нурглу: повышает производство пищи и скорость производства в Культе и Генолабораториях абоминаторов (пехота)."/>
+	<entry name="ChaosSpaceMarines/RiteOfPestilenceFlavor" value="Обряд Мора не приносит явных жертв Нурглу—он просто притягивает его благословение на ваш народ. Принимая во внимание вирулентность болезней Нургла—Гниль, Хихикающая чума, Сочащаяся оспа—многие умрут от этих благословений, во имя него. Многие другие будут жить с ними и расти с чумной плодовитостью."/>
+	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasure" value="Обряд Нечестивого Удовольствия"/>
+	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasureDescription" value="Приносит население в жертву Слаанешу, повышая выработку влияния и лояльность."/>
+	<entry name="ChaosSpaceMarines/RiteOfUnholyPleasureFlavor" value="Залей уши воском, зашей рот, зажмурь глаза и свяжи своё тело. Только тогда призывай Слаанеша, чтобы ты не смог полностью поддаться неотразимым желаниям Бога Удовольствий."/>
+	<entry name="ChaosSpaceMarines/RiteOfChange" value="Обряд перемен"/>
+	<entry name="ChaosSpaceMarines/RiteOfChangeDescription" value="Пожертвуйте население Тзинчу, чтобы увеличить производство продукции Варп-кузни и исследований Архива Путей в городе."/>
+	<entry name="ChaosSpaceMarines/RiteOfChangeFlavor" value="Вызывать Изменителя имен очень рискованно—мало кто знает, что он сделает для продвижения своих непостижимых планов, а может нашлет проклятия, которые он приносит, если его отвлечь без конкретной цели. После Обряда перемен что-то видоизменяется, что-то исчезает, а что-то вживляется в городские стены—но это всегда чему-то учит."/>
+	<entry name="ChaosSpaceMarines/BloodRage" value="Кровавый гнев"/>
+	<entry name="ChaosSpaceMarines/BloodRageDescription" value="Повышает движение и позволяет игнорировать зону контроля."/>
+	<entry name="ChaosSpaceMarines/SensoryOverload" value="Перегрузка Сенсоров"/>
+	<entry name="ChaosSpaceMarines/SensoryOverloadDescription" value="Наносит урон всем окружающим врагам и ослепляет их. После применения способности подразделение может перемещаться."/>
+	<entry name="ChaosSpaceMarines/SensoryOverloadFlavor" value="Присутствие Демон-принца переполняет чувства смертных видениями невозможной красоты и невыразимого ужаса. Разумы ломаются, когда сама реальность становится невыносимой, и жертвы слепо бредут среди осколков собственного восприятия."/>
+	<entry name="ChaosSpaceMarines/GiftOfContagion" value="Дар заражения"/>
+	<entry name="ChaosSpaceMarines/GiftOfContagionDescription" value="Наносит периодический урон. Если цель погибает под действием эффекта, призывает Возвышенных чумных зомби в зависимости от ранга навыка."/>
+	<entry name="ChaosSpaceMarines/GiftOfContagionFlavor" value="Псайкер собирает облака заразы и гнили вокруг своих врагов, давая им благословение Отца Нургла."/>
+	<entry name="ChaosSpaceMarines/InfernalIndustry" value="Адская индустрия"/>
+	<entry name="ChaosSpaceMarines/InfernalIndustryDescription" value="Повышает броню всех ближайших подразделений."/>
+	<entry name="ChaosSpaceMarines/InfernalIndustryFlavor" value="Варп-кузнецы — бесподобные мастера технологий, без этических или исторических ограничений своих бывших лордов в Механикуме. Если они смогут увеличить функционирование объекта ценой нескольких сотен жизней-они это сделают."/>
+	<entry name="ChaosSpaceMarines/GodChosenWarlord" value="Избранный богами военачальник"/>
+	<entry name="ChaosSpaceMarines/GodChosenWarlordDescription" value="Пассивно повышает число атак и сопротивление урону союзных отрядов Космодесанта Хаоса в зоне действия."/>
+	<entry name="ChaosSpaceMarines/GodChosenWarlordFlavor" value="Избранный превыше всех, военачальник одним своим присутствием искривляет реальность, защищая последователей и наполняя их убийственной силой."/>
+	<entry name="ChaosSpaceMarines/Martyrdom" value="Мученичество"/>
+	<entry name="ChaosSpaceMarines/MartyrdomDescription" value="Это подразделение может жертвовать собственным здоровьем, чтобы лечить другие пехотные подразделения."/>
+	<entry name="ChaosSpaceMarines/MartyrdomFlavor" value="Каждая их рана — подношение Тёмным Богам. Боль превращается в силу, а смерть становится даром, поддерживающим верных."/>
+	<entry name="ChaosSpaceMarines/ShatterDefences" value="Расколотая защита"/>
+	<entry name="ChaosSpaceMarines/ShatterDefencesDescription" value="Увеличивает урон, получаемый подразделениями на выбранной клетке."/>
+	<entry name="ChaosSpaceMarines/ShatterDefencesFlavor" value="Что бы ни скрывали вражеские коллеги за спиной, Варп-кузнец может использовать тысячелетний опыт войн, чтобы посоветовать лучший способ обойти или уничтожить врагов."/>
+	<entry name="Necrons/NanoscarabReanimationBeam" value="Реанимационный поток наноскарабеев"/>
+	<entry name="Necrons/NanoscarabReanimationBeamDescription" value="Восстанавливает очки здоровья соседней союзной пехоте некронов."/>
+	<entry name="Necrons/NanoscarabReanimationBeamFlavor" value="Каноптековый реаниматор направляет поток наноскарабеев на близлежащие строения и подразделения некронов, задействуя и усиляя их реанимационные протоколы. И напротив, на органических существ это действует разрушительным образом."/>
+	<entry name="Necrons/NanoscarabRepairBeam" value="Ремонтный поток наноскарабеев"/>
+	<entry name="Necrons/NanoscarabRepairBeamDescription" value="Восстанавливает очки здоровья соседнему повреждённому союзному отряду."/>
+	<entry name="Necrons/NanoscarabRepairBeamFlavor" value="Каноптековый реаниматор направляет поток ремонтных наноскарабеев на повреждённого союзника, восстанавливая его живой металл."/>
+	<entry name="Necrons/TheArtOfWar" value="Искусство войны"/>
+	<entry name="Necrons/TheArtOfWarDescription" value="Повышает урон Повелителя некронов и соседних подразделений."/>
+	<entry name="Necrons/TheArtOfWarFlavor" value="Древние боевые протоколы проносятся по дремлющим энграммам, пробуждая воспоминания о завоеваниях времён Войны в Небесах. Там, где идёт Повелитель, его воины вспоминают ярость, некогда сокрушавшую богов."/>
+	<entry name="Necrons/SmallGaussPylon" value="Малый гаусс-пилон"/>
+	<entry name="Necrons/SmallGaussPylonDescription" value="Уменьшенная версия гаусс-пилона. Исключительно эффективна против антигравитационных, скиммерных и летающих подразделений."/>
+	<entry name="Necrons/SmallGaussPylonFlavor" value="Загадочные защитные башни Некронов, названные «Пилонами» теми, кто впервые столкнулся с ними. Они были впервые описаны в неисследованном мире WDY-272. Внезапно поднявшись из песков пустыни, Гауссовы пилоны открыли убийственный огонь без предупреждения. Танки и бронетранспортеры горели как спички, когда это оружие в форме полумесяца появилось из ниоткула и обрушило свой огонь на ничего не подозревающую колонну Имперской Гвардии, одновременно отражая ответный огонь."/>
+	<entry name="Necrons/TheArtOfWar" value="Искусство войны"/>
+	<entry name="Necrons/TheArtOfWarDescription" value="Повышает урон Повелителя некронов и соседних подразделений."/>
+	<entry name="Necrons/TheArtOfWarFlavor" value="Древние боевые протоколы проносятся по дремлющим энграммам, пробуждая воспоминания о завоеваниях времён Войны в Небесах. Там, где идёт Повелитель, его воины вспоминают ярость, некогда сокрушавшую богов."/>
+	<entry name="Necrons/StaffofSearingLight" value="Посох испепеляющего света"/>
+	<entry name="Necrons/StaffofSearingLightDescription" value="Наносит врагу урон, ослепляет его и снижает скорость перемещения."/>
+	<entry name="Necrons/FoundCity1" value="Основать город"/>
+	<entry name="Necrons/FoundCity1Description" value="Основывает город некронов, при этом подразделение остаётся на месте. Способность можно применять только на Гробницах некронов и не ближе четырёх клеток от другого города. Каждый дополнительный город после первого снижает лояльность во всех городах на 6."/>
+	<entry name="Necrons/EndlessSwarm" value="Бесконечный рой"/>
+	<entry name="Necrons/EndlessSwarmDescription" value="Снижает число атак в ближнем бою ближайших подразделений."/>
+	<entry name="Necrons/PurchaseOre" value="Преобразование материи"/>
+	<entry name="Necrons/PurchaseOreDescription" value="Обменивает энергию на руду."/>
+	<entry name="Necrons/PurchaseEnergy" value="Преобразование энергии"/>
+	<entry name="Necrons/PurchaseEnergyDescription" value="Обменивает руду на энергию."/>
+	<entry name="Necrons/HuntersFromHyperspace" value="Глубокий удар"/>
+	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Телепортирует на исследованную клетку и даёт свойство «Безжалостный» на один ход."/>
+	<entry name="Necrons/HuntersFromHyperspaceFlavor" value="С орбиты, из Варпа или из тёмной пустоты эти воины обрушиваются без предупреждения — туда, где враг слабее всего."/>
+	<entry name="SistersOfBattle/BringTheCondemned!" value="Приведите осуждённых!"/>
+	<entry name="SistersOfBattle/BringTheCondemned!Description" value="Разворачивает подразделение арко-флагеллянтов."/>
+	<entry name="SistersOfBattle/StirringRhetoric" value="Волнующая речь"/>
+	<entry name="SistersOfBattle/StirringRhetoricDescription" value="Диалогус и союзные отряды в зоне действия получают броню. Техника не получает бонус."/>
+	<entry name="SistersOfBattle/StirringRhetoricFlavor" value="“Нет другого света, кроме света Императора! Нет другой веры, кроме веры в Императора! Нет другой правды, кроме правды Императора!”&lt;br/&gt; — первое провозглашение Диалогус из ордена Громогласного Завета"/>
+	<entry name="SistersOfBattle/WarHymnDescription" value="Повышает ближние атаки выбранному союзному подразделению Адепта Сороритас, не относящемуся к сверхтяжёлым."/>
+	<entry name="SistersOfBattle/ChaseTheProfane" value="Чудо праведного порыва"/>
+	<entry name="SistersOfBattle/ChaseTheProfaneDescription" value="Даёт подразделению бонус к движению."/>
+	<entry name="SistersOfBattle/ChaseTheProfaneFlavor" value="С пылающими сердцами и несломленной волей Сёстры устремляются вперёд. В этот благословенный миг воля Императора несёт их быстрее, чем способна двигаться смертная плоть."/>
+	<entry name="SistersOfBattle/SacralVigor" value="Сакральная энергия"/>
+	<entry name="SistersOfBattle/SacralVigorDescription" value="Священный обряд, восстанавливающий очки здоровья всем пехотным подразделениям за раунд."/>
+	<entry name="SistersOfBattle/SacralVigorFlavor" value="“А что наносимые нам раны, сёстры? Так ли дорога нам наша плоть, так ли священна наша красота? Разорвите эти порезы, раскройте их — они лишь пылинки на своевольном ветру. Никогда не забывайте, что реальна лишь наша вера, а боль, как и жизнь, преходяща”.&lt;br/&gt; — Канонисса Вандир, «В память о добродетели»"/>
+	<entry name="SistersOfBattle/ConvictionOfFaith" value="Чудо веры"/>
+	<entry name="SistersOfBattle/ConvictionOfFaithDescription" value="Сбрасывает перезарядку способности «Акт веры»."/>
+	<entry name="SistersOfBattle/ConvictionOfFaithFlavor" value="В горниле битвы сияющая волна преданности захлёстывает верных. На одно биение сердца завеса приподнимается — и в этот святой миг любое деяние вновь становится возможным."/>
+	<entry name="SistersOfBattle/DivineBurden" value="Божественное бремя"/>
+	<entry name="SistersOfBattle/DivineBurdenDescription" value="Позволяет подразделению игнорировать свойство оружия «Тяжёлое»."/>
+	<entry name="SistersOfBattle/DivineBurdenFlavor" value="Сёстры Адепта Сороритас преисполнены осознания того, что бояться им нужно лишь одного — стать позором Императора Человечества. Вооружённые такой верой, они способны на беспрецедентные свершения."/>
+	<entry name="SistersOfBattle/KrakGrenade" value="Крак-граната"/>
+	<entry name="SistersOfBattle/KrakGrenadeDescription" value="Крак-граната"/>
+	<entry name="SistersOfBattle/KrakGrenadeFlavor" value="Крак-граната"/>
+	<entry name="SistersOfBattle/FragGrenade" value="Фраг-граната"/>
+	<entry name="SistersOfBattle/FragGrenadeDescription" value="Фраг-граната"/>
+	<entry name="SistersOfBattle/FragGrenadeFlavor" value="Фраг-граната"/>
+	<entry name="SistersOfBattle/ThePassion" value="Неистовство"/>
+	<entry name="SistersOfBattle/ThePassionDescription" value="Повышает точность в ближнем бою и броню Канониссы и соседних союзных подразделений.&lt;br/&gt;&lt;br/&gt;&lt;string name='Actions/SistersOfBattle/ActOfFaithDescription'/&gt;"/>
+	<entry name="SistersOfBattle/ThePassionFlavor" value="Канонисса ведёт своих сестёр сквозь хаос рукопашной схватки, разя врагов со скоростью и ненавистью, порождёнными святым пылом."/>
+	<entry name="SistersOfBattle/LightOfTheEmperor" value="Свет Императора"/>
+	<entry name="SistersOfBattle/LightOfTheEmperorDescription" value="Повышает точность и обзор, а также немного исцеляет.&lt;br/&gt;&lt;br/&gt;&lt;string name='Actions/SistersOfBattle/ActOfFaithDescription'/&gt;"/>
+	<entry name="SistersOfBattle/LightOfTheEmperorFlavor" value="Сёстры Адепта Сороритас преисполнены осознания того, что бояться им нужно лишь одного — стать позором Императора Человечества. Вооружённые такой верой, они способны на беспрецедентные свершения."/>
+	<entry name="SistersOfBattle/Bodyguard" value="Телохранитель"/>
+	<entry name="SistersOfBattle/BodyguardDescription" value="Даёт дополнительную защиту соседним союзным подразделениям."/>
+	<entry name="SistersOfBattle/BodyguardFlavor" value="Целестинки — Сёстры, наиболее пылающие военным духом, проявляющие себя в самых жарких сражениях. Они часто служат канониссам телохранителями и защитниками и готовы голову сложить ради сохранности госпожи."/>
+	<entry name="SistersOfBattle/MartyredArsenal" value="Арсенал мучеников"/>
+	<entry name="SistersOfBattle/MartyredArsenalDescription" value="Священный обряд, повышающий скорость производства в Приорате легатин."/>
+	<entry name="SistersOfBattle/MartyredArsenalFlavor" value="“И неумолима будет инквизиция верующих. Ничто не воспрепятствует воле их; ни законы людей иль ксеносов; ни сомнения, ни друзья; ни сталь, ни пластибетон, ни адамантий”.&lt;br/&gt; — Канонисса Вандир, «В память о добродетели»"/>
+	<entry name="SistersOfBattle/EternalCrusade" value="Чудо возрождённого духа"/>
+	<entry name="SistersOfBattle/EternalCrusadeDescription" value="Восстанавливает мораль выбранного подразделения."/>
+	<entry name="SistersOfBattle/EternalCrusadeFlavor" value="Искра божественного рвения вновь загорается в утомлённых сердцах, возвышая их над страхом. В свете Императора их дух вновь восстаёт несокрушимым."/>
+	<entry name="SistersOfBattle/WarmachinesWrath" value="Чудо чудесного производства"/>
+	<entry name="SistersOfBattle/WarmachinesWrathDescription" value="Повышает производство всех зданий, выпускающих подразделения."/>
+	<entry name="SistersOfBattle/WarmachinesWrathFlavor" value="Праведным гимном и святым огнём Сёстры пробуждают освящённые кузницы к чудесному рвению, вооружая верных с божественной быстротой. Но такие благословения предназначены лишь Его воинам, а не камню и строительным лесам."/>
+	<entry name="SistersOfBattle/MiracleOfFaith" value="Чудо веры"/>
+	<entry name="SistersOfBattle/MiracleOfFaithDescription" value="Сбрасывает перезарядку способности «Акт веры»."/>
+	<entry name="SistersOfBattle/MiracleOfFaithFlavor" value="В горниле битвы сияющая волна преданности захлёстывает верных. На одно биение сердца завеса приподнимается — и в этот святой миг любое деяние вновь становится возможным."/>
+	<entry name="SistersOfBattle/UpliftedMiracleOfFaith" value="Возвышенное чудо веры"/>
+	<entry name="SistersOfBattle/UpliftedMiracleOfFaithDescription" value="Сокращает перезарядку «Чуда веры»."/>
+	<entry name="SistersOfBattle/UpliftedMiracleOfFaithFlavor" value="В горниле битвы сияющая волна преданности захлёстывает верных. На одно биение сердца завеса приподнимается — и в этот святой миг любое деяние вновь становится возможным."/>
+	<entry name="SistersOfBattle/MiracleOfReignitedSpirit" value="Чудо возрождённого духа"/>
+	<entry name="SistersOfBattle/MiracleOfReignitedSpiritDescription" value="Восстанавливает мораль выбранного подразделения."/>
+	<entry name="SistersOfBattle/MiracleOfReignitedSpiritFlavor" value="Искра божественного рвения вновь загорается в утомлённых сердцах, возвышая их над страхом. В свете Императора их дух вновь восстаёт несокрушимым."/>
+	<entry name="SistersOfBattle/UpliftedMiracleOfReignitedSpirit" value="Возвышенное чудо возрождённого духа"/>
+	<entry name="SistersOfBattle/UpliftedMiracleOfReignitedSpiritDescription" value="«Чудо возрождённого духа» также восстанавливает выбранному подразделению очки здоровья."/>
+	<entry name="SistersOfBattle/UpliftedMiracleOfReignitedSpiritFlavor" value="Искра божественного рвения вновь загорается в утомлённых сердцах, возвышая их над страхом. В свете Императора их дух вновь восстаёт несокрушимым."/>
+	<entry name="SistersOfBattle/MiracleOfDivineShielding" value="Чудо божественного щита"/>
+	<entry name="SistersOfBattle/MiracleOfDivineShieldingDescription" value="Даёт чрезвычайно высокое снижение урона, но запрещает перемещение и уменьшает наносимый урон."/>
+	<entry name="SistersOfBattle/MiracleOfDivineShieldingFlavor" value="Окутанная несокрушимым светом Императора, Сестра становится непреклонным оплотом. Пусть её клинок замрёт и шаг ослабеет — одной веры достаточно, чтобы отвести самые сокрушительные удары."/>
+	<entry name="SistersOfBattle/MiracleOfPurifyingAgony" value="Чудо очищающей агонии"/>
+	<entry name="SistersOfBattle/MiracleOfPurifyingAgonyDescription" value="Подразделение получает бонус к урону, но в конце каждого хода само получает урон."/>
+	<entry name="SistersOfBattle/MiracleOfPurifyingAgonyFlavor" value="В священной муке их вера пылает ярче всего; каждая рана — молитва, каждый приступ боли — обновлённая клятва. Через святое страдание их гнев очищается, и первыми его пламя ощущают враги."/>
+	<entry name="SistersOfBattle/MiracleOfRighteousMomentum" value="Чудо праведного порыва"/>
+	<entry name="SistersOfBattle/MiracleOfRighteousMomentumDescription" value="Даёт подразделению бонус к движению."/>
+	<entry name="SistersOfBattle/MiracleOfRighteousMomentumFlavor" value="С пылающими сердцами и несломленной волей Сёстры устремляются вперёд. В этот благословенный миг воля Императора несёт их быстрее, чем способна двигаться смертная плоть."/>
+	<entry name="SistersOfBattle/UpliftedMiracleOfRighteousMomentumn" value="Возвышенное чудо праведного порыва"/>
+	<entry name="SistersOfBattle/UpliftedMiracleOfRighteousMomentumDescription" value="«Чудо праведного порыва» также позволяет игнорировать вражеские зоны контроля и сокращает перезарядку."/>
+	<entry name="SistersOfBattle/LitanyOfHealingGrace" value="Литания исцеляющей благодати"/>
+	<entry name="SistersOfBattle/LitanyOfHealingGraceDescription" value="Имагифаеры теперь каждый ход восстанавливают здоровье окружающей союзной пехоте."/>
+	<entry name="SistersOfBattle/LitanyOfHealingGraceFlavor" value="Пока Имагифаер произносит священный стих, от её реликвий разливается мягкое сияние. Плоть срастается, дух укрепляется, а милость Императора исцеляет то, что разорвали сталь и пламя."/>
+	<entry name="SistersOfBattle/BenedictionOfTheHolyMachine" value="Благословение святой машины"/>
+	<entry name="SistersOfBattle/BenedictionOfTheHolyMachineDescription" value="Увеличивает дальность всего оружия.&lt;br/&gt;&lt;br/&gt;&lt;string name='Actions/SistersOfBattle/ActOfFaithDescription'/&gt;"/>
+	<entry name="SistersOfBattle/BenedictionOfTheHolyMachineFlavor" value="Помазанная священными маслами и пробуждённая огнём непоколебимой веры, машина восстаёт под боевой гимн. Её сенсоры обостряются, словно взор Серафима, а орудия сияют праведной целью. На краткий миг воля Императора гудит в каждом проводе, каждом болте, каждой шёпотом произнесённой молитве — даруя машине ясность, пронзающую саму даль. Так металл говорит на языке преданности."/>
+	<entry name="SistersOfBattle/DominionRange" value="Божественное указание"/>
+	<entry name="SistersOfBattle/DominionRangeDescription" value="Увеличивает дальность оружия.&lt;br/&gt;&lt;br/&gt;&lt;string name='Actions/SistersOfBattle/ActOfFaithDescription'/&gt;"/>
+	<entry name="SistersOfBattle/DominionRangeFlavor" value="&lt;string name='Actions/SistersOfBattle/DivineGuidanceFlavor'/&gt;"/>
+	<entry name="SistersOfBattle/FaithDrivenAfterburn" value="Форсаж веры"/>
+	<entry name="SistersOfBattle/FaithDrivenAfterburnDescription" value="Повышает движение.&lt;br/&gt;&lt;br/&gt;&lt;string name='Actions/SistersOfBattle/ActOfFaithDescription'/&gt;"/>
+	<entry name="SistersOfBattle/FaithDrivenAfterburnFlavor" value="Зажжённые несгибаемой верой двигатели самолёта ревут святой яростью. В этом благословенном пламени смертные пределы исчезают, и сами небеса уступают воле верных."/>
+	<entry name="SistersOfBattle/LanceOfTheEmperor" value="Копьё Императора"/>
+	<entry name="SistersOfBattle/LanceOfTheEmperorDescription" value="Повышает движение, но запрещает использовать дистанционное оружие.&lt;br/&gt;&lt;br/&gt;&lt;string name='Actions/SistersOfBattle/ActOfFaithDescription'/&gt;"/>
+	<entry name="SistersOfBattle/LanceOfTheEmperorFlavor" value="“Не следует подвергать сомнению благородство Квестора Империалис. Но если говорить о вере, то никто не сравнится с рыцарем-копейщиком, который идет в бой, вооружённый лишь пикой и собственной невероятной скоростью, молясь о том, чтобы добраться до вражеских позиций. Под стать нашим собственным войскам!”&lt;br/&gt; — Канонисса Вандир, «Во имя стратегии»"/>
+	<entry name="Tau/VolleyFire" value="Залповый огонь"/>
+	<entry name="Tau/VolleyFireDescription" value="Повышает число дистанционных атак соседней союзной пехоты."/>
+	<entry name="Tau/VolleyFireFlavor" value="Под постоянным присмотром Тутора подразделения касты Огня учатся прятаться, ждать подходящего момента и стрелять как один. Залп импульсной энергии бьет как неоновый фейерверк и может основательно деморализовать врагов."/>
+	<entry name="Tau/BreakComposure" value="Слом самообладания"/>
+	<entry name="Tau/BreakComposureDescription" value="Союзная пехота в зоне действия снижает мораль атакованных ею подразделений."/>
+	<entry name="Tau/BreakComposureFlavor" value="Хотя Т'ау и не крепки физически, они могут внушать страх своим врагам более тонкими средствами—изматывая их так, что они не могут сосредоточиться, окружая их, заставляя их идти по тактическим путям, которые ведут только к повторным неудачам. Иногда вам даже не нужно соприкасаться с врагом, чтобы победить его."/>
+
+	<entry name="Tau/MontkaDescription" value="Метастратегия, которая увеличивает наносимый урон союзных подразделений Т'ау в этом районе вражеским подразделениям, которые не атакуют. Общая перезарядка с другими метастратегиями."/>
+	<entry name="Tau/RinyonDescription" value="Метастратегия, которая повышает передвижение союзных подразделений Т'ау в этом районе. Общая перезарядка с другими метастратегиями."/>
+	<entry name="Tau/PreciseShotDescription" value="Атака из импульсной винтовки с повышенной бронебойностью и дальностью."/>
+	<entry name="Tau/RipykaDescription" value="Призывает временную команду в БСК XV8 «Кризис» на свободную клетку суши. Она может действовать сразу."/>
+	<entry name="Tau/DroneFlood" value="Нашествие дронов"/>
+	<entry name="Tau/DroneFloodDescription" value="Мгновенно сбрасывает перезарядку всех способностей дронов у одного подразделения."/>
+	<entry name="Tau/AutomatedRepairSystem" value="Автоматическая система ремонта"/>
+	<entry name="Tau/AutomatedRepairSystemDescription" value="Система поддержки, восстанавливающая очки здоровья каждый ход."/>
+	<entry name="Tau/AutomatedRepairSystemFlavor" value="Крошечные ремонтные дроны кружатся над поврежденными системами, чтобы восстановить их работоспособность в самом пекле битвы."/>
+	<entry name="Tau/CamouflageSystem" value="Система маскировки"/>
+	<entry name="Tau/CamouflageSystemDescription" value="Система поддержки, защищающая от атак наблюдения."/>
+	<entry name="Tau/CamouflageSystemFlavor" value="Продвинутые проекторы голографического поля искривляют свет вокруг боевых костюмов Тау, делая их почти невидимыми для оптических сенсоров и невооружённого глаза. Эта передовая технология скрытности — вершина инженерного искусства Касты Земли."/>
+	<entry name="Tau/SummonTheHounds" value="Призвать гончих круутов"/>
+	<entry name="Tau/SummonTheHoundsDescription" value="Призывает обученных гончих круутов на 3 хода."/>
+	<entry name="Tau/SummonTheHoundsFlavor" value="Всадник на крутоксе издаёт череду гортанных криков, разносящихся под лесным пологом. Древние узы крови и охоты пробуждаются в тенях, и вскоре появляется стая — сухие хищные тела, чьи острые чувства уже нацелены на свежую добычу. В этих зелёных охотничьих угодьях крууты вспоминают, кем являются на самом деле."/>
+	<entry name="Tau/RestorativeNanites" value="Система поддержки восстановительными нанитами"/>
+	<entry name="Tau/RestorativeNanitesDescription" value="Рой нанитов, который даёт соседней пехоте, не являющейся боевыми костюмами, периодическое исцеление."/>
+	<entry name="Tau/RestorativeNanitesFlavor" value="Включает Огненных Воинов, Штурмовиков, Следопытов, Эфирных, Огненных Клинков Кадры, всадников на крутоксах, гончих круутов и веспидов."/>
+	<entry name="Tau/NanitesInRange" value="Наниты в радиусе"/>
+	<entry name="Tau/NanitesInRangeDescription" value="Это подразделение восстанавливает здоровье каждый ход, пока находится рядом с подразделением, оснащённым системой восстановительных нанитов."/>
+	<entry name="Tau/SummonMyGuard!" value="Призвать мою гвардию!"/>
+	<entry name="Tau/SummonMyGuard!Description" value="Призывает временное подразделение Огненных Воинов-штурмовиков."/>
+	<entry name="Tau/SummonMyGuard!Flavor" value="Призыв Эфирного не остаётся без ответа — его гвардия связана честью и верой, и её преданность непоколебима, когда она выступает, чтобы заслонить господина."/>
+	<entry name="Tau/EtheralCommand" value="Приказ эфирного"/>
+	<entry name="Tau/EtheralCommandDescription" value="Отдаёт подразделению приказ голосом Эфирных и восстанавливает выбранной цели очко действия."/>
+	<entry name="Tau/EtheralCommandFlavor" value="Услышать голос Эфирного — значит ощутить на себе тяжесть самого Высшего Блага. Даже изнемогая, ни один воин не посмеет дрогнуть под таким руководством."/>
+	<entry name="Tau/TheGreaterGood" value="Для Высшего Блага"/>
+	<entry name="Tau/TheGreaterGoodDescription" value="Пассивно: воодушевлённые Эфирным, войска Тау в зоне действия получают неснижаемое сокращение дистанционного урона."/>
+	<entry name="Tau/TheGreaterGoodFlavor" value="Присутствие Эфирного закаляет дух Касты Огня. Боль отбрасывается прочь: терпеть молча — значит служить Тау’ва."/>
+	<entry name="Tau/WillOfTheGreaterGood" value="Воля Великого Блага"/>
+	<entry name="Tau/WillOfTheGreaterGoodDescription" value="Берёт под контроль выбранное вражеское подразделение с низкой моралью. Действует до гибели Эфирного."/>
+	<entry name="Tau/WillOfTheGreaterGoodFlavor" value="Слова Эфирного — не приказ, а откровение. Перед волей Высшего Блага смолкают даже самые яростные умы, и враг, ещё миг назад готовый убивать, склоняется перед Тау’ва."/>
+	<entry name="Tau/TracerRounds" value="Система трассирующих боеприпасов"/>
+	<entry name="Tau/TracerRoundsDescription" value="Система поддержки, накладывающая на поражённые цели статус «Подсвечен», который снижает их защиту от дистанционного урона."/>
+	<entry name="Tau/TracerRoundsFlavor" value="Система трассировки создана с единственной целью: ни пыль, ни дым, ни обломки, ни укрепления не должны скрыть добычу от охотника. Каждый снаряд несёт спектральную метку, пробивающую помехи и привязывающуюся к энергетической сигнатуре врага. После метки наши комплексы наведения видят цель с абсолютной ясностью, словно она стоит под открытым небом. Элегантность неизбежности."/>
+	<entry name="Tau/Krootox" value="Система трассирующих боеприпасов"/>
+	<entry name="Tau/TracerRoundsDescription" value="Система поддержки, накладывающая на поражённые цели статус «Подсвечен», который снижает их защиту от дистанционного урона."/>
+	<entry name="Tau/TracerRoundsFlavor" value="Система трассировки создана с единственной целью: ни пыль, ни дым, ни обломки, ни укрепления не должны скрыть добычу от охотника. Каждый снаряд несёт спектральную метку, пробивающую помехи и привязывающуюся к энергетической сигнатуре врага. После метки наши комплексы наведения видят цель с абсолютной ясностью, словно она стоит под открытым небом. Элегантность неизбежности."/>
+	<entry name="Tau/RampagerCharge" value="Натиск рампейджеров"/>
+	<entry name="Tau/RampagerChargeDescription" value="Повышает урон и снижение урона."/>
+	<entry name="AstraMilitarum/DeepStrike" value="Глубокий удар"/>
+	<entry name="AstraMilitarum/DeepStrikeDescription" value="Телепортирует на выбранную исследованную плитку."/>
+	<entry name="AstraMilitarum/DeepStrikeFlavor" value="Жуткие друкари из теневого царства Элиндрах будто бы порхают между реальностями, проходя из теней одного мира в другой. Таким образом эти чудовищные твари беспрепятственно преодолевают защитные средства, стражей и щиты."/>
+	<entry name="AstraMilitarum/PsyonicGift" value="Псионический дар"/>
+	<entry name="AstraMilitarum/PsyonicGiftDescription" value="Этот дар биомантии повышает очки здоровья псайкера."/>
+	<entry name="AstraMilitarum/PsyonicGiftFlavor" value="Коснувшийся Варпа, но не поглощённый им, псайкер приспосабливается к напряжению. Вены гудят от сырой энергии, плоть твердеет под невидимым давлением — разум укрепляется, сосуд преображается."/>
+	<entry name="AstraMilitarum/Sacrifice" value="Жертва"/>
+	<entry name="AstraMilitarum/SacrificeDescription" value="Восстанавливает союзнику очки здоровья ценой собственных очков здоровья биоманта и на 1 ход повышает его защиту от неснижаемого дистанционного урона."/>
+	<entry name="AstraMilitarum/SacrificeFlavor" value="Тихо шепча литанию дрожащими губами, псайкер черпает жизнь не из Варпа, а из собственных угасающих сил. Боль разделена, раны затягиваются — цену платит лишь он."/>
+	<entry name="AstraMilitarum/Bullgrynreinforcements" value="Подкрепления буллгринами"/>
+	<entry name="AstraMilitarum/BullgrynreinforcementsDescription" value="Разворачивает подразделение буллгринов."/>
+	<entry name="AstraMilitarum/MediPack1" value="Большие аптечки"/>
+	<entry name="AstraMilitarum/MediPack1Description" value="Даёт батареям полевой артиллерии, аттиланским всадникам, псайкерам Вирдвейн и буллгринам возможность лечить себя в бою."/>
+	<entry name="AstraMilitarum/MediPack1Flavor" value="Медпакеты содержат все необходимые медикаменты, перевязочные материалы и хирургические инструменты для возврата раненого Имперского гвардейца в бой, или чтобы спасти ему жизнь без необходимых квалифицированных навыков."/>
+	<entry name="AstraMilitarum/HeroesProductionEdict" value="Героическая доктрина"/>
+	<entry name="AstraMilitarum/HeroesProductionEdictDescription" value="Повышает скорость производства в Святилище Аквилы."/>
+	<entry name="AstraMilitarum/HeroesProductionEdictFlavor" value="Во времена бесконечной войны героев не находят — их куют. Эта доктрина гарантирует, что командиры будут возвышаться быстро и поведут войска там, где другие дрогнут."/>
+	<entry name="AstraMilitarumFoodEdict" value="Агрономический бум"/>
+	<entry name="AstraMilitarumFoodEdictDescription" value="Повышает производство пищи всеми зданиями города, кроме штаба."/>
+	<entry name="AstraMilitarumFoodEdictFlavor" value="Эдикт, Департаменто Муниторум: для всех Имперских подданных. Личные рационы уменьшаются—немедленно вступает в силу. Арбитры были отправлены на фермы, зернохранилища и склады для обеспечения соблюдения положений эдикта."/>
+	<entry name="AstraMilitarumOreEdict" value="Квоты Добычи"/>
+	<entry name="AstraMilitarumOreEdictDescription" value="Повышает производство руды всеми зданиями города, кроме штаба."/>
+	<entry name="AstraMilitarumOreEdictFlavor" value="Эдикт, Департаменто Муниторум: для всех мастеров мануфактур: для этого цикла должна быть обеспечена непрерывная работа обслуживающего персонала. Потери работников должны быть замещены из людей нижних категорий штрафников и Трудовой службы."/>
+	<entry name="AstraMilitarumResearchEdict" value="Откровения Омниссии"/>
+	<entry name="AstraMilitarumResearchEdictDescription" value="Повышает производство исследований всеми зданиями города, кроме штаба."/>
+	<entry name="AstraMilitarumResearchEdictFlavor" value="Эдикт, Адептус Механикус: для всех Техножрецов. В течение этого цикла, стремление к знанию имеет более высокий приоритет. Исследования конструкций, исследовательские миссии должны поощряться. Хвала Омниссии!"/>
+	<entry name="AstraMilitarumEnergyEdict" value="Горячий запуск"/>
+	<entry name="AstraMilitarumEnergyEdictDescription" value="Повышает производство энергии всеми зданиями города, кроме штаба."/>
+	<entry name="AstraMilitarumEnergyEdictFlavor" value="Эдикт, Департаменто Муниторум: для всех Мастеров силовых блоков. Защита должна быть удалена со всех плазменных ионизаторов; Трудовая служба должна пополнять трудовые ресурсы, потерянные в результате аварий, без дополнительного разрешения."/>
+	<entry name="AstraMilitarum/HearMyCommand" value="Слушай мой приказ!"/>
+	<entry name="AstraMilitarum/HearMyCommandDescription" value="Восстанавливает очко действия выбранному пехотному подразделению."/>
+	<entry name="AstraMilitarum/Granadelaunchers" value="Гранатомёт"/>
+	<entry name="AstraMilitarum/GranadelaunchersDescription" value="Выпускает залп осколочных гранат."/>
+	<entry name="AstraMilitarum/GranadelaunchersFlavor" value="Массовые, надёжные и проверенные войной гранатомёты придают обычному гвардейцу весомый аргумент: несколько точно положенных гранат способны разметать мешки с песком, очистить траншею и переломить ход перестрелки."/>
+	<entry name="AstraMilitarum/AstraBasic" value="Эдикт базового производства"/>
+	<entry name="AstraMilitarum/AstraBasicDescription" value="Повышает производство энергии, руды, влияния, пищи и исследований. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
+	<entry name="AstraMilitarum/AstraDefence" value="Эдикт мобилизации гарнизона"/>
+	<entry name="AstraMilitarum/AstraDefenceDescription" value="Даёт союзным подразделениям на городских клетках дополнительную броню и дальность дистанционного оружия, а также повышает производство влияния и лояльности. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
+	<entry name="AstraMilitarum/AstraProd" value="Эдикт производства сухопутных войск"/>
+	<entry name="AstraMilitarum/AstraProdDescription" value="Повышает производство в Имперских казармах, Казармах ветеранов и Мануфакторуме. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
+	<entry name="AstraMilitarum/AstraProd2" value="Эдикт производства тяжёлой техники"/>
+	<entry name="AstraMilitarum/AstraProd2Description" value="Повышает производство в Комплексе тяжёлой бронетехники и Литейной тяжёлой поддержки. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
+	<entry name="AstraMilitarum/AstraRes" value="Эдикт добычи ресурсов"/>
+	<entry name="AstraMilitarum/AstraResDescription" value="Повышает производство руды, энергии и пищи. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
+	<entry name="AstraMilitarum/AstraUtility" value="Административный эдикт"/>
+	<entry name="AstraMilitarum/AstraUtilityDescription" value="Повышает производство исследований и выработку Трудовой службы. &lt;br/&gt;&lt;br/&gt;Одновременно может действовать только один эдикт."/>
+	<entry name="AstraMilitarum/FixBayonets!" value="Приказ: примкнуть штыки!"/>
+	<entry name="AstraMilitarum/FixBayonets!Description" value="Все подразделения в зоне действия получают снижение урона в ближнем бою."/>
+	<entry name="AstraMilitarum/MoveMoveMove!" value="Приказ: вперёд, вперёд, вперёд!"/>
+	<entry name="AstraMilitarum/MoveMoveMove!Description" value="Все подразделения в зоне действия получают очко движения, даже если уже перемещались в этом ходу."/>
+	<entry name="AstraMilitarum/DutyAndHonour!" value="Приказ: долг и честь!"/>
+	<entry name="AstraMilitarum/DutyAndHonour!Description" value="Все подразделения в зоне действия мгновенно получают мораль и получают меньше урона по морали."/>
+	<entry name="AstraMilitarum/TakeCover!" value="Приказ: в укрытие!"/>
+	<entry name="AstraMilitarum/TakeCover!Description" value="Все подразделения в зоне действия получают снижение дистанционного урона. Бонус действует только на подразделения, которые ещё не перемещались в этом ходу."/>
+	<entry name="AstraMilitarum/TakeAim!" value="Приказ: целься!"/>
+	<entry name="AstraMilitarum/TakeAim!Description" value="Все подразделения в зоне действия получают точность, повышающую их урон. Бонус действует только на подразделения, которые ещё не перемещались в этом ходу."/>
+	<entry name="Necrons/HuntersFromHyperspace" value="Глубокий удар"/>
+	<entry name="Necrons/HuntersFromHyperspaceDescription" value="Телепортирует на исследованную клетку и даёт свойство «Безжалостный» на один ход."/>
+	<entry name="Necrons/HuntersFromHyperspaceFlavor" value="С орбиты, из Варпа или из тёмной пустоты эти воины обрушиваются без предупреждения — туда, где враг слабее всего."/>
+	<entry name="AdeptusMechanicus/GiftOfTheOmnissiah" value="Дар Омниссии"/>
+	<entry name="AdeptusMechanicus/GiftOfTheOmnissiahDescription" value="Повышает очки здоровья и число атак этого подразделения."/>
+	<entry name="AdeptusMechanicus/GiftOfTheOmnissiahFlavor" value="Доказавшим свою ценность перед Омниссией техножрецы даруют могущественные Благословения."/>
+	<entry name="AdeptusMechanicus/Crippled" value="Искалечен"/>
+	<entry name="AdeptusMechanicus/CrippledDescription" value="Снижает движение и точность техники."/>
+	<entry name="AdeptusMechanicus/Shutdown" value="Отключение"/>
+	<entry name="AdeptusMechanicus/ShutdownDescription" value="Снижает движение и точность техники."/>
+	<entry name="ConstructImperialStrongpoint" value="Построить &lt;string name='Units/AstraMilitarum/ImperialStrongpoint'/&gt;"/>
+	<entry name="ConstructImperialStrongpointDescription" value="&lt;string name='Units/AstraMilitarum/ImperialStrongpointDescription'/&gt;"/>
+	<entry name="ConstructImperialStrongpointFlavor" value="&lt;string name='Units/AstraMilitarum/ImperialStrongpointFlavor'/&gt;"/>
+	<entry name="ConstructVoidshieldBastion" value="Возвести бастион с пустотным щитом"/>
+	<entry name="ConstructVoidshieldBastionDescription" value="Освящённая техножрецами крепость Адептус Механикус, защищённая перекрывающимися пустотными полями и вооружённая разрушительными фосфорными пушками. Батареи тяжёлых стабберов обеспечивают ближнюю оборону; каждая требует ручного управления."/>
+	<entry name="ConstructVoidshieldBastionFlavor" value="Гибрид имперского бастиона и генератора пустотного щита, это укрепление создано Адептус Механикус, чтобы стать непоколебимым якорем поля боя. Окутанное трескучим пустотным щитом и вооружённое фосфорными пушками, оно выдерживает сокрушительные атаки и одновременно выжигает врага алхимическим пламенем с машинной точностью. Святилище стали и схем, оно соединяет веру и функцию — неподвижное, несокрушимое и беспощадное."/>
+	<entry name="AdeptusMechanicus/GalvanicAegis" value="Гальванический эгис"/>
+	<entry name="AdeptusMechanicus/GalvanicAegisDescription" value="Это защитное силовое поле повышает броню выбранного союзного подразделения."/>
+	<entry name="AdeptusMechanicus/ForcefieldFlavor" value="Сплетённое из дуг трескучей энергии и дата-молитв, поле Гальванического эгиса исходит от командных жезлов техножреца-манипула. Накрывая союзные подразделения, оно искажает вражеский огонь, рассеивает кинетические удары и защищает плоть священной геометрией электростатического единства. Это не просто энергия — это воплощённая доктрина, живая формула защиты, освящённая Богом-Машиной."/>
+	<entry name="AdeptusMechanicus/DigitalWeapons" value="Цифровое оружие"/>
+	<entry name="AdeptusMechanicus/DigitalWeaponsDescription" value="Эти миниатюрные энергетические излучатели мгновенно прожигают бронеплиты и выводят из строя двигатели."/>
+	<entry name="AdeptusMechanicus/DigitalWeaponsFlavor" value="Крохотные, но смертоносные, эти миниатюрные энергетические излучатели скрыты в мехадендритах и аугметических конечностях техножрецов. Под управлением ноосферных алгоритмов наведения и воли Бога-Машины они испускают точечные импульсы фазоразрушающей энергии, способные перегружать системы техники, плавить бронеплиты и мгновенно выводить двигатели из строя."/>
+	<entry name="AdeptusMechanicus/Armorbane" value="Поражение брони"/>
+	<entry name="AdeptusMechanicus/ArmorbaneDescription" value="Этот дата-вирус снижает броню выбранного вражеского подразделения."/>
+	<entry name="AdeptusMechanicus/ArmorbaneFlavor" value="Высвобождая потоки противоброневых дата-вирусов и сфокусированные гравитационные импульсы, техножрецы Марса активируют протокол «Поражение брони», разрушая священную целостность вражеской стали. Бронеплиты прогибаются, пустотные уплотнения лопаются, укрепления трескаются, а некогда гордые машины войны превращаются в лом под неумолимой логикой уничтожения Механикус."/>
+	<entry name="AdeptusMechanicus/DeployBreacher" value="Развернуть Катафрона-разрушителя"/>
+	<entry name="AdeptusMechanicus/DeployBreacherDescription" value="Разворачивает подразделение Катафронов-разрушителей."/>
+	<entry name="AdeptusMechanicus/DeployBreacherFlavor" value="Лязгающие молитвы машинного кода разносятся в затянутом дымом воздухе, когда техножрец-доминус взмахом сервоклешней и мехадендритов отдаёт приказ наступать. Катафроны-разрушители грохочут вперёд — не солдаты, а живое оружие теологии: наполовину люди, наполовину машины, целиком — гнев."/>
+	<entry name="AdeptusMechanicus/CyberneticaEnhancement" value="Усиление Кибернетики"/>
+	<entry name="AdeptusMechanicus/CyberneticaEnhancementDescription" value="Навсегда усиливает пехотное подразделение, повышая его урон и очки здоровья."/>
+	<entry name="AdeptusMechanicus/CyberneticaEnhancementFlavor" value="Священными командными протоколами Маршал пробуждает дремлющие кибернетические импланты своих воинов, вызывая древних духов машин, пылающих праведной яростью против слабости плоти."/>
+	<entry name="AdeptusMechanicus/ServoSkullUplink" value="Узел связи сервочерепа"/>
+	<entry name="AdeptusMechanicus/ServoSkullUplinkDescription" value="Повышает снижение дистанционного урона союзной пехоты Адептус Механикус в радиусе действия."/>
+	<entry name="AdeptusMechanicus/ServoSkullUplinkFlavor" value="Парящие сервочерепа с ауспик-массивами и когитаторами анализа угроз непрерывно сканируют поле боя и передают тактические данные ближайшим воинам. Их духи машин вычисляют траектории вражеских снарядов и транслируют протоколы уклонения, позволяя верным предугадывать и отражать огонь врага под водительством Омниссии."/>
+	<entry name="AdeptusMechanicus/GalvanicField" value="Гальваническое поле"/>
+	<entry name="AdeptusMechanicus/GalvanicFieldDescription" value="Повышает бронебойность союзных подразделений Адептус Механикус в зоне действия."/>
+	<entry name="AdeptusMechanicus/GalvanicFieldFlavor" value="Используя Движущую Силу, содержащуюся в большом гальваническом элементе, электропозиторы манипулы могут наполнить оружие ближайших союзников основным потоком всех жизней, неся священные блага Омниссии, чтобы превратить в прах всех еретиков."/>
+	<entry name="AdeptusMechanicus/BulwarkImperative" value="Приказ Бастион"/>
+	<entry name="AdeptusMechanicus/BulwarkImperativeDescription" value="Повышает броню подразделений «Неоспоримых доктрин», но снижает их движение.&lt;br/&gt;&lt;br/&gt;Стоимость зависит от числа затронутых подразделений (до 10)."/>
+	<entry name="AdeptusMechanicus/BulwarkImperativeFlavor" value="Воинская мудрость древних и опытных Редукторов насильственно загружена в умы скитариев. Каждый захватывающий импульс данных устанавливает микроприводы в фиксированных положениях, приводит в действие резервные элементы питания и дает солдатам техножрецов ощущение священной неуязвимости."/>
+	<entry name="AdeptusMechanicus/ProtectorImperative" value="Приказы Защитника"/>
+	<entry name="AdeptusMechanicus/ProtectorImperativeDescription" value="Повышает дистанционную точность подразделений «Неоспоримых доктрин», но снижает их броню.&lt;br/&gt;&lt;br/&gt;Стоимость зависит от числа затронутых подразделений (до 10)."/>
+	<entry name="AdeptusMechanicus/ProtectorImperativeFlavor" value="Приказы Защитника закодированы так, чтобы нести как можно больший спектр точной информации. Дополнительная мощность подается в узкополосную оптику и дальномеры, подключенные напрямую к приоритетному программированию Скитариев, поскольку пушки святых воинов становятся продолжением их самих."/>
+	<entry name="AdeptusMechanicus/ConquerorImperative" value="Приказы завоевателя"/>
+	<entry name="AdeptusMechanicus/ConquerorImperativeDescription" value="Повышает точность в ближнем бою подразделений «Неоспоримых доктрин», но снижает их радиус обзора.&lt;br/&gt;&lt;br/&gt;Стоимость зависит от числа затронутых подразделений (до 10)."/>
+	<entry name="AdeptusMechanicus/ConquerorImperativeFlavor" value="Когда враг подступает близко, техножрец, контролирующий манипулу, подгружает подчинённым скитариям приказы завоевателя, которые повышают приоритет рукопашных подпрограмм, побуждая воина к физическому действию в ущерб более сложным прицельным программам."/>
+	<entry name="AdeptusMechanicus/AggressorImperative" value="Приказы агрессора"/>
+	<entry name="AdeptusMechanicus/AggressorImperativeDescription" value="Повышает движение подразделений «Неоспоримых доктрин», но снижает их дистанционную точность.&lt;br/&gt;&lt;br/&gt;Стоимость зависит от числа затронутых подразделений (до 10)."/>
+	<entry name="AdeptusMechanicus/AggressorImperativeFlavor" value="Скитарии чувствуют прикосновение невидимой руки к своему разуму, когда Бог машин гонит их вперед. Сервоприводы доведены до предела своей конструкционной прочности, когда пучки волокон наполняются безграничной энергией Движущей Силы и подталкивают верующих к неудержимому крестовому походу."/>
+	<entry name="AdeptusMechanicus/LitanyOfTheElectromancer" value="Литания электроманта"/>
+	<entry name="AdeptusMechanicus/LitanyOfTheElectromancerDescription" value="Атакующая способность глобального радиуса, поражающая одно вражеское подразделение.&lt;br/&gt;&lt;br/&gt;Сила атаки и стоимость зависят от числа подконтрольных вам подразделений «Славословий Омниссии» (до 10)."/>
+	<entry name="AdeptusMechanicus/LitanyOfTheElectromancerFlavor" value="Вызывая искру божественности Бога машин, которая горит в них, у верных последователей Омниссии проявляют пылающие ауры энергии, уничтожающие неверующих."/>
+	<entry name="AdeptusMechanicus/Shroudpsalm1" value="Псалом покрова"/>
+	<entry name="AdeptusMechanicus/Shroudpsalm1Description" value="Снижает точность вражеского подразделения.&lt;br/&gt;&lt;br/&gt;Эффективность увеличивается с числом подконтрольных вам подразделений «Славословий Омниссии» (до 10)."/>
+	<entry name="AdeptusMechanicus/ShroudpsalmFlavor" value="Робот, сервитор и жрец переводят свои бинарные излучения в видимый спектр, статика, исходящая от их вокс-решеток, проявляется в виде электромагнитной бури, скрывающей их от врага."/>
+	<entry name="AdeptusMechanicus/BenedictionOfOmniscience1" value="Благословение всезнания"/>
+	<entry name="AdeptusMechanicus/BenedictionOfOmniscience1Description" value="Повышает снижение урона подразделения.&lt;br/&gt;&lt;br/&gt;Эффективность увеличивается с числом подконтрольных вам подразделений «Славословий Омниссии» (до 10)."/>
+	<entry name="AdeptusMechanicus/IncantationOfTheIronSoul1" value="Заклинание железной души"/>
+	<entry name="AdeptusMechanicus/IncantationOfTheIronSoul1Description" value="Повышает мораль выбранного подразделения и всех подразделений вокруг него.&lt;br/&gt;&lt;br/&gt;Эффективность увеличивается с числом подконтрольных вам подразделений «Славословий Омниссии» (до 10)."/>
+	<entry name="AdeptusMechanicus/BroadSpectrumDataTether" value="Широкополосная инфопривязь"/>
+	<entry name="AdeptusMechanicus/BroadSpectrumDataTetherDescription" value="Снижает потерю морали этого подразделения и смежных союзных отрядов Адептус Механикус."/>
+	<entry name="AdeptusMechanicus/BroadSpectrumDataTetherFlavor" value="Широкополосная инфопривязь – бортовой вариант устройства, носимого ветеранами-скитариями, – проецирует бинарную скороговорку техножреца настолько чётко, что кажется, будто сам он находится среди скитариев. Приказы, переданные через такие ретрансляторы, действуют эффективнее и надёжнее остальных."/>
+	<entry name="AdeptusMechanicus/Shroudpsalm" value="Псалом покрова"/>
+	<entry name="AdeptusMechanicus/ShroudpsalmDescription" value="Повышает сокращение дистанц. урона подразделениям Славословий Омниссии. Стоимость и эффективность зависят от количества затронутых подразделений (до 10)."/>
+	<entry name="AdeptusMechanicus/ShroudpsalmFlavor" value="Робот, сервитор и жрец переводят свои бинарные излучения в видимый спектр, статика, исходящая от их вокс-решеток, проявляется в виде электромагнитной бури, скрывающей их от врага."/>
+	<entry name="AssaultDoctrine" value="Базовая доктрина: штурмовая доктрина"/>
+	<entry name="AssaultDoctrineDescription" value="Базовая доктрина: снижает получаемый дистанционный урон и повышает точность в ближнем бою.&lt;br/&gt;&lt;br/&gt;Действует на штурмовых космодесантников, байкеров-разведчиков, Invader ATV, примарис-перехватчиков, примарис-агрессоров, лэндспидеры, Storm Speeder, Razorback, апотекариев, дредноутов, дредноутов «Редемптор», штурмовых терминаторов, Land Raider, Stormraven и Stormtalon.&lt;br/&gt;&lt;br/&gt;Стоимость способности во влиянии растёт с числом затронутых подразделений, максимум до 20."/>
+	<entry name="AssaultDoctrineFlavor" value="“Там, где есть неуверенность, я буду нести Свет.&lt;br/&gt;Там, где есть сомнение, я буду сеять Веру.&lt;br/&gt;Там, где есть срам, я укажу путь Искупления.&lt;br/&gt;Там, где есть гнев, я покажу куда его направить.&lt;br/&gt;Мои слова, обращенные к вашим душам, должны действовать, как мой болтер на поле битвы.”&lt;br/&gt;—Литания Преданности, традиционная."/>
+	<entry name="TacticalDoctrine" value="Базовая доктрина: тактическая доктрина"/>
+	<entry name="TacticalDoctrineDescription" value="Базовая доктрина: повышает число атак и игнорирование снижения дистанционного урона.&lt;br/&gt;&lt;br/&gt;Действует на тактических космодесантников, примарис-интерцессоров, разведчиков, примарис-хеллбластеров, терминаторов, Razorback, Hunter, Land Speeder, Land Raider, Predator, Repulsor Executioner, Stormraven и Stormtalon.&lt;br/&gt;&lt;br/&gt;Стоимость способности во влиянии растёт с числом затронутых подразделений, максимум до 20."/>
+	<entry name="TacticalDoctrineFlavor" value="“Они чисты сердцем и сильны телом, не испытывают сомнения и незапятнанны самовозвеличиванием. Они будут яркими звездами на небосводе битвы. Ангелы Смерти, чьи блестящие крылья быстро уничтожают врагов Человечества. Так будет тысячу раз в течение тысячи лет, до самого конца вечности и исчезновения смертной плоти.”&lt;br/&gt;—Кодекс Астартес, Робаут Жилиман, Примарх Ультрамаринов, Лорд-командующий и Имперский регент"/>
+	<entry name="DevastatorDoctrine" value="Базовая доктрина: доктрина Опустошителей"/>
+	<entry name="DevastatorDoctrineDescription" value="Базовая доктрина: повышает дистанционную точность.&lt;br/&gt;&lt;br/&gt;Действует на космодесантников-опустошителей, центурионов-опустошителей, Whirlwind, Vindicator, громовые пушки, примарис-агрессоров, Land Raider, дредноутов, Storm Speeder, Stormraven и Stormtalon.&lt;br/&gt;&lt;br/&gt;Стоимость способности во влиянии растёт с числом затронутых подразделений, максимум до 20."/>
+	<entry name="DevastatorDoctrineFlavor" value="“Победа часто опирается на правильное вооружение, оказывающееся в нужном месте и в нужное время. Даже самое разрушительное оружие войны бесполезно, если оно не участвует в бою.”&lt;br/&gt;—Артор Амхрад, Мастер Ордена Астральных Рыцарей"/>
+	<entry name="BolterDrill" value="Продвинутая доктрина: стремительный удар"/>
+	<entry name="BolterDrillDescription" value="Продвинутая доктрина: повышает движение пехоте, байкерам-разведчикам и Invader ATV.&lt;br/&gt;&lt;br/&gt;Стоимость способности во влиянии растёт с числом затронутых подразделений, максимум до 20."/>
+	<entry name="BolterDrillFlavor" value="Вся эта муштра всё-таки чего-то стоит."/>
+	<entry name="TheFleshIsWeak" value="Продвинутая доктрина: доктрина стойкой обороны"/>
+	<entry name="TheFleshIsWeakDescription" value="Продвинутая доктрина: повышает снижение урона всех подразделений.&lt;br/&gt;&lt;br/&gt;Стоимость способности во влиянии растёт с числом затронутых подразделений, максимум до 20."/>
+	<entry name="TheFleshIsWeakFlavor" value="“Мы получили тяжелые ранения. Но все же мы стоим, с огнем в наших глазах и доблестью в наших сердцах. Пусть они думают, что нас разбили. Мы научим их думать иначе.”&lt;br/&gt;—Педро Кантор, Мастер Ордена Багровые Кулаки"/>
+	<entry name="MachineEmpathy" value="Продвинутая доктрина: бронированный кулак"/>
+	<entry name="MachineEmpathyDescription" value="Продвинутая доктрина: техника и укрепления восстанавливают больше очков здоровья каждый ход, а остальные подразделения — меньше.&lt;br/&gt;&lt;br/&gt;Стоимость способности во влиянии растёт с числом затронутых подразделений, максимум до 20."/>
+	<entry name="MachineEmpathyFlavor" value="“Уподобься Хищнику. Пусть твоя душа будет бронирована Верой и следует путём Послушания. Она преодолеет все препятствия и будет вооружена тремя великими благодатями—Усердие, Долг и Чистота.”&lt;br/&gt;—традиционные Имперские молитвы, неизвестный источник"/>
+	<entry name="SpaceMarines/LastStandDoctrine" value="Продвинутая доктрина: последний рубеж"/>
+	<entry name="SpaceMarines/LastStandDoctrineDescription" value="При гибели отряда Космодесанта ближайшие космодесантники получают точность, броню и урон."/>
+	<entry name="SpaceMarines/LastStandDoctrineFlavor" value="Даже в смерти мы служим. Пусть кровь павших братьев питает огонь возмездия, а их жертва эхом прокатится по самому Варпу. За каждого павшего боевого брата последуют десять еретиков. Клянёмся в этом святым именем Императора."/>
+	<entry name="SpaceMarines/FortressOfWill" value="Крепость воли"/>
+	<entry name="SpaceMarines/FortressOfWillDescription" value="Повышает броню всех союзных подразделений в зоне действия."/>
+	<entry name="SpaceMarines/FortressOfWillFlavor" value="Пусть клинок еретика сломается о щит нашей веры! Пусть когти ксеноса не найдут опоры в нашей решимости! Мы — избранные Императора, и Его воля — наша броня!"/>
+	<entry name="SpaceMarines/HumanitysFinest" value="Лучшие из человечества"/>
+	<entry name="SpaceMarines/HumanitysFinestDescription" value="Даёт Капитану и ближайшим подразделениям повышенное снижение урона ближнего боя и отражает часть полученного урона обратно атакующим."/>
+	<entry name="SpaceMarines/Burnthemdown!" value="Сжечь их!"/>
+	<entry name="SpaceMarines/Burnthemdown!Description" value="Мощная огненная атака. Особенно эффективна против пехоты."/>
+	<entry name="PoisonSting" value="Ядовитое Жало"/>
+	<entry name="PoisonStingDescription" value="Дьяволы используют яд своих хвостов, чтобы ослабить жертву."/>
+	<entry name="LivingPrometheanIncubator" value="Живой Инкубатор Прометида"/>
+	<entry name="LivingPrometheanIncubatorDescription" value="Порождает Молодняк Прометида."/>
+	<entry name="DeathWail" value="Смертельный Вой"/>
+	<entry name="DeathWailDescription" value="Мутанты испускают могучий рёв, который приводит к мгновенной смерти слабых духом."/>
+	<entry name="DryadShield" value="Щит Дриады"/>
+	<entry name="DryadShieldDescription" value="Увеличивает броню Высокой Дриады и соседних союзных отрядов."/>
+	<entry name="RejuvenateHealth" value="Обновление Здоровья"/>
+	<entry name="RejuvenateHealthDescription" value="Восстанавливает очки здоровья союзному пехотному отряду."/>
+	<entry name="HorrificVisions" value="Ужасные Видения"/>
+	<entry name="HorrificVisionsDescription" value="Псайкер насылает отвратительные видения самого варпа на своих жертв."/>
+	<entry name="ShadowOfTheWarp" value="Тень Варпа"/>
+	<entry name="ShadowOfTheWarpDescription" value="Каждый ход снижает мораль соседних вражеских псайкеров."/>
+	<entry name="ShadowOfTheWarpFlavor" value="Присутствие псайкера опустошительно распространяется вокруг, снижая способность псайкеров, стоящих перед ним, использовать свои пустотные силы."/>
+	<entry name="RoarOfWrath" value="Яростный Рёв"/>
+	<entry name="RoarOfWrathDescription" value="Воодушевляет соседних союзников, а у соседних врагов подрывает боевой дух и сбивает прицел."/>
+	<entry name="RoarOfWrathFlavor" value="Рёв Владыки Гончих эхом громыхает по полю боя, заставляя молодых гончих наполняться новой силой, а врагов опускаться в ужасе."/>
+	<entry name="DaemonPath" value="Путь демона"/>
+	<entry name="DaemonPathDescription" value="На 3 хода снижает получаемый выбранным союзником урон в ближнем бою на 50%."/>
+	<entry name="PetalStorm" value="Буря лепестков"/>
+	<entry name="PetalStormFlavor" value="Гигантская Одри II использует лепестки как осколки гранат, уничтожая врагов издалека."/>
+	<entry name="SistersOfBattle/SaintlyBlessingsDescription" value="Даёт этому отряду и соседним союзникам сокращение урона в ближнем бою и +24% урона в ближнем бою."/>
+	<entry name="Neutral/PrometheanRend" value="Разорвать"/>
+	<entry name="Neutral/PrometheanRendDescription" value="Усиливает атаки отряда и повышает их бронебойность."/>
+	<entry name="Neutral/BrimstoneHorrorsOnDeath" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeath'/>"/>
+	<entry name="Neutral/BrimstoneHorrorsOnDeathDescription" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeathDescription'/>"/>
+	<entry name="Neutral/BrimstoneHorrorsOnDeathFlavor" value="<string name='Traits/Neutral/BrimstoneHorrorsOnDeathFlavor'/>"/>
+	<entry name="Neutral/SplitHorrors" value="<string name='Traits/Neutral/SplitHorrors'/>"/>
+	<entry name="Neutral/SplitHorrorsDescription" value="<string name='Traits/Neutral/SplitHorrorsDescription'/>"/>
+	<entry name="Neutral/SplitHorrorsFlavor" value="<string name='Traits/Neutral/SplitHorrorsFlavor'/>"/>
+	<entry name="Tyranids/BroodCall" value="Зов выводка"/>
+	<entry name="Tyranids/BroodCallDescription" value="Привлекает на вашу сторону нейтральный отряд гибридов-неофитов в любой точке карты. Порабощённые отряды невосприимчивы."/>
+	<entry name="SistersOfBattle/TheEmperorsVengeanceDescription" value="Обрушивает божественный луч на выбранного противника."/>
+	<entry name="SistersOfBattle/InquisitorialResolve" value="Стойкость Инквизитора"/>
+	<entry name="SistersOfBattle/InquisitorialResolveDescription" value="Повышает неснижаемое сокращение урона."/>
+	<entry name="SistersOfBattle/InquisitorialResolveFlavor" value="Вера служит Инквизитору щитом."/>
+	<entry name="SistersOfBattle/SummonCelestianInsidiants" value="Охота на ведьм"/>
+	<entry name="SistersOfBattle/SummonCelestianInsidiantsDescription" value="Призывает отряд Целестинок-Инсидианток."/>
+	<entry name="SistersOfBattle/SummonCelestianInsidiantsFlavor" value="Ордо Еретикус зовёт охотниц на ведьм в бой."/>
+	<entry name="SistersOfBattle/PurgingMaul" value="Булава Очищения"/>
+	<entry name="SistersOfBattle/PurgingMaulDescription" value="Наносит противнику усиленный удар Булавой отпущения."/>
+	<entry name="SistersOfBattle/PurgingMaulFlavor" value="Осуждённые обретают отпущение под ударом булавы."/>
+	<entry name="SistersOfBattle/Crusade" value="Крестовый Поход"/>
+	<entry name="SistersOfBattle/CrusadeDescription" value="Чудеса, применённые к Инквизитору, также действуют на союзные отряды в зоне действия."/>
+	<entry name="SistersOfBattle/CrusadeFlavor" value="Верные поднимаются по зову Инквизитора."/>
+	<entry name="Neutral/GiantAudreyRootSnare" value="Корневой захват"/>
+	<entry name="Neutral/GiantAudreyRootSnareDescription" value="Обездвиживает выбранный вражеский отряд."/>
+	<entry name="Neutral/GiantAudreyRootSnareFlavor" value="Гибкие отростки Венеры Мантрап оплетают добычу, намертво удерживая её на месте."/>
+	<entry name="SistersOfBattle/VengefulSpiritDescription" value="Выбранное союзное подразделение Адепта Сороритас возвращает часть полученного урона атакующим."/>
+
+	<entry name="DigTrenches" value="Рыть траншеи"/>
+	<entry name="DigTrenchesDescription" value="Укрепляет клетку гвардейца траншеей."/>
+	<entry name="DigTrenchesFlavor" value="Семь страшных лет осадные полки Имперской Гвардии несли свою службу в сотнях километров траншей и укреплённых позиций, сдерживая силы архиеретика. Каждый метр отвоёванной земли был оплачен кровью и жизнями солдат."/>
+	<entry name="ChaosSpaceMarines/BindHorror" value="Подчинить Ужаса"/>
+	<entry name="ChaosSpaceMarines/BindHorrorDescription" value="Захватывает нейтрального Розового или Синего Ужаса."/>
+	<entry name="ChaosSpaceMarines/BindHorrorFlavor" value="Магистр навязывает порождению варпа свою волю."/>
+	<entry name="ChaosSpaceMarines/ClaimCultists" value="Зов Хаоса"/>
+	<entry name="ChaosSpaceMarines/ClaimCultistsDescription" value="Обращает нейтральный отряд культистов Хаоса или чумобродов на вашу сторону. Цена во влиянии зависит от силы цели. Порабощённые отряды невосприимчивы."/>
+	<entry name="ChaosSpaceMarines/MalevolentLocusDescription" value="Каждый ход наносит урон всем вражеским отрядам в радиусе."/>
+	<entry name="ObjurationMechanicumDescription" value="Проклинает вражеский отряд: его дистанционные атаки наносят урон и ему самому."/>
+	<entry name="Eldar/Fortune" value="Удача"/>
+	<entry name="Eldar/FortuneDescription" value="Повышает неснижаемое сокращение урона союзного отряда."/>
+	<entry name="HallucinationDescription" value="Снижает число атак вражеского отряда."/>
+	<entry name="Orks/AntiFlyer" value="Воздушный бой"/>
+	<entry name="Orks/AntiFlyerDescription" value="Рядом с вражеской авиацией даёт свойство «Летающий» и накладывает «Воздушный ближний бой» (−50% урона в ближнем бою) до первой атаки."/>
+	<entry name="Orks/Relentless" value="Безжалостный"/>
+	<entry name="Orks/RelentlessDescription" value="Позволяет подразделению игнорировать штрафы за тяжёлое, артиллерийское и залповое оружие."/>
+	<entry name="Orks/RelentlessFlavor" value="Понторезы не дают какой-то ходьбе испортить всю дакку — они просто продолжают палить!"/>
+	<entry name="Tyranids/SynapticVeil" value="Синаптическая завеса"/>
+	<entry name="Tyranids/SynapticVeilDescription" value="Союзники в зоне действия получают броню."/>
+	<entry name="Tyranids/PredatoryImpulse" value="Охотничий импульс"/>
+	<entry name="Tyranids/PredatoryImpulseDescription" value="Повышает урон союзного подразделения."/>
+	<entry name="Tyranids/NeuralStatic" value="Нейропомехи"/>
+	<entry name="Tyranids/NeuralStaticDescription" value="Снижает точность вражеского подразделения."/>
+	<entry name="Tyranids/SynapticCollapse" value="Синаптический коллапс"/>
+	<entry name="Tyranids/SynapticCollapseDescription" value="Снижает наносимый урон цели и врагов рядом с ней."/>
+	<entry name="IronWillDescription" value="Даёт союзному подразделению неснижаемое сокращение урона ценой снижения наносимого урона."/>
+	<entry name="AstraMilitarum/CallMarauder" value="Вызов «Мародёра»"/>
+	<entry name="AstraMilitarum/CallMarauderDescription" value="Вызывает бомбардировщик «Мародёр» на свободную клетку."/>
+	<entry name="ChaosSpaceMarines/SummonMutant" value="Призыв мутантов"/>
+	<entry name="ChaosSpaceMarines/SummonMutantDescription" value="Призывает отряд мутантов на свободную клетку."/>
+	<entry name="ChaosSpaceMarines/PrinceOfChaosDescription" value="Даёт Демону-Принцу и соседним союзным отрядам Космодесанта Хаоса бонус к точности."/>
+	<entry name="ChaosSpaceMarines/BoonOfMutationDescription" value="Демону-Принцу или соседнему союзному чемпиону Хаоса даётся одно из изученных благословений, которого у него ещё нет."/>
+
+	<entry name="Tau/KrootSurge" value="Рывок охотника"/>
+	<entry name="Tau/KrootSurgeDescription" value="Доступно, когда очки действия и движения полностью израсходованы. Возвращает очки действия и движения, а также позволяет игнорировать вражеские зоны контроля ценой точности."/>
+	<entry name="Tau/KrootRally" value="Зов сородичей"/>
+	<entry name="Tau/KrootRallyDescription" value="Восстанавливает боевой дух союзных крутов, веспидов и дронов-строителей в зоне действия, включая самого шейпера."/>
+	<entry name="Tau/KrootMarch" value="Во главе охоты"/>
+	<entry name="Tau/KrootMarchDescription" value="Даёт смежным союзным отрядам дополнительные очки движения."/>
+	<entry name="Tau/KrootCallRiders" value="Призыв налётчиков на крутоксах"/>
+	<entry name="Tau/KrootCallRidersDescription" value="Призывает налётчиков на крутоксах на свободную клетку суши. Налётчики могут действовать сразу."/>
+	<entry name="AerialRecon" value="Разведка с воздуха"/>
+	<entry name="AerialReconDescription" value="Раскрывает все плитки в области."/>
+	<entry name="Tyranids/EndlessSwarmMergeTermagant" value="Слияние роя"/>
+	<entry name="Tyranids/EndlessSwarmMergeTermagantDescription" value="Соединяет этот отряд с выбранным союзным отрядом того же типа: выбранный отряд увеличивается в размере и получает трейт «Бесконечный рой», а этот отряд уничтожается. Оба отряда должны быть полностью здоровы. Нельзя выбрать отряд, уже имеющий трейт «Бесконечный рой»."/>
+	<entry name="Tyranids/EndlessSwarmMergeHormagaunt" value="Слияние роя"/>
+	<entry name="Tyranids/EndlessSwarmMergeHormagauntDescription" value="Соединяет этот отряд с выбранным союзным отрядом того же типа: выбранный отряд увеличивается в размере и получает трейт «Бесконечный рой», а этот отряд уничтожается. Оба отряда должны быть полностью здоровы. Нельзя выбрать отряд, уже имеющий трейт «Бесконечный рой»."/>
+	<entry name="Tyranids/EndlessSwarmMergeGargoyle" value="Слияние роя"/>
+	<entry name="Tyranids/EndlessSwarmMergeGargoyleDescription" value="Соединяет этот отряд с выбранным союзным отрядом того же типа: выбранный отряд увеличивается в размере и получает трейт «Бесконечный рой», а этот отряд уничтожается. Оба отряда должны быть полностью здоровы. Нельзя выбрать отряд, уже имеющий трейт «Бесконечный рой»."/>
+	<entry name="Tyranids/AntiFlyer" value="Воздушный бой"/>
+	<entry name="Tyranids/AntiFlyerDescription" value="Рядом с вражеской авиацией даёт свойство «Летающий» и накладывает «Воздушный ближний бой» (−50% урона в ближнем бою) до первой атаки."/>
+	<entry name="Tyranids/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
+	<entry name="SistersOfBattle/EmperorsDome" value="Купол Императора"/>
+	<entry name="SistersOfBattle/EmperorsDomeDescription" value="Создаёт на плитке Святой Целестины и смежных плитках барьер, который повышает сокращение дистанционного урона."/>
+	<entry name="SistersOfBattle/EmperorsDomeFlavor" value="Свет Императора сгущается в мерцающий барьер вокруг Его Живой Святой, отводя огонь еретиков."/>
+	<entry name="BuildFortifications" value="Строить укрепления"/>
+	<entry name="BuildFortificationsDescription" value="Возводит на клетке гвардейца укрепления. Заменяет существующую траншею. Если другое укрытие сильнее, применяется его защита."/>
+	<entry name="BuildFortificationsFlavor" value="Хорошо подготовленная позиция стоит десятикратно большего числа гвардейцев."/>
+	<entry name="BuildFieldHeadquarters" value="Построить полевой штаб"/>
+	<entry name="BuildFieldHeadquartersDescription" value="Строит полевой штаб на клетке лорда-комиссара. Союзные подразделения на этой клетке получают броню, дальность дистанционного оружия и повышенную скорость восстановления. Гвардейцы могут рыть здесь траншеи и возводить укрепления."/>
+	<entry name="BuildFieldHeadquartersFlavor" value="Присутствие комиссара укрепляет линию, а хорошо размещённый штаб гарантирует, что каждый приказ дойдёт до фронта."/>
+	<entry name="ClearTileDescription" value="Возвращает плитке нормальное состояние и очищает её от ползучей проволоки, оркоидного грибка, святых мест, имперских руин и лесов, по одной за раз."/>
+	<entry name="Tyranids/ClearTileDescription" value="Очищает плитку от ползучей проволоки, оркоидного грибка, святых мест, имперских руин и леса, по одной за раз."/>
+
+	<entry name="Eldar/PathfinderVolley" value="Метка смерти"/>
+	<entry name="Eldar/PathfinderVolleyDescription" value="Отмечает противника как добычу, увеличивая получаемый им урон; союзник, убивший цель, получает очки движения."/>
+	<entry name="Eldar/PathfinderShot" value="Смертельная точность"/>
+	<entry name="Eldar/PathfinderShotDescription" value="Точный выстрел из длинной винтовки."/>
+	<entry name="Eldar/PathfinderShotProperties" value="&lt;icon texture='GUI/Bullet'/&gt;Сквозное пробитие: выстрел не требует прямой видимости цели."/>
+	<entry name="Eldar/PathfinderWeaponSwitch" value="Тройной залп"/>
+	<entry name="Eldar/PathfinderWeaponSwitchDescription" value="Выстрел тремя залпами, который поражает больше моделей, но менее точен. Точность растёт с уровнем навыка."/>
+	<entry name="Eldar/PathfinderWeaponSwitchFlavor" value="Выверенный прицел или шквал выстрелов — выбор за охотником."/>
+	<entry name="Eldar/PathfinderHeadhunting" value="Охота за головами"/>
+	<entry name="Eldar/PathfinderHeadhuntingDescription" value="Пассивно. После убийства вражеского отряда персонаж восстанавливает очко действия и очко перемещения."/>
+	<entry name="Necrons/OphydianFrenzy" value="Режущий вихрь"/>
+	<entry name="Necrons/OphydianFrenzyDescription" value="На один ход повышает урон и бронебойность."/>
+	<entry name="Necrons/OphydianFrenzyFlavor" value="Плазмацит впрыскивает искажённые энграммы в разум офидиана. Лезвия мелькают так быстро, что даже тяжёлая броня расходится по швам."/>
+	<entry name="Neutral/SummonPinkHorrors" value="Призыв розовых ужасов"/>
+	<entry name="Neutral/SummonPinkHorrorsDescription" value="Призывает один отряд розовых ужасов на соседнюю свободную клетку суши."/>
+	<entry name="Neutral/SummonPinkHorrorsFlavor" value="Пирос разрывает завесу реальности. Из раскалённой трещины с хохотом выскакивают слуги Тзинча."/>
+	<entry name="Necrons/ReaperDescription" value="Повышает точность и бронебойность на 1, 2 или 3 в зависимости от ранга. Когда Лорд-уничтожитель получает опыт в бою, «Реактивный заряд» перезаряжается."/>
+	<entry name="Necrons/SummonSkorpekhDestroyers" value="Призыв Скорпехов-уничтожителей"/>
+	<entry name="Necrons/SummonSkorpekhDestroyersDescription" value="Призывает отряд Скорпехов-уничтожителей на соседнюю свободную клетку на 3 хода."/>
+	<entry name="Necrons/SummonSkorpekhDestroyersFlavor" value="Лорд передаёт координаты цели. Изумрудная вспышка гаснет, и над полем боя раздаётся скрежет гиперфазных клинков."/>
+	<entry name="Necrons/PartSpiri" value="Облако духовных частиц"/>
+	<entry name="Necrons/PartSpiriDescription" value="Осколок К'тан становится труднее поразить."/>
+	<entry name="Necrons/PartSpiriFlavor" value="Окутанный этим облаком, снаряд проходит сквозь Осколок К'тан, словно ничего не произошло. Эта призрачная форма ненадолго защитит осколок и позволит ему выбраться из опасной ситуации и восстановиться, прежде чем вернуться в бой."/>
+	<entry name="Necrons/TimeArrow+" value="Стрела времени"/>
+	<entry name="Necrons/TimeArrow+Description" value="Оглушает выбранное подразделение, кроме укреплений."/>
+	<entry name="Necrons/TimeArrow+Flavor" value="Если Обманщик почувствует необходимость или желание, он может стереть цель из реальности. В глазах бывших соратников эта жертва просто никогда не существовала, тогда как в действительности она будет вечно мучиться в ужасной пустоте, о существовании которой знают только К'тан."/>
+	<entry name="Necrons/TimeArrow++" value="Стрела времени"/>
+	<entry name="Necrons/TimeArrow++Description" value="Оглушает выбранное подразделение, кроме укреплений."/>
+	<entry name="Necrons/TimeArrow++Flavor" value="Если Обманщик почувствует необходимость или желание, он может стереть цель из реальности. В глазах бывших соратников эта жертва просто никогда не существовала, тогда как в действительности она будет вечно мучиться в ужасной пустоте, о существовании которой знают только К'тан."/>
+	<entry name="Necrons/Deception+" value="Обман"/>
+	<entry name="Necrons/Deception+Description" value="Снижает мораль и мобильность, а также повышает содержание вражеских целей на обширной территории."/>
+	<entry name="Necrons/Deception+Flavor" value="Самые ужасные злодеяния Обманщика — плод обмана. Колдовски тонкая и коварная, его паутина полуправды и умолчаний обрекала целые миры на гибель и обращала императоров в рабство. Ещё когда некронтир были органическими существами, другие К'тан научились не доверять Обманщику, ибо он был само коварство."/>
+	<entry name="Necrons/Mystification+" value="Мистификация"/>
+	<entry name="Necrons/Mystification+Description" value="Временно берёт под контроль выбранное биологическое вражеское подразделение."/>
+	<entry name="Necrons/Mystification+Flavor" value="Шёпот Обманщика плавен и неодолим. Те, кому не посчастливилось его услышать, быстро подчиняются его разлагающей воле и обращают оружие против своих же."/>
+	<entry name="Necrons/Misdirection+" value="Дезориентация"/>
+	<entry name="Necrons/Misdirection+Description" value="Снижает точность соседних биологических подразделений противника."/>
+	<entry name="Necrons/Misdirection+Flavor" value="Те, кто не полагается на датчики и интерфейсы, быстро становятся жертвами уловок Обманщика. Снаряды редко попадают в цель, враги постоянно появляются и исчезают, а окружающая среда меняется до неузнаваемости. Только злорадный смех Обманщика даёт хоть какую-то ощутимую уверенность."/>
+	<entry name="Necrons/Lie+" value="Ложь"/>
+	<entry name="Necrons/Lie+Description" value="Превращает потрясённое или сломленное биологическое вражеское подразделение в подразделение некронов того же типа."/>
+	<entry name="Necrons/Lie+Flavor" value="Именно Обманщик организовал процесс биотрансформации в обществе некронтир — не высказывая идею открыто, а заронив её семена в умы людей, чтобы они сами её разработали."/>
+	<entry name="Necrons/RealityUnravels+" value="Распад реальности"/>
+	<entry name="Necrons/RealityUnravels+Description" value="Если Осколок Обманщика побеждён, он иногда может вернуться к жизни, но каждый раз это подрывает мораль всех ближайших вражеских подразделений."/>
+	<entry name="Necrons/RealityUnravels+Flavor" value="Когда смертельный удар разрывает внушительное создание, над полем боя раздаётся громоподобный смех. Осколок Обманщика всё так же гордо стоит, пока доблесть вражеских солдат необратимо падает. Никто не может сказать, живо ли существо или это лишь последняя иллюзия, чтобы казаться таковым."/>
+	<entry name="Necrons/GrandIllusion+" value="Великая иллюзия"/>
+	<entry name="Necrons/GrandIllusion+Description" value="Защищает соседние союзные подразделения от ответного огня."/>
+	<entry name="Necrons/GrandIllusion+Flavor" value="Словно туманная дымка, армии некронов наступают, ведомые разлагающим влиянием Обманщика. Ни один датчик или устройство не сможет проникнуть в тайны такого тумана, пока не станет слишком поздно."/>
+	<entry name="Necrons/DeathAura+" value="Аура смерти"/>
+	<entry name="Necrons/DeathAura+Description" value="Все соседние отряды, включая союзные, теряют 10% здоровья в ход."/>
+	<entry name="Necrons/DeathAura+Flavor" value="Приблизиться к Ночному Пожирателю — значит проявить необычайную храбрость. Но даже ветераны тысячи сражений окажутся бессильны перед леденящей могильной аурой, исходящей от этого чудовищного создания. С каждой секундой бойцы неизбежно слабеют и погибают, не получив ни единой раны."/>
+	<entry name="Necrons/Crawling+" value="Ползущая тьма"/>
+	<entry name="Necrons/Crawling+Description" value="Ночной Пожиратель ослепляет цели на обширной территории."/>
+	<entry name="Necrons/Crawling+Flavor" value="Когда целые армии готовятся открыть огонь по осколку Ночного Пожирателя, ужасный туман тьмы захлёстывает поле боя, сводя видимость к нулю и обрекая эти войска на страшную гибель."/>
+	<entry name="Necrons/Incarnate+" value="Воплощение смерти"/>
+	<entry name="Necrons/Incarnate+Description" value="При активации ближайшие цели получают дополнительный урон."/>
+	<entry name="Necrons/Incarnate+Flavor" value="Осколок Ночного Пожирателя — сам архетип смерти, её воплощение и орудие. Одно его присутствие наполняет бойцов неудержимым первобытным ужасом. Когда осколок указывает на вас своим длинным призрачным пальцем, это не потенциальная угроза, а неизбежная судьба."/>
+	<entry name="Necrons/Fatality+" value="Рок"/>
+	<entry name="Necrons/Fatality+Description" value="Обрушивает гибель на выбранное вражеское подразделение (кроме зданий и титанов), отнимая часть его здоровья."/>
+	<entry name="Necrons/Fatality+Flavor" value="Осколок Ночного Пожирателя требует своего; все глупцы, осмелившиеся приблизиться к нему, заплатят дань кровью и жизнью. Ужасные тёмные энергии К'тан заливают поле боя, превращая живых в гниющие или замёрзшие трупы. Эта неистовая жажда смерти неизбежно смертоносна."/>
+	<entry name="Necrons/Contrôle" value="Захват управления"/>
+	<entry name="Necrons/ContrôleDescription" value="Временно подчиняет выбранную вражескую технику."/>
+	<entry name="Necrons/ContrôleFlavor" value="Дракон Пустоты повелевает машинами и обращает их против собственных хозяев."/>
+	<entry name="Necrons/Moléculaire" value="Молекулярная дестабилизация"/>
+	<entry name="Necrons/MoléculaireDescription" value="Снижает броню ближайших врагов."/>
+	<entry name="Necrons/MoléculaireFlavor" value="Одним жестом Дракон Пустоты разрушает боевые машины младших рас."/>
+	<entry name="Necrons/VoltaicStorm" value="Вольтаическая буря"/>
+	<entry name="Necrons/VoltaicStormDescription" value="Усиливает трансмерную молнию Дракона Пустоты."/>
+	<entry name="Necrons/VoltaicStormFlavor" value="Воздух поёт, а затем взрывается бурей изумрудных молний."/>
+	<entry name="Necrons/MatterAbsorption+" value="Поглощение материи"/>
+	<entry name="Necrons/MatterAbsorption+Description" value="Оглушает вражескую технику, наносит ей урон и восстанавливает носителя."/>
+	<entry name="Necrons/MatterAbsorption+Flavor" value="Дракон Пустоты вытягивает материю из жертв, восстанавливая свой некродермис."/>
+	<entry name="ChaosSpaceMarines/DarkGloryDescription" value="Снижает получаемый в ближнем бою урон и даёт вампиризм находящимся рядом союзникам."/>
+	<entry name="CanticlesOfWrathDescription" value="Восстанавливает мораль этого подразделения и находящихся рядом союзников, одновременно снижая боевой дух смежных отрядов противника."/>
+	<entry name="Eldar/BonesingerRepair" value="Ремонт"/>
+	<entry name="Eldar/BonesingerRepairDescription" value="Восстанавливает очки здоровья соседней повреждённой союзной технике, батарее поддержки, призрачному конструкту или фортификации."/>
+	<entry name="Eldar/BonesingerFoundCity" value="Основать редут Паутины"/>
+	<entry name="Eldar/BonesingerFoundCityDescription" value="Основывает город на захваченных вратах Паутины."/>
+	<entry name="Eldar/BonesingerTeleport" value="Телепорт"/>
+	<entry name="Eldar/BonesingerTeleportDescription" value="Телепортируется на любую исследованную плитку."/>
+	<entry name="Eldar/BoneGrowth" value="Костяное зарастание"/>
+	<entry name="Eldar/BoneGrowthDescription" value="Оглушает вражескую технику, врайт-костяные конструкции и батареи поддержки. Титаны не оглушаются, а замедляются. При применении на союзника повышает его броню."/>
+	<entry name="Eldar/BoneGrowthFlavor" value="Костопев заставляет врайт-кость разрастаться, словно живую кору: она сковывает сочленения и наращивает броню, одновременно сжимая цель."/>
+	<entry name="Eldar/SummonMobileVaulsWrathSupportBattery" value="Призыв мобильной батареи поддержки Ярость Ваула"/>
+	<entry name="Eldar/SummonMobileVaulsWrathSupportBatteryDescription" value="Призывает временную мобильную батарею поддержки Ярость Ваула."/>
+	<entry name="Eldar/SummonMobileVaulsWrathSupportBatteryFlavor" value="Костопев пропевает короткий резонанс, и гравитационная платформа обретает форму."/>
+	<entry name="SpaceMarines/PsychicExposure" value="Психическая брешь"/>
+	<entry name="SpaceMarines/PsychicExposureDescription" value="Выбранный враг получает больше урона в ближнем бою."/>
+	<entry name="SpaceMarines/PsychicExposureFlavor" value="Разум библиария находит трещину в обороне врага."/>
+	<entry name="Orks/HijackVehicle" value="Захват техники"/>
+	<entry name="Orks/HijackVehicleDescription" value="Берёт под контроль вражескую технику по соседству, у которой осталось меньше 40% здоровья."/>
+	<entry name="Orks/HijackVehicleFlavor" value="Если у фуры оторвана половина брони, это ещё не значит, что она ничейная. Это значит, что она теперь Мека."/>
+	<entry name="AstraMilitarum/BuildBarbedWire" value="Натянуть колючую проволоку"/>
+	<entry name="AstraMilitarum/BuildBarbedWireDescription" value="Ставит колючую проволоку на соседней свободной клетке. Она вредит любой пехоте, включая свою."/>
+	<entry name="AstraMilitarum/BuildAntiTank" value="Установить танковые шипы"/>
+	<entry name="AstraMilitarum/BuildAntiTankDescription" value="Ставит противотанковое заграждение на соседней свободной клетке. Оно мешает любой наземной технике, включая свою."/>
+	<entry name="Tau/Healing+" value="Медицинская поддержка"/>
+	<entry name="Tau/Healing+Description" value="Подразделение лечит выбранную союзную цель, кроме техники и укреплений."/>
+	<entry name="Tau/Healing+Flavor" value="Тау в полной мере используют способности и навыки своих вспомогательных сил. Эти гуэ'веса'уи прошли медицинскую подготовку, которая вместе с технологиями Тау позволяет оказывать первую помощь на поле боя."/>
+	<entry name="Tau/StealthField+" value="Поле невидимости"/>
+	<entry name="Tau/StealthField+Description" value="Если подразделение не движется, его можно атаковать только в ближнем бою."/>
+	<entry name="Tau/StealthField+Flavor" value="Наблюдатели остаются невидимыми, несмотря на хаос боя, и ведут наблюдение через свою оптику. Пока они не выдадут себя движением, никто не сможет атаковать их."/>
+	<entry name="Tau/TargetLock+" value="Захват цели"/>
+	<entry name="Tau/TargetLock+Description" value="Удваивает число дистанционных атак выбранного дрона."/>
+	<entry name="Tau/TargetLock+Flavor" value="Наблюдатели часто оснащаются встроенной системой захвата цели, позволяющей дронам мгновенно подсвечивать приоритетные цели и поражать их с максимальной эффективностью."/>
+	<entry name="Tau/TargetingArray+" value="Наводящая матрица"/>
+	<entry name="Tau/TargetingArray+Description" value="Повышает бронебойность дистанционных атак выбранного дрона на 3."/>
+	<entry name="Tau/TargetingArray+Flavor" value="Наводящая матрица — сложная компьютеризированная система захвата целей Тау, которая помогает стрелку с учётом дистанции и скорости цели, повышая общую точность оружия."/>
+	<entry name="Eldar/WraithlordHonorGuard" value="Почётная стража"/>
+	<entry name="Eldar/WraithlordHonorGuardDescription" value="Призывает отряд Призрачных клинков."/>
+	<entry name="Eldar/WraithlordHonorGuardFlavor" value="По зову Призрачного Лорда из теней выступают его безмолвные хранители."/>
+	<entry name="Eldar/AncestralWisdom" value="Мудрость предков"/>
+	<entry name="Eldar/AncestralWisdomDescription" value="Повышает точность союзных подразделений Эльдар вокруг Призрачного лорда."/>
+	<entry name="Eldar/AncestralWisdomFlavor" value="Дух в камне помнит тысячи битв и направляет руку живых."/>
+	<entry name="Eldar/CallOfTheFallen" value="Зов павших"/>
+	<entry name="Eldar/CallOfTheFallenDescription" value="Даёт подразделению Эльдар дополнительное очко действия на этот ход."/>
+	<entry name="Eldar/CallOfTheFallenFlavor" value="Голоса мёртвых не дают живым замедлить шаг."/>
+	<entry name="Eldar/WraithboneRenewal" value="Возрождение призрачной кости"/>
+	<entry name="Eldar/WraithboneRenewalDescription" value="Призрачный лорд восстанавливает здоровье и укрепляет броню на 1 ход. Доступно, когда здоровье ниже 50%."/>
+	<entry name="Eldar/WraithboneRenewalFlavor" value="Призрачная кость поёт и смыкается вокруг ран."/>
+	<entry name="Eldar/WebwayScanFlavor" value="&lt;string name='Actions/OrbitalScanFlavor'/&gt;"/>
+	<entry name="Drukhari/WebwayScan" value="Сканирование Паутины"/>
+	<entry name="Drukhari/WebwayScanDescription" value="Раскрывает область вокруг нейтральных врат Паутины."/>
+	<entry name="Drukhari/WebwayScanFlavor" value="&lt;string name='Actions/OrbitalScanFlavor'/&gt;"/>
+	<entry name="Eldar/StalkersGraceHitAndRun" value="Грация охотника"/>
+	<entry name="Eldar/StalkersGraceHitAndRunDescription" value="Даёт статус «Бей и беги», позволяя подразделению игнорировать вражескую зону контроля."/>
+	<entry name="Drukhari/FleshcraftDescription" value="Восстанавливает очки здоровья союзному подразделению, не являющемуся техникой или фортификацией."/>
+	<entry name="ChaosDaemons_MT/AntiFlyer" value="Воздушный бой"/>
+	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Рядом с вражеской авиацией даёт свойство «Летающий» и накладывает «Воздушный ближний бой» (−50% урона в ближнем бою) до первой атаки."/>
+	<entry name="ChaosDaemons_MT/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
+	<entry name="ChaosDaemons_MT/WarpRiftTeleport" value="Путешествие по Варпу"/>
+	<entry name="ChaosDaemons_MT/WarpRiftTeleportDescription" value="Перемещает отряд между союзными штабами, варп-порталами и Ноктилитовыми коронами. Для использования корон нужны «Узлы варпа»."/>
+	<entry name="ChaosDaemons_MT/WarpRiftTeleportFlavor" value="Демонические легионы разрывают ткань реальности, злобные сущности мерцают, появляясь, как призраки из кошмара. Хуже того, по мере того как ужас и паника овладевают их жертвами, их смертные души становятся легкой добычей для сущностей, хлынувших из Варпа."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorne" value="Создать: территория крови"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentch" value="Создать: территория перемен"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchDescription" value="Создаёт варп-территорию, заменяя территорию другого бога. Требуется метка Тзинча."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaanesh" value="Создать: территория излишеств"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgle" value="Создать: территория чумы"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
+	<entry name="ChaosDaemons_MT/DaemonFuryFlight" value="Полёт"/>
+	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Перелетает через препятствия и получает дополнительное передвижение. После изучения «Молота гнева» перелёт даёт его эффект при приземлении в зависимости от метки."/>
+</language>

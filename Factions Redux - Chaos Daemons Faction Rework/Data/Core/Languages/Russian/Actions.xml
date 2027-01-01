@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <language>
-	<entry name="ChaosDaemons_MT/AntiFlyer" value="Воздушный бой"/>
-	<entry name="ChaosDaemons_MT/AntiFlyerDescription" value="Рядом с вражеской авиацией даёт свойство «Летающий» и накладывает «Воздушный ближний бой» (−50% урона в ближнем бою) до первой атаки."/>
-	<entry name="ChaosDaemons_MT/AntiFlyerFlavor" value="<string name='Traits/FlyerFlavor'/>"/>
 	<entry name="ChaosDaemons_MT/CentreOfAttention" value="Центр внимания"/>
 	<entry name="ChaosDaemons_MT/CentreOfAttentionDescription" value="Наносит соседним противникам урон колдовским огнём и оглушает их."/>
 	<entry name="ChaosDaemons_MT/CentreOfAttentionFlavor" value="Ослепительная самоуверенность этого чемпиона настолько велика, что многие враги не могут не впасть в ступор рядом с ним."/>
@@ -39,9 +36,6 @@
 	<entry name="ChaosDaemons_MT/RancidVisitations" value="Прогорклые посещения"/>
 	<entry name="ChaosDaemons_MT/RancidVisitationsDescription" value="Призывает Чумоносителей."/>
 	<entry name="ChaosDaemons_MT/RancidVisitationsFlavor" value="Песнопя в задыхающемся от мокроты гуле, демон вызывает густое облако закупоривающего трупного газа и кусающих, ослепляющих мух, чтобы поглотить врага и оставить его в тошноте и шоке."/>
-	<entry name="ChaosDaemons_MT/WarpRiftTeleport" value="Путешествие по Варпу"/>
-	<entry name="ChaosDaemons_MT/WarpRiftTeleportDescription" value="Перемещает отряд между союзными штабами, варп-порталами и Ноктилитовыми коронами. Для использования корон нужны «Узлы варпа»."/>
-	<entry name="ChaosDaemons_MT/WarpRiftTeleportFlavor" value="Демонические легионы разрывают ткань реальности, злобные сущности мерцают, появляясь, как призраки из кошмара. Хуже того, по мере того как ужас и паника овладевают их жертвами, их смертные души становятся легкой добычей для сущностей, хлынувших из Варпа."/>
 	<entry name="ChaosDaemons_MT/DaemonicReinforcements" value="Демоническое подкрепление"/>
 	<entry name="ChaosDaemons_MT/DaemonicReinforcementsDescription" value="Призывает случайный отряд малых демонов."/>
 	<entry name="ChaosDaemons_MT/DaemonicReinforcementsFlavor" value="Демонические легионы разрывают ткань реальности, злобные сущности мерцают, появляясь, как призраки из кошмара. Хуже того, по мере того как ужас и паника овладевают их жертвами, их смертные души становятся легкой добычей для сущностей, хлынувших из Варпа."/>
@@ -201,27 +195,15 @@
 
 
 
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorne" value="Создать: территория крови"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHero" value="Создать: территория крови"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHeroDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateKhorneHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentch" value="Создать: территория перемен"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchDescription" value="Создаёт варп-территорию, заменяя территорию другого бога. Требуется метка Тзинча."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHero" value="Создать: территория перемен"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHeroDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateTzeentchHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaanesh" value="Создать: территория излишеств"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHero" value="Создать: территория излишеств"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHeroDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateSlaaneshHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgle" value="Создать: территория чумы"/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
-	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHero" value="Создать: территория чумы"/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroDescription" value="Создаёт варп-территорию, заменяя территорию другого бога."/>
 	<entry name="ChaosDaemons_MT/WarpTerritory/CreateNurgleHeroFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
@@ -346,8 +328,6 @@
 	<entry name="ChaosDaemons_MT/RiteOfBloodDescription" value="Приносит жертву Кхорну, чтобы увеличить добычу руды и ускорить выпуск лёгкой и тяжёлой техники."/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasure" value="<string name='Actions/ChaosSpaceMarines/RiteOfUnholyPleasure'/>"/>
 	<entry name="ChaosDaemons_MT/RiteOfUnholyPleasureDescription" value="Приносит жертву Слаанеш, чтобы увеличить выработку влияния и лояльность города."/>
-	<entry name="ChaosDaemons_MT/DaemonFuryFlight" value="Полёт"/>
-	<entry name="ChaosDaemons_MT/DaemonFuryFlightDescription" value="Перелетает через препятствия и получает дополнительное передвижение. После изучения «Молота гнева» перелёт даёт его эффект при приземлении в зависимости от метки."/>
 	<entry name="ChaosDaemons_MT/ThirstForAgony" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgony'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyDescription" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyDescription'/>"/>
 	<entry name="ChaosDaemons_MT/ThirstForAgonyFlavor" value="<string name='Traits/ChaosDaemons_MT/ThirstForAgonyFlavor'/>"/>

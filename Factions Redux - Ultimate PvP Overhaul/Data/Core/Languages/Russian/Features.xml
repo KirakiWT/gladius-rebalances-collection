@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language>
+	<entry name="HolySite" value="Святилище Сороритас"/>
+	<entry name="HolySiteDescription" value="Особая клетка местности, дающая награду в виде очков исследования первому подразделению Адепта Сороритас, которое войдёт на неё."/>
+	<entry name="HolySiteFlavor" value="Святилища Адепта Сороритас — не просто святые места. Здесь хранятся реликвии сестёр древности, оружие, доспехи и бесценные тактические наставления. В час крайней нужды Сёстры могут вновь взять их в руки и обратить против врага…"/>
+	<entry name="Neutral/BrimstoneHorrors" value="Буйство Серных Ужасов"/>
+	<entry name="Neutral/BrimstoneHorrorsDescription" value="Обжигает при входе и каждый ход. Нейтральная фракция и союзный космодесант Хаоса невосприимчивы."/>
+	<entry name="Neutral/BrimstoneHorrorsFlavor" value="Над землёй кружится рой крошечных белых огней."/>
+
+	<entry name="Trench" value="Траншея"/>
+	<entry name="TrenchDescription" value="Даёт находящимся на клетке подразделениям дополнительную защиту и запрещает строительство на клетке."/>
+	<entry name="TrenchFlavor" value="Семь страшных лет осадные полки Имперской Гвардии несли свою службу в сотнях километров траншей и укреплённых позиций, сдерживая силы архиеретика. Каждый метр отвоёванной земли был оплачен кровью и жизнями солдат."/>
+	<entry name="SistersOfBattle/EmperorsDome" value="Купол Императора"/>
+	<entry name="SistersOfBattle/EmperorsDomeDescription" value="Создаёт защитный купол, повышающий снижение дистанционного урона союзных подразделений на этой и смежных плитках."/>
+	<entry name="SistersOfBattle/EmperorsDomeFlavor" value="Свет Императора сгущается в мерцающий барьер вокруг Его Живой Святой, отводя огонь еретиков."/>
+	<entry name="AstraMilitarum/Fortifications" value="Укрепления"/>
+	<entry name="AstraMilitarum/FortificationsDescription" value="Даёт находящимся на клетке подразделениям дополнительную защиту и запрещает строительство на клетке."/>
+	<entry name="AstraMilitarum/FortificationsFlavor" value="Окопавшиеся позиции, усиленные мешками с песком и сталью, превращают открытый участок земли в поле смерти."/>
+	<entry name="AstraMilitarum/FieldHeadquarters" value="Полевой штаб"/>
+	<entry name="AstraMilitarum/FieldHeadquartersDescription" value="Полевой штаб, дающий союзным подразделениям на клетке +1 к броне, +1 к дальности дистанционного оружия и +100% к скорости восстановления. Запрещает строительство на клетке. Проходим, как застава."/>
+	<entry name="AstraMilitarum/FieldHeadquartersFlavor" value="Присутствие комиссара укрепляет линию, а хорошо размещённый штаб гарантирует, что каждый приказ дойдёт до фронта."/>
+	<entry name="BarbedWire+" value="Колючая проволока"/>
+	<entry name="BarbedWire+Description" value="Останавливает и наносит урон вражеской пехоте на клетке. Может быть расчищена техникой."/>
+	<entry name="BarbedWire+Flavor" value="Эта колючая проволока помогает замедлить вражескую пехоту. Те, кто по глупости ступит в неё, будут скованы и получат урон. Легко уничтожается техникой."/>
+	<entry name="AntiTank+" value="Противотанковое заграждение"/>
+	<entry name="AntiTank+Description" value="Останавливает вражеские танки и другую наземную технику на клетке, кроме скиммеров. Может быть расчищено пехотой."/>
+	<entry name="AntiTank+Flavor" value="Эти препятствия помогают замедлить вражескую технику. Те, кто по глупости ступит в них, будут скованы и станут уязвимы. Легко уничтожается сверхтяжёлой техникой."/>
+	<entry name="Necrons/DeathAura+" value="Аура смерти"/>
+	<entry name="Necrons/DeathAura+Description" value="&lt;string name='Actions/Necrons/DeathAura+Description'/&gt;"/>
+	<entry name="Necrons/DeathAura+Flavor" value="&lt;string name='Actions/Necrons/DeathAura+Flavor'/&gt;"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/Khorne" value="Территория крови"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/KhorneDescription'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/KhorneFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/Tzeentch" value="Территория перемен"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/TzeentchDescription'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/TzeentchFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/Slaanesh" value="Территория излишеств"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/SlaaneshDescription'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/SlaaneshFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/Nurgle" value="Территория чумы"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleDescription" value="<string name='Traits/ChaosDaemons_MT/WarpTerritory/NurgleDescription'/>"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/NurgleFlavor" value="Там, где варп просачивается в реальность, воля бога пускает корни."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StaticKhorne" value="Варп-территория Короны: Кхорна"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/RenewedKhorne" value="Варп-территория Короны: Кхорна"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CityKhorne" value="Варп-территория города: Кхорна"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StaticKhorneDescription" value="Исчезает через 3 хода после последнего обновления Короной."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/RenewedKhorneDescription" value="Исчезает через 3 хода после последнего обновления Короной."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CityKhorneDescription" value="Исчезает через 3 хода после последнего обновления городом."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StaticNurgle" value="Варп-территория Короны: Нургла"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/RenewedNurgle" value="Варп-территория Короны: Нургла"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CityNurgle" value="Варп-территория города: Нургла"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StaticNurgleDescription" value="Исчезает через 3 хода после последнего обновления Короной."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/RenewedNurgleDescription" value="Исчезает через 3 хода после последнего обновления Короной."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CityNurgleDescription" value="Исчезает через 3 хода после последнего обновления городом."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StaticSlaanesh" value="Варп-территория Короны: Слаанеш"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/RenewedSlaanesh" value="Варп-территория Короны: Слаанеш"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CitySlaanesh" value="Варп-территория города: Слаанеш"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StaticSlaaneshDescription" value="Исчезает через 3 хода после последнего обновления Короной."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/RenewedSlaaneshDescription" value="Исчезает через 3 хода после последнего обновления Короной."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CitySlaaneshDescription" value="Исчезает через 3 хода после последнего обновления городом."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StaticTzeentch" value="Варп-территория Короны: Тзинча"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentch" value="Варп-территория Короны: Тзинча"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CityTzeentch" value="Варп-территория города: Тзинча"/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/StaticTzeentchDescription" value="Исчезает через 3 хода после последнего обновления Короной."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/RenewedTzeentchDescription" value="Исчезает через 3 хода после последнего обновления Короной."/>
+	<entry name="ChaosDaemons_MT/WarpTerritory/CityTzeentchDescription" value="Исчезает через 3 хода после последнего обновления городом."/>
+</language>

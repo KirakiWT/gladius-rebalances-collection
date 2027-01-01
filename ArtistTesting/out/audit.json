@@ -1,0 +1,74 @@
+[
+  {
+    "name": "RangerHero",
+    "png": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "coverage_alpha_gt_127": 0.4361,
+      "antialiased_pixels": 5166,
+      "rgb_where_alpha_gt_0": [
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      "rgb_is_pure_white": true
+    },
+    "dds": {
+      "bytes": 34368,
+      "signature": "DDS ",
+      "header_size": 124,
+      "flags": "0xa1007",
+      "width": 160,
+      "height": 160,
+      "pitch": 25600,
+      "mipmaps": 8,
+      "fourcc": "DXT5",
+      "roundtrip_alpha_mean_abs_diff": 1.059,
+      "roundtrip_alpha_max_abs_diff": 18
+    },
+    "pass": true
+  },
+  {
+    "name": "PathfinderEyeRune",
+    "png": {
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "coverage_alpha_gt_127": 0.1943,
+      "antialiased_pixels": 2969,
+      "rgb_where_alpha_gt_0": [
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      "rgb_is_pure_white": true
+    },
+    "dds": {
+      "bytes": 34368,
+      "signature": "DDS ",
+      "header_size": 124,
+      "flags": "0xa1007",
+      "width": 160,
+      "height": 160,
+      "pitch": 25600,
+      "mipmaps": 8,
+      "fourcc": "DXT5",
+      "roundtrip_alpha_mean_abs_diff": 0.492,
+      "roundtrip_alpha_max_abs_diff": 18
+    },
+    "pass": true
+  }
+]
